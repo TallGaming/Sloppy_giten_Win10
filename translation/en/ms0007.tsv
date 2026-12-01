@@ -1,0 +1,498 @@
+id	english	fit	status
+S:ms0007:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms0007:0:1:28	{fast}Nurse:{/fast} Take caaare!{n}		draft
+S:ms0007:0:1:78	{fast}Nurse:{/fast} Here for treatmeeent?{n}		draft
+S:ms0007:0:1:157	{fast}Nurse:{/fast} Do you have a letter of introductiooon?{n}		draft
+S:ms0007:0:1:240	{fast}Nurse:{/fast} ...Please don't come here just to gawk, okaaay?{n}		draft
+S:ms0007:0:1:287	{fast}Nurse:{/fast} This used to be a military shelter, you knooow,{n}and we have combat robots on duty, so whatever happens is on yooou...{n}		draft
+S:ms0007:0:1:427	 answered yes, but had no letter of introduction from anyone.{n}		draft
+S:ms0007:0:1:481	{fast}Nurse:{/fast} I'm so sorry, but...{n}		draft
+S:ms0007:0:1:516	we're fully booked right nooow, so we don't take{n}patients who come without a letter of introductiooon.{n}		draft
+S:ms0007:0:1:612	{fast}Nurse:{/fast} I'm sorry, but please be on your waaay.{n}		draft
+S:ms0007:0:1:702	 handed the nurse Dr. Hirasawa's letter of introduction.{n}		draft
+S:ms0007:0:1:759	{fast}Nurse:{/fast} I'll just run an ID cheeeck.{n}One moment, please!{n}		draft
+S:ms0007:0:1:821	{alt}The nurse slots the letter's card into a computer and taps at some keys.{n}		draft
+S:ms0007:0:1:895	{fast}Nurse:{/fast} All confiiirmed. Dr. Hirasawa sent you, I see.{n}Please go right iiin.{n}		draft
+S:ms0007:0:1:979	{fast}Nurse:{/fast} The ceiling lights will guide you to the treatment room,{n}so just follow where the light goes, okaaay?{n}		draft
+S:ms0007:0:1:1105	{fast}Nurse:{/fast} 		draft
+S:ms0007:0:1:1123	-san, isn't iiit!{n}You don't need to show your letter anymore. Go right iiin.{n}		draft
+S:ms0007:0:2:17	{alt}Kusaka seems to be at work in the operating room.{n}As he said, the wise thing is to go see Emi and pass the time.{n}		draft
+S:ms0007:0:3:101	's parts are all lifted carefully out of the bio-tanks.{n}Each one pulses as if it were alive on its own.{n}		draft
+S:ms0007:0:3:191	Laid gently on the table, the parts are brought close together...{n}		draft
+S:ms0007:0:3:244	Soon her body gives off a soft, pale light, and the severed edges{n}of the parts knit together at a tremendous rate...{n}		draft
+S:ms0007:0:3:344	She was once more as beautiful as she had been in the shelter.{n}		draft
+S:ms0007:0:3:407	 slowly opened her eyes and looked at 		draft
+S:ms0007:0:3:435	.{n}		draft
+S:ms0007:0:3:456	's eyes found 		draft
+S:ms0007:0:3:468	 and filled with joy.{n}		draft
+S:ms0007:0:3:505	But only for a moment. 		draft
+S:ms0007:0:3:527	 fainted.{n}It must be because she has no heart.{n}		draft
+S:ms0007:0:3:567	And yet she responded as she did.{n}It can only be called a miracle.{n}		draft
+S:ms0007:0:3:645	Rui, who had watched it all from start to finish, spoke...{n}		draft
+S:ms0007:0:3:688	{fast}Rui:{/fast} Amazing... Even without a heart, look at her...{n}		draft
+S:ms0007:0:3:735	{fast}Rui:{/fast} She was glad to see you... She remembered, all right.{n}Of course she did... You're the one she loves.{n}		draft
+S:ms0007:0:3:825	{fast}Rui:{/fast} Even dead, she wouldn't want to forget that...{n}		draft
+S:ms0007:0:3:872	{alt}Rui turned her back and walked toward the door.{n}There she stopped, turned around, and looked straight at 		draft
+S:ms0007:0:3:955	...{n}		draft
+S:ms0007:0:3:992	{fast}Rui:{/fast} Goodbye, 		draft
+S:ms0007:0:3:1014	. Next time, let's meet at Bael's Castle.{n}		draft
+S:ms0007:0:3:1047	{alt}With only that, Rui walked away.{n}		draft
+S:ms0007:0:3:1133	{fast}Kusaka:{/fast} Remarkable...{n}To move that much without a heart...{n}		draft
+S:ms0007:0:3:1193	{fast}Kusaka:{/fast} But be careful. She is alive even without a heart.{n}The drain on her strength, however, must be beyond imagining.{n}Unless you take care, she will soon die.{n}		draft
+S:ms0007:0:3:1324	{fast}Kusaka:{/fast} Keep that much firmly in mind.{n}		draft
+S:ms0007:0:3:1362	{alt}Bio-tanks stand in rows...{n}		draft
+S:ms0007:0:3:1410	's 		draft
+S:ms0007:0:3:1417	left arm...{n}		draft
+S:ms0007:0:3:1435	right arm...{n}		draft
+S:ms0007:0:3:1453	left leg...{n}		draft
+S:ms0007:0:3:1471	right leg...{n}		draft
+S:ms0007:0:3:1489	abdomen...{n}		draft
+S:ms0007:0:3:1507	chest...{n}		draft
+S:ms0007:0:3:1522	These parts are kept preserved in the bio-tanks...{n}		draft
+S:ms0007:0:4:39	{alt}In the bio-tank floated Hayasaka's silent body.{n}		draft
+S:ms0007:0:4:84	The terrible burns had been repaired, and he looked{n}as if he might move at any moment.{n}		draft
+S:ms0007:0:4:145	{fast}Emi:{/fast} Tatsuya... Tatsuya!!{n}		draft
+S:ms0007:0:4:195	{alt}Unable to bear it any longer, Emi ran to the bio-tank.{n}		draft
+S:ms0007:0:4:244	{fast}Kusaka:{/fast} ...It is no use. He is no longer of this world.{n}		draft
+S:ms0007:0:4:293	{fast}Emi:{/fast} Tatsuya... Tatsuyaaa...{n}		draft
+S:ms0007:0:4:320	{alt}Her last hope gone, Emi broke down in tears where she stood.{n}		draft
+S:ms0007:0:4:369	{fast}Kusaka:{/fast} 		draft
+S:ms0007:0:4:402	{fast}Kusaka:{/fast} There are ways to bring back a body long dead.{n}		draft
+S:ms0007:0:4:467	{fast}Kusaka:{/fast} However...{n}		draft
+S:ms0007:0:4:486	they revive the body and no more. Unlike a rite of resurrection,{n}they cannot call back the soul.{n}		draft
+S:ms0007:0:4:559	{fast}Kusaka:{/fast} So every memory of his life would be lost.{n}He would be, so to speak, an infant starting out in a worn body.{n}There is no point in doing such a thing...{n}		draft
+S:ms0007:0:4:696	{alt}Emi, who had been crying until then, raised her head.{n}		draft
+S:ms0007:0:4:760	{fast}Emi:{/fast} ...Even so, he would still be Tatsuya.{n}Please. Bring Tatsuya back! I'm begging you, bring him back!!{n}		draft
+S:ms0007:0:4:852	{fast}Kusaka:{/fast} That would cost an enormous sum.{n}		draft
+S:ms0007:0:4:895	{fast}Kusaka:{/fast} And by the look of you, I do not think you could pay it...{n}		draft
+S:ms0007:0:4:966	{alt}Emi hung her head...{n}		draft
+S:ms0007:0:4:994	After a while she looked up, with the face of someone{n}who had made up her mind.{n}		draft
+S:ms0007:0:4:1047	{fast}Emi:{/fast} Doctor. Would you take me on here?{n}		draft
+S:ms0007:0:4:1090	{fast}Emi:{/fast} I want to work here for a while and earn{n}what it costs to bring Tatsuya back.{n}		draft
+S:ms0007:0:4:1147	{alt}Kusaka looks dumbfounded at Emi's wild proposal.{n}		draft
+S:ms0007:0:4:1198	{fast}Emi:{/fast} I'm from a shelter, and I know the latest medicine.{n}I can handle the lighter cases myself...{n}		draft
+S:ms0007:0:4:1280	{fast}Emi:{/fast} And I'll study, and make myself more useful...!{n}		draft
+S:ms0007:0:4:1327	{alt}Kusaka, silent until then, suddenly burst out laughing.{n}		draft
+S:ms0007:0:4:1368	{fast}Kusaka:{/fast} Ha ha ha!! Excellent!!{n}		draft
+S:ms0007:0:4:1411	{fast}Kusaka:{/fast} With so many patients lately, I have had no time{n}to give my research the attention it deserves.{n}		draft
+S:ms0007:0:4:1484	{fast}Kusaka:{/fast} And people who know the latest medicine are few.{n}		draft
+S:ms0007:0:4:1539	{fast}Kusaka:{/fast} But if it fails, or if he comes back and you regret it,{n}do not look to me...{n}		draft
+S:ms0007:0:4:1616	{fast}Emi:{/fast} I know that, and I accept it!!{n}		draft
+S:ms0007:0:4:1649	{fast}Kusaka:{/fast} Very well.{n}As of now, you are on my staff.{n}		draft
+S:ms0007:0:4:1711	{fast}Emi:{/fast} ...I'm sorry, 		draft
+S:ms0007:0:4:1737	-kun. Sanshiro-kun.{n}I'm going to stay here and work to bring Tatsuya back.{n}		draft
+S:ms0007:0:4:1791	{fast}Emi:{/fast} 		draft
+S:ms0007:0:4:1805	-kun, good luck to all of you too...{n}		draft
+S:ms0007:0:4:1867	{alt}Hayasaka's body floats in the bio-tank...{n}		draft
+S:ms0007:0:4:1943	{fast}Nurse:{/fast} Oh, the girl called Emi who was here? She brought{n}her boyfriend back to life and went off somewhere.{n}		draft
+S:ms0007:0:4:2024	{fast}Nurse:{/fast} She did say... she was heading for Shibuya.{n}		draft
+S:ms0007:0:4:2070	{alt}Bio-tanks stand in rows...{n}		draft
+S:ms0007:0:5:4	{alt}Bio-tanks stand in rows...{n}		draft
+S:ms0007:0:5:39	Some hold a part of a body; some hold nothing but a brain.{n}		draft
+S:ms0007:0:6:22	{fast}Nurse:{/fast} Everyone says it's expensive, but in cybernetic medicine{n}the materials and everything else cost a lot.{n}		draft
+S:ms0007:0:6:111	{fast}Nurse:{/fast} It isn't as if Dr. Kusaka were some heartless miser.{n}		draft
+S:ms0007:0:7:22	{fast}Gentleman:{/fast} I have had rejuvenation surgery, you see.{n}		draft
+S:ms0007:0:7:65	Not that every stage of it is finished yet.{n}		draft
+S:ms0007:0:7:112	{fast}Gentleman:{/fast} But what do you say? I look thirty-something at most!{n}		draft
+S:ms0007:0:7:163	{fast}Gentleman:{/fast} What remains is the bone reinforcement.{n}It all costs so much, you see, that I can only do it bit by bit.{n}		draft
+S:ms0007:0:7:251	{fast}Gentleman:{/fast} Still... the progress of medicine is astounding!{n}		draft
+S:ms0007:0:9:40	{fast}Nurse:{/fast} 		draft
+S:ms0007:0:9:65	Having Dr. Kusaka do your repairs?{n}Nobody does repairs like the doctor.{n}		draft
+S:ms0007:0:9:122	Oh my, aren't you a friend of the girl who used to be here?{n}		draft
+S:ms0007:0:9:163	{fast}Nurse:{/fast} That Emi, you know, she revived the boy who was kept{n}in Dr. Kusaka's bio-tank and went off somewhere.{n}		draft
+S:ms0007:0:9:267	{fast}Nurse:{/fast} Something about heading west, I think...{n}		draft
+S:ms0007:0:9:349	{alt}Emi is wholly absorbed in trying to repair Newton...{n}		draft
+S:ms0007:0:9:388	This does not seem the time to speak to her.{n}		draft
+S:ms0007:0:9:427	As Emi said, it would be better to go and talk with Kusaka.{n}		draft
+S:ms0007:0:9:475	{fast}Emi:{/fast} 		draft
+S:ms0007:0:9:568	-kun...! You're in an awful state...{n}		draft
+S:ms0007:0:9:593	Get to the examination room, quick! We can talk afterward!{n}		draft
+S:ms0007:0:9:639	Oh, 		draft
+S:ms0007:0:9:649	-kun. So? How are you doing...{n}		draft
+S:ms0007:0:9:688	 held something out. At the sight of it, Emi went pale.{n}		draft
+S:ms0007:0:9:735	{fast}Emi:{/fast} Newton!!!{n}		draft
+S:ms0007:0:9:758	{alt}Emi ran to what was left of Newton.{n}		draft
+S:ms0007:0:9:817	{fast}Emi:{/fast} Newton... Look what's become of you...{n}		draft
+S:ms0007:0:9:852	Hold on... I'll fix you... right now...{n}		draft
+S:ms0007:0:9:889	{alt}Emi fetched tools from the back of the room and began to repair Newton...{n}		draft
+S:ms0007:0:9:946	With the greatest of care, Emi works on Newton...{n}		draft
+S:ms0007:0:9:989	{fast}Emi:{/fast} ...Newton... I was worried about you...{n}		draft
+S:ms0007:0:9:1026	The whole time... ever since you went missing...{n}		draft
+S:ms0007:0:9:1064	{fast}Emi:{/fast} 		draft
+S:ms0007:0:9:1078	-kun.{n}I think fixing Newton is going to take a little while...{n}So why not go and have a talk with Dr. Kusaka?{n}		draft
+S:ms0007:0:9:1176	Oh! 		draft
+S:ms0007:0:9:1188	-kun.{n}What is it? Did you come to leave some parts here?{n}		draft
+S:ms0007:0:9:1234	> Tell Emi what happened?{n}		draft
+S:ms0007:0:9:1273	 told Emi how things had come to this.{n}		draft
+S:ms0007:0:9:1308	{fast}Emi:{/fast} ...What... That happened...?{n}		draft
+S:ms0007:0:9:1339	{fast}Emi:{/fast} So Dr. Kusaka is fixing him right now!{n}Then there's nothing to worry about.{n}		draft
+S:ms0007:0:9:1405	{fast}Emi:{/fast} Dr. Kusaka charges a fortune, but his skill is second to none.{n}		draft
+S:ms0007:0:9:1469	{fast}Emi:{/fast} Oh, it must be about done by now.{n}Why don't you go to Dr. Kusaka's room and see?{n}		draft
+S:ms0007:0:9:1525	{alt}It feels a little wrong not to tell Emi, his first owner, what happened.{n}		draft
+S:ms0007:0:9:1605	-kun, hurry up and go to the doctor's room.{n}I've got a bit of urgent work to do...{n}		draft
+S:ms0007:0:9:1676	{fast}Emi:{/fast} ...There. That should do it.{n}		draft
+S:ms0007:0:9:1709	{fast}Emi:{/fast} Newton... It's me. You know me, don't you?{n}		draft
+S:ms0007:0:9:1770	{fast}Newton:{/fast} Woof!!{n}		draft
+S:ms0007:0:9:1797	{alt}Newton answered with a happy wag of his tail.{n}		draft
+S:ms0007:0:9:1836	{fast}Emi:{/fast} Thank goodness...!{n}		draft
+S:ms0007:0:9:1859	{fast}Emi:{/fast} Oh! 		draft
+S:ms0007:0:9:1879	-kun... Thank you, truly...{n}Look, Newton. It's 		draft
+S:ms0007:0:9:1912	-kun.{n}		draft
+S:ms0007:0:9:1927	{fast}Newton:{/fast} Woof!! Woof!!{n}		draft
+S:ms0007:0:9:1968	{alt}Newton is wagging his tail happily.{n}		draft
+S:ms0007:0:9:2005	{fast}Emi:{/fast} By a miracle, the AI section was hardly damaged at all.{n}So he remembers all of us, and everything he's learned is still there.{n}		draft
+S:ms0007:0:9:2109	{alt}Then Emi turned to 		draft
+S:ms0007:0:9:2127	 and, with a serious look, began to speak.{n}		draft
+S:ms0007:0:9:2170	{fast}Emi:{/fast} Listen... 		draft
+S:ms0007:0:9:2192	-kun... If it's all right with you,{n}I'd like you to take Newton along.{n}		draft
+S:ms0007:0:9:2254	{fast}Emi:{/fast} I've only just fixed him, but he was built for combat...{n}So I think he can do more good if he goes with you, 		draft
+S:ms0007:0:9:2313	-kun.{n}		draft
+S:ms0007:0:9:2360	{fast}Emi:{/fast} So take him with you... all right?{n}		draft
+S:ms0007:0:9:2405	{fast}Newton:{/fast} Woof, woof!!{n}		draft
+S:ms0007:0:9:2438	{alt}Newton, too, keeps wagging his tail.{n}		draft
+S:ms0007:0:9:2477	 gratefully accepted the offer.{n}		draft
+S:ms0007:0:9:2518	{fast}Emi:{/fast} Isn't that good, Newton?{n}You take good care of 		draft
+S:ms0007:0:9:2553	-kun, now!{n}		draft
+S:ms0007:0:9:2613	{fast}Emi:{/fast} I couldn't leave him just as he was, so I powered him up a little.{n}		draft
+S:ms0007:0:9:2678	{fast}Emi:{/fast} ...Goodbye, then, Newton...{n}		draft
+S:ms0007:0:9:2707	{fast}Emi:{/fast} 		draft
+S:ms0007:0:9:2721	-kun, look after Newton for me.{n}		draft
+S:ms0007:0:9:2749	Ah... 		draft
+S:ms0007:0:9:2759	-kun...		draft
+S:ms0007:0:9:2769	 You're badly hurt!!{n}		draft
+S:ms0007:0:9:2790	{fast}Emi:{/fast} If that isn't treated soon it'll be too late!{n}Get to the treatment room!{n}		draft
+S:ms0007:0:9:2872	Newton!{n}		draft
+S:ms0007:0:9:2905	{fast}Newton:{/fast} Woof!!{n}		draft
+S:ms0007:0:9:2932	{fast}Emi:{/fast} Thank goodness... Newton... You know who I am...{n}		draft
+S:ms0007:0:9:2977	{fast}Newton:{/fast} Whine...{n}		draft
+S:ms0007:0:9:3006	{fast}Emi:{/fast} ...And you've even been powered up...{n}Good for you, Newton.{n}		draft
+S:ms0007:0:9:3062	{alt}Then Emi turned to 		draft
+S:ms0007:0:9:3082	.{n}		draft
+S:ms0007:0:9:3124	-kun... I'm sorry. For being so selfish.{n}		draft
+S:ms0007:0:9:3161	{fast}Emi:{/fast} But I... I just can't give up on him...{n}		draft
+S:ms0007:0:9:3211	{fast}Newton:{/fast} Whine...{n}		draft
+S:ms0007:0:9:3240	{fast}Emi:{/fast} Don't worry, Newton.{n}I'll be all right...{n}		draft
+S:ms0007:0:10:22	{fast}Woman:{/fast} I... used to be a man...{n}		draft
+S:ms0007:0:10:59	A lot of parts got rebuilt, and now look at me!{n}		draft
+S:ms0007:0:10:112	{fast}Woman?:{/fast} Ahh... Dr. Kusaka really is dreamy, though...{n}		draft
+S:ms0007:0:10:169	That cool face of his just thrills me!{n}		draft
+S:ms0007:0:12:22	{fast}Man:{/fast} I'm here to upgrade my Cyber Arm.{n}		draft
+S:ms0007:0:12:83	{fast}Man:{/fast} In times like these... you don't survive without muscle.{n}For my life's sake, the price of this thing is cheap!{n}		draft
+S:ms0007:0:13:22	{fast}Woman:{/fast} I'm thinking of getting a graft pet put on my arm...{n}		draft
+S:ms0007:0:13:79	{fast}Woman:{/fast} They're all the rage in Roppongi.{n}You have an artificial creature implanted in your body...{n}There's one like a tiny dragon, and they're really cute!{n}		draft
+S:ms0007:0:13:206	{fast}Woman:{/fast} The nice thing is it stays tucked inside until you need it.{n}Having it out all the time would be a bother!{n}		draft
+S:ms0007:0:15:22	{fast}Half-Demon:{/fast} I've finally saved up enough for the surgery.{n}		draft
+S:ms0007:0:15:71	{fast}Half-Demon:{/fast} Not honest money, naturally.{n}Do it that way and you could work till you drop and never save enough!{n}		draft
+S:ms0007:0:15:155	{fast}Half-Demon:{/fast} Ahh, now I can finally get my enhancement surgery...{n}After that, nobody around here is going to look down on me!!{n}		draft
+S:ms0007:0:17:22	{fast}Nurse:{/fast} When Dr. Kusaka has a spare moment, I'm going to have him{n}make my bust a little bigger.{n}		draft
+S:ms0007:0:17:105	{fast}Nurse:{/fast} The patients would like it too, so I think it's a good idea...{n}		draft
+S:ms0007:0:18:22	{fast}Mysterious Man:{/fast} I hear corpses pour into this place{n}through the black market!{n}		draft
+S:ms0007:0:18:99	{fast}Mysterious Man:{/fast} Some get used in treatment, sure,{n}but mostly they're for Dr. Kusaka's experiments, they say.{n}		draft
+S:ms0007:0:21:22	{fast}Half-Demon:{/fast} I...{n}I want surgery so that I at least look like an ordinary human.{n}		draft
+S:ms0007:0:21:94	{fast}Half-Demon:{/fast} Ordinary humans don't get shut out, after all,{n}and you earn more that way when you work.{n}		draft
+S:ms0007:0:23:22	{fast}Robot:{/fast} ...{n}		draft
+S:ms0007:0:23:53	{alt}This robot does not seem to be working.{n}		draft
+S:ms0007:0:24:44	{fast}Nurse:{/fast} Eek! You startled me!!{n}		draft
+S:ms0007:0:24:87	{fast}Half-Demon:{/fast} Who the hell are you?{n}Can't you see we're busy? Don't be a boor!{n}		draft
+S:ms0007:0:27:22	{fast}Half-Demon:{/fast} What do you want?!{n}Would you mind not barging in?{n}		draft
+S:ms0007:0:28:22	{fast}Baal Soldier:{/fast} ...Who are you?! Get out, now!!{n}		draft
+S:ms0007:0:30:22	{fast}Nurse:{/fast} Dr. Kusaka isn't heeere.{n}		draft
+S:ms0007:0:30:69	And you're in the way of my work, so out you gooo.{n}		draft
+S:ms0007:0:31:22	{fast}Gentleman:{/fast} Few but the truly well-off, like myself,{n}could readily pay the fees here...{n}		draft
+S:ms0007:0:31:93	{fast}Gentleman:{/fast} Oh, some scrape dirty money together and manage it...{n}but they are simply not in the same class.{n}		draft
+S:ms0007:0:31:183	{fast}Gentleman:{/fast} Ha ha ha ha!!{n}		draft
+S:ms0007:0:34:22	{fast}Nurse:{/fast} We're actually organic demi-humans, you knooow.{n}Dr. Kusaka made us.{n}		draft
+S:ms0007:0:34:97	{fast}Nurse:{/fast} Not like your ordinary demi-humans, oh nooo.{n}We're artificial life forms with proper DNA of our own.{n}		draft
+S:ms0007:0:34:209	{fast}Nurse:{/fast} And of course we can do the fun things at night... Hee hee!{n}		draft
+S:ms0007:0:36:22	{fast}Nurse:{/fast} All sorts of patients come heeere.{n}		draft
+S:ms0007:0:36:85	{fast}Nurse:{/fast} Search all of Tokyo and I doubt you'd find another place{n}where so many kinds of people gatherrr...{n}		draft
+S:ms0007:0:39:22	{fast}Nurse:{/fast} Very few patients ever stay overniiight.{n}So we have quite a lot of empty rooms.{n}		draft
+S:ms0007:0:40:4	{fast}Combat Robot:{/fast} ...Vmmmm...{n}		draft
+S:ms0007:0:40:49	{alt}A combat robot that once belonged to the military.{n}		draft
+S:ms0007:0:40:100	Here it seems to be used only as a guard:{n}its artificial eye moves now and then, but it never leaves its spot...{n}		draft
+S:ms0007:0:41:11	{fast}Kusaka:{/fast} I have read the professor's letter of introduction,{n}so there is no need to explain why you are here.{n}		draft
+S:ms0007:0:41:103	{fast}Kusaka:{/fast} Now then, shall we see this strange arm?{n}		draft
+S:ms0007:0:41:170	{choice}Show it to him{choice}Refuse		draft
+S:ms0007:0:41:210	{fast}Kusaka:{/fast} If you will not show it, there is nothing I can do.{n}Kindly do not waste my time on nonsense.{n}		draft
+S:ms0007:0:41:310	{fast}Kusaka:{/fast} ...Then I must ask you to leave!{n}		draft
+S:ms0007:0:41:370	 did as asked, and handed 		draft
+S:ms0007:0:41:390	's parts over to Kusaka.{n}		draft
+S:ms0007:0:41:423	{fast}Kusaka:{/fast} Hm... Then let me examine it a little.{n}Oh... I shall not damage it, so you need not worry.{n}		draft
+S:ms0007:0:41:507	{fast}Kusaka:{/fast} You there! Bring him something... yes, a drink!{n}		draft
+S:ms0007:0:41:568	{fast}Nurse's Voice:{/fast} Yes, doctooor!{n}		draft
+S:ms0007:0:41:603	{fast}Kusaka:{/fast} Wait there a little while, then.{n}		draft
+S:ms0007:0:41:680	{fast}Nurse:{/fast} It's real whiskey... Take your tiiime...{n}		draft
+S:ms0007:0:41:741	{alt}The nurse handed 		draft
+S:ms0007:0:41:757	 a glass of whiskey and left, hips swaying.{n}		draft
+S:ms0007:0:41:826	 obediently sipped the amber liquid that filled the glass{n}and waited for Kusaka to come back...{n}		draft
+S:ms0007:0:41:908	{fast}Emi:{/fast} That nurse... I wonder if she really has a nursing license...?{n}		draft
+S:ms0007:0:41:1003	{fast}Kusaka:{/fast} Sorry to have kept you waiting.{n}		draft
+S:ms0007:0:41:1034	{fast}Kusaka:{/fast} ...If you will accept my one condition, I am willing{n}to keep the parts in a bio-tank free of charge,{n}though normally I would bill a high maintenance fee.{n}		draft
+S:ms0007:0:41:1170	{fast}Kusaka:{/fast} By the look of you, after all, I do not think you have{n}the money to pay a fee like that...{n}		draft
+S:ms0007:0:41:1262	{fast}Kusaka:{/fast} My condition is perfectly simple.{n}		draft
+S:ms0007:0:41:1305	{fast}Kusaka:{/fast} I want you to let me have some of her cells as research material.{n}		draft
+S:ms0007:0:41:1366	{fast}Kusaka:{/fast} That may make you uneasy, but there is no danger{n}whatever of harm to the parts themselves.{n}		draft
+S:ms0007:0:41:1460	{fast}Kusaka:{/fast} A minute sample of skin cells, or of cells{n}from the remaining tissue, is all that I need.{n}		draft
+S:ms0007:0:41:1560	{fast}Kusaka:{/fast} Well?{n}Not a bad bargain, I should think...{n}		draft
+S:ms0007:0:41:1616	{alt}With that, Kusaka waited for 		draft
+S:ms0007:0:41:1642	's answer.{n}		draft
+S:ms0007:0:41:1663	{/alt}> What will you do?{n}		draft
+S:ms0007:0:41:1690	{choice}Accept his condition{choice}Refuse!		draft
+S:ms0007:0:41:1728	{fast}Kusaka:{/fast} I see... A great pity.{n}{fast}Kusaka:{/fast} Let me give you one word of warning.{n}Those parts do stay alive, cell by cell, on their own,{n}but cut off from nourishment they can only dry up.{n}		draft
+S:ms0007:0:41:1898	{fast}Kusaka:{/fast} If they are not kept in a bio-tank, the only way to feed them{n}is to graft them onto a human body.{n}		draft
+S:ms0007:0:41:1977	{fast}Emi:{/fast} ...No...{n}		draft
+S:ms0007:0:41:1998	{fast}Kusaka:{/fast} Well, for a suitable sum, regenerating dried-up parts{n}is not beyond me...{n}		draft
+S:ms0007:0:41:2100	{fast}Kusaka:{/fast} If you change your mind, come again.{n}I make it a rule never to turn away fine research material.{n}		draft
+S:ms0007:0:41:2188	{fast}Kusaka:{/fast} I must give her parts back to you...{n}		draft
+S:ms0007:0:41:2231	{alt}Kusaka returned 		draft
+S:ms0007:0:41:2271	's parts, now in a plastic bag, to 		draft
+S:ms0007:0:41:2289	.{n}		draft
+S:ms0007:0:41:2304	{fast}Kusaka:{/fast} The plastic bag is on the house.{n}Carrying them around bare would be too much.{n}		draft
+S:ms0007:0:41:2402	{fast}Kusaka:{/fast} Now I must ask you to leave.{n}		draft
+S:ms0007:0:41:2460	 decided to accept Kusaka's condition.{n}		draft
+S:ms0007:0:41:2497	{fast}Kusaka:{/fast} Very well, we have a bargain.{n}The parts will go into a bio-tank and be kept under strict care.{n}		draft
+S:ms0007:0:41:2583	{fast}Kusaka:{/fast} If you are anxious, go and look at the bio-tank later.{n}The bio-tank area is on B4F.{n}		draft
+S:ms0007:0:41:2665	{fast}Kusaka:{/fast} That will be all for today.{n}Come again if anything comes up.{n}		draft
+S:ms0007:0:42:3	{fast}Kusaka:{/fast} I have read the professor's letter of introduction,{n}so there is no need to explain why you are here.{n}		draft
+S:ms0007:0:42:95	{fast}Kusaka:{/fast} ...Though the young lady there seems{n}to have some other business as well...{n}		draft
+S:ms0007:0:42:156	{fast}Kusaka:{/fast} First, shall we see this strange arm?{n}		draft
+S:ms0007:0:42:225	{choice}Show it to him{choice}Refuse		draft
+S:ms0007:0:42:263	{fast}Kusaka:{/fast} If you will not show it, there is nothing I can do.{n}Kindly do not waste my time on nonsense.{n}		draft
+S:ms0007:0:42:363	{fast}Kusaka:{/fast} ...Then I must ask you to leave!{n}		draft
+S:ms0007:0:42:418	 did as asked, and handed 		draft
+S:ms0007:0:42:438	's parts over to Kusaka.{n}		draft
+S:ms0007:0:42:471	{fast}Kusaka:{/fast} Hm... Then let me examine it a little.{n}Oh... I shall not damage it, so you need not worry.{n}		draft
+S:ms0007:0:42:555	{fast}Kusaka:{/fast} You there! Bring him something... yes, a drink!{n}		draft
+S:ms0007:0:42:616	{fast}Nurse's Voice:{/fast} Yes, doctooor!{n}		draft
+S:ms0007:0:42:651	{fast}Kusaka:{/fast} Wait there a little while, then.{n}		draft
+S:ms0007:0:42:728	{fast}Nurse:{/fast} It's real whiskey... Take your tiiime...{n}		draft
+S:ms0007:0:42:789	{alt}The nurse handed 		draft
+S:ms0007:0:42:805	 a glass of whiskey and left, hips swaying.{n}		draft
+S:ms0007:0:42:874	 obediently sipped the amber liquid that filled the glass{n}and waited for Kusaka to come back...{n}		draft
+S:ms0007:0:42:956	{fast}Emi:{/fast} That nurse... I wonder if she really has a nursing license...?{n}		draft
+S:ms0007:0:42:1051	{fast}Kusaka:{/fast} Sorry to have kept you waiting.{n}		draft
+S:ms0007:0:42:1082	{fast}Kusaka:{/fast} ...If you will accept my one condition, I am willing{n}to keep the parts in a bio-tank free of charge,{n}though normally I would bill a high maintenance fee.{n}		draft
+S:ms0007:0:42:1221	{fast}Kusaka:{/fast} By the look of you, after all, I do not think you have{n}the money to pay a fee like that...{n}		draft
+S:ms0007:0:42:1313	{fast}Kusaka:{/fast} My condition is perfectly simple.{n}		draft
+S:ms0007:0:42:1356	{fast}Kusaka:{/fast} I want you to let me have some of her cells as research material.{n}		draft
+S:ms0007:0:42:1417	{fast}Kusaka:{/fast} That may make you uneasy, but there is no danger{n}whatever of harm to the parts themselves.{n}		draft
+S:ms0007:0:42:1509	{fast}Kusaka:{/fast} A minute sample of skin cells, or of cells{n}from the remaining tissue, is all that I need.{n}		draft
+S:ms0007:0:42:1609	{fast}Kusaka:{/fast} Well?{n}Not a bad bargain, I should think...{n}		draft
+S:ms0007:0:42:1665	{alt}With that, Kusaka waited for 		draft
+S:ms0007:0:42:1691	's answer.{n}		draft
+S:ms0007:0:42:1712	{/alt}> What will you do?{n}		draft
+S:ms0007:0:42:1739	{choice}Accept his condition{choice}Refuse!		draft
+S:ms0007:0:42:1777	{fast}Kusaka:{/fast} I see... A great pity.{n}{fast}Kusaka:{/fast} Let me give you one word of warning.{n}Those parts do stay alive, cell by cell, on their own,{n}but cut off from nourishment they can only dry up.{n}		draft
+S:ms0007:0:42:1947	{fast}Kusaka:{/fast} If they are not kept in a bio-tank, the only way to feed them{n}is to graft them onto a human body.{n}		draft
+S:ms0007:0:42:2027	{fast}Emi:{/fast} ...No...{n}		draft
+S:ms0007:0:42:2048	{fast}Kusaka:{/fast} Well, for a suitable sum, regenerating dried-up parts{n}is not beyond me...{n}		draft
+S:ms0007:0:42:2150	{fast}Kusaka:{/fast} If you change your mind, come again.{n}I make it a rule never to turn away fine research material.{n}		draft
+S:ms0007:0:42:2238	{fast}Kusaka:{/fast} I must give her parts back to you...{n}		draft
+S:ms0007:0:42:2281	{alt}Kusaka returned 		draft
+S:ms0007:0:42:2321	's parts, now in a plastic bag, to 		draft
+S:ms0007:0:42:2339	.{n}		draft
+S:ms0007:0:42:2354	{fast}Kusaka:{/fast} The plastic bag is on the house.{n}Carrying them around bare would be too much.{n}		draft
+S:ms0007:0:42:2452	{fast}Kusaka:{/fast} Now I must ask you to leave.{n}		draft
+S:ms0007:0:42:2512	 decided to accept Kusaka's condition.{n}		draft
+S:ms0007:0:42:2549	{fast}Kusaka:{/fast} Very well, we have a bargain.{n}The parts will go into a bio-tank and be kept under strict care.{n}		draft
+S:ms0007:0:42:2635	{fast}Kusaka:{/fast} If you are anxious, go and look at the bio-tank later.{n}The bio-tank area is on B4F.{n}		draft
+S:ms0007:0:42:2717	{fast}Kusaka:{/fast} That will be all for today.{n}Come again if anything comes up.{n}		draft
+S:ms0007:0:42:2793	{fast}Emi:{/fast} Wait a minute!!{n}I still have business with you.{n}		draft
+S:ms0007:0:42:2847	{fast}Kusaka:{/fast} ...What is it?{n}		draft
+S:ms0007:0:42:2874	{fast}Emi:{/fast} You buy bodies from the corpse collectors, don't you?{n}		draft
+S:ms0007:0:42:2935	{fast}Kusaka:{/fast} Yes. For research.{n}		draft
+S:ms0007:0:42:2970	{fast}Emi:{/fast} Was there a tall man among them, a body with terrible burns?{n}		draft
+S:ms0007:0:42:3031	{fast}Kusaka:{/fast} ...Ah... Now that you mention it.{n}...Come with me.{n}		draft
+S:ms0007:0:43:0	{fast}Kusaka:{/fast} Are there other parts you wish to keep in a bio-tank?{n}		draft
+S:ms0007:0:43:99	{fast}Kusaka:{/fast} Then come whenever you wish to leave parts with me.{n}		draft
+S:ms0007:0:44:27	{fast}Kusaka:{/fast} Left arm...{n}		draft
+S:ms0007:0:44:83	{fast}Kusaka:{/fast} Left leg...{n}		draft
+S:ms0007:0:44:139	{fast}Kusaka:{/fast} Right leg...{n}		draft
+S:ms0007:0:44:195	{fast}Kusaka:{/fast} Right arm...{n}		draft
+S:ms0007:0:44:251	{fast}Kusaka:{/fast} Chest...{n}		draft
+S:ms0007:0:44:307	{fast}Kusaka:{/fast} Abdomen...{n}		draft
+S:ms0007:0:44:380	 answered yes, but had no parts to leave with Kusaka.{n}		draft
+S:ms0007:0:44:439	{fast}Kusaka:{/fast} What is the matter? Hand over the parts.{n}		draft
+S:ms0007:0:44:484	{fast}Kusaka:{/fast} What? You have none?{n}		draft
+S:ms0007:0:44:519	I cannot make out what goes on in your head...{n}		draft
+S:ms0007:0:44:560	{fast}Kusaka:{/fast} For my purposes, mind you, short of brain cells a single arm{n}is material enough. But that would hardly be an elegant arrangement.{n}		draft
+S:ms0007:0:44:684	{fast}Kusaka:{/fast} Well, come back when you have parts to leave with me.{n}		draft
+S:ms0007:0:44:746	Then I shall take good care of the parts just named.{n}		draft
+S:ms0007:0:44:795	Come again if anything comes up.{n}		draft
+S:ms0007:0:45:0	{fast}Kusaka:{/fast} Ah, it is you.{n}		draft
+S:ms0007:0:45:29	{fast}Kusaka:{/fast} 		draft
+S:ms0007:0:45:51	You had better get her heart back for her soon.{n}		draft
+S:ms0007:0:45:94	{fast}Kusaka:{/fast} The drain on her strength must be beyond imagining.{n}Keep that much firmly in mind.{n}		draft
+S:ms0007:0:45:178	Oh? What has become of her?{n}		draft
+S:ms0007:0:45:221	{choice}Tell him what happened{choice}Stay silent		draft
+S:ms0007:0:45:266	{fast}Kusaka:{/fast} Hm... So that is what happened...{n}		draft
+S:ms0007:0:45:305	Heh heh... Everything you tell me is of the greatest interest!{n}		draft
+S:ms0007:0:45:350	{fast}Kusaka:{/fast} It may well give me a new subject of research...{n}		draft
+S:ms0007:0:45:400	{fast}Kusaka:{/fast} If you would rather not say, so be it.{n}		draft
+S:ms0007:0:45:445	{fast}Kusaka:{/fast} Everyone has a thing or two they would rather others did not know.{n}		draft
+S:ms0007:0:45:510	{fast}Kusaka:{/fast} Now, I must ask you to be going.{n}I do not have that much time to spare.{n}		draft
+S:ms0007:0:45:575	I am just now thinking over a new subject of research.{n}Well, do your best too.{n}		draft
+S:ms0007:0:45:644	What? Still carrying the parts around?{n}You have a bio-tank of your own installed, do you not?{n}		draft
+S:ms0007:0:45:708	{fast}Kusaka:{/fast} Or have the parts dried up?{n}		draft
+S:ms0007:0:45:791	{fast}Kusaka:{/fast} Put them in the bio-tank soon.{n}Cut off from nourishment as they are, they will only dry up.{n}		draft
+S:ms0007:0:46:0	{fast}Kusaka:{/fast} The parts can be regenerated, but it will cost a fair sum.{n}		draft
+S:ms0007:0:46:67	{choice}That's fine{choice}No, thanks		draft
+S:ms0007:0:46:126	The left arm will cost 10,000 Macca to regenerate. Acceptable?{n}		draft
+S:ms0007:0:46:239	{fast}Kusaka:{/fast} Left arm...{n}		draft
+S:ms0007:0:46:314	The right arm will cost 10,000 Macca to regenerate. Acceptable?{n}		draft
+S:ms0007:0:46:427	{fast}Kusaka:{/fast} Right arm...{n}		draft
+S:ms0007:0:46:502	The left leg will cost 10,000 Macca to regenerate. Acceptable?{n}		draft
+S:ms0007:0:46:615	{fast}Kusaka:{/fast} Left leg...{n}		draft
+S:ms0007:0:46:690	The right leg will cost 10,000 Macca to regenerate. Acceptable?{n}		draft
+S:ms0007:0:46:803	{fast}Kusaka:{/fast} Right leg...{n}		draft
+S:ms0007:0:46:878	The chest will cost 20,000 Macca to regenerate. Acceptable?{n}		draft
+S:ms0007:0:46:991	{fast}Kusaka:{/fast} Chest...{n}		draft
+S:ms0007:0:46:1066	The abdomen will cost 20,000 Macca to regenerate. Acceptable?{n}		draft
+S:ms0007:0:46:1179	{fast}Kusaka:{/fast} Abdomen...{n}		draft
+S:ms0007:0:46:1257	The head will cost 30,000 Macca to regenerate. Acceptable?{n}		draft
+S:ms0007:0:46:1370	{fast}Kusaka:{/fast} Head...{n}		draft
+S:ms0007:0:46:1452	{fast}Kusaka:{/fast} It seems no part needs regenerating.{n}		draft
+S:ms0007:0:46:1503	{fast}Kusaka:{/fast} Come again when the need arises.{n}		draft
+S:ms0007:0:46:1582	{fast}Kusaka:{/fast} Then I shall regenerate the parts just named.{n}		draft
+S:ms0007:0:46:1631	{alt}Kusaka went into the back...{n}		draft
+S:ms0007:0:46:1689	{fast}Kusaka:{/fast} Sorry to have kept you waiting.{n}		draft
+S:ms0007:0:46:1720	{fast}Kusaka:{/fast} Here are the regenerated parts.{n}		draft
+S:ms0007:0:46:1786	Put them in a bio-tank soon.{n}		draft
+S:ms0007:0:46:1826	{fast}Kusaka:{/fast} You seem to have no bio-tank. Carry them about like this{n}and they will dry up again.{n}		draft
+S:ms0007:0:46:1902	{fast}Kusaka:{/fast} I would not much enjoy having what I took the trouble{n}to regenerate brought back to me dried up once more.{n}		draft
+S:ms0007:0:46:1990	{fast}Kusaka:{/fast} Well? Accept the condition I named,{n}and I shall keep them in a bio-tank here.{n}		draft
+S:ms0007:0:46:2069	{fast}Kusaka:{/fast} What will you do?{n}		draft
+S:ms0007:0:46:2104	{choice}Accept his condition{choice}Refuse		draft
+S:ms0007:0:46:2142	{fast}Kusaka:{/fast} Then first, the left arm...{n}		draft
+S:ms0007:0:46:2175	{fast}Kusaka:{/fast} Regeneration runs up all kinds of costs.{n}I cannot do it for nothing.{n}		draft
+S:ms0007:0:46:2247	{fast}Kusaka:{/fast} Now I must ask you to leave!{n}		draft
+S:ms0007:0:46:2294	{fast}Kusaka:{/fast} I see. Then do so.{n}		draft
+S:ms0007:0:46:2335	{fast}Kusaka:{/fast} Come again if you change your mind.{n}		draft
+S:ms0007:0:47:2	{fast}Kusaka:{/fast} I see. Then it cannot be helped.{n}		draft
+S:ms0007:0:48:2	{fast}Kusaka:{/fast} But you do not seem to have enough Macca.{n}		draft
+S:ms0007:0:49:6	{fast}Kusaka:{/fast} Oh? You have had a personal bio-tank installed?{n}How very lavish of you...{n}		draft
+S:ms0007:0:49:98	{fast}Kusaka:{/fast} All the same, I am not holding any of your sweetheart's parts.{n}		draft
+S:ms0007:0:49:172	{fast}Kusaka:{/fast} Left arm...{n}		draft
+S:ms0007:0:49:207	{fast}Kusaka:{/fast} Left leg...{n}		draft
+S:ms0007:0:49:242	{fast}Kusaka:{/fast} Right leg...{n}		draft
+S:ms0007:0:49:277	{fast}Kusaka:{/fast} Right arm...{n}		draft
+S:ms0007:0:49:312	{fast}Kusaka:{/fast} Chest...{n}		draft
+S:ms0007:0:49:347	{fast}Kusaka:{/fast} Abdomen...{n}		draft
+S:ms0007:0:49:370	{fast}Kusaka:{/fast} Then here are the parts just named, which I was keeping for you.{n}		draft
+S:ms0007:0:50:0	{fast}Kusaka:{/fast} Ah, 		draft
+S:ms0007:0:50:22	-kun.{n}Well? How is your personal bio-tank doing?{n}		draft
+S:ms0007:0:51:0	{fast}Kusaka:{/fast} 		draft
+S:ms0007:0:51:24	Hm...?{n}One of you is in a very bad way, I see.{n}		draft
+S:ms0007:0:51:70	{fast}Kusaka:{/fast} Go to the treatment room first, then come back.{n}		draft
+S:ms0007:0:51:116	-kun. What do you want?{n}		draft
+S:ms0007:0:51:141	{alt}He had hardly finished speaking when Emi broke in.{n}		draft
+S:ms0007:0:51:196	{fast}Emi:{/fast} I hear you buy bodies from the corpse collectors.{n}		draft
+S:ms0007:0:51:259	{fast}Kusaka:{/fast} Yes. For research.{n}		draft
+S:ms0007:0:51:294	{fast}Emi:{/fast} Was there a tall man among them, a body with terrible burns?{n}		draft
+S:ms0007:0:51:355	{fast}Kusaka:{/fast} ...Ah... Now that you mention it.{n}...Come with me.{n}		draft
+S:ms0007:0:52:0	{fast}Kusaka:{/fast} Oh. It is you.{n}		draft
+S:ms0007:0:52:29	{fast}Kusaka:{/fast} Since you have come back to me, have you changed your mind?{n}		draft
+S:ms0007:0:52:94	{fast}Kusaka:{/fast} Until I have seen this strange arm, I can say nothing.{n}		draft
+S:ms0007:0:52:164	{fast}Kusaka:{/fast} Accept my condition and I shall provide a bio-tank.{n}What you do is up to you.{n}		draft
+S:ms0007:0:52:252	{choice}Accept his condition{choice}Refuse		draft
+S:ms0007:0:52:303	 decided to accept Kusaka's condition.{n}		draft
+S:ms0007:0:52:340	{fast}Kusaka:{/fast} Very well, we have a bargain.{n}The parts will go into a bio-tank and be kept under strict care.{n}		draft
+S:ms0007:0:52:426	{fast}Kusaka:{/fast} If you are anxious, go and look at the bio-tank later.{n}The bio-tank area is on B4F.{n}		draft
+S:ms0007:0:52:553	{fast}Kusaka:{/fast} That will be all for today.{n}Come again if anything comes up.{n}		draft
+S:ms0007:0:52:631	{fast}Kusaka:{/fast} I see. Then I must ask you to leave.{n}		draft
+S:ms0007:0:53:0	{fast}Kusaka:{/fast} Hm... So you have obtained 		draft
+S:ms0007:0:53:22	-kun's head?{n}		draft
+S:ms0007:0:53:56	{fast}Kusaka:{/fast} But with you yourself, 		draft
+S:ms0007:0:53:80	-kun, in this state?{n}Get treated first... We shall talk after that.{n}		draft
+S:ms0007:0:53:152	{fast}Kusaka:{/fast} But first, give some thought to your companions.{n}...We shall talk after that.{n}		draft
+S:ms0007:0:53:219	{fast}Kusaka:{/fast} So, what is it that you want?{n}		draft
+S:ms0007:0:53:266	{choice}Take the parts back{choice}Regenerate{choice}Revive her{choice}Nothing		draft
+S:ms0007:0:53:442	{fast}Kusaka:{/fast} You wish to revive her, but some parts seem to have dried up.{n}Shall I regenerate them?{n}		draft
+S:ms0007:0:53:556	{fast}Kusaka:{/fast} Unless they are regenerated, your sweetheart will not revive...{n}		draft
+S:ms0007:0:53:609	{fast}Kusaka:{/fast} Well, that is your affair. Do as you please.{n}		draft
+S:ms0007:0:53:707	{fast}Kusaka:{/fast} So the time has come to revive her.{n}...I look forward to it. Allow me to come along.{n}		draft
+S:ms0007:0:53:807	{fast}Kusaka:{/fast} You wish to revive her, but the parts are not all here.{n}Until they are gathered in one place, there is nothing to discuss.{n}		draft
+S:ms0007:0:53:1074	{fast}Kusaka:{/fast} I see. Then I must ask you to leave.{n}		draft
+S:ms0007:0:55:5	{fast}Kusaka:{/fast} 		draft
+S:ms0007:0:55:20	Oh... 		draft
+S:ms0007:0:55:34	-kun is in a very bad way, is he not?{n}Go and get treated first.{n}		draft
+S:ms0007:0:55:88	{fast}Kusaka:{/fast} We shall talk after that.{n}		draft
+S:ms0007:0:55:122	Ah, it is you.{n}What is the matter? You look troubled...{n}		draft
+S:ms0007:0:55:170	{choice}Explain{choice}Dodge the question		draft
+S:ms0007:0:55:220	 told him that Emi had been asked to repair Newton.{n}		draft
+S:ms0007:0:55:257	{fast}Kusaka:{/fast} 		draft
+S:ms0007:0:55:272	So you asked Kirishima-kun after all.{n}		draft
+S:ms0007:0:55:299	{fast}Kusaka:{/fast} Well, it was Kirishima-kun's, and she did the maintenance, yes?{n}That is surely the best choice.{n}		draft
+S:ms0007:0:55:393	{fast}Kusaka:{/fast} 		draft
+S:ms0007:0:55:406	Oh... Kirishima-kun's combat companion animal...{n}So it has been found.{n}		draft
+S:ms0007:0:55:474	{fast}Kusaka:{/fast} She did say once that it had gone missing...{n}		draft
+S:ms0007:0:55:537	{fast}Kusaka:{/fast} ...Well, if you would rather not say, it is all the same to me...{n}		draft
+S:ms0007:0:55:594	{fast}Kusaka:{/fast} I am a busy man.{n}I cannot give you much of my time.{n}		draft
+S:ms0007:0:55:662	{fast}Kusaka:{/fast} I am sorry, but I must ask you to leave.{n}		draft
+S:ms0007:0:55:707	I am sorry, but I am occupied just now.{n}		draft
+S:ms0007:0:55:740	{fast}Kusaka:{/fast} Come back later.{n}		draft
+S:ms0007:0:55:770	She is quite capable.{n}With her skill, the repair ought to be about finished by now.{n}		draft
+S:ms0007:0:55:849	{fast}Kusaka:{/fast} 		draft
+S:ms0007:0:55:867	Oh, it is you...		draft
+S:ms0007:0:55:883	 Have you found something interesting?{n}It is unusual to see you come in with a face like that.{n}		draft
+S:ms0007:0:55:951	{fast}Kusaka:{/fast} Oh... A combat model...		draft
+S:ms0007:0:55:981	 The same type Kirishima-kun spoke of...{n}		draft
+S:ms0007:0:55:1014	{fast}Kusaka:{/fast} But what an odd thing to have come by.{n}		draft
+S:ms0007:0:55:1063	Where in the world did you get it?{n}		draft
+S:ms0007:0:55:1086	{alt}Kusaka asked this as he looked over Newton's remains.{n}		draft
+S:ms0007:0:55:1135	{/alt}> What will you do?{n}		draft
+S:ms0007:0:55:1160	{choice}Explain how I got it{choice}Stay silent		draft
+S:ms0007:0:55:1206	{fast}Kusaka:{/fast} I see...		draft
+S:ms0007:0:55:1228	 Then it is no mere twin. It is the very one she spoke of.{n}		draft
+S:ms0007:0:55:1281	{fast}Kusaka:{/fast} Shelter-made, with all the old age's knowledge behind it. It shows.{n}A machine like this is not easily built.{n}		draft
+S:ms0007:0:55:1393	{fast}Kusaka:{/fast} If Kirishima-kun were here, she would be the one to repair it...{n}but unfortunately she has left us...{n}		draft
+S:ms0007:0:55:1491	{choice}I want you to fix him{choice}I'll look for Emi		draft
+S:ms0007:0:55:1541	{fast}Kusaka:{/fast} But... in that case, would it not be better{n}to take it to Kirishima-kun herself?{n}		draft
+S:ms0007:0:55:1610	{fast}Kusaka:{/fast} If she always did the maintenance,{n}she can repair it more surely than I can.{n}		draft
+S:ms0007:0:55:1713	{choice}That's true{choice}I want you to fix him		draft
+S:ms0007:0:55:1761	{fast}Kusaka:{/fast} I see...		draft
+S:ms0007:0:55:1793	 Then find Kirishima-kun and consult her.{n}		draft
+S:ms0007:0:55:1835	 Then consult Kirishima-kun.{n}		draft
+S:ms0007:0:55:1868	{fast}Kusaka:{/fast} I make it a rule not to work for clients who do not trust me.{n}		draft
+S:ms0007:0:55:1929	{fast}Kusaka:{/fast} Now, off you go.{n}I have much to do, and no time to spend on you.{n}		draft
+S:ms0007:0:55:1999	{alt}Kusaka seems to have been offended...{n}		draft
+S:ms0007:0:55:2046	{choice}All right, I will{choice}I want you to fix him		draft
+S:ms0007:0:55:2100	{fast}Kusaka:{/fast} Then take it to Kirishima-kun.{n}		draft
+S:ms0007:0:55:2149	Little is known of where she went after leaving here.{n}You will have trouble finding her, I expect...{n}		draft
+S:ms0007:0:55:2226	She is in the room across the way.{n}		draft
+S:ms0007:0:55:2258	{fast}Kusaka:{/fast} 		draft
+S:ms0007:0:55:2280	{delay-on}I do not know what you are up to, but flattery will get you nothing.{n}		draft
+S:ms0007:0:55:2341	{fast}Kusaka:{/fast} Besides, it is my policy always to demand{n}a fee that matches my labor.{n}		draft
+S:ms0007:0:55:2428	{fast}Kusaka:{/fast} The repair will cost 10,000 Macca.{n}A good many parts are missing, from what I see, and restoring{n}the AI completely will take considerable work.{n}		draft
+S:ms0007:0:55:2548	{fast}Kusaka:{/fast} What do you say?{n}		draft
+S:ms0007:0:55:2589	{choice}That's fine{choice}I'd rather not		draft
+S:ms0007:0:55:2654	{fast}Kusaka:{/fast} Hm... Then we have an agreement.{n}		draft
+S:ms0007:0:55:2693	{fast}Kusaka:{/fast} Now give me a little time.{n}		draft
+S:ms0007:0:55:2736	Pass the time talking with the nurse in the room across the way.{n}		draft
+S:ms0007:0:55:2792	You might go and see Kirishima-kun. She will be glad of it.{n}		draft
+S:ms0007:0:55:2842	{fast}Kusaka:{/fast} Oh? You say so, but you do not seem to have that much on you.{n}		draft
+S:ms0007:0:55:2913	{fast}Kusaka:{/fast} Come again when you have raised the money.{n}Otherwise, try asking Kirishima-kun...{n}		draft
+S:ms0007:0:55:2998	{fast}Kusaka:{/fast} Then it cannot be helped.{n}{fast}Kusaka:{/fast} Come again if you change your mind.{n}Otherwise, try asking Kirishima-kun...{n}		draft
+S:ms0007:0:55:3118	{fast}Kusaka:{/fast} Ah, you have come at just the right moment.{n}		draft
+S:ms0007:0:55:3157	{fast}Kusaka:{/fast} The AI section had escaped damage better than I expected.{n}Thanks to that, the memory is restored almost completely.{n}		draft
+S:ms0007:0:55:3248	{fast}Kusaka:{/fast} So, to the value of the fee I did not need,{n}I have given it an upgrade.{n}		draft
+S:ms0007:0:55:3319	It should perform better than before.{n}		draft
+S:ms0007:0:55:3407	{fast}Kusaka:{/fast} Now, take it with you...{n}		draft
+S:ms0007:0:55:3448	{fast}Newton:{/fast} Bow-wow!!{n}		draft
+S:ms0007:0:55:3482	{fast}Kusaka:{/fast} 		draft
+S:ms0007:0:55:3500	Dear me, are you still carrying that wreck around?{n}		draft
+S:ms0007:0:55:3549	{fast}Kusaka:{/fast} Will you give in and have me repair it for 10,000 Macca?{n}		draft
+S:ms0007:0:57:14	{fast}Kusaka:{/fast} Hm...{n}One of you is in a very bad way, I see.{n}		draft
+S:ms0007:0:57:70	{fast}Kusaka:{/fast} We can hardly talk at ease with you in that state.{n}You had better go to the treatment room.{n}		draft
+S:ms0007:0:57:158	{fast}Kusaka:{/fast} Or so I would say... but you do come from my old teacher.{n}As it is your first visit, this one is on the house.{n}		draft
+S:ms0007:0:57:258	{fast}Kusaka:{/fast} You there!! Get ready for treatment!!{n}		draft
+S:ms0007:0:57:305	{fast}Nurse's Voice:{/fast} Yeees!{n}		draft
+S:ms0007:0:57:360	{fast}Kusaka:{/fast} Now... to the matter at hand.{n}		draft
+S:ms0007:0:58:52	Newton, looking for all the world as if he had seen something{n}he should not have, turned on his heel and left the room.{n}		draft
+S:ms0007:0:58:129	Seized by an eerie feeling of having seen what should not be seen,{n}		draft
+S:ms0007:0:58:193	 shuddered.{n}		draft
+S:ms0007:0:58:214	This was no place to linger in.{n}		draft
+S:ms0007:0:58:248	 lost no time in leaving the room.{n}		draft
+S:ms0007:0:59:24	Emi		draft
+S:ms0007:0:59:39	Sanshiro		draft
+S:ms0007:0:59:54	Rui		draft

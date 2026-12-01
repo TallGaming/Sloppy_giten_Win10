@@ -1,0 +1,66 @@
+id	english	fit	status
+S:ms0044:0:0:0	: stairs down to the platform.{n}Go down?{n}		draft
+S:ms0044:0:1:0	 Platform{n}{/alt}		draft
+S:ms0044:0:1:21	You can climb down from the platform and go along the tracks.{n}		draft
+S:ms0044:0:2:17	{choice}Climb down to the tracks{choice}Go back		draft
+S:ms0044:0:3:0	Otemachi Station, Marunouchi Line		draft
+S:ms0044:0:3:21	Otemachi Station, Marunouchi Line		draft
+S:ms0044:0:3:56	{choice}Toward Ochanomizu{choice}Toward Ginza{choice}Go back		draft
+S:ms0044:0:4:0	Otemachi Station, Chiyoda Line		draft
+S:ms0044:0:4:21	Otemachi Station, Chiyoda Line		draft
+S:ms0044:0:4:56	{choice}Toward Ochanomizu{choice}Toward Kasumigaseki{choice}Go back		draft
+S:ms0044:0:5:0	Ginza Station, Marunouchi Line		draft
+S:ms0044:0:5:19	Ginza Station, Marunouchi Line		draft
+S:ms0044:0:5:52	{choice}Toward Otemachi{choice}Toward Kasumigaseki{choice}Go back		draft
+S:ms0044:0:6:0	Ginza Station, Hibiya Line		draft
+S:ms0044:0:6:19	Ginza Station, Hibiya Line		draft
+S:ms0044:0:6:52	{choice}Toward Kasumigaseki{choice}Toward Akihabara{choice}Go back		draft
+S:ms0044:0:7:0	Ginza Station, Ginza Line		draft
+S:ms0044:0:7:17	Ginza Station, Ginza Line		draft
+S:ms0044:0:8:0	Ochanomizu Station, Chiyoda Line		draft
+S:ms0044:0:8:23	Ochanomizu Station, Chiyoda Line		draft
+S:ms0044:0:8:60	{choice}Toward Sendagi{choice}Toward Otemachi{choice}Go back		draft
+S:ms0044:0:9:0	Ochanomizu Station, Marunouchi Line		draft
+S:ms0044:0:9:23	Ochanomizu Station, Marunouchi Line		draft
+S:ms0044:0:10:0	Shinbashi Station, Rinkai New Transit		draft
+S:ms0044:0:10:21	Shinbashi Station, Rinkai New Transit		draft
+S:ms0044:0:11:0	Shinbashi Station, Ginza Line		draft
+S:ms0044:0:11:17	Shinbashi Station, Ginza Line		draft
+S:ms0044:0:11:48	{choice}Toward Ginza{choice}Toward Toranomon{choice}Go back		draft
+S:ms0044:0:12:0	Ueno Station, Ginza Line		draft
+S:ms0044:0:12:17	Ueno Station, Ginza Line		draft
+S:ms0044:0:13:0	Ueno Station, Hibiya Line		draft
+S:ms0044:0:13:19	Ueno Station, Hibiya Line		draft
+S:ms0044:0:14:0	Asakusa Station, Ginza Line		draft
+S:ms0044:0:14:17	Asakusa Station, Ginza Line		draft
+S:ms0044:0:15:0	Kasumigaseki Station, Marunouchi Line		draft
+S:ms0044:0:15:21	Kasumigaseki Station, Marunouchi Line		draft
+S:ms0044:0:16:0	Kasumigaseki Station, Hibiya Line		draft
+S:ms0044:0:16:21	Kasumigaseki Station, Hibiya Line		draft
+S:ms0044:0:16:56	{choice}Toward Roppongi{choice}Toward Ginza{choice}Go back		draft
+S:ms0044:0:17:0	Kasumigaseki Station, Chiyoda Line		draft
+S:ms0044:0:17:21	Kasumigaseki Station, Chiyoda Line		draft
+S:ms0044:0:17:56	{choice}Toward Otemachi{choice}Toward Meiji-Jingumae{choice}Go back		draft
+S:ms0044:0:18:0	Roppongi Station, Hibiya Line		draft
+S:ms0044:0:18:21	Roppongi Station, Hibiya Line		draft
+S:ms0044:0:18:56	{choice}Toward Ebisu{choice}Toward Kasumigaseki{choice}Go back		draft
+S:ms0044:0:19:0	Higashi-Ikebukuro Station, Yurakucho Line		draft
+S:ms0044:0:19:21	Higashi-Ikebukuro Station, Yurakucho Line		draft
+S:ms0044:0:20:0	Gokokuji Station, Yurakucho Line		draft
+S:ms0044:0:20:21	Gokokuji Station, Yurakucho Line		draft
+S:ms0044:0:20:56	{choice}Toward Higashi-Ikebukuro{choice}Toward Iidabashi{choice}Go back		draft
+S:ms0044:0:21:0	Iidabashi Station, Yurakucho Line		draft
+S:ms0044:0:21:21	Iidabashi Station, Yurakucho Line		draft
+S:ms0044:0:22:0	Meiji-Jingumae Station, Chiyoda Line		draft
+S:ms0044:0:22:25	Meiji-Jingumae Station, Chiyoda Line		draft
+S:ms0044:0:22:64	{choice}Toward Yoyogi-Koen{choice}Toward Kasumigaseki{choice}Go back		draft
+S:ms0044:0:23:0	Sendagi Station, Chiyoda Line		draft
+S:ms0044:0:23:21	Sendagi Station, Chiyoda Line		draft
+S:ms0044:0:24:0	Minowa Station, Hibiya Line		draft
+S:ms0044:0:24:21	Minowa Station, Hibiya Line		draft
+S:ms0044:0:25:0	Shibaura Pier Station, Rinkai New Transit		draft
+S:ms0044:0:25:25	Shibaura Pier Station, Rinkai New Transit		draft
+S:ms0044:0:26:0	Akihabara Station, Hibiya Line		draft
+S:ms0044:0:26:21	Akihabara Station, Hibiya Line		draft
+S:ms0044:0:27:0	Yoyogi-Koen Station, Chiyoda Line		draft
+S:ms0044:0:27:25	Yoyogi-Koen Station, Chiyoda Line		draft

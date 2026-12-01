@@ -1,0 +1,211 @@
+id	english	fit	status
+S:ms0064:0:0:46	{fast}Monk:{/fast} Have you some business at Kishimojin?{n}		draft
+S:ms0064:0:0:95	 laid Sonoda's body, wrapped in a sheet, on the floor.{n}		draft
+S:ms0064:0:0:158	{fast}Monk:{/fast} Tetsuya?! This is... Did demons do this...{n}		draft
+S:ms0064:0:0:218	 gave a small nod.{n}		draft
+S:ms0064:0:0:242	{fast}Rui:{/fast} ...Yes... That's right...{n}		draft
+S:ms0064:0:0:275	{fast}Monk:{/fast} Oh... how terrible...!{n}		draft
+S:ms0064:0:0:314	{fast}Monk:{/fast} We cannot call back a soul that is lost...{n}Let us give him a proper burial here...{n}		draft
+S:ms0064:0:0:401	{fast}Monk:{/fast} And quickly, see to this one's wounds!!{n}		draft
+S:ms0064:0:0:454	 and the others were treated...{n}		draft
+S:ms0064:0:0:520	 stayed by Sonoda the whole time, until his body was cremated{n}and laid in the grave...{n}		draft
+S:ms0064:0:0:581	Rui, too, as if she could not bear to be alone,{n}stayed at 		draft
+S:ms0064:0:0:619	's side all along.{n}		draft
+S:ms0064:0:0:658	{fast}Monk:{/fast} With this, Tetsuya's soul should be somewhat at peace...{n}But to tear out a man's heart... how cruel...{n}		draft
+S:ms0064:0:0:736	{fast}Monk:{/fast} 		draft
+S:ms0064:0:0:752	-san.{n}As things stand, Tetsuya's soul will never be fully at peace.{n}		draft
+S:ms0064:0:0:804	{fast}Monk:{/fast} Please avenge him...{n}		draft
+S:ms0064:0:0:870	{fast}Monk:{/fast} Have you seen the pond in these grounds yet?{n}		draft
+S:ms0064:0:0:917	{fast}Monk:{/fast} By the pond there was a little shrine and some rocks, was there not?{n}Those had some deep history, it seems, but it was lost{n}in the Great Cataclysm.{n}		draft
+S:ms0064:0:0:1042	{fast}Monk:{/fast} Now there remain only the little shrine, the Turtle Rock,{n}the Crane Rock, and a book in which a song is written......{n}		draft
+S:ms0064:0:0:1130	{fast}Monk:{/fast} The song goes like this...{n}		draft
+S:ms0064:0:0:1163	{fast}Song:{/fast} Kagome, kagome{n}The bird in the cage, when, oh when will it come out?{n}On the watch of a moonlit night, the crane and the turtle met{n}		draft
+S:ms0064:0:0:1260	{fast}Song:{/fast} Who is right behind you?{n}		draft
+S:ms0064:0:0:1293	{fast}Monk:{/fast} It seems it was often sung in children's games{n}before the Great Cataclysm.{n}		draft
+S:ms0064:0:0:1370	{fast}Monk:{/fast} Is there something you would like to ask?{n}As far as this book goes, I shall tell you.{n}		draft
+S:ms0064:0:0:1458	{choice}Ask about the song{choice}No, thank you		draft
+S:ms0064:0:0:1506	{fast}Monk:{/fast} What would you like to know about?{n}		draft
+S:ms0064:0:0:1563	{choice}Pomegranate Shrine{choice}Kagome Shrine{choice}The two rocks		draft
+S:ms0064:0:0:1629	{fast}Monk:{/fast} It is the little shrine where the sacred image, Kariteimo,{n}is said to be sealed. Its door is sealed with a pomegranate-shaped lock,{n}and now no one knows how to open it.{n}		draft
+S:ms0064:0:0:1754	{fast}Monk:{/fast} It is called that because it bears the Kagome crest,{n}but where the name comes from is not known.{n}		draft
+S:ms0064:0:0:1828	{fast}Monk:{/fast} The Crane Rock and the Turtle Rock...{n}They are called that because they are shaped like a crane and a turtle.{n}But any special story to them... that I do not quite know.{n}		draft
+S:ms0064:0:0:1957	{fast}Monk:{/fast} Is there anything else you would like to ask?{n}		draft
+S:ms0064:0:0:2038	{fast}Monk:{/fast} I see. If anything troubles you, ask me any time.{n}Even such as this may be of some use.{n}		draft
+S:ms0064:0:0:2159	{fast}Monk:{/fast} Is there something you would like to ask about the Kagome song?{n}		draft
+S:ms0064:0:1:0	{alt}The party went into the main hall of Kishimojin.{n}A monk came out to greet them.{n}		draft
+S:ms0064:0:1:88	{fast}Monk:{/fast} Have you some business here?{n}		draft
+S:ms0064:0:1:128	{fast}Sonoda:{/fast} Long time no see...{n}		draft
+S:ms0064:0:1:160	{fast}Monk:{/fast} ...Tetsuya?!{n}		draft
+S:ms0064:0:1:185	{alt}The monk saw Sonoda's motionless body and cried out in shock.{n}		draft
+S:ms0064:0:1:236	{fast}Monk:{/fast} Quick, treat him...!{n}		draft
+S:ms0064:0:1:267	We must see to his wounds at once...{n}		draft
+S:ms0064:0:1:302	{fast}Monk:{/fast} You too, all of you... first have your wounds healed.{n}The talk can wait until after...{n}		draft
+S:ms0064:0:1:405	{alt}The party had their wounds treated by the monks.{n}		draft
+S:ms0064:0:1:446	{fast}Monk:{/fast} So... Tetsuya, why have you come to a place like this?{n}		draft
+S:ms0064:0:1:488	{fast}Monk:{/fast} Oh! Why, it's Tetsuya!{n}It really has been a long time. What brings you here?{n}		draft
+S:ms0064:0:1:562	{fast}Sonoda:{/fast} We'll talk later.{n}Sorry to put you to the trouble...{n}but first, could you see to my friends' wounds?{n}		draft
+S:ms0064:0:1:657	{fast}Monk:{/fast} Yes, of course. Leave it to me...{n}		draft
+S:ms0064:0:1:701	{fast}Sonoda:{/fast} The truth is... we've agreed to look after this girl{n}until the next full moon has passed.{n}		draft
+S:ms0064:0:1:770	{fast}Sonoda:{/fast} She's not very strong, and I'd like to let her rest somewhere safe.{n}		draft
+S:ms0064:0:1:843	{fast}Monk:{/fast} I see, and so you chose this place?{n}		draft
+S:ms0064:0:1:886	{fast}Monk:{/fast} If that is the way of it, gladly.{n}Come, let me show you to a room.{n}		draft
+S:ms0064:0:1:974	{fast}Sonoda:{/fast} Phew... things have settled down a bit.{n}		draft
+S:ms0064:0:1:1019	 and the others had barely caught their breath{n}when Mei began coughing violently.{n}		draft
+S:ms0064:0:1:1070	{fast}Rui:{/fast} Another attack!{n}		draft
+S:ms0064:0:1:1097	{fast}Sonoda:{/fast} She walked a long way...{n}		draft
+S:ms0064:0:1:1126	{fast}Rui:{/fast} I'll bring a futon!{n}		draft
+S:ms0064:0:1:1202	{alt}Perhaps because she had been parted from Kazumi,{n}Mei had one attack after another.{n}		draft
+S:ms0064:0:1:1251	 and the others kept nursing her with the head priest's help,{n}but Mei's condition would not improve...{n}		draft
+S:ms0064:0:1:1333	{alt}And time passed, until the night of the full moon came...{n}		draft
+S:ms0064:0:1:1370	{fast}Sonoda:{/fast} So tonight's the full moon...{n}		draft
+S:ms0064:0:1:1401	{fast}Rui:{/fast} We'd better take her to Kazumi first thing tomorrow.{n}		draft
+S:ms0064:0:1:1462	{fast}Sonoda:{/fast} Yeah. Once she settles down...{n}		draft
+S:ms0064:0:1:1503	{fast}Mei:{/fast} ...Nn... Onii-chan... stop...{n}...Onii-chan... I'm scared...{n}		draft
+S:ms0064:0:1:1587	{choice}Are you all right?{choice}Shake her awake		draft
+S:ms0064:0:1:1637	 saw how terribly Mei was suffering in her sleep, and shook her awake.{n}		draft
+S:ms0064:0:1:1700	Mei woke and, sobbing, pleaded.{n}		draft
+S:ms0064:0:1:1758	 saw how terribly Mei was suffering in her sleep, and called out to her.{n}		draft
+S:ms0064:0:1:1811	Mei woke at 		draft
+S:ms0064:0:1:1823	's voice and, sobbing, pleaded.{n}		draft
+S:ms0064:0:1:1870	{fast}Mei:{/fast} Stop Onii-chan! ...Hic...{n}Make Onii-chan stop...{n}		draft
+S:ms0064:0:1:1944	{fast}Sonoda:{/fast} Something's wrong, 		draft
+S:ms0064:0:1:1974	.{n}We'd better go check on Kazumi ourselves.{n}		draft
+S:ms0064:0:1:2022	{fast}Sonoda:{/fast} Rui. You stay here and look after Mei-chan.{n}		draft
+S:ms0064:0:1:2075	{fast}Rui:{/fast} All right.{n}		draft
+S:ms0064:0:1:2098	{fast}Sonoda:{/fast} Let's go, 		draft
+S:ms0064:0:1:2122	.{n}		draft
+S:ms0064:0:1:2139	 and Sonoda headed for the Odakyu Hulk.{n}		draft
+S:ms0064:0:2:29	The door of the little shrine stood open,{n}and a gate leading to subspace could be seen.{n}		draft
+S:ms0064:0:2:100	Go to subspace?{n}		draft
+S:ms0064:0:2:164	There was a pond in the grounds; a little shrine stood in its middle,{n}and another on the land facing it.{n}		draft
+S:ms0064:0:2:237	Above the door of the shrine on land there was a hollow.{n}Something seemed to have been set there once, and taken out.{n}		draft
+S:ms0064:0:2:323	The door of the shrine in the middle of the pond was shut,{n}and a lock shaped like a pomegranate could be seen on it.{n}		draft
+S:ms0064:0:2:398	The shrine in the pond, it seemed, was called the Pomegranate Shrine,{n}and the other the Kagome Shrine.{n}		draft
+S:ms0064:0:2:490	There were also two stones of a distinctive shape,{n}called, it seemed, the Crane Stone and the Turtle Stone.{n}		draft
+S:ms0064:0:2:565	There was no one about; there was only silence.{n}		draft
+S:ms0064:0:2:621	In the grounds were two little shrines,{n}and rocks called the Crane Stone and the Turtle Stone.{n}There was no one about; there was only silence.{n}		draft
+S:ms0064:0:2:747	{alt}The Kagome Crest looked as if it would fit the hollow of the Kagome Shrine.{n}		draft
+S:ms0064:0:2:804	Try fitting the Kagome Crest?{n}		draft
+S:ms0064:0:2:843	{choice}Fit it{choice}Leave it		draft
+S:ms0064:0:2:931	The crest fit the hollow perfectly.{n}		draft
+S:ms0064:0:2:964	As if it had been a key, the shrine's door opened,{n}and inside lay an ancient mirror, enshrined.{n}		draft
+S:ms0064:0:2:1071	When the full moon's light fell on the enshrined mirror,{n}the mirror magnified it and cast a band of light{n}toward the Crane Stone and the Turtle Stone.{n}		draft
+S:ms0064:0:2:1165	Bathed in the light, the Crane Stone and the Turtle Stone began to glow too.{n}The light from the two stones gathered on the pomegranate-shaped lock{n}of the shrine in the pond...{n}		draft
+S:ms0064:0:2:1261	Then the lock vanished, and the shrine's door opened!{n}		draft
+S:ms0064:0:2:1350	Inside, a strange darkness spread.{n}The shrine should have been small inside, yet the darkness went on and on...{n}		draft
+S:ms0064:0:2:1436	It seemed to lead into subspace.{n}		draft
+S:ms0064:0:2:1477	{/alt}> Enter subspace?{n}		draft
+S:ms0064:0:2:1552	But nothing else seemed about to happen,{n}and the party put the shrine back as it was and left the garden.{n}		draft
+S:ms0064:0:2:1643	 left the garden without fitting the crest.{n}		draft
+S:ms0064:0:3:5	{alt}There is no one here...{n}{/alt}		draft
+S:ms0064:0:3:52	{fast}Hariti:{/fast} 		draft
+S:ms0064:0:3:149	Oh, Priyankara! What has happened...!{n}		draft
+S:ms0064:0:3:190	{fast}Hariti:{/fast} Priyankara... I shall heal you now...{n}Bear with it a little longer...{n}		draft
+S:ms0064:0:3:262	{alt}Light poured from Hariti's body and wrapped around Priyankara...{n}		draft
+S:ms0064:0:3:343	When the light faded, Priyankara's body bore not a single wound.{n}		draft
+S:ms0064:0:3:398	 and the others' wounds were healed at the same time...{n}		draft
+S:ms0064:0:3:430	Oh... you have come at last.{n}		draft
+S:ms0064:0:3:455	{fast}Hariti:{/fast} 		draft
+S:ms0064:0:3:486	-dono... I pray you, take good care of my son...{n}		draft
+S:ms0064:0:3:518	{fast}Hariti:{/fast} Oh... there seems to be one in need of healing...{n}Come, I shall heal you, if only a little...{n}		draft
+S:ms0064:0:3:641	{fast}Hariti:{/fast} 		draft
+S:ms0064:0:3:663	-dono... I pray you, look after Priyankara...{n}		draft
+S:ms0064:0:3:708	...It is you...{n}I beg you... leave me be...{n}		draft
+S:ms0064:0:3:755	Oh... it is you... You are welcome.{n}		draft
+S:ms0064:0:3:792	{fast}Hariti:{/fast} I can never thank you enough for what you did for Priyankara.{n}		draft
+S:ms0064:0:3:881	{fast}Hariti:{/fast} ...There seems to be one in need of healing...{n}Come, I shall heal you, if only a little...{n}		draft
+S:ms0064:0:3:1032	{fast}Priyankara:{/fast} By the way, 		draft
+S:ms0064:0:3:1060	-dono.{n}To save even one more person, let me go with you.{n}		draft
+S:ms0064:0:3:1126	{choice}Take him along{choice}Don't take him		draft
+S:ms0064:0:3:1173	{fast}Hariti:{/fast} By the way... Priyankara... where is my son?{n}Surely not...{n}		draft
+S:ms0064:0:3:1247	{choice}Tell the truth{choice}Make something up		draft
+S:ms0064:0:3:1304	 told Hariti the truth.{n}		draft
+S:ms0064:0:3:1341	{fast}Hariti:{/fast} Oh... Priyankara...{n}Was this the fate you were bound for, in the end...?{n}		draft
+S:ms0064:0:3:1427	{fast}Hariti:{/fast} ......I beg you... leave me be...{n}		draft
+S:ms0064:0:3:1495	 made something up.{n}		draft
+S:ms0064:0:3:1520	{fast}Hariti:{/fast} Is that... true...?{n}		draft
+S:ms0064:0:3:1563	{fast}Hariti:{/fast} ...No, forgive me for doubting you.{n}I shall believe your words, and wait for Priyankara's return...{n}		draft
+S:ms0064:0:3:1699	{fast}Hariti:{/fast} !!! You...!!{n}		draft
+S:ms0064:0:3:1742	{fast}Hariti:{/fast} You slaughtered my beloved child...{n}I will not forgive... I will never forgive you...!!{n}		draft
+S:ms0064:0:3:1881	{fast}Hariti:{/fast} H-how bitter... Priyankara...{n}Forgive this mother, useless to the last...{n}		draft
+S:ms0064:0:3:1969	{fast}Hariti:{/fast} I shall come to you soon...!!{n}		draft
+S:ms0064:0:3:2036	{alt}Hariti breathed her last......{n}		draft
+S:ms0064:0:3:2067	Beside Hariti lay a single vajra.{n}		draft
+S:ms0064:0:3:2114	 picked it up.{n}		draft
+S:ms0064:0:3:2137	Just holding it, one could tell it held tremendous power.{n}		draft
+S:ms0064:0:3:2194	 put it away and left the place.{n}		draft
+S:ms0064:0:3:2375	{fast}Hariti:{/fast} Oh... it is you...{n}Well? Priyankara is...{n}		draft
+S:ms0064:0:3:2439	{fast}Hariti:{/fast} ...The one there... can it be...{n}		draft
+S:ms0064:0:3:2486	Priyankara?!{n}		draft
+S:ms0064:0:3:2511	{fast}Hariti:{/fast} Oh... what has happened? To be in such a state...{n}		draft
+S:ms0064:0:3:2566	{fast}Hariti:{/fast} I shall heal you now... Bear with it a little longer...{n}		draft
+S:ms0064:0:3:2623	{alt}Light poured from Hariti's body and wrapped around Priyankara...{n}		draft
+S:ms0064:0:3:2708	When the light faded, Priyankara's body bore not a single wound.{n}		draft
+S:ms0064:0:3:2763	{fast}Priyankara:{/fast} ...Ugh... 		draft
+S:ms0064:0:3:2789	Mother?!{n}		draft
+S:ms0064:0:3:2804	{fast}Priyankara:{/fast} I... I see, on the way...!{n}		draft
+S:ms0064:0:3:2855	{fast}Hariti:{/fast} Whatever the reason, to think I would see you like this again...{n}		draft
+S:ms0064:0:3:2931	{fast}Hariti:{/fast} Oh... the one there... is the one there not Priyankara?{n}		draft
+S:ms0064:0:3:3012	{fast}Priyankara:{/fast} Yes.{n}		draft
+S:ms0064:0:3:3039	{fast}Hariti:{/fast} Ohh... you have grown so fine...{n}		draft
+S:ms0064:0:3:3088	{fast}Priyankara:{/fast} That I could come back here is all thanks to 		draft
+S:ms0064:0:3:3142	-dono.{n}		draft
+S:ms0064:0:3:3161	{fast}Priyankara:{/fast} 		draft
+S:ms0064:0:3:3183	-dono, had you not brought out the Pomegranate Bell,{n}I might have stayed deceived by Bael's minions and slain 		draft
+S:ms0064:0:3:3242	-dono{n}with my own hands.{n}		draft
+S:ms0064:0:3:3276	{fast}Hariti:{/fast} 		draft
+S:ms0064:0:3:3298	-dono. How can I ever thank you...{n}		draft
+S:ms0064:0:3:3331	{fast}Hariti:{/fast} First, let me heal your wounds...{n}		draft
+S:ms0064:0:3:3408	{fast}Hariti:{/fast} And then, this......{n}		draft
+S:ms0064:0:3:3445	{alt}Hariti took out a single vajra and gave it to 		draft
+S:ms0064:0:3:3489	.{n}		draft
+S:ms0064:0:3:3627	{fast}Hariti:{/fast} That is called the Kala Vajra; I received it from Mahakala.{n}A weapon without equal.{n}		draft
+S:ms0064:0:3:3725	{fast}Hariti:{/fast} I hear that you, too, stand against Bael.{n}This vajra will surely help you.{n}		draft
+S:ms0064:0:3:3815	{fast}Hariti:{/fast} This vajra also has, I hear, the power to cross time and space.{n}That power, too, will surely serve you.{n}		draft
+S:ms0064:0:3:3915	{fast}Priyankara:{/fast} And I, too, would like to travel with you,{n}to save as many people as I can. What say you?{n}		draft
+S:ms0064:0:3:4031	{choice}Take him along{choice}Don't take him		draft
+S:ms0064:0:3:4081	{fast}Priyankara:{/fast} But there seems to be no room for me with you...{n}I shall give up this time. A pity, but...{n}		draft
+S:ms0064:0:3:4171	{fast}Priyankara:{/fast} If there is another chance, take me with you.{n}		draft
+S:ms0064:0:3:4239	{fast}Priyankara:{/fast} Then, I am in your hands!{n}		draft
+S:ms0064:0:3:4283	{fast}Hariti:{/fast} Then, 		draft
+S:ms0064:0:3:4309	-dono. I pray you, take care of my son...{n}		draft
+S:ms0064:0:3:4350	{fast}Priyankara:{/fast} I see...{n}Then, if another chance comes, take me with you.{n}		draft
+S:ms0064:0:3:4422	{fast}Hariti:{/fast} 		draft
+S:ms0064:0:3:4444	-dono. I am truly grateful for all of this.{n}		draft
+S:ms0064:0:3:4512	{fast}Hariti:{/fast} Oh... it is you... Has my child still not been found?{n}		draft
+S:ms0064:0:3:4575	{fast}Hariti:{/fast} If only I were free myself, I would not put you to such trouble...{n}		draft
+S:ms0064:0:3:4666	{alt}Suddenly, a vast empty space opened out...{n}		draft
+S:ms0064:0:3:4719	In it, someone was grieving alone...{n}		draft
+S:ms0064:0:3:4758	It was Hariti.{n}		draft
+S:ms0064:0:3:4787	{fast}Hariti:{/fast} Oh... Bael... why do you hide my child...{n}What a cruel thing to do...{n}		draft
+S:ms0064:0:3:4863	{fast}Hariti:{/fast} ......?{n}		draft
+S:ms0064:0:3:4894	{fast}Hariti:{/fast} You... are a child of man, are you not?{n}		draft
+S:ms0064:0:3:4935	{fast}Hariti:{/fast} A child of man; how rare...{n}Come, I shall heal your wounds, if only a little...{n}		draft
+S:ms0064:0:3:5045	{fast}Hariti:{/fast} That is all I can do now...{n}		draft
+S:ms0064:0:3:5104	{fast}Hariti:{/fast} Now, why is a child of man in such a place?{n}		draft
+S:ms0064:0:3:5175	{choice}Explain{choice}Why are you here?		draft
+S:ms0064:0:3:5225	{fast}Hariti:{/fast} I see... you solved the riddle of the Kagome and came here...{n}But that does not mean I can be free...{n}		draft
+S:ms0064:0:3:5333	{choice}What do you mean?{choice}I'm sorry for you		draft
+S:ms0064:0:3:5373	{fast}Hariti:{/fast} I am imprisoned here.{n}		draft
+S:ms0064:0:3:5426	{fast}Hariti:{/fast} It was when that Bael came to this land.{n}Fearing my power, the wretch hid my youngest son, Priyankara!!{n}		draft
+S:ms0064:0:3:5550	{fast}Hariti:{/fast} Because of it, I cannot move from here...{n}If only Priyankara came back, those wretches would... Gh...!{n}		draft
+S:ms0064:0:3:5648	{fast}Hariti:{/fast} ...That you came here must be fate.{n}I pray you, and I shall reward you fittingly:{n}seek out Priyankara and win him back from the enemy's hands, will you not?{n}		draft
+S:ms0064:0:3:5785	{choice}Agree to help{choice}Refuse		draft
+S:ms0064:0:3:5831	{fast}Hariti:{/fast} ...I am grateful...{n}		draft
+S:ms0064:0:3:5866	{fast}Hariti:{/fast} Then I shall give you this.{n}		draft
+S:ms0064:0:3:5907	{alt}Hariti handed a clay bell shaped like a pomegranate to 		draft
+S:ms0064:0:3:5943	.{n}		draft
+S:ms0064:0:3:5960	When shaken, it rattled.{n}		draft
+S:ms0064:0:3:5997	{fast}Hariti:{/fast} That pomegranate bell normally makes that sound,{n}but if Priyankara is near, it makes a different sound.{n}		draft
+S:ms0064:0:3:6103	{fast}Hariti:{/fast} Use it to search for Priyankara, I pray you...{n}I am counting on you...{n}		draft
+S:ms0064:0:3:6225	{fast}Hariti:{/fast} Priyankara lives! I know it.{n}I pray you... hear the plea of a pitiful mother...{n}		draft
+S:ms0064:0:3:6339	{choice}Agree to help{choice}Refuse		draft
+S:ms0064:0:3:6385	{fast}Hariti:{/fast} I beg you...{n}		draft
+S:ms0064:0:3:6426	{choice}Agree to help{choice}Refuse		draft
+S:ms0064:0:3:6484	 was set on refusing.{n}		draft
+S:ms0064:0:3:6523	But she had power that even Bael feared.{n}If her child came back, she would be free.{n}		draft
+S:ms0064:0:3:6595	And once she was free, for one who opposed Bael,{n}that could hardly turn out badly...{n}		draft
+S:ms0064:0:3:6656	 thought so, and in the end agreed to help.{n}		draft
+S:ms0064:0:3:6704	{fast}Hariti:{/fast} I need no pity... It was my own carelessness, after all...{n}Had I only been more careful...{n}		draft
+S:ms0064:0:3:6802	{fast}Hariti:{/fast} ...my child would not have been stolen{n}by the enemy before my very eyes...{n}		draft
+S:ms0064:0:3:6871	{fast}Hariti:{/fast} Fearing my power, that Bael hid my youngest son, Priyankara!{n}		draft

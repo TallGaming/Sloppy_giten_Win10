@@ -1,0 +1,97 @@
+id	english	fit	status
+S:ms6003:0:0:39	{choice}Gaze passionately{choice}Persuade{choice}Give something		draft
+S:ms6003:0:2:145	 is about to leave{n}		draft
+S:ms6003:0:2:172	{choice}Wait{choice}Goodbye		draft
+S:ms6003:0:14:88	 pulled a painfully corny gag!{n}		draft
+S:ms6003:0:14:146	Out of jokes!{n}		draft
+S:ms6003:0:15:79	 cracked knuckles menacingly!{n}		draft
+S:ms6003:0:15:106	{delay-on}.....{delay-off}		draft
+S:ms6003:0:18:22	{choice}Behave{choice}Attack		draft
+S:ms6003:1:1:26	{choice}Wait a moment{choice}Goodbye		draft
+S:ms6003:1:1:83	{choice}Apologize{choice}Not really		draft
+S:ms6003:1:1:251	{choice}Gladly{choice}If I must{choice}Not for the likes of you		draft
+S:ms6003:1:1:515	{choice}Apologize{choice}Scold		draft
+S:ms6003:1:1:597	 is deeply moved{n}Wide open!{n}> Attack?{n}		draft
+S:ms6003:2:0:24	{choice}So-so{choice}Bad!		draft
+S:ms6003:2:0:155	{choice}I guess so{choice}Can't be done		draft
+S:ms6003:2:3:28	{choice}An ally{choice}A good man{choice}A good woman{choice}Macca{choice}MAG{choice}Gem		draft
+S:ms6003:2:4:31	 threw a stone!{n}		draft
+S:ms6003:2:4:46	...{n}		draft
+S:ms6003:2:4:64	 dodged at the last second!{n}		draft
+S:ms6003:2:4:99	 was hit!{n}		draft
+S:ms6003:2:4:199	{choice}Get angry{choice}Ignore{choice}Leave		draft
+S:ms6003:2:4:476	Can't back away!{n}		draft
+S:ms6003:3:1:35	{choice}Oh, fine{choice}No way, ever		draft
+S:ms6003:3:2:8	 danced!{n}		draft
+S:ms6003:3:2:75	 danced!{n}		draft
+S:ms6003:3:3:20	{choice}Soothe{choice}Apologize		draft
+S:ms6003:3:4:24	{choice}I understand{choice}True, but...		draft
+S:ms6003:5:1:52	{choice}Give it{choice}No, thanks		draft
+S:ms6003:5:1:95	 held out a stone{n}		draft
+S:ms6003:5:1:116	{delay-on}.....{n}{delay-off}		draft
+S:ms6003:5:1:137	The stone shattered!{n}		draft
+S:ms6003:5:1:168	But the stone did not break{n}		draft
+S:ms6003:5:1:333	 and you had a long talk{n}...{n}		draft
+S:ms6003:5:2:64	{delay-on}.....{n}{delay-off}		draft
+S:ms6003:5:2:172	{choice}Item{choice}Life Stone{choice}MAG{choice}Money		draft
+S:ms6003:5:7:17	{choice}Please join me{choice}Give me something{choice}Go away		draft
+S:ms6003:5:7:145	{choice}Oh, fine{choice}Never!		draft
+S:ms6003:5:8:70	{choice}Gaze passionately{choice}Just kidding		draft
+S:ms6003:5:8:116	{delay-on}.....{n}{delay-off}		draft
+S:ms6003:5:8:132	Eyes getting tired!{n}		draft
+S:ms6003:5:8:190	 was Charmed!{n}		draft
+S:ms6003:5:8:212	???{n}		draft
+S:ms6003:5:9:65	{choice}Item{choice}Life Stone{choice}MAG{choice}Macca{choice}You		draft
+S:ms6003:5:9:205	{delay-on}.....{n}{delay-off}		draft
+S:ms6003:5:9:230	{choice}Gaze passionately{choice}Just kidding		draft
+S:ms6003:5:9:378	{choice}Please join me{choice}I wanted to talk{choice}Get lost		draft
+S:ms6003:5:9:480	 and you had a long talk...{n}		draft
+S:ms6003:5:9:511	 seems satisfied{n}		draft
+S:ms6003:6:0:183	{choice}All right{choice}Stay back!		draft
+S:ms6003:6:0:375	 threw a stone!...{n}		draft
+S:ms6003:6:0:403	 dodged at the last second!{n}		draft
+S:ms6003:6:0:436	A hit!{n}		draft
+S:ms6003:6:0:634	{choice}Play dumb{choice}Apologize		draft
+S:ms6003:6:0:681	...		draft
+S:ms6003:6:0:762	{choice}Apologize profusely{choice}Get defiant		draft
+S:ms6003:6:0:885	{choice}Soothe{choice}Try it		draft
+S:ms6003:6:0:1000	 was cowed{n}		draft
+S:ms6003:6:0:1009	 was too much to stand up to!{n}		draft
+S:ms6003:6:1:17	{choice}Soothe{choice}Get angry{choice}Ignore		draft
+S:ms6003:6:1:176	{choice}Ignore{choice}Apologize		draft
+S:ms6003:6:2:20	{choice}Yes{choice}Get angry{choice}Attack		draft
+S:ms6003:6:2:96	{choice}Stay silent{choice}Attack		draft
+S:ms6003:6:4:14	{choice}Join me{choice}Give me something{choice}Go away		draft
+S:ms6003:7:0:21	{choice}Join me{choice}Give me something{choice}Get lost{choice}Never		draft
+S:ms6003:7:0:142	{choice}Oh, fine{choice}Never{choice}Then give me something		draft
+S:ms6003:7:0:261	{choice}Oh, fine{choice}Never, ever		draft
+S:ms6003:7:0:379	{choice}Oh, fine{choice}Never{choice}Then give me something		draft
+S:ms6003:7:0:607	{choice}Item{choice}Money{choice}MAG{choice}Life Stone{choice}Jewel		draft
+S:ms6003:7:0:969	{choice}Get angry{choice}Apologize		draft
+S:ms6003:7:0:1060	{choice}Glare{choice}Warning shots		draft
+S:ms6003:7:0:1110	The staring contest goes on		draft
+S:ms6003:7:0:1168	But there's no gun equipped!{n}		draft
+S:ms6003:7:5:66	{choice}Of course!{choice}Who knows		draft
+S:ms6003:8:1:17	{choice}Get angry{choice}Bear it		draft
+S:ms6003:8:1:125	{choice}Get angry{choice}Attack{choice}Bear it		draft
+S:ms6003:10:0:43	 is about to leave{n}Wide open!{n}		draft
+S:ms6003:10:0:73	> Attack?{n}		draft
+S:ms6003:11:0:68	{choice}I'll make you stronger{choice}I'll give you what you like{choice}Nothing really		draft
+S:ms6003:11:2:17	{choice}Of course{choice}Who knows		draft
+S:ms6003:13:0:54	{choice}Very well{choice}I refuse!		draft
+S:ms6003:13:0:201	...		draft
+S:ms6003:13:0:224	{choice}Of course{choice}That's a lie!		draft
+S:ms6003:13:0:287	{choice}Yes{choice}Well...		draft
+S:ms6003:13:0:389	{choice}If they harm people{choice}Depends on the demon		draft
+S:ms6003:13:0:502	{choice}That's right{choice}No!		draft
+S:ms6003:13:0:551	{choice}That's right{choice}It can't be helped{choice}No!		draft
+S:ms6003:13:0:609	 took offense{n}> What will you do?{n}		draft
+S:ms6003:13:0:646	{choice}Leave it be{choice}Persuade		draft
+S:ms6003:13:0:763	{choice}For the world{choice}For my lover		draft
+S:ms6003:13:0:924	{choice}Indeed{choice}Absolutely not		draft
+S:ms6003:13:0:989	 took offense{n}> What will you do?{n}		draft
+S:ms6003:13:0:1026	{choice}Leave it be{choice}Soothe{choice}Get angry		draft
+S:ms6003:14:0:17	{choice}W-well...{choice}It's complicated		draft
+S:ms6003:14:0:80	{choice}No use thinking about it{choice}I think it's sad		draft
+S:ms6003:14:0:152	...		draft
+S:ms6003:14:0:183	...{n}		draft

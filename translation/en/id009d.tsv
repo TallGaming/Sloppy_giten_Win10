@@ -1,0 +1,36 @@
+id	english	fit	status
+S:id009d:0:0:0	> What will you do?{n}		draft
+S:id009d:0:0:31	{choice}Gem{choice}Life Stone{choice}MAG{choice}Money{choice}Something else		draft
+S:id009d:0:0:107	{choice}Wave a cat teaser{choice}Give catnip{choice}Stroke its throat{choice}Stop{choice}Something else		draft
+S:id009d:0:0:214	{choice}Gem{choice}Life Stone{choice}MAG{choice}Money{choice}Something else		draft
+S:id009d:0:0:290	{choice}Wave a cat teaser{choice}Give catnip{choice}Stop{choice}Something else		draft
+S:id009d:0:0:386	 is delighted{n}		draft
+S:id009d:0:0:419	 is wide open!{n}> Attack?{n}		draft
+S:id009d:0:0:472	 is very excited{n}		draft
+S:id009d:0:0:487	> Keep going?{n}		draft
+S:id009d:0:0:513	Suddenly 		draft
+S:id009d:0:0:525	 attacked!{n}		draft
+S:id009d:0:0:545	 is swishing its tail{n}		draft
+S:id009d:0:0:570	> Keep going?{n}		draft
+S:id009d:0:0:664	You don't have a cat teaser!{n}		draft
+S:id009d:0:0:720	 is utterly smitten!{n}		draft
+S:id009d:0:0:787	You don't have any catnip!{n}		draft
+S:id009d:0:0:847	 is purring{n}		draft
+S:id009d:0:0:882	{choice}Keep going{choice}Stop there		draft
+S:id009d:0:0:996	 has fallen asleep{n}		draft
+S:id009d:5:0:0	What a weirdooo!{n}		draft
+S:id009d:12:0:6	 is about to leave{n}		draft
+S:id009d:12:0:21	> What will you do?{n}		draft
+S:id009d:12:0:40	{choice}Stop it{choice}Let it go{choice}Wave a cat teaser		draft
+S:id009d:12:0:103	You don't have a cat teaser!{n}		draft
+S:id009d:12:0:143	 ignored you and left{n}		draft
+S:id009d:12:0:174	 seems excited{n}		draft
+S:id009d:12:0:204	 is wide open!{n}Attack?{n}		draft
+S:id009d:12:0:267	 is swishing its tail{n}		draft
+S:id009d:12:0:288	> Keep going?{n}		draft
+S:id009d:12:0:351	{choice}Oh, fine{choice}No means no!		draft
+S:id009d:12:0:411	Suddenly 		draft
+S:id009d:12:0:423	 attacked!{n}		draft
+S:id009d:15:0:0	Ahh, that felt sooo good!{n}		draft
+S:id009d:15:1:0	Ah... ah... my body's moving on its owwwn!{n}		draft
+S:id009d:15:2:0	I just can't resist thiiis!{n}		draft

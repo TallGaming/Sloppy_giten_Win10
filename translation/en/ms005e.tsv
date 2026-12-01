@@ -1,0 +1,41 @@
+id	english	fit	status
+S:ms005e:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms005e:0:3:13	{fast}Rui:{/fast} Hey, rather than going the long way round from here,{n}it's quicker to use the stairs in the hall.{n}		draft
+S:ms005e:0:3:90	{fast}Rui:{/fast} The stairs in the hall would be quicker than the long way round...{n}Anyway, I have to hurry...{n}		draft
+S:ms005e:0:3:181	{alt}Bael's room must be reached, and fast.{n}Taking the stairs in the hall up would be quicker.{n}		draft
+S:ms005e:0:4:13	{fast}Rui:{/fast} Hey, wait... this is no time to go off where we don't need to.{n}Let's head up, quick!{n}		draft
+S:ms005e:0:4:93	{fast}Rui:{/fast} There's no time to go off where I don't need to.{n}I have to get upstairs, fast...{n}		draft
+S:ms005e:0:4:156	{alt}There is no time to spare for side trips.{n}Straight on up, then, without detours.{n}		draft
+S:ms005e:0:5:13	{fast}Rui:{/fast} Going this way only gets us to some stairs down.{n}Quit wasting time like that and let's just go up.{n}		draft
+S:ms005e:0:5:113	{fast}Rui:{/fast} This way only has stairs down.{n}Then I've no business here.{n}		draft
+S:ms005e:0:5:182	{alt}This way leads only to stairs down.{n}There is no time for side trips. Up, and quickly...{n}		draft
+S:ms005e:0:6:13	{fast}Rui:{/fast} There's nothing this way.{n}Let's not waste time.{n}		draft
+S:ms005e:0:6:87	{fast}Rui:{/fast} Nothing at all this way.{n}I shouldn't be doing this; I have to get upstairs, fast...{n}		draft
+S:ms005e:0:6:162	{alt}There is nothing this way.{n}Time must not be lost; the way is up...{n}		draft
+S:ms005e:0:12:5	{fast}Voice:{/fast} You wretches go no further!!{n}Prepare yourselves!!{n}		draft
+S:ms005e:0:12:119	{fast}Rui:{/fast} Hey!{n}We've come all this way, and now you've lost your nerve?!{n}		draft
+S:ms005e:0:12:187	{fast}Rui:{/fast} Don't make me laugh.{n}We've come this far. No going back{n}till we've got 		draft
+S:ms005e:0:12:224	-chan's head out of here!!{n}		draft
+S:ms005e:0:12:275	{fast}Rui:{/fast} Having come this far, I can't go back...{n}I'm a little scared, but I have to go on...{n}		draft
+S:ms005e:0:12:352	{alt}Having come this far, there is no going back.{n}		draft
+S:ms005e:0:12:391	's head must be in hand first...!{n}		draft
+S:ms005e:0:13:0	{fast}Voice:{/fast} Heh heh heh heh...!{n}		draft
+S:ms005e:0:13:27	{fast}Voice:{/fast} I will turn you into statues!!{n}		draft
+S:ms005e:0:15:0	{fast}Voice:{/fast} Heh heh heh heh heh!!{n}I ain't letting you go up there!!{n}		draft
+S:ms005e:0:15:58	{fast}Voice:{/fast} You're gonna die right here!{n}		draft
+S:ms005e:0:17:0	{fast}Voice:{/fast} Hm... you have come this far already...!{n}		draft
+S:ms005e:0:17:37	{fast}Voice:{/fast} You will go no further than this!!{n}		draft
+S:ms005e:0:18:51	{fast}Voice:{/fast} Well, now... so you have come this far, have you...?{n}		draft
+S:ms005e:0:18:100	{fast}Voice:{/fast} No matter. So long as I am here, you shall go no further!{n}Prepare yourselves...{n}		draft
+S:ms005e:0:19:0	{fast}Voice:{/fast} Ho ho ho ho... A moth to the flame: that is you...{n}		draft
+S:ms005e:0:19:67	Make ready to meet your end...{n}		draft
+S:ms005e:0:20:0	{fast}Voice:{/fast} Ho ho ho...{n}To come wandering all the way here: what a simple soul you are.{n}		draft
+S:ms005e:0:20:70	{fast}Voice:{/fast} Running is useless...{n}This place shall be your grave!{n}		draft
+S:ms005e:0:21:13	{fast}Rui:{/fast} There's nothing that way.{n}Let's just get in the elevator and go.{n}		draft
+S:ms005e:0:21:97	{fast}Rui:{/fast} There's nothing here, is there...{n}		draft
+S:ms005e:0:21:140	...I have to hurry on...{n}		draft
+S:ms005e:0:21:166	{alt}There is nothing further this way.{n}Better to take the elevator and go up quickly.{n}		draft
+S:ms005e:0:22:13	{fast}Rui:{/fast} There's nothing on a floor halfway up like this!{n}I don't want to fight demons for nothing, so let's move on!{n}		draft
+S:ms005e:0:22:113	{fast}Rui:{/fast} A floor halfway up like this; surely there's nothing here.{n}I'd better just press on.{n}		draft
+S:ms005e:0:22:182	{alt}There will be nothing on a floor halfway up like this.{n}Anything there is will only be demons.{n}		draft
+S:ms005e:0:22:250	Who knows what lies ahead. Strength should not be wasted.{n}		draft

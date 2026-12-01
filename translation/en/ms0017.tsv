@@ -1,0 +1,384 @@
+id	english	fit	status
+S:ms0017:0:0:0	{/alt}> What will you do?{n}		draft
+S:ms0017:0:0:21	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0017:0:0:114	{fast}Nishino:{/fast} 		draft
+S:ms0017:0:0:128	, this is no time to be resting in a place like this!{n}If you want to recover, we'll go to the medical facility.{n}		draft
+S:ms0017:0:0:242	{fast}Hayasaka:{/fast} Hey, come on. We can't sit around taking a break here.{n}If you want to recover, let's go to the medical facility.{n}		draft
+S:ms0017:0:0:329	{alt}This is no time to be resting here at ease.{n}To recover, it would be better to go to the medical facility.{n}		draft
+S:ms0017:0:0:428	{fast}Emi:{/fast} 		draft
+S:ms0017:0:0:446	Hey. Is this really all right? 		draft
+S:ms0017:0:0:466	-kun.{n}		draft
+S:ms0017:0:0:479	-chan must be anxious to hear how the talk went.{n}		draft
+S:ms0017:0:0:531	-kun. Let's go to Tatsuya.{n}We have to tell him... about tomorrow...{n}		draft
+S:ms0017:0:0:584	This is no time to rest.{n}We have to go and report to the Captain.{n}		draft
+S:ms0017:0:0:646	{fast}Hayasaka:{/fast} 		draft
+S:ms0017:0:0:664	Hey. Are you really okay with this, 		draft
+S:ms0017:0:0:692	.{n}		draft
+S:ms0017:0:0:701	-san, I mean...{n}		draft
+S:ms0017:0:0:722	{fast}Hayasaka:{/fast} You'd better go tell her how the talk with the Captain went.{n}		draft
+S:ms0017:0:0:783	-san's bound to be worrying about it.{n}		draft
+S:ms0017:0:0:815	... let's go to Emi.{n}We've got to tell her about tomorrow...{n}		draft
+S:ms0017:0:0:858	Hey, hey, this is no time to rest.{n}We've got to go report to the Captain.{n}		draft
+S:ms0017:0:0:935	{alt}This is no time to be resting!{n}		draft
+S:ms0017:0:0:1002	{alt}Someone is shaking 		draft
+S:ms0017:0:0:1018	...{n}		draft
+S:ms0017:0:0:1075	:{/fast} 		draft
+S:ms0017:0:0:1085	-kun! 		draft
+S:ms0017:0:0:1099	-kun!{n}		draft
+S:ms0017:0:0:1120	:{/fast} My sister! My sister Miri!!!{n}		draft
+S:ms0017:0:0:1167	, her eyes brimming with tears, is trying desperately{n}to get something across.{n}		draft
+S:ms0017:0:0:1233	But she seems too shaken, and the words will not come as she wants.{n}		draft
+S:ms0017:0:0:1284	{/alt}> What will you do?{n}		draft
+S:ms0017:0:0:1311	{choice}Soothe her{choice}Leave her be{choice}Make her tell		draft
+S:ms0017:0:0:1371	 soothed 		draft
+S:ms0017:0:0:1379	 and, to settle her nerves,{n}held out a cup of synthetic brandy.{n}		draft
+S:ms0017:0:0:1469	 took the cup without protest and drained it.{n}		draft
+S:ms0017:0:0:1522	With a small sigh, a little color returned to 		draft
+S:ms0017:0:0:1558	's pale face.{n}		draft
+S:ms0017:0:0:1607	:{/fast} I'm sorry for losing my head like that.{n}...But thanks to you I feel much calmer. Thank you.{n}		draft
+S:ms0017:0:0:1679	{alt}With that, 		draft
+S:ms0017:0:0:1697	 took one shallow breath{n}and began to speak, as if she had made up her mind.{n}		draft
+S:ms0017:0:0:1763	 decided to leave 		draft
+S:ms0017:0:0:1771	 alone until she had calmed down.{n}		draft
+S:ms0017:0:0:1833	:{/fast} I'm sorry for losing my head like that.{n}I've calmed down now. I think I can tell you properly.{n}		draft
+S:ms0017:0:0:1926	, in a rather sharp tone, asked 		draft
+S:ms0017:0:0:1952	 what was the matter.{n}		draft
+S:ms0017:0:0:1981	:{/fast} ............Hic... hic...{n}		draft
+S:ms0017:0:0:2027	:{/fast} ...		draft
+S:ms0017:0:0:2038	I'm sorry for losing my head like that.{n}But I've calmed down now. I think I can tell you properly.{n}		draft
+S:ms0017:0:0:2126	:{/fast} My half-sister Miri, just now		draft
+S:ms0017:0:0:2164	{delay-on}... 		draft
+S:ms0017:0:0:2174	{delay-on}{n}in the Farm		draft
+S:ms0017:0:0:2190	{delay-on}...{n}		draft
+S:ms0017:0:0:2216	:{/fast} in the Farm's tree area		draft
+S:ms0017:0:0:2246	{delay-on}... 		draft
+S:ms0017:0:0:2256	{delay-on}she was killed		draft
+S:ms0017:0:0:2268	{delay-on}...{n}		draft
+S:ms0017:0:0:2295	:{/fast} She died in a very strange way		draft
+S:ms0017:0:0:2335	... they say.{n}		draft
+S:ms0017:0:0:2348	{alt}Her face so white she looked ready to collapse, 		draft
+S:ms0017:0:0:2402	 somehow went on.{n}		draft
+S:ms0017:0:0:2437	:{/fast} All the blood was drained from her body		draft
+S:ms0017:0:0:2475	... and yet nowhere...{n}		draft
+S:ms0017:0:0:2501	there wasn't a wound on her anywhere		draft
+S:ms0017:0:0:2529	{delay-on}... 		draft
+S:ms0017:0:0:2539	{delay-on}sniff		draft
+S:ms0017:0:0:2557	{delay-on}sniff		draft
+S:ms0017:0:0:2598	{choice}Ask who did it{choice}Wait in silence for her to go on		draft
+S:ms0017:0:0:2662	:{/fast} They still		draft
+S:ms0017:0:0:2672	{delay-on}... 		draft
+S:ms0017:0:0:2682	{delay-on}don't know, they say		draft
+S:ms0017:0:0:2696	{delay-on}...{n}		draft
+S:ms0017:0:0:2726	:{/fast} They still		draft
+S:ms0017:0:0:2736	{delay-on}... 		draft
+S:ms0017:0:0:2746	{delay-on}don't know who did it, they say		draft
+S:ms0017:0:0:2772	{delay-on}...{n}		draft
+S:ms0017:0:0:2799	:{/fast} 		draft
+S:ms0017:0:0:2809	-kun! 		draft
+S:ms0017:0:0:2821	I'm scared		draft
+S:ms0017:0:0:2831	{delay-on}...{n}		draft
+S:ms0017:0:0:2858	:{/fast} I'm so scared		draft
+S:ms0017:0:0:2872	{delay-on}...		draft
+S:ms0017:0:0:2882	{delay-on}!!{n}		draft
+S:ms0017:0:0:2903	 clung to 		draft
+S:ms0017:0:0:2911	 and burst into tears.{n}		draft
+S:ms0017:0:0:2942	{/alt}> What will you do?{n}		draft
+S:ms0017:0:0:2969	{choice}Draw her close and kiss her{choice}Hold her gently{choice}Just stay still		draft
+S:ms0017:0:0:3035	{alt}Shaking all over and weeping in terror, 		draft
+S:ms0017:0:0:3075	{delay-on}...{n}		draft
+S:ms0017:0:0:3092	{delay-on}Overcome with tenderness for 		draft
+S:ms0017:0:0:3102	, 		draft
+S:ms0017:0:0:3140	 gently{n}drew 		draft
+S:ms0017:0:0:3153	 close and kissed her on the forehead.{n}		draft
+S:ms0017:0:0:3191	{alt}Shaking all over and weeping in terror, 		draft
+S:ms0017:0:0:3231	{delay-on}...{n}		draft
+S:ms0017:0:0:3248	{delay-on}Overcome with tenderness for 		draft
+S:ms0017:0:0:3258	, 		draft
+S:ms0017:0:0:3296	 gently{n}drew 		draft
+S:ms0017:0:0:3309	 into a quiet embrace.{n}		draft
+S:ms0017:0:0:3333	{alt}Shaking all over and weeping in terror, 		draft
+S:ms0017:0:0:3373	{delay-on}...{n}		draft
+S:ms0017:0:0:3390	{delay-on}Faced with 		draft
+S:ms0017:0:0:3400	, 		draft
+S:ms0017:0:0:3416	 could do nothing but stay still.{n}		draft
+S:ms0017:0:0:3457	:{/fast} 		draft
+S:ms0017:0:0:3467	-kun		draft
+S:ms0017:0:0:3504	:{/fast} Please		draft
+S:ms0017:0:0:3518	{delay-on}... 		draft
+S:ms0017:0:0:3536	-kun		draft
+S:ms0017:0:0:3544	{delay-on}...{n}		draft
+S:ms0017:0:0:3571	:{/fast} Miri's funeral is about to be held at my family's home		draft
+S:ms0017:0:0:3613	{delay-on}...{n}		draft
+S:ms0017:0:0:3640	:{/fast} But I		draft
+S:ms0017:0:0:3654	... don't want to go alone...{n}		draft
+S:ms0017:0:0:3683	-kun, please. Come with me		draft
+S:ms0017:0:0:3711	{delay-on}...{n}		draft
+S:ms0017:0:0:3728	{delay-on}{/alt}> What will you do?{n}		draft
+S:ms0017:0:0:3751	{choice}Go along{choice}Refuse		draft
+S:ms0017:0:0:3797	 decided to attend Miri's funeral with 		draft
+S:ms0017:0:0:3805	.{n}		draft
+S:ms0017:0:0:3854	:{/fast} Thank you, 		draft
+S:ms0017:0:0:3868	-kun...{n}		draft
+S:ms0017:0:0:3879	You're the only one... the only one I can turn to...{n}		draft
+S:ms0017:0:0:3916	{alt}So saying, 		draft
+S:ms0017:0:0:3942	 looked up with wet eyes so clear{n}that one could have fallen into them.{n}		draft
+S:ms0017:0:0:4002	:{/fast} 		draft
+S:ms0017:0:0:4012	-kun		draft
+S:ms0017:0:0:4020	...?{n}		draft
+S:ms0017:0:0:4031	{alt}Oops, this won't do...		draft
+S:ms0017:0:0:4049	 This was no time to be lost in the moment.{n}		draft
+S:ms0017:0:0:4072	There was a funeral to attend.{n}		draft
+S:ms0017:0:0:4113	 straightened the uniform and left the room with 		draft
+S:ms0017:0:0:4135	.{n}		draft
+S:ms0017:0:0:4188	 refused to go to the funeral with her.{n}		draft
+S:ms0017:0:0:4229	 looked up with eyes full of tears and,{n}in a voice that was almost gone, pleaded with 		draft
+S:ms0017:0:0:4287	.{n}		draft
+S:ms0017:0:0:4310	:{/fast} Please, 		draft
+S:ms0017:0:0:4330	-kun		draft
+S:ms0017:0:0:4338	{delay-on}... 		draft
+S:ms0017:0:0:4348	{delay-on}I know I'm being selfish		draft
+S:ms0017:0:0:4379	{delay-on}But		draft
+S:ms0017:0:0:4397	{delay-on} please		draft
+S:ms0017:0:0:4417	{delay-on} come with me		draft
+S:ms0017:0:0:4433	{delay-on}...{n}		draft
+S:ms0017:0:0:4459	On reflection, 		draft
+S:ms0017:0:0:4477	's father, 		draft
+S:ms0017:0:0:4487	 Kanetsugu, is Nishino's superior officer{n}and so 		draft
+S:ms0017:0:0:4518	's as well.{n}		draft
+S:ms0017:0:0:4549	Staying away would hardly do, after all.{n}		draft
+S:ms0017:0:0:4591	 hangs her head, her shoulders shaking...{n}		draft
+S:ms0017:0:0:4620	To push her away in this state and send her to the funeral alone{n}was a deeply uneasy thought.{n}		draft
+S:ms0017:0:0:4704	It would be better, after all, to attend the funeral and stay by her side.{n}		draft
+S:ms0017:0:1:5	{alt}What used to be 		draft
+S:ms0017:0:1:21	's room...{n}		draft
+S:ms0017:0:1:36	Ransacked by demons now, it keeps no trace of what it was...{n}		draft
+S:ms0017:0:1:288	> What will you do?{n}		draft
+S:ms0017:0:1:313	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0017:0:1:386	{alt}The entrance exam, taken in what should have been perfect readiness...{n}		draft
+S:ms0017:0:1:427	Shaken by failing it, 		draft
+S:ms0017:0:1:455	 could not get to sleep.{n}		draft
+S:ms0017:0:1:482	Amid the tossing and turning of a restless night,{n}many thoughts passed through 		draft
+S:ms0017:0:1:537	{choice}Dad... I won't give up{choice}Mom, I'm sorry...{choice}I'm the lowest of the low...		draft
+S:ms0017:0:1:670	> What will you do?{n}		draft
+S:ms0017:0:1:695	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0017:0:1:731	{alt}The others must be wondering about the exam result too.{n}		draft
+S:ms0017:0:1:768	It was not the result hoped for, but the others ought to be...{n}Nishino, at least, ought to be told...{n}		draft
+S:ms0017:0:1:874	> What will you do?{n}		draft
+S:ms0017:0:1:899	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0017:0:1:978	{fast}Yamase:{/fast} It's the immortal Yamase-kun, yoo-hoo!{n}		draft
+S:ms0017:0:1:1015	{fast}Yamase:{/fast} Heeey, 		draft
+S:ms0017:0:1:1037	-kuuun.{n}		draft
+S:ms0017:0:1:1050	You flunked the entrance exam, didn't ya?{n}		draft
+S:ms0017:0:1:1085	{fast}Yamase:{/fast} Don't take it sooo hard!{n}		draft
+S:ms0017:0:1:1120	I didn't pass the first time either, y'know!{n}		draft
+S:ms0017:0:1:1153	{fast}Yamase:{/fast} Never mind that, I've got something reeeal good for you!{n}So come on over to my room right now, okay?!{n}		draft
+S:ms0017:0:1:1247	{fast}Yamase:{/fast} I'm not gonna do anything naughty, promise!{n}You gotta come! You'll be sorry if you don't!{n}Got it!?{n}		draft
+S:ms0017:0:1:1336	{fast}Yamase:{/fast} Okay, I'll be waiting!{n}		draft
+S:ms0017:0:1:1507	{fast}Administration:{/fast} 		draft
+S:ms0017:0:1:1521	-kun.{n}		draft
+S:ms0017:0:1:1532	{fast}Administration:{/fast} For your part in the rescue of DB Unit 2,{n}you are hereby appointed a full Devil Buster.{n}		draft
+S:ms0017:0:1:1602	{fast}Administration:{/fast} We expect you to make such service your rule{n}and to apply yourself to your duties. That is all.{n}		draft
+S:ms0017:0:1:1706	> What will you do?{n}		draft
+S:ms0017:0:1:1731	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0017:0:1:1814	{alt}Tomorrow, at long last, is the first day as a Devil Buster.{n}Perhaps from excitement, sleep will not come even with eyes closed.{n}		draft
+S:ms0017:0:1:1908	A Devil Buster, as a late father once was...{n}From tomorrow, that longed-for post is real...{n}		draft
+S:ms0017:0:1:1970	Turning such thoughts over without end, 		draft
+S:ms0017:0:1:2008	 drifted off to sleep...{n}		draft
+S:ms0017:0:1:2088	> What will you do?{n}		draft
+S:ms0017:0:1:2113	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0017:0:1:2149	{alt}Nishino, who always looked out for 		draft
+S:ms0017:0:1:2159	...{n}		draft
+S:ms0017:0:1:2196	He too must be wondering about the exam result by now.{n}He, at least, has to be told...{n}		draft
+S:ms0017:0:1:2257	> What will you do?{n}		draft
+S:ms0017:0:1:2282	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0017:0:1:2341	{alt}Tomorrow, at long last, is the first day as a Devil Buster.{n}Perhaps from excitement, sleep will not come even with eyes closed.{n}		draft
+S:ms0017:0:1:2435	Amid the tossing and turning of a happy, restless night,{n}many thoughts passed through 		draft
+S:ms0017:0:1:2488	{choice}Dad, I did it!{choice}Mom, I'm a DB at last		draft
+S:ms0017:0:1:2635	 woke to the sound of a call...{n}		draft
+S:ms0017:0:1:2670	{fast}Hayasaka:{/fast} 		draft
+S:ms0017:0:1:2684	!{n}		draft
+S:ms0017:0:1:2693	{fast}Hayasaka:{/fast} Wake up! Wake up! Wake uuup!{n}		draft
+S:ms0017:0:1:2738	{fast}Hayasaka:{/fast} There's equipment to be issued and so on,{n}so get down to the B5F squad room on the double.{n}		draft
+S:ms0017:0:1:2802	{fast}Hayasaka:{/fast} Don't be late, Devil Buster 		draft
+S:ms0017:0:1:2828	!{n}		draft
+S:ms0017:0:1:2883	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0017:0:1:2929	 thought of using the radio.{n}But this was no time for that, and the idea was dropped.{n}		draft
+S:ms0017:0:1:2992	{alt}This is no time for that.{n}Better hurry to 		draft
+S:ms0017:0:1:3028	Emi's room		draft
+S:ms0017:0:1:3037	the squad room		draft
+S:ms0017:0:1:3041	...{n}		draft
+S:ms0017:0:1:3057	> What will you do?{n}		draft
+S:ms0017:0:1:3082	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0017:0:1:3161	Some message seems to have come in.{n}		draft
+S:ms0017:0:1:3224	{fast}Harajuku Shelter:{/fast} This is Harajuku Shelter.{n}Requesting aid! Requesting aid!{n}		draft
+S:ms0017:0:1:3280	{fast}Harajuku Shelter:{/fast} Demons have entered the shelter.{n}Point of entry unknown.{n}		draft
+S:ms0017:0:1:3332	{fast}Harajuku Shelter:{/fast} No damage to the exterior,		draft
+S:ms0017:0:1:3366	{n}and the barrier is working as it should.{n}		draft
+S:ms0017:0:1:3387	{fast}Harajuku Shelter:{/fast} Most residents are infected with the{n}zombie virus. Many dead and wounded.{n}		draft
+S:ms0017:0:1:3459	{fast}Harajuku Shelter:{/fast} No prospect of the situation improving.{n}		draft
+S:ms0017:0:1:3513	{fast}Harajuku Shelter:{/fast} What comes next cannot be foreseen.{n}It is hopeless.{n}Urgently, Devil Buster...{n}		draft
+S:ms0017:0:1:3588	{alt}There the message ended.{n}		draft
+S:ms0017:0:1:3621	Demons have broken into Harajuku Shelter, and it is in ruins inside.{n}Something terrible has happened.{n}		draft
+S:ms0017:0:1:3695	Nishino and the others must be told without a moment's delay.{n}		draft
+S:ms0017:0:1:3738	 rushed out of the room.{n}		draft
+S:ms0017:0:1:3799	The thought of 		draft
+S:ms0017:0:1:3811	 will not go away...{n}		draft
+S:ms0017:0:1:3832	No: better to stay at 		draft
+S:ms0017:0:1:3846	's side.{n}		draft
+S:ms0017:0:2:94	{alt}There seems to be a transmission coming in...{n}		draft
+S:ms0017:0:2:146	{fast}Education Office:{/fast} 		draft
+S:ms0017:0:2:164	-dono.{n}Your expected award of the degree required for the{n}Devil Buster entrance exam was confirmed today.{n}		draft
+S:ms0017:0:2:247	You are hereby notified.{n}For inquiries, quote control No. 32-999392.{n}		draft
+S:ms0017:0:2:320	{fast}Education Office:{/fast} Proceed to apply for exam eligibility?{n}		draft
+S:ms0017:0:2:382	{alt}Not applying now would put the next chance a long way off.{n}		draft
+S:ms0017:0:2:437	The application should be made now.{n}		draft
+S:ms0017:0:2:478	 thought better of it and turned back to the computer...{n}		draft
+S:ms0017:0:2:586	{alt}A transmission seems to be coming in...{n}		draft
+S:ms0017:0:2:646	{fast}Administration:{/fast} Citizen class Special B, 		draft
+S:ms0017:0:2:682	-dono.{n}You are cleared to sit the Devil Buster entrance exam.{n}		draft
+S:ms0017:0:2:718	{fast}Administration:{/fast} The exam has been set for tomorrow.{n}You are hereby notified.{n}		draft
+S:ms0017:0:2:815	> What will you do?{n}		draft
+S:ms0017:0:2:834	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0017:0:2:880	 lay down and tried to sleep...{n}		draft
+S:ms0017:0:2:911	But will the eligibility come through...?{n}		draft
+S:ms0017:0:2:944	With nothing else on the mind, sleep will not come...{n}		draft
+S:ms0017:0:2:994	{fast}Education Office:{/fast} Application for eligibility:{n}Devil Buster entrance exam{n}		draft
+S:ms0017:0:2:1031	{fast}Education Office:{/fast} 		draft
+S:ms0017:0:2:1049	-dono...		draft
+S:ms0017:0:2:1060	{n}Citizen class Special B{n}		draft
+S:ms0017:0:2:1086	Confirmed.{n}		draft
+S:ms0017:0:2:1107	{fast}Education Office:{/fast} Notice of expected degree award,{n}required for the application: confirmed.{n}		draft
+S:ms0017:0:2:1170	{fast}Education Office:{/fast} Health check.{n}Your chart will be read from the medical facility terminal.{n}		draft
+S:ms0017:0:2:1250	{choice}OK{choice}Cancel		draft
+S:ms0017:0:2:1282	{fast}Education Office:{/fast} 		draft
+S:ms0017:0:2:1308	{delay-on}Health good. No prior conditions.{n}		draft
+S:ms0017:0:2:1353	{fast}Education Office:{/fast} Application mode will be canceled.{n}Is that acceptable?{n}		draft
+S:ms0017:0:2:1415	{fast}Education Office:{/fast} Please apply for eligibility in good time...{n}		draft
+S:ms0017:0:2:1464	{alt}Miss this chance, and who knows when the next exam will be.{n}		draft
+S:ms0017:0:2:1529	In any case, the wise thing is to apply for eligibility now.{n}		draft
+S:ms0017:0:2:1586	 thought better of it and turned back to the computer...{n}		draft
+S:ms0017:0:3:0	> What will you do?{n}		draft
+S:ms0017:0:3:25	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0017:0:3:86	{alt}The exam eligibility has come through safely.{n}Before resting, it would be well to tell Nishino and the others.{n}		draft
+S:ms0017:0:4:49	{alt}A transmission seems to have come in...{n}		draft
+S:ms0017:0:4:97	{alt}It is a transmission from Administration.{n}		draft
+S:ms0017:0:4:120	A message announcing the start of the exam scrolls onto the screen.{n}		draft
+S:ms0017:0:4:185	{fast}Administration:{/fast} We will now... transmit the questions of the{n}aptitude test, one part of the Devil Buster entrance exam.{n}		draft
+S:ms0017:0:4:253	{fast}Administration:{/fast} Each question is answered by choosing{n}from the options shown with it.{n}		draft
+S:ms0017:0:4:331	{fast}Administration:{/fast} The time allowed is 60 minutes.{n}		draft
+S:ms0017:0:4:364	{fast}Administration:{/fast} Even if not every question is answered,{n}the test ends when the time limit is reached.{n}		draft
+S:ms0017:0:4:460	{fast}Administration:{/fast} Questions and all other outside contact{n}during the test are forbidden. Observe this strictly.{n}		draft
+S:ms0017:0:4:530	{fast}Administration:{/fast} In the event of a violation, the candidate{n}fails, whatever the test result.{n}		draft
+S:ms0017:0:4:610	{fast}Administration:{/fast}{n}{n}That is all.{n}Candidate No. 0916, 		draft
+S:ms0017:0:4:695	: good luck.{n}		draft
+S:ms0017:0:4:742	{alt}Aptitude Test, Part One: Demon Morphology and Taxonomy{n}		draft
+S:ms0017:0:4:791	{fast}Question 1:{/fast} Demons are by nature spiritual beings, yet,{n}spiritual though they are, they can possess a body in this world.{n}		draft
+S:ms0017:0:4:897	The means of taking flesh fall into two main kinds.{n}In one, the demon possesses the body of another living thing{n}and makes it its own.{n}		draft
+S:ms0017:0:4:1003	In the other, it takes a great quantity of life energy{n}and converts it into a body.{n}		draft
+S:ms0017:0:4:1091	This life energy is called living Magnetite. From the following,{n}choose the way a demon can take the most of it from a human.{n}		draft
+S:ms0017:0:4:1215	{choice}Making them bleed{choice}Winning their faith{choice}Burning them with fire		draft
+S:ms0017:0:4:1281	{fast}Question 2:{/fast} Demon behavior is classified mainly by alignment,{n}but another factor, the course of the moon, has a great influence.{n}		draft
+S:ms0017:0:4:1395	When demons classed as undead grow in power,{n}what is the state of the moon?{n}		draft
+S:ms0017:0:4:1495	{choice}Full moon{choice}New moon{choice}Last quarter		draft
+S:ms0017:0:4:1547	{fast}Question 3:{/fast} In predicting each demon's behavior and classifying{n}its habits, an important factor is the concept called alignment.{n}		draft
+S:ms0017:0:4:1659	Shown on a graph, an alignment can be marked as one point{n}on a chart with a vertical and a horizontal axis.{n}		draft
+S:ms0017:0:4:1737	The vertical axis is good and evil, a demon's basic nature:{n}LIGHT, which is good; DARK, the alignment of evil...{n}and, between them, NORMAL.{n}		draft
+S:ms0017:0:4:1876	The horizontal axis, habits and behavior, runs LAW / NEUTRAL / CHAOS.{n}LAW values order and the whole; CHAOS likes to live amid disorder.{n}NEUTRAL is the middle way.{n}		draft
+S:ms0017:0:4:2079	Then demons of which alignment do not interfere directly in this world?{n}		draft
+S:ms0017:0:4:2136	{choice}LIGHT{choice}DARK{choice}LAW		draft
+S:ms0017:0:4:2196	{fast}Question 4:{/fast} Then, of those alignments, which is that of demons{n}kept in service by some master?{n}		draft
+S:ms0017:0:4:2275	{choice}DARK{choice}NEUTRAL{choice}LAW{choice}NORMAL		draft
+S:ms0017:0:4:2353	{fast}Question 5:{/fast} Research has shown that demons of one clan or kind{n}display behavior that may be called solidarity, even friendship.{n}		draft
+S:ms0017:0:4:2459	At times this behavior is directed at humans as well.{n}		draft
+S:ms0017:0:4:2508	Whatever the demon, if this habit is skillfully used{n}to bring it to a friendly state, it can be made an ally.{n}		draft
+S:ms0017:0:4:2618	{n}Answer YES or NO.{n}		draft
+S:ms0017:0:4:2686	{fast}Question 6:{/fast} Demons can be sorted into races by form and alignment.{n}Within a race, something else is shared to a degree. What is it?{n}		draft
+S:ms0017:0:4:2818	{choice}Leaning in magic{choice}Bias in stats{choice}Place of origin		draft
+S:ms0017:0:4:2895	{alt}Aptitude Test, Part Two: Anti-Demon Tactics, MAGIC{n}		draft
+S:ms0017:0:4:2951	{fast}Question 1:{/fast} With the coming of demons, humans too became able to use{n}magic. Not everyone can: only those who can synchronize with its power.{n}The essence of magic is therefore thought to lie in the demon world.{n}		draft
+S:ms0017:0:4:3116	The caster's Magic greatly affects the use of magic.{n}What in the target, then, matters most in withstanding it?{n}Choose from the following.{n}		draft
+S:ms0017:0:4:3248	{choice}Willpower{choice}Grace{choice}Intelligence		draft
+S:ms0017:0:4:3298	{fast}Question 2:{/fast} The Bufu line of freezing attack spells takes heat{n}from the target. But spells have affinities: against a fire barrier{n}in particular, they have no effect.{n}		draft
+S:ms0017:0:4:3418	From the following, choose a state that likewise halves their power.{n}		draft
+S:ms0017:0:4:3487	{choice}Cast on a bodiless demon{choice}A water barrier is up{choice}The target is Frozen		draft
+S:ms0017:0:4:3563	{fast}Question 3:{/fast} Tarukaja is a support spell that raises attack power.{n}Provided the target is not Dying or near death, and that it is cast{n}on an ally, it is certain to take effect.{n}		draft
+S:ms0017:0:4:3714	{n}Answer YES or NO.{n}		draft
+S:ms0017:0:4:3782	{fast}Question 4:{/fast} Suppose an enemy demon has a special ability{n}such as Fire Breath. Casting magic of that ability's line on it{n}(here, fire) invites danger: the risk is great and it is not effective.{n}		draft
+S:ms0017:0:4:3961	{n}Answer YES or NO.{n}		draft
+S:ms0017:0:4:4029	{fast}Question 5:{/fast} Suppose an enemy attack leaves your condition Frozen.{n}Even with no treatment, once a certain time has passed{n}the condition clears by itself.{n}		draft
+S:ms0017:0:4:4172	{n}Answer YES or NO.{n}		draft
+S:ms0017:0:4:4240	{fast}Question 6:{/fast} Magic uses MP. What, then, do fighting skills use?{n}		draft
+S:ms0017:0:4:4317	{choice}HP{choice}MP{choice}Living Magnetite		draft
+S:ms0017:0:4:4373	{fast}Question 7:{/fast} Demons use many spells and skills to attack your condition.{n}[Panic]: no telling what you will do. [Charm]: you attack your allies.{n}Many other attacks that leave you unable to act have been reported.{n}		draft
+S:ms0017:0:4:4556	When most of the party has fallen into such conditions,{n}which tactic is the most fitting?{n}		draft
+S:ms0017:0:4:4668	{choice}Defend, nothing else{choice}Take down the dangerous enemy{choice}Just run		draft
+S:ms0017:0:4:4750	{alt}Aptitude Test, Part Three: Anti-Demon Tactics, Physical Attack{n}		draft
+S:ms0017:0:4:4802	{fast}Question 1:{/fast} Swords and blades, which rank higher than guns,{n}are comparatively safe weapons that deal effective damage{n}to almost any demon.{n}		draft
+S:ms0017:0:4:4926	{n}Answer YES or NO.{n}		draft
+S:ms0017:0:4:4994	{fast}Question 2:{/fast} With a hammer or the like, the swing is so large{n}that the target evades more easily: such weapons are not very effective.{n}		draft
+S:ms0017:0:4:5110	{n}Answer YES or NO.{n}		draft
+S:ms0017:0:4:5178	{fast}Question 3:{/fast} Guns are effective weapons that can strike a distant{n}enemy, but their ammunition is limited. Most other weapons{n}need no ammo, but work only at close quarters.{n}		draft
+S:ms0017:0:4:5314	Now, at zero range a fight becomes a melee,{n}with considerable limits and risks.{n}Which of the following is not such a limit?{n}		draft
+S:ms0017:0:4:5432	{choice}Cannot retreat{choice}Damage goes up{choice}Guns hit less often{choice}No multi-target magic{choice}Cannot pick targets		draft
+S:ms0017:0:4:5554	{fast}Question 4:{/fast} Agility is prized in hand-to-hand fighting;{n}in real combat it matters just as much in handling a gun.{n}		draft
+S:ms0017:0:4:5660	{n}Answer YES or NO.{n}		draft
+S:ms0017:0:4:5728	{fast}Question 5:{/fast} Evading gunfire depends greatly on Agility and Luck.{n}		draft
+S:ms0017:0:4:5791	{n}Answer YES or NO.{n}		draft
+S:ms0017:0:4:5859	{fast}Question 6:{/fast} When a demon is attacked, the effect changes{n}with the way it is facing. Which side is the most effective?{n}		draft
+S:ms0017:0:4:5955	{choice}Front{choice}Side{choice}Back		draft
+S:ms0017:0:4:6019	{alt}Aptitude Test, Part Four: Demon Conversation Tactics{n}		draft
+S:ms0017:0:4:6066	{fast}Question 1:{/fast} When talking to a demon to make it an ally,{n}using jewels in the bargaining is very effective.{n}		draft
+S:ms0017:0:4:6152	Of the many jewels, which of the following has the greatest effect?{n}		draft
+S:ms0017:0:4:6231	{choice}Opal{choice}Diamond{choice}Emerald		draft
+S:ms0017:0:4:6297	{fast}Question 2:{/fast} To talk with demons safely, the DDE system is indispensable.{n}		draft
+S:ms0017:0:4:6376	{n}Answer YES or NO.{n}		draft
+S:ms0017:0:4:6444	{fast}Question 3:{/fast} When warning shots are fired at a demon, whether{n}they succeed depends greatly on how submissive the demon is.{n}		draft
+S:ms0017:0:4:6542	Then, when a demon is cowed with a stare,{n}which of the following decides success or failure?{n}		draft
+S:ms0017:0:4:6634	{choice}Magic{choice}Charisma{choice}Attack power		draft
+S:ms0017:0:4:6682	{fast}Question 4:{/fast} Of the following demons, choose the one{n}that cannot be made an ally by talking.{n}		draft
+S:ms0017:0:4:6749	{choice}Orc{choice}Angel{choice}Goblin		draft
+S:ms0017:0:4:6809	{fast}Question 5:{/fast} Talking to undead demons is entirely pointless{n}and may even make the battle go worse.{n}		draft
+S:ms0017:0:4:6925	{n}Answer YES or NO.{n}		draft
+S:ms0017:0:4:6997	{fast}Question 6:{/fast} In talks, demons often demand goods or money{n}from humans. It also happens often that one slyly hints at joining,{n}then makes off with the valuables alone.{n}		draft
+S:ms0017:0:4:7152	In that case, what is the right thing to do{n}to stay on friendly terms with the demon that fled?{n}		draft
+S:ms0017:0:4:7254	{choice}Give up and let it go{choice}Chase it{choice}Flatter it		draft
+S:ms0017:0:4:7342	{alt}{n}End of the written test{n}		draft
+S:ms0017:0:4:7378	DB Candidate No. 0916, 		draft
+S:ms0017:0:4:7406	.{n}Your written test results are as follows.{n}Demon Morphology and Taxonomy, 6 questions, of 12 points: 		draft
+S:ms0017:0:4:7483	 pts{n}Anti-Demon Tactics, MAGIC, 7 questions, of 14 points: 		draft
+S:ms0017:0:4:7528	 pts{n}Anti-Demon Tactics, Physical Attack, 6 questions, of 13 points: 		draft
+S:ms0017:0:4:7571	 pts{n}Demon Conversation Tactics, 6 questions, of 11 points: 		draft
+S:ms0017:0:4:7616	 pts{n}		draft
+S:ms0017:0:4:7623	{n}Written test total, 25 questions, of 50 points: 		draft
+S:ms0017:0:4:7668	 pts{n}		draft
+S:ms0017:0:4:7677	The practical test follows. Remain in your room and wait.{n}		draft
+S:ms0017:0:4:7765	With the written test over, a Devil Buster came into the room.{n}		draft
+S:ms0017:0:4:7814	{fast}DB Member:{/fast} Next is the practical test, held in the Virtual Dungeon.{n}Follow me, and promptly.{n}		draft
+S:ms0017:0:5:4	{alt}A pleasant drowsiness steals over 		draft
+S:ms0017:0:5:28	...{n}		draft
+S:ms0017:0:5:53	 was soon breathing softly in sleep.{n}		draft
+S:ms0017:0:6:6	's mind.{n}		draft
+S:ms0017:0:6:51	's late father, 		draft
+S:ms0017:0:6:71	 Hagito,{n}was captain of the unit in which Nishino once served as a mere DB member.{n}		draft
+S:ms0017:0:6:151	The shelter of those days was not as safe as it is now,{n}and its Devil Busters were in constant danger.{n}		draft
+S:ms0017:0:6:229	In those times, 		draft
+S:ms0017:0:6:241	's father gave his own life{n}so that his men could get away, and left this world.{n}		draft
+S:ms0017:0:6:309	All that the backup unit found when it reached the scene{n}was a blood-wet pistol and, left beside it,{n}the jacket of his uniform: a DB Blouson.{n}		draft
+S:ms0017:0:6:419	The DB Blouson that 		draft
+S:ms0017:0:6:431	 wears every day is that very one.{n}		draft
+S:ms0017:0:6:476	Robbed of a mother by a demon in early childhood, 		draft
+S:ms0017:0:6:510	 now lost{n}a father to a demon as well.{n}		draft
+S:ms0017:0:6:550	At the time, 		draft
+S:ms0017:0:6:562	 was still a child: only 10 years old.{n}		draft
+S:ms0017:0:6:601	's heart was filled by a single thought.{n}		draft
+S:ms0017:0:6:628	It was		draft
+S:ms0017:0:6:636	{delay-on}...{n}		draft
+S:ms0017:0:7:8	's heart fills again with the grief of losing a father.{n}And with it comes the memory of Nishino's smile.{n}		draft
+S:ms0017:0:7:96	It was Nishino Yoshio whose kindness saved the young 		draft
+S:ms0017:0:7:134	,{n}a boy sunk in gloom and shut off from the world.{n}		draft
+S:ms0017:0:7:176	Thinking of the family that was, and of Nishino and the others,{n}who now look after things like family, the mind for some reason{n}turned to 		draft
+S:ms0017:0:7:253	 and would not let go.{n}		draft
+S:ms0017:0:7:298	...{n}		draft
+S:ms0017:0:7:311	A girl with an elite officer for a father, who lives alone all the same{n}in the general residential area,{n}		draft
+S:ms0017:0:7:366	and who seized her dream of becoming a Devil Buster.{n}		draft
+S:ms0017:0:7:407	What dreams is she dreaming now...?{n}		draft

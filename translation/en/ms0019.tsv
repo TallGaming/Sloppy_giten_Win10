@@ -1,0 +1,252 @@
+id	english	fit	status
+S:ms0019:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms0019:0:1:197	{alt}No sooner had they set off than they collided with a man!{n}		draft
+S:ms0019:0:1:264	{fast}Man:{/fast} Ah! S-sorry!{n}I was lost in thought for a moment there...{n}		draft
+S:ms0019:0:1:328	{fast}Man:{/fast} Are you all right?{n}		draft
+S:ms0019:0:1:363	{fast}Man:{/fast} Hm...? That girl with you doesn't look all right...{n}		draft
+S:ms0019:0:1:418	This much I might be able to fix... I think...{n}		draft
+S:ms0019:0:1:453	{alt}So saying, the man began to tend to Emi.{n}		draft
+S:ms0019:0:1:498	{fast}Man:{/fast} It's all right. I won't do her any harm, I swear...{n}Call it my apology for bumping into you.{n}		draft
+S:ms0019:0:1:602	{fast}Man:{/fast} Good! There's still time!{n}		draft
+S:ms0019:0:1:666	{alt}Emi was revived.{n}		draft
+S:ms0019:0:1:687	{fast}Man:{/fast} Whew... That's the worst of it over.{n}But don't even think of going outside like this.{n}It's only first aid... Follow it up with proper healing later.{n}		draft
+S:ms0019:0:1:865	{fast}Man:{/fast} In that case, this will take care of it...{n}		draft
+S:ms0019:0:1:931	{alt}Emi recovered.{n}		draft
+S:ms0019:0:1:950	{fast}Man:{/fast} ...Hey, are you all right?{n}		draft
+S:ms0019:0:1:981	{fast}Emi:{/fast} Yes... You're the one who treated me, aren't you? Thank you.{n}		draft
+S:ms0019:0:1:1047	{choice}I'm fine{choice}What about you?		draft
+S:ms0019:0:1:1088	{fast}Emi:{/fast} Yes... I'm fine. What about you?{n}		draft
+S:ms0019:0:1:1125	{fast}Man:{/fast} I'm fine, but... your friend looks to be in a bad way.{n}		draft
+S:ms0019:0:1:1174	{fast}Man:{/fast} Here, let me have a look.{n}I won't do any harm, I swear.{n}		draft
+S:ms0019:0:1:1234	{alt}So saying, the man began to tend to 		draft
+S:ms0019:0:1:1256	...{n}		draft
+S:ms0019:0:1:1281	{fast}Man:{/fast} Don't mention it. It's my apology for bumping into you.{n}		draft
+S:ms0019:0:1:1376	{fast}Man:{/fast} Good! There's still time!{n}		draft
+S:ms0019:0:1:1448	 was revived.{n}		draft
+S:ms0019:0:1:1465	{fast}Man:{/fast} Whew... That's the worst of it over.{n}But don't even think of going outside like this.{n}It's only first aid... Follow it up with proper healing later.{n}		draft
+S:ms0019:0:1:1643	{fast}Man:{/fast} In that case, this will take care of it...{n}		draft
+S:ms0019:0:1:1717	 recovered.{n}		draft
+S:ms0019:0:1:1732	{fast}Man:{/fast} ...Hey, are you all right?{n}		draft
+S:ms0019:0:1:1763	{fast}Emi:{/fast} 		draft
+S:ms0019:0:1:1777	-kun... Thank goodness...{n}This man treated you.{n}		draft
+S:ms0019:0:1:1831	 thanked the man.{n}		draft
+S:ms0019:0:1:1854	{fast}Man:{/fast} Ah...{n}		draft
+S:ms0019:0:1:1878	{fast}Man:{/fast} Yeah. I'm fine. I'm not built that soft.{n}		draft
+S:ms0019:0:1:1937	{fast}Man:{/fast} ...That Arm Terminal...{n}Are you by any chance a Devil Buster from one of the shelters?{n}		draft
+S:ms0019:0:1:2015	{choice}Yes, from Hatsudai...{choice}No		draft
+S:ms0019:0:1:2061	 said yes, and answered that home was Hatsudai.{n}		draft
+S:ms0019:0:1:2102	{fast}Man:{/fast} Hatsudai, you say!{n}		draft
+S:ms0019:0:1:2136	, not wanting to be dragged into any trouble, answered no.{n}		draft
+S:ms0019:0:1:2197	{fast}Man:{/fast} ...I see.{n}		draft
+S:ms0019:0:1:2218	Until a little while ago, I was traveling with a man{n}who said he used to be a Devil Buster at Hatsudai.{n}		draft
+S:ms0019:0:1:2277	{fast}Man:{/fast} Nishino, his name was...{n}		draft
+S:ms0019:0:1:2312	{fast}Emi:{/fast} That's the Captain!!{n}		draft
+S:ms0019:0:1:2339	{fast}Man:{/fast} You know him?{n}		draft
+S:ms0019:0:1:2368	{fast}Emi:{/fast} Yes. We owe him more than I can say...{n}		draft
+S:ms0019:0:1:2415	{fast}Man:{/fast} ...I owe him a great deal myself...{n}		draft
+S:ms0019:0:1:2456	{fast}Man:{/fast} I met Nishino-san when I stopped at Kishimojin looking for{n}a place to sleep, and we traveled together for a while after that.{n}		draft
+S:ms0019:0:1:2560	{choice}Where is he now?{choice}Hmm		draft
+S:ms0019:0:1:2612	 gave a nod, and Emi cut in as if she could wait no longer.{n}		draft
+S:ms0019:0:1:2665	{fast}Emi:{/fast} The Captain... Where is Nishino-san now?{n}		draft
+S:ms0019:0:1:2717	 asked where Nishino was now.{n}		draft
+S:ms0019:0:1:2744	{fast}Man:{/fast} ...Nishino-san... 		draft
+S:ms0019:0:1:2774	is dead...{n}		draft
+S:ms0019:0:1:2793	{fast}Emi:{/fast} ...No! Captain...{n}		draft
+S:ms0019:0:1:2822	{fast}Man:{/fast} Astarte attacked us at Gokokuji Temple, and those flames got him.{n}		draft
+S:ms0019:0:1:2893	{fast}Man:{/fast} ...If only I had been more on my guard, this would never have...{n}		draft
+S:ms0019:0:1:2956	 and the others fell silent at the shock of it...{n}		draft
+S:ms0019:0:1:3006	{fast}Man:{/fast} ...This... is something he left behind...{n}I've been carrying it to hand over if I ever met his family...{n}		draft
+S:ms0019:0:1:3086	{alt}So saying, the man held out a single card.{n}		draft
+S:ms0019:0:1:3143	{choice}Take it{choice}What is this?		draft
+S:ms0019:0:1:3189	 took the card.{n}		draft
+S:ms0019:0:1:3221	{alt}From its looks alone, there was no telling what the card was.{n}		draft
+S:ms0019:0:1:3274	 asked the man what it was.{n}		draft
+S:ms0019:0:1:3311	{fast}Man:{/fast} It's a card-type projector: you can keep any picture you like in it.{n}		draft
+S:ms0019:0:1:3390	{fast}Man:{/fast} You press here, like this...{n}		draft
+S:ms0019:0:1:3421	{alt}The man showed how. 		draft
+S:ms0019:0:1:3427	At a touch of the card's switch, a hologram appeared{n}of Yoko and Chita, nestled close and smiling...{n}		draft
+S:ms0019:0:1:3519	{fast}Emi:{/fast} ...Auntie... Chita-kun...{n}		draft
+S:ms0019:0:1:3554	{fast}Man:{/fast} You'd better be the ones to keep this.{n}It seems you're the closest people Nishino-san has now.{n}		draft
+S:ms0019:0:1:3638	{fast}Man:{/fast} ...Ah, c-come to think of it, I haven't introduced myself!{n}I'm Soma Sanshiro.{n}		draft
+S:ms0019:0:1:3712	{fast}Sanshiro:{/fast} I'm looking for the friends I traveled with{n}before the Great Cataclysm.{n}...Though I don't even know if they're alive...{n}		draft
+S:ms0019:0:1:3816	{choice}Give your own name{choice}You have it hard too		draft
+S:ms0019:0:1:3862	{fast}Sanshiro:{/fast} Yeah... I suppose.{n}By the way, your name is...?{n}		draft
+S:ms0019:0:1:3914	{alt}At this point, it would only be polite to give a name in return.{n}		draft
+S:ms0019:0:1:3963	 gave a name in return and introduced the others too.{n}		draft
+S:ms0019:0:1:4006	{fast}Sanshiro:{/fast} I came here because a demon got me in the ruins{n}and I lost an arm. A Cyber Arm, mind you.{n}		draft
+S:ms0019:0:1:4096	{fast}Emi:{/fast} So you came to pick up a Cyber Arm cheap.{n}		draft
+S:ms0019:0:1:4157	{fast}Sanshiro:{/fast} Exactly.{n}		draft
+S:ms0019:0:1:4178	And from here I'm thinking of heading for Ginza.{n}		draft
+S:ms0019:0:1:4221	{fast}Emi:{/fast} Ginza? We were just thinking of heading there ourselves.{n}		draft
+S:ms0019:0:1:4276	{fast}Sanshiro:{/fast} Then that works out nicely.{n}		draft
+S:ms0019:0:1:4303	-kun, would you let me join your party, if you don't mind?{n}		draft
+S:ms0019:0:1:4352	{fast}Emi:{/fast} We'd be glad to. The demons keep getting stronger, and I was worried.{n}		draft
+S:ms0019:0:1:4403	-kun's demons are with us, but still... you know.{n}		draft
+S:ms0019:0:1:4434	{fast}Emi:{/fast} If anything, we should be the ones asking you.{n}		draft
+S:ms0019:0:1:4475	{fast}Sanshiro:{/fast} All right! That settles it, then.{n}Glad to be with you for a while!{n}		draft
+S:ms0019:0:2:22	{fast}Young Man:{/fast} 		draft
+S:ms0019:0:2:37	They say a whopping great castle's gone up on top of the Tocho!{n}		draft
+S:ms0019:0:2:84	{fast}Young Man:{/fast} The demons are going to attack... I just know it!!{n}		draft
+S:ms0019:0:2:141	The Baal Cult's head temple is in Ueno!{n}		draft
+S:ms0019:0:2:180	{fast}Young Man:{/fast} It's creepy, so hardly anybody goes near it.{n}Unless you're looking to join the cult, that is.{n}		draft
+S:ms0019:0:2:272	I hear the demons in Shinjuku are building something.{n}Hard workers, aren't they?{n}		draft
+S:ms0019:0:2:337	I hear Shinjuku's fallen to the demons again.{n}A lot of people died, too.{n}		draft
+S:ms0019:0:2:403	{fast}Young Man:{/fast} The corpse collectors must've made a fortune.{n}		draft
+S:ms0019:0:3:22	{fast}Woman:{/fast} 		draft
+S:ms0019:0:3:44	Ichigaya Shelter is all booked up right now:{n}they won't see you without a letter of introduction.{n}		draft
+S:ms0019:0:3:112	{fast}Woman:{/fast} And not a letter from just any doctor or professor.{n}It has to be from someone the Ichigaya doctor can't say no to.{n}		draft
+S:ms0019:0:3:226	No waaay!! That thing is Bael's Castle?!{n}Ugh! Are they going to start spreading out again?{n}		draft
+S:ms0019:0:3:306	The Baal Cult's head temple is in Ueno. I wonder if it has anything{n}to do with Bael? It has something to do with demons, at any rate.{n}		draft
+S:ms0019:0:3:398	That building on top of the Tocho is nearly finished, isn't it?{n}It looks just like a castle...{n}		draft
+S:ms0019:0:3:460	Hey, did you know?{n}They say the demons are building something in midair above the Tocho!{n}		draft
+S:ms0019:0:3:520	{fast}Woman:{/fast} Still... it would be handy to fly, wouldn't it?{n}I wonder if they'll ever bring out a cool flight unit...{n}		draft
+S:ms0019:0:3:595	The cyber parts they sell here are all bargains!{n}		draft
+S:ms0019:0:3:646	{fast}Woman:{/fast} And the external memory units are hard to pass up...		draft
+S:ms0019:0:3:686	{n}I just can't decide which to get!{n}		draft
+S:ms0019:0:4:22	{fast}Woman:{/fast} 		draft
+S:ms0019:0:4:37	Did you see what's gone up on top of the Tocho?!{n}It's an amazing castle, isn't it!!{n}		draft
+S:ms0019:0:4:95	The demons are building something weird in the sky over the Tocho!{n}What kind of technology could it be?!{n}		draft
+S:ms0019:0:4:164	For anyone who travels this Tokyo, cybernetic technology is a must.{n}		draft
+S:ms0019:0:4:229	{fast}Woman:{/fast} I have to save up fast and get cyberized!{n}		draft
+S:ms0019:0:5:22	{fast}Man:{/fast} 		draft
+S:ms0019:0:5:44	I hear the Ichigaya doctor once studied under some professor.{n}And that teacher's now holed up underground somewhere, lost in research.{n}		draft
+S:ms0019:0:5:158	Bael... So the bastard was alive after all!{n}		draft
+S:ms0019:0:5:195	Even with Bael struck down, his power hasn't faded...{n}		draft
+S:ms0019:0:5:236	{fast}Man:{/fast} The one the Resistance killed must have been a fake after all.{n}It'd be no surprise if he had a body double or two.{n}		draft
+S:ms0019:0:5:330	That building going up in the air over Shinjuku is Bael's Castle...		draft
+S:ms0019:0:5:366	{n}or so the likeliest rumor goes.{n}		draft
+S:ms0019:0:5:391	That hotel in Shinagawa: I hear some demi-humans who ran away{n}from somewhere had settled in there.{n}		draft
+S:ms0019:0:5:469	There's a luxury hotel in Shinagawa from before the Great Cataclysm.{n}The building's in fairly good shape, so they say it's{n}a perfect place to keep the rain off.{n}		draft
+S:ms0019:0:5:564	There's plenty of mutants like me in Kanda, but that place{n}is just too gloomy for my taste.{n}		draft
+S:ms0019:0:6:31	{fast}Man:{/fast} Hey! Welcome, welcome!!{n}Oh... i-it's you...{n}		draft
+S:ms0019:0:6:91	{fast}Man:{/fast} No robbing me today!!{n}		draft
+S:ms0019:0:6:132	{fast}Man:{/fast} What'll it be?{n}		draft
+S:ms0019:0:6:167	{choice}Ame-no-Murakumo{choice}Guardian Uniform{choice}Millennium Beret{choice}Nothing		draft
+S:ms0019:0:6:249	{fast}Man:{/fast} Today's star item! That sword of legend, Ame-no-Murakumo!!{n}A replica, mind you.{n}		draft
+S:ms0019:0:6:337	{fast}Man:{/fast} With this, you'll be a hit with all the groovy chicks!!{n}		draft
+S:ms0019:0:6:394	{fast}Man:{/fast} The price... is 5,000 Macca.{n}		draft
+S:ms0019:0:6:447	{choice}Buy{choice}Don't buy		draft
+S:ms0019:0:6:492	{fast}Man:{/fast} Too bad!! Looks like you're short on Macca.{n}		draft
+S:ms0019:0:6:553	{fast}Man:{/fast} Oh my? Looks like you can't carry any more.{n}Go sell something somewhere and come back!{n}		draft
+S:ms0019:0:6:631	{fast}Man:{/fast} Huh? Don't I buy things here, you ask?{n}		draft
+S:ms0019:0:6:680	Nothing you people are carrying tickles my merchant's heart.{n}		draft
+S:ms0019:0:6:741	{fast}Man:{/fast} It's first come, first served, you know.{n}If there's something you want, go make some room in your pack, and quick!{n}		draft
+S:ms0019:0:6:831	{fast}Man:{/fast} Much obliged!{n}		draft
+S:ms0019:0:6:862	{fast}Man:{/fast} Anything else for you?{n}		draft
+S:ms0019:0:6:896	{fast}Man:{/fast} I see. That's a shame.{n}		draft
+S:ms0019:0:6:930	{fast}Man:{/fast} This is a uniform set of the Guardians, Millennium's security troops.{n}Put it on, and from today you too are one of Millennium!!{n}		draft
+S:ms0019:0:6:1044	{fast}Man:{/fast} And right now it's a bargain set, one for each of you!{n}		draft
+S:ms0019:0:6:1093	{fast}Man:{/fast} Oh, and it comes with no guarantee for after you get found out.{n}So don't go blaming me!{n}		draft
+S:ms0019:0:6:1175	{fast}Man:{/fast} Special price right now: 6,800 Macca!{n}		draft
+S:ms0019:0:6:1228	{choice}Buy{choice}Don't buy		draft
+S:ms0019:0:6:1298	{fast}Man:{/fast} Much obliged!{n}		draft
+S:ms0019:0:6:1328	{fast}Man:{/fast} 		draft
+S:ms0019:0:6:1344	It's the stylish beret the Millennium believers wear!{n}No replica, this: it's the genuine article!!{n}		draft
+S:ms0019:0:6:1438	{fast}Man:{/fast} There's a men's and a women's, so couples can get a matching pair!{n}		draft
+S:ms0019:0:6:1503	{fast}Man:{/fast} Huh? Where it came from?{n}Don't go asking boorish things like that, honey.{n}		draft
+S:ms0019:0:6:1573	{fast}Man:{/fast} And the price you've been waiting for is...{n}		draft
+S:ms0019:0:6:1606	Whoops?! Out of stock. Sorry about that.{n}		draft
+S:ms0019:0:6:1646	This one's out of stock right now. Sorry about that.{n}		draft
+S:ms0019:0:6:1690	{fast}Man:{/fast} I see. Well, drop by again when you feel like it!{n}		draft
+S:ms0019:0:7:22	{fast}Man:{/fast} 		draft
+S:ms0019:0:7:37	Hey, you know that huge thing that went up in Shinjuku?{n}Word is, it's actually Bael's Castle!{n}		draft
+S:ms0019:0:7:101	{fast}Man:{/fast} I'm not lying!{n}I dived into the net and saw it for myself!{n}		draft
+S:ms0019:0:7:164	Akihabara's bargains aren't only in cyber gear!{n}		draft
+S:ms0019:0:7:213	{fast}Man:{/fast} Something that looks like plain junk or secondhand goods{n}might turn out to be something incredible!{n}		draft
+S:ms0019:0:8:0	{fast}Woman:{/fast} 		draft
+S:ms0019:0:8:15	What are those Baal cultists thinking, I wonder?{n}		draft
+S:ms0019:0:8:58	{fast}Woman:{/fast} Running around all over like the demons' lackeys...{n}Have they no pride as human beings?{n}		draft
+S:ms0019:0:8:154	The demons mean to seize Shinjuku and then take over all of Tokyo!!{n}I'm sure of it!!{n}		draft
+S:ms0019:0:8:223	Some of the dirt-cheap stuff they sell here is fake, you know!{n}		draft
+S:ms0019:0:8:274	{fast}Woman:{/fast} The cable I bought the other day was just awful!{n}		draft
+S:ms0019:0:9:0	{fast}Man:{/fast} 		draft
+S:ms0019:0:9:15	There seem to be fewer Baal cultists lately: around Ueno you don't{n}get threatened or chased off as much as you used to.{n}		draft
+S:ms0019:0:9:117	Seeing the demons swarm over the top of the Tocho,{n}		draft
+S:ms0019:0:9:160	maybe the age of humans is over... 		draft
+S:ms0019:0:9:194	That's how it starts to feel.{n}		draft
+S:ms0019:0:9:218	Shinjuku had finally been freed and things were going well...{n}and now the demons have gone and done it again...{n}		draft
+S:ms0019:0:9:292	{fast}Man:{/fast} And that Pentagramma bunch was no use at all...{n}What on earth were they doing?!{n}		draft
+S:ms0019:0:10:22	{fast}Man:{/fast} 		draft
+S:ms0019:0:10:37	Is this Tokyo going to end up ruled by demons...?{n}		draft
+S:ms0019:0:10:78	Since then, the Resistance has gone completely quiet.{n}		draft
+S:ms0019:0:10:121	{fast}Man:{/fast} Ever since they took back the Tocho,{n}something's been off about the Resistance...{n}		draft
+S:ms0019:0:10:183	When the demons attacked Shinjuku, the Resistance did nothing...{n}		draft
+S:ms0019:0:10:230	{fast}Man:{/fast} They used to be such a disciplined outfit,{n}but that day there was no discipline to speak of.{n}		draft
+S:ms0019:0:10:312	{fast}Man:{/fast} Yes... just like an army that had lost its general...{n}		draft
+S:ms0019:0:11:0	{fast}Woman:{/fast} 		draft
+S:ms0019:0:11:20	Now, which part shall I get cyberized next...?{n}		draft
+S:ms0019:0:11:58	The corpse collectors turn up anywhere, out of nowhere.{n}		draft
+S:ms0019:0:11:91	{fast}Woman:{/fast} Well, in this Tokyo you run into corpses wherever you go.{n}They'll never be short of stock, I suppose.{n}		draft
+S:ms0019:0:11:179	{fast}Woman:{/fast} But is there really money in doing that?{n}		draft
+S:ms0019:0:11:227	What on earth has happened to the Resistance?{n}I hear they did nothing even when Shinjuku fell...{n}		draft
+S:ms0019:0:11:303	Something's strange about it.{n}		draft
+S:ms0019:0:12:0	{fast}Man:{/fast} 		draft
+S:ms0019:0:12:15	It seems the demons really have made the castle in the sky their base.{n}		draft
+S:ms0019:0:12:66	Sooner or later, the demons mean to move their base{n}to that castle in the sky.{n}		draft
+S:ms0019:0:12:121	What's going to become of Tokyo now...?{n}		draft
+S:ms0019:0:12:147	Shinjuku is in a terrible state.{n}The demons seem to get more savage the closer you come to the Tocho.{n}		draft
+S:ms0019:0:12:215	{fast}Man:{/fast} Even if you could get right up to the Tocho, you can't get inside...{n}My Citee has fallen to the demons too. Those who got away are fine,{n}but the ones left behind...{n}		draft
+S:ms0019:0:13:22	{fast}Man:{/fast} 		draft
+S:ms0019:0:13:37	Everyone's saying Bael is lurking in Ueno...{n}		draft
+S:ms0019:0:13:78	...So Bael is alive after all, damn him!{n}I bet he's up on top of that castle, laughing at us!{n}		draft
+S:ms0019:0:13:157	I ran here from Shinjuku.{n}Shinjuku's fallen to the demon army...{n}		draft
+S:ms0019:0:13:211	{fast}Man:{/fast} But the demons didn't attack in a rabble. They came in good order,{n}and what that means...{n}		draft
+S:ms0019:0:14:22	{fast}Woman:{/fast} 		draft
+S:ms0019:0:14:37	Ugh, no!{n}So Bael was alive after all, up to something behind the scenes!!{n}		draft
+S:ms0019:0:14:95	{fast}Woman:{/fast} I wish somebody would just kill that creep!!{n}		draft
+S:ms0019:0:14:152	I wonder if Bael is still at the head temple in Ueno?{n}		draft
+S:ms0019:0:14:195	{fast}Woman:{/fast} That's where everyone said he was before, anyway.{n}The one in Shinjuku? That was a body double! It had to be!{n}		draft
+S:ms0019:0:14:279	They say Bael is alive!{n}You've got to be kidding!{n}		draft
+S:ms0019:0:14:325	What is thaaat? That weird thing on top of the Tocho?{n}		draft
+S:ms0019:0:14:353	The Resistance took back the Tocho, and just when we humans seemed{n}to be on a roll, the demons went and took it again. Give me a break!{n}		draft
+S:ms0019:0:15:22	{fast}Old Woman:{/fast} 		draft
+S:ms0019:0:15:37	Must we humans live side by side with demons from now on...?{n}		draft
+S:ms0019:0:15:80	Will a peaceful world of humans alone never come again...?{n}		draft
+S:ms0019:0:15:136	They say Shinjuku fell to the demons...{n}Are the other towns safe, I wonder...{n}		draft
+S:ms0019:0:15:190	{fast}Old Woman:{/fast} If they should ever come attacking as far as Akihabara,{n}that will be the end of me...{n}		draft
+S:ms0019:0:15:274	{fast}Old Woman:{/fast} Well, having lived to this age, I have no complaints...{n}		draft
+S:ms0019:0:16:22	{fast}Man:{/fast} 		draft
+S:ms0019:0:16:37	Now that castle's up, Shinjuku is a den of demons through and through.{n}You'd better watch yourself if you pass that way!{n}		draft
+S:ms0019:0:16:133	I hear there's a really cute girl in that ruined hotel in Shinagawa!{n}		draft
+S:ms0019:0:16:200	{fast}Man:{/fast} Though she really is a "little girl," mind you.{n}		draft
+S:ms0019:0:16:246	In Ginza, a cult called Mother Venus keeps a great temple.{n}		draft
+S:ms0019:0:16:297	{fast}Man:{/fast} And they say if you go there, the pretty priestesses{n}show you a real good time!{n}		draft
+S:ms0019:0:16:372	{fast}Man:{/fast} It's out of this world, I hear!{n}		draft
+S:ms0019:0:17:97	{fast}Kazumi:{/fast} Ah! 		draft
+S:ms0019:0:17:119	-kun!{n}		draft
+S:ms0019:0:17:129	This is bad... How did you end up like this...?{n}		draft
+S:ms0019:0:17:156	{fast}Kazumi:{/fast} Hold on. I'll give you this...{n}		draft
+S:ms0019:0:17:189	{alt}Kazumi took out a clear medicine bottle{n}and slowly gave it to 		draft
+S:ms0019:0:17:237	 to drink.{n}		draft
+S:ms0019:0:17:256	{fast}Kazumi:{/fast} Here, the rest of you drink this too...{n}		draft
+S:ms0019:0:17:321	{fast}Kazumi:{/fast} 		draft
+S:ms0019:0:17:335	-kun... Thank goodness.{n}		draft
+S:ms0019:0:17:352	{fast}Kazumi:{/fast} By the way		draft
+S:ms0019:0:17:371	So you came to Akihabara too!{n}		draft
+S:ms0019:0:17:402	{fast}Kazumi:{/fast} 		draft
+S:ms0019:0:17:410	... where are Sonoda-kun and Rui-san?{n}		draft
+S:ms0019:0:17:445	{choice}Explain{choice}Say nothing		draft
+S:ms0019:0:17:491	 told the whole story so far...{n}		draft
+S:ms0019:0:17:522	{fast}Kazumi:{/fast} ...So that's what happened... Sonoda-kun...{n}		draft
+S:ms0019:0:17:556	And will Rui-san be all right on her own?{n}		draft
+S:ms0019:0:17:598	, finding it too painful to tell Kazumi{n}of Sonoda's death, said nothing...{n}		draft
+S:ms0019:0:17:643	{fast}Kazumi:{/fast} ...Sorry.{n}Looks like I asked something you didn't want to be asked.{n}		draft
+S:ms0019:0:17:705	{fast}Kazumi:{/fast} 		draft
+S:ms0019:0:17:719	-kun, where are you all headed now?{n}		draft
+S:ms0019:0:17:752	{choice}To Ginza{choice}Nowhere in particular{choice}Say nothing		draft
+S:ms0019:0:17:808	{fast}Kazumi:{/fast} I see. I hear there are now two whole cults there{n}that worship a goddess called Ishtar.{n}		draft
+S:ms0019:0:17:889	{fast}Kazumi:{/fast} And I've heard there are plenty of those Baal Soldiers too.{n}Be very careful when you go.{n}		draft
+S:ms0019:0:17:972	{fast}Kazumi:{/fast} I see. Not much different from me, then. Ha ha ha.{n}		draft
+S:ms0019:0:17:1032	{fast}Kazumi:{/fast} ...If you don't want to say, that's fine too.{n}		draft
+S:ms0019:0:17:1073	{fast}Kazumi:{/fast} I left Mei with Dr. Hirasawa at Toyama Shelter,{n}and I'm traveling to make myself stronger.{n}		draft
+S:ms0019:0:17:1149	{fast}Kazumi:{/fast} Dr. Hirasawa has also asked me to find Alice,{n}a demi-human of his who went missing, and bring her back.{n}		draft
+S:ms0019:0:17:1255	{fast}Kazumi:{/fast} Well, that's a good chance to train myself too.{n}		draft
+S:ms0019:0:17:1308	{choice}Why not come with us?{choice}Good luck!		draft
+S:ms0019:0:17:1352	{fast}Kazumi:{/fast} Thanks for the offer, but I'll pass.{n}I want to build up my strength on my own.{n}		draft
+S:ms0019:0:17:1431	{fast}Kazumi:{/fast} Thanks.{n}I mean to keep building up my strength on my own.{n}		draft
+S:ms0019:0:17:1489	{fast}Kazumi:{/fast} Once I'm strong, I can protect Mei all by myself.{n}Then I won't have to be apart from her anymore.{n}		draft
+S:ms0019:0:17:1581	{fast}Kazumi:{/fast} Well, I'd better be going.{n}See you around...{n}		draft
+S:ms0019:0:17:1641	{alt}Kazumi walked away...{n}		draft
+S:ms0019:0:18:22	{fast}Shopkeeper:{/fast} This shop deals in computer software.{n}		draft
+S:ms0019:0:18:65	A range no one else can match!!{n}Go on, take a good long look!!{n}		draft
+S:ms0019:0:18:133	{alt}Provisional: the COMP shop processing is not in yet,{n}so this is a placeholder for now.{n}		draft

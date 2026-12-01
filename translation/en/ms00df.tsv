@@ -1,0 +1,13 @@
+id	english	fit	status
+S:ms00df:0:0:6	 ran away!{n}		draft
+S:ms00df:0:1:6	 went away{n}		draft
+S:ms00df:0:2:6	: 		draft
+S:ms00df:0:2:53	gave nothing{n}		draft
+S:ms00df:0:2:72	 left behind{n}		draft
+S:ms00df:0:2:137	 Macca left behind{n}		draft
+S:ms00df:0:2:159	 MAG left behind{n}		draft
+S:ms00df:0:2:179	 EXP left behind{n}		draft
+S:ms00df:0:2:193	restored HP{n}		draft
+S:ms00df:0:2:209	threw a bomb!{n}		draft
+S:ms00df:0:2:315	threw a punch!{n}{d4:18={d3:255}{d3:254}{d3:253}{d3:252}{d3:251}{d3:249}{d3:245}{d3:244}{d3:243}{d3:247}{d3:248}{d3:250}{d3:255}{d3:255}{d2:31}{choice}{choice}{d3:255}}		draft
+S:ms00df:0:3:6	's barrier was broken{n}		draft

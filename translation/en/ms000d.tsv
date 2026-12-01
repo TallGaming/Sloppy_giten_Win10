@@ -1,0 +1,441 @@
+id	english	fit	status
+S:ms000d:0:0:19	{fast}Sonoda:{/fast} Phew... That was close...{n}There's no time. We have to move on, fast...{n}		draft
+S:ms000d:0:0:91	{fast}Hayasaka:{/fast} ...That was a close one...{n}		draft
+S:ms000d:0:0:116	...This is no time for that! We've got to get going.{n}		draft
+S:ms000d:0:0:163	{fast}Kamikawa:{/fast} Phew... That was close...{n}There's no time. We have to move on, fast...{n}		draft
+S:ms000d:0:0:235	{fast}Emi:{/fast} ...That was close.{n}...This is no time for that. If we don't hurry on, we won't make it...!{n}		draft
+S:ms000d:0:0:315	{fast}Sonoda:{/fast} ...Phew, that was a near thing.{n}		draft
+S:ms000d:0:0:357	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:0:371	. I don't know what you're thinking, but no more reckless moves!!{n}		draft
+S:ms000d:0:0:432	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:0:446	-san, please don't do anything dangerous!{n}		draft
+S:ms000d:0:0:487	{fast}Emi:{/fast} 		draft
+S:ms000d:0:0:501	-kun! Stop doing dangerous things!{n}		draft
+S:ms000d:0:0:539	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:0:558	{fast}Hayasaka:{/fast} ...Phew, that was close.{n}		draft
+S:ms000d:0:0:605	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:0:624	{fast}Kamikawa:{/fast} ...That was a near thing...{n}		draft
+S:ms000d:0:0:674	{fast}Emi:{/fast} ...Hahh... That was close...{n}		draft
+S:ms000d:0:0:707	{fast}Emi:{/fast} 		draft
+S:ms000d:0:0:721	-kun! Don't do dangerous things like that!{n}		draft
+S:ms000d:0:0:785	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:0:793	The hall is just ahead. Going in would mean trouble!{n}Let's go back!{n}		draft
+S:ms000d:0:0:849	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:0:865	{fast}Kamikawa:{/fast} The hall is just ahead... Going in would mean trouble.{n}Let's go back.{n}		draft
+S:ms000d:0:0:935	{fast}Emi:{/fast} The hall is just ahead... We can't go in.{n}We have to go back.{n}		draft
+S:ms000d:0:0:1005	{fast}Emi:{/fast} That's the hall ahead! We can't go out there!{n}		draft
+S:ms000d:0:0:1059	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:0:1073	! What's gotten into you?!{n}		draft
+S:ms000d:0:0:1108	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:0:1122	! Stop the reckless stunts!{n}		draft
+S:ms000d:0:0:1159	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:0:1173	-san! It's dangerous!{n}		draft
+S:ms000d:0:0:1197	{fast}Emi:{/fast} 		draft
+S:ms000d:0:0:1211	-kun! What are you thinking?!{n}		draft
+S:ms000d:0:0:1248	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:0:1262	! That's the hall ahead!{n}We can't go out there!{n}		draft
+S:ms000d:0:0:1333	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:0:1347	! The hall's right ahead!{n}Go out there and we're in trouble!!{n}		draft
+S:ms000d:0:0:1416	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:0:1430	-san! That's the hall ahead!{n}We mustn't go out there!!{n}		draft
+S:ms000d:0:0:1496	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:0:1504	No time to stop off here! Let's go!{n}		draft
+S:ms000d:0:0:1549	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:0:1565	{fast}Kamikawa:{/fast} There's no time to go in here! We have to go back!{n}		draft
+S:ms000d:0:0:1622	{fast}Emi:{/fast} We've got no time to go in here! We have to go back!{n}		draft
+S:ms000d:0:0:1683	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:0:1697	! Haven't you learned your lesson yet?!{n}We're going back!!!{n}		draft
+S:ms000d:0:0:1753	{fast}Sonoda:{/fast} That's enough! We're going back!{n}		draft
+S:ms000d:0:0:1802	{fast}Kamikawa:{/fast} Please, that's enough! We're going back!{n}		draft
+S:ms000d:0:0:1851	{fast}Emi:{/fast} 		draft
+S:ms000d:0:0:1865	-kun!! That's enough!!{n}We're going back!!{n}		draft
+S:ms000d:0:1:0	{fast}Baal Soldier:{/fast} Who are you people?{n}		draft
+S:ms000d:0:1:43	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:1:51	...We are escorting a prisoner. Excuse us.{n}		draft
+S:ms000d:0:1:94	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:1:110	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:1:118	Ah... um... wrong room!!{n}		draft
+S:ms000d:0:1:159	{fast}Emi:{/fast} 		draft
+S:ms000d:0:1:170	{alt}> What will you do?{n}		draft
+S:ms000d:0:1:197	{choice}Escorting a prisoner{choice}Wrong room{choice}Run without a word		draft
+S:ms000d:0:1:259	{fast}Baal Soldier:{/fast} Hold on a...{n}		draft
+S:ms000d:0:1:292	{alt}The party turned back before he could finish.{n}		draft
+S:ms000d:0:2:0	{fast}Woman:{/fast} ...{n}		draft
+S:ms000d:0:2:25	{alt}The woman's eyes are empty;{n}she does not seem to see 		draft
+S:ms000d:0:2:51	 and the others at all.{n}		draft
+S:ms000d:0:3:0	{fast}Man:{/fast} ...Uh... ah...{n}		draft
+S:ms000d:0:3:31	{alt}The man seems to have lost his mind.{n}		draft
+S:ms000d:0:4:0	{fast}Woman:{/fast} ...Tee hee... Tee hee hee...{n}		draft
+S:ms000d:0:4:47	{alt}However often she is spoken to, the woman only goes on giggling...{n}		draft
+S:ms000d:0:5:19	{fast}Emi:{/fast} There's hardly any time left... No time to be going back.{n}		draft
+S:ms000d:0:5:84	{fast}Hayasaka:{/fast} There's hardly any time left... No time to go back.{n}		draft
+S:ms000d:0:5:149	{fast}Sonoda:{/fast} Little time remains... None to spare for going back...{n}		draft
+S:ms000d:0:5:204	{fast}Kamikawa:{/fast} We're out of time... No time to go back...{n}		draft
+S:ms000d:0:5:296	{fast}Emi:{/fast} 		draft
+S:ms000d:0:5:310	-kun, where do you think you're going?{n}There's hardly any time left...{n}		draft
+S:ms000d:0:5:370	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:5:384	, where are you going?{n}We're out of time.{n}		draft
+S:ms000d:0:5:430	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:5:444	, where do you mean to go?{n}Little time remains...{n}		draft
+S:ms000d:0:5:496	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:5:510	-san. Where are you going?{n}We're out of time.{n}		draft
+S:ms000d:0:5:559	{alt}Only a little while until the agreed time...{n}Could Dantalian's room be reached before then...?{n}		draft
+S:ms000d:0:5:643	{fast}Sonoda:{/fast} Turn right here!{n}		draft
+S:ms000d:0:5:674	{fast}Emi:{/fast} Turn right here!{n}		draft
+S:ms000d:0:5:705	{fast}Hayasaka:{/fast} Turn right here!{n}		draft
+S:ms000d:0:5:736	{fast}Kamikawa:{/fast} We turn right here!{n}		draft
+S:ms000d:0:5:762	{alt}According to the map, the way is to the right here.{n}		draft
+S:ms000d:0:5:821	{fast}Sonoda:{/fast} Turn left here!{n}		draft
+S:ms000d:0:5:852	{fast}Emi:{/fast} Turn left here!{n}		draft
+S:ms000d:0:5:883	{fast}Hayasaka:{/fast} Turn left here!{n}		draft
+S:ms000d:0:5:914	{fast}Kamikawa:{/fast} We turn left here!{n}		draft
+S:ms000d:0:5:940	{alt}According to the map, the way is to the left here.{n}		draft
+S:ms000d:0:6:25	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:6:33	The forced-labor area is just ahead.{n}Freeing the laborers should be another unit's job.{n}		draft
+S:ms000d:0:6:97	{fast}Sonoda:{/fast} There's no part in it for us. Let's go back.{n}		draft
+S:ms000d:0:6:144	{fast}Kamikawa:{/fast} The labor area is ahead...{n}		draft
+S:ms000d:0:6:179	{fast}Kamikawa:{/fast} The labor area isn't our assignment. I have to go back...{n}		draft
+S:ms000d:0:6:240	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:6:251	{fast}Emi:{/fast} The labor area is ahead...{n}It isn't our assignment. We have to go back...{n}		draft
+S:ms000d:0:6:332	{fast}Sonoda:{/fast} The forced-labor area is just ahead.{n}		draft
+S:ms000d:0:6:376	{fast}Emi:{/fast} Our mission isn't to free them.{n}		draft
+S:ms000d:0:6:428	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:6:442	, I know how you feel, but our own mission comes first.{n}		draft
+S:ms000d:0:6:498	{fast}Emi:{/fast} I know how you feel... but for now our own mission comes first...{n}		draft
+S:ms000d:0:6:565	{fast}Hayasaka:{/fast} Our mission isn't to free them.{n}		draft
+S:ms000d:0:6:627	{fast}Kamikawa:{/fast} Our mission is not to free them.{n}		draft
+S:ms000d:0:6:674	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:6:688	-san, I understand how you feel,{n}but our own mission must come first...{n}		draft
+S:ms000d:0:6:748	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:6:762	, our mission is not to free them.{n}I know how you feel, but our own mission comes first.{n}		draft
+S:ms000d:0:6:846	{fast}Hayasaka:{/fast} That's the forced-labor area ahead.{n}		draft
+S:ms000d:0:6:892	{fast}Emi:{/fast} Our mission isn't to free them.{n}		draft
+S:ms000d:0:6:972	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:6:986	-san, this way is the labor area.{n}		draft
+S:ms000d:0:6:1029	{fast}Emi:{/fast} 		draft
+S:ms000d:0:6:1043	-kun. This way is the labor area.{n}Our mission isn't to free them.{n}		draft
+S:ms000d:0:6:1123	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:6:1131	Freeing them is another unit's mission.{n}There's no part in it for us. Let's go back.{n}		draft
+S:ms000d:0:6:1199	{fast}Kamikawa:{/fast} Freeing the laborers isn't our assignment. I have to go back...{n}		draft
+S:ms000d:0:6:1262	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:6:1273	{fast}Emi:{/fast} Freeing the laborers isn't our assignment. We have to go back...{n}		draft
+S:ms000d:0:6:1340	{fast}Emi:{/fast} 		draft
+S:ms000d:0:6:1354	-kun, the people in the other unit will free them.{n}		draft
+S:ms000d:0:6:1408	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:6:1416	Let's carry out our own mission!{n}		draft
+S:ms000d:0:6:1455	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:6:1471	{fast}Kamikawa:{/fast} Let us carry out our own mission!{n}		draft
+S:ms000d:0:6:1515	{fast}Emi:{/fast} We have to carry out our own mission!{n}		draft
+S:ms000d:0:6:1564	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:6:1578	, the other unit's people are freeing them!{n}		draft
+S:ms000d:0:6:1635	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:6:1654	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:6:1668	, the other unit's people are freeing them, you hear!{n}		draft
+S:ms000d:0:6:1730	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:6:1744	-san, the people in the other unit should be freeing them!{n}		draft
+S:ms000d:0:6:1798	{alt}Freeing the laborers should be the work of the other unit.{n}		draft
+S:ms000d:0:6:1847	 has no part to play there.{n}		draft
+S:ms000d:0:6:1868	The mission at hand comes first.{n}		draft
+S:ms000d:0:6:1930	{fast}Sonoda:{/fast} Leave freeing them to the others. We press on!{n}		draft
+S:ms000d:0:6:1987	{fast}Hayasaka:{/fast} Leave freeing them to that unit. We've got to press on!{n}		draft
+S:ms000d:0:6:2058	{fast}Kamikawa:{/fast} Let's leave freeing them to those people and press on!{n}		draft
+S:ms000d:0:6:2129	{fast}Emi:{/fast} Let's leave freeing them to the others and press on.{n}		draft
+S:ms000d:0:6:2185	{alt}The laborers were left to the other unit; the thing now was to press on.{n}		draft
+S:ms000d:0:7:3	{alt}Inside the labor area, slaves were being made to dig,{n}with hardly any rest allowed them.{n}		draft
+S:ms000d:0:7:93	At the sight of 		draft
+S:ms000d:0:7:105	 and the others, fear crossed their faces;{n}then each went silently back to work.{n}		draft
+S:ms000d:0:7:182	{fast}Hayasaka:{/fast} ...What a horrible state they're in...{n}		draft
+S:ms000d:0:7:223	{fast}Kamikawa:{/fast} How... awful...{n}		draft
+S:ms000d:0:7:262	{fast}Emi:{/fast} How could they...{n}		draft
+S:ms000d:0:7:297	{fast}Sonoda:{/fast} ...This is horrible...{n}		draft
+S:ms000d:0:7:347	{choice}This is horrible{choice}Not my concern{choice}Work, you rabble		draft
+S:ms000d:0:7:407	...This is horrible...{n}		draft
+S:ms000d:0:7:435	...Not my concern...{n}		draft
+S:ms000d:0:7:461	...Work, you rabble...{n}		draft
+S:ms000d:0:7:492	's mind was filled with that thought.{n}		draft
+S:ms000d:0:7:523	{alt}Just then, a Baal Soldier suddenly appeared in front of them!{n}		draft
+S:ms000d:0:7:587	{fast}Hayasaka:{/fast} Uh... W-we're escorting a prisoner just now, and...{n}		draft
+S:ms000d:0:7:638	{fast}Sonoda:{/fast} Uh... W-we're escorting a prisoner just now, and...{n}		draft
+S:ms000d:0:7:689	{fast}Kamikawa:{/fast} Ah... w-wrong... r-room!{n}		draft
+S:ms000d:0:7:740	{fast}Emi:{/fast} Oh, wrong room...{n}		draft
+S:ms000d:0:7:794	{choice}Escorting a prisoner{choice}Say nothing{choice}Good work!		draft
+S:ms000d:0:7:846	{fast}Baal Soldier:{/fast} ...You people...{n}		draft
+S:ms000d:0:7:877	{fast}Baal Soldier:{/fast} What are you doing in a place like this?{n}Your mission isn't freeing slaves in the first place!{n}		draft
+S:ms000d:0:7:964	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:7:980	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:7:996	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:7:1012	{fast}Emi:{/fast} 		draft
+S:ms000d:0:7:1037	{choice}Sorry{choice}It isn't?{choice}Ignore him		draft
+S:ms000d:0:7:1083	{fast}Baal Soldier:{/fast} Don't play games with me!!{n}		draft
+S:ms000d:0:7:1123	 ignored him.{n}		draft
+S:ms000d:0:7:1140	{fast}Baal Soldier:{/fast} You!! Do you want to get yourself killed?!{n}		draft
+S:ms000d:0:7:1188	...Sorry...{n}		draft
+S:ms000d:0:7:1205	{fast}Baal Soldier:{/fast} Sorry doesn't cut it!{n}		draft
+S:ms000d:0:7:1242	Get back to your mission, now!!! Do it again and I'll kill you!{n}		draft
+S:ms000d:0:8:14	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:8:22	From B1F down, it's the labor area.{n}They use slaves to dig under Shinjuku for materials to build Bael's castle{n}and for goods from before the Great Cataclysm.{n}		draft
+S:ms000d:0:8:147	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:8:163	{fast}Kamikawa:{/fast} From B1F down, it's the labor area.{n}They say slaves are used to dig under Shinjuku for materials to build{n}Bael's castle and for goods from before the Great Cataclysm.{n}		draft
+S:ms000d:0:8:306	{fast}Emi:{/fast} From B1F down, it's the labor area.{n}I hear they use slaves to dig under Shinjuku for materials to build{n}Bael's castle and for goods from before the Great Cataclysm.{n}		draft
+S:ms000d:0:8:442	{alt}From B1F down is the labor area.{n}Bael's forces are rumored to use slaves to dig under Shinjuku for materials{n}to build Bael's castle and for goods from before the Great Cataclysm.{n}		draft
+S:ms000d:0:8:626	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:8:639	We can't turn back now! Let's go!{n}		draft
+S:ms000d:0:8:677	Hey, 		draft
+S:ms000d:0:8:689	! Those are the stairs up.{n}What good is going back now?!{n}		draft
+S:ms000d:0:8:741	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:8:757	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:8:770	We can't turn back now! Onward!{n}		draft
+S:ms000d:0:8:814	-san, those are the stairs up, you know.{n}We cannot turn back now!{n}		draft
+S:ms000d:0:8:876	{fast}Emi:{/fast} 		draft
+S:ms000d:0:8:889	We can't turn back now! Let's go on!{n}		draft
+S:ms000d:0:8:935	-kun, those are the stairs up, you know?{n}We can't turn back now!{n}		draft
+S:ms000d:0:8:992	{alt}To go back now would throw away everything done so far.{n}		draft
+S:ms000d:0:8:1041	 decided to go on.{n}		draft
+S:ms000d:0:9:8	{fast}Sonoda:{/fast} The stairs up are ahead. They come out right among the enemy!{n}		draft
+S:ms000d:0:9:72	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:9:80	Going up here would be suicide. We're going back!{n}		draft
+S:ms000d:0:9:125	{fast}Kamikawa:{/fast} Going up here would be suicide!! Let's go back!!{n}		draft
+S:ms000d:0:9:188	{fast}Emi:{/fast} Going up here would be suicide!! We're going back!!{n}		draft
+S:ms000d:0:9:248	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:9:267	{fast}Hayasaka:{/fast} The stairs up are ahead. They come out right among the enemy!{n}		draft
+S:ms000d:0:9:353	{fast}Kamikawa:{/fast} The stairs up are ahead. They come out right among the enemy!{n}		draft
+S:ms000d:0:9:431	{fast}Emi:{/fast} The stairs up are ahead. And they come out right among the enemy!{n}		draft
+S:ms000d:0:9:497	{alt}Ahead are the stairs up, and they seem to come out right among the enemy.{n}There is no sense in throwing a life away.{n}		draft
+S:ms000d:0:9:593	 decided to turn back.{n}		draft
+S:ms000d:0:10:14	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:10:30	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:10:46	{fast}Kamikawa:{/fast} We turn right here!!{n}		draft
+S:ms000d:0:10:77	{fast}Emi:{/fast} Turn right here!!{n}		draft
+S:ms000d:0:10:103	{alt}The way should be to the right here.{n}		draft
+S:ms000d:0:10:135	Turn right here!{n}		draft
+S:ms000d:0:10:162	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:10:178	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:10:194	{fast}Kamikawa:{/fast} We turn left here!!{n}		draft
+S:ms000d:0:10:225	{fast}Emi:{/fast} We go left here!!{n}		draft
+S:ms000d:0:10:259	{alt}The way should be to the left here.{n}		draft
+S:ms000d:0:10:291	We go left here!{n}		draft
+S:ms000d:0:10:324	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:10:340	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:10:356	{fast}Kamikawa:{/fast} There's no time to go back! We must hurry on!!{n}		draft
+S:ms000d:0:10:417	{fast}Emi:{/fast} There's no time to go back! We have to hurry on!!{n}		draft
+S:ms000d:0:10:475	{alt}Any time to spare for going back was long gone.{n}		draft
+S:ms000d:0:10:516	 decided to go on.{n}		draft
+S:ms000d:0:10:549	!! 		draft
+S:ms000d:0:10:555	There's no time to go back!{n}		draft
+S:ms000d:0:12:14	{fast}Sonoda:{/fast} Not this way. Let's go back!{n}		draft
+S:ms000d:0:12:57	{fast}Hayasaka:{/fast} Not this way! We're going back!{n}		draft
+S:ms000d:0:12:100	{fast}Kamikawa:{/fast} This is the wrong way! Let's go back!{n}		draft
+S:ms000d:0:12:147	{fast}Emi:{/fast} This is the wrong way! Let's go back!{n}		draft
+S:ms000d:0:12:189	{alt}This seems to be the wrong way. Better to go back.{n}		draft
+S:ms000d:0:12:240	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:12:256	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:12:272	{fast}Kamikawa:{/fast} We turn right here!!{n}		draft
+S:ms000d:0:12:303	{fast}Emi:{/fast} Turn right here!!{n}		draft
+S:ms000d:0:12:329	{alt}The way should be to the right here.{n}		draft
+S:ms000d:0:12:361	We go right here!{n}		draft
+S:ms000d:0:12:394	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:12:410	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:12:426	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:12:445	-san! We have very little time. Let's hurry!{n}		draft
+S:ms000d:0:12:491	There's not much time... Let's hurry!{n}		draft
+S:ms000d:0:12:530	{fast}Emi:{/fast} 		draft
+S:ms000d:0:12:549	-kun! We're out of time. Let's hurry!{n}		draft
+S:ms000d:0:12:589	There's not much time... We have to hurry!{n}		draft
+S:ms000d:0:12:627	{alt}No time... Must hurry...!{n}		draft
+S:ms000d:0:12:674	! 		draft
+S:ms000d:0:12:678	There's not much time. Move it!{n}		draft
+S:ms000d:0:13:19	{fast}Emi:{/fast} What room is this, I wonder... It smells nice, though.{n}		draft
+S:ms000d:0:13:66	{fast}Sonoda:{/fast} Perfume?{n}		draft
+S:ms000d:0:13:90	{alt}What room could this be...?{n}A scent like flowers drifts out from inside...{n}		draft
+S:ms000d:0:14:0	{fast}Prostitute:{/fast} Eeeeek! What is all this?!{n}I haven't got a single coin on me!{n}		draft
+S:ms000d:0:15:0	{fast}Prostitute:{/fast} Y-you people, what have you done...!{n}		draft
+S:ms000d:0:16:0	{fast}Prostitute:{/fast} Wh-what do you people want?!{n}What have we ever done to you?!{n}		draft
+S:ms000d:0:17:14	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:17:30	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:17:46	{fast}Kamikawa:{/fast} From here on it's a single path.{n}There's no time... We must hurry!!{n}		draft
+S:ms000d:0:17:114	{fast}Emi:{/fast} From here on it's a single path.{n}There's no time... We have to hurry!!{n}		draft
+S:ms000d:0:17:179	{alt}From here on it should be a single path.{n}Time is all but gone... There must be no delay.{n}		draft
+S:ms000d:0:17:254	From here on it's a single path. No time; let's hurry!!{n}		draft
+S:ms000d:0:18:14	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:18:30	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:18:46	{fast}Kamikawa:{/fast} The ammunition depot will be blown any moment now...!{n}Please, let us be in time...!{n}		draft
+S:ms000d:0:18:116	{fast}Emi:{/fast} They'll start blowing the ammunition depot any moment...!{n}Please! Let us make it...!{n}		draft
+S:ms000d:0:18:185	{alt}The blasting of the ammunition depot must be about to begin.{n}There really is no time... Hurry...{n}		draft
+S:ms000d:0:18:260	The ammunition depot will be blown any moment now...{n}Let us make it in time!{n}		draft
+S:ms000d:0:19:3	{alt}Voices could be heard from beyond the door...{n}		draft
+S:ms000d:0:19:44	{fast}Dantalian:{/fast} You dared to try to trap me? What impudence!{n}After all the favor I showed you... you betrayed me!!{n}		draft
+S:ms000d:0:19:128	{fast}Nekomusume:{/fast} Trap you? I would never dream of it... I...{n}		draft
+S:ms000d:0:19:177	{fast}Dantalian:{/fast} Spare me your barefaced lies! You filthy she-cat!!{n}Do you imagine that you can deceive me?{n}		draft
+S:ms000d:0:19:257	{fast}Nekomusume:{/fast} Eek!!{n}		draft
+S:ms000d:0:19:291	{fast}Sonoda:{/fast} Damn!{n}		draft
+S:ms000d:0:19:319	{fast}Hayasaka:{/fast} Let's go!!{n}		draft
+S:ms000d:0:19:350	{fast}Kamikawa:{/fast} Let's go!{n}		draft
+S:ms000d:0:19:381	{fast}Emi:{/fast} Come on!!{n}		draft
+S:ms000d:0:19:407	{fast}Sonoda:{/fast} Let's go!{n}		draft
+S:ms000d:0:19:436	{fast}Hayasaka:{/fast} Damn!{n}		draft
+S:ms000d:0:19:464	{fast}Kamikawa:{/fast} Let's go!{n}		draft
+S:ms000d:0:19:495	{fast}Emi:{/fast} Come on!!{n}		draft
+S:ms000d:0:19:521	{fast}Hayasaka:{/fast} Let's go!{n}		draft
+S:ms000d:0:19:550	{fast}Kamikawa:{/fast} This is bad!{n}		draft
+S:ms000d:0:19:578	{fast}Emi:{/fast} Come on!!{n}		draft
+S:ms000d:0:19:604	{fast}Kamikawa:{/fast} Let's go!{n}		draft
+S:ms000d:0:19:635	{fast}Emi:{/fast} This is bad! We're going in!!{n}		draft
+S:ms000d:0:19:691	{choice}Burst into the room{choice}Listen first		draft
+S:ms000d:0:19:741	 listened for what was going on in the room.{n}		draft
+S:ms000d:0:19:766	The tightly shut door let through nothing but the sounds within.{n}		draft
+S:ms000d:0:19:819	{fast}Nekomusume:{/fast} ...Ugh... ah...{n}		draft
+S:ms000d:0:19:848	{fast}Dantalian:{/fast} Hmph... You should have stayed quiet and obedient...{n}		draft
+S:ms000d:0:19:897	There was no time to hesitate. 		draft
+S:ms000d:0:19:917	 burst into the room!!{n}		draft
+S:ms000d:0:20:11	{alt}Inside the room, Dantalian was on the point of{n}strangling Nekomusume to death.{n}		draft
+S:ms000d:0:20:104	{fast}Dantalian:{/fast} Who are you?!{n}		draft
+S:ms000d:0:20:133	{alt}The party's sudden entry shook Dantalian for a moment.{n}But only for a moment; the situation seemed to become clear at once.{n}		draft
+S:ms000d:0:20:239	{fast}Dantalian:{/fast} I see... So this is the Resistance's doing...		draft
+S:ms000d:0:20:277	{n}You have done it now...{n}		draft
+S:ms000d:0:20:296	{alt}With that, Dantalian let go of Nekomusume.{n}		draft
+S:ms000d:0:20:348	{fast}Emi:{/fast} Now!! Nekomusume-san! Run!!{n}		draft
+S:ms000d:0:20:405	{fast}Kamikawa:{/fast} Now!! Please, run!!{n}		draft
+S:ms000d:0:20:452	{fast}Sonoda:{/fast} Now!! Run!!{n}		draft
+S:ms000d:0:20:495	{fast}Hayasaka:{/fast} Now! Get out of here!!{n}		draft
+S:ms000d:0:20:547	{choice}Run!{choice}You'll pay, Dantalian!		draft
+S:ms000d:0:20:595	 shouted, turned on Dantalian, and raised a sword.{n}		draft
+S:ms000d:0:20:634	For an instant, Dantalian's attention wavered.{n}Seizing the opening, Nekomusume darted for the exit.{n}		draft
+S:ms000d:0:20:714	{fast}Nekomusume:{/fast} I'll bring help, I promise! Hold on!!{n}		draft
+S:ms000d:0:20:778	, sure it was now or never,{n}shouted to Nekomusume to run.{n}		draft
+S:ms000d:0:20:839	{alt}At the shout, Nekomusume, weak as she was, ran for the door{n}with all the speed she had left.{n}		draft
+S:ms000d:0:20:927	{fast}Nekomusume:{/fast} I'll bring help, I promise! Hold on!!{n}		draft
+S:ms000d:0:20:982	{fast}Dantalian:{/fast} That I will not allow!!{n}		draft
+S:ms000d:0:20:1025	{alt}With those words, Dantalian moved to strike at the fleeing Nekomusume!{n}		draft
+S:ms000d:0:20:1090	{choice}Block the attack{choice}Leave it		draft
+S:ms000d:0:20:1132	 blocked the hand raised against Nekomusume, just in time!!{n}		draft
+S:ms000d:0:20:1192	Dantalian's attack bore down on the fleeing Nekomusume from behind!!{n}		draft
+S:ms000d:0:20:1239	By a hair, Nekomusume dodged it and escaped from the room...{n}		draft
+S:ms000d:0:20:1297	{alt}With that, a hand rose to strike Nekomusume, but 		draft
+S:ms000d:0:20:1338	Sonoda blocked it.{n}		draft
+S:ms000d:0:20:1355	{fast}Sonoda:{/fast} Your fight is with us!{n}		draft
+S:ms000d:0:20:1398	Hayasaka blocked it.{n}		draft
+S:ms000d:0:20:1415	{fast}Hayasaka:{/fast} Your fight's over here!!{n}		draft
+S:ms000d:0:20:1464	Kamikawa blocked it.{n}		draft
+S:ms000d:0:20:1481	{fast}Kamikawa:{/fast} I won't let you!{n}		draft
+S:ms000d:0:20:1520	Emi blocked it.{n}		draft
+S:ms000d:0:20:1537	{fast}Emi:{/fast} Your fight is over here!{n}		draft
+S:ms000d:0:20:1578	{fast}Dantalian:{/fast} Insolent... No matter. That whore can be dealt with at leisure.{n}		draft
+S:ms000d:0:20:1639	{fast}Dantalian:{/fast} First, I shall make a blood offering of you!!{n}		draft
+S:ms000d:0:20:1752	{fast}Dantalian:{/fast} That I...! Brought to this by mere humans...!{n}		draft
+S:ms000d:0:20:1807	{fast}Dantalian:{/fast} You will remember this!{n}Soon enough I shall make you regret what you have done!!{n}		draft
+S:ms000d:0:20:1885	{alt}Dantalian vanished like smoke...{n}		draft
+S:ms000d:0:20:1929	{fast}Hayasaka:{/fast} Hmph! I'll take you on anytime!!{n}		draft
+S:ms000d:0:20:1984	{fast}Emi:{/fast} We'll take you on anytime!!{n}		draft
+S:ms000d:0:20:2029	{fast}Sonoda:{/fast} Hmph! Anytime you like!{n}		draft
+S:ms000d:0:20:2078	{fast}Kamikawa:{/fast} What a hackneyed parting line...{n}		draft
+S:ms000d:0:20:2115	{alt}Just then another unit burst in, led by Nekomusume.{n}		draft
+S:ms000d:0:20:2170	{fast}Man:{/fast} Where's Dantalian?!{n}		draft
+S:ms000d:0:20:2206	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:20:2214	He saw things going against him and fled...{n}		draft
+S:ms000d:0:20:2267	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:20:2283	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:20:2299	{fast}Emi:{/fast} 		draft
+S:ms000d:0:20:2324	{choice}Explain what happened{choice}Say nothing		draft
+S:ms000d:0:20:2366	 said nothing...{n}		draft
+S:ms000d:0:20:2385	{fast}Man:{/fast} What's wrong? Where is he...?{n}		draft
+S:ms000d:0:20:2424	{alt}Staying silent would only invite needless suspicion.{n}		draft
+S:ms000d:0:20:2477	 explained what had happened.{n}		draft
+S:ms000d:0:20:2500	{fast}Man:{/fast} I see... So he got away...{n}		draft
+S:ms000d:0:20:2543	{fast}Man:{/fast} Still, that's quite a feat.{n}You drove off the great Dantalian!{n}		draft
+S:ms000d:0:20:2593	{fast}Woman:{/fast} You lot have gone up in my eyes!{n}		draft
+S:ms000d:0:20:2630	{fast}Man:{/fast} Now, let's get back to base.{n}		draft
+S:ms000d:0:20:2677	Somebody here needs treating, and soon!{n}		draft
+S:ms000d:0:20:2711	The Leader's waiting for you!{n}		draft
+S:ms000d:0:21:48	{fast}Voice:{/fast} Right on time: we're blowing the ammunition depot!{n}		draft
+S:ms000d:0:21:124	{alt}The message had hardly ended when a string of explosions rang out.{n}		draft
+S:ms000d:0:21:194	{fast}Sonoda:{/fast} Damn! It's started already!{n}		draft
+S:ms000d:0:21:234	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:21:242	Let's hurry!{n}		draft
+S:ms000d:0:21:263	{fast}Kamikawa:{/fast} Let's hurry!{n}		draft
+S:ms000d:0:21:294	{fast}Emi:{/fast} We have to hurry!{n}		draft
+S:ms000d:0:21:324	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:21:343	{fast}Hayasaka:{/fast} Damn! It's started already!{n}		draft
+S:ms000d:0:21:405	{fast}Kamikawa:{/fast} Oh no! Has it started already?!{n}		draft
+S:ms000d:0:21:457	{fast}Emi:{/fast} Oh no! It's started already?!{n}		draft
+S:ms000d:0:21:495	{alt}The blasting of the ammunition depot had begun.{n}		draft
+S:ms000d:0:21:528	Any delay, and Nekomusume, holding Dantalian there, might die.{n}		draft
+S:ms000d:0:21:575	No time to lose...{n}		draft
+S:ms000d:0:21:625	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:21:633	Go back now? That's out of the question!!{n}		draft
+S:ms000d:0:21:674	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:21:690	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:21:706	{fast}Emi:{/fast} 		draft
+S:ms000d:0:21:725	{fast}Hayasaka:{/fast} Stop fooling around!! 		draft
+S:ms000d:0:21:755	!!!{n}		draft
+S:ms000d:0:21:775	{fast}Emi:{/fast} Nekomusume-san's life is in danger!{n}		draft
+S:ms000d:0:21:820	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:21:828	Nekomusume-san's life is in danger!!{n}		draft
+S:ms000d:0:21:867	{fast}Kamikawa:{/fast} Nekomusume-san's life is in danger!!{n}		draft
+S:ms000d:0:21:911	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:21:930	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:21:965	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:21:992	{fast}Emi:{/fast} 		draft
+S:ms000d:0:21:1003	{alt}Turn back, and Nekomusume, holding Dantalian there, would die.{n}		draft
+S:ms000d:0:21:1054	With Dantalian loose again, the other members would be at risk too.{n}		draft
+S:ms000d:0:21:1123	This was no time to turn back...{n}		draft
+S:ms000d:0:22:21	{fast}Emi:{/fast} Just a little farther!{n}		draft
+S:ms000d:0:22:48	{fast}Sonoda:{/fast} I'm worried about the half-demon girl.{n}She must be going to any length to keep Dantalian there!{n}		draft
+S:ms000d:0:22:107	{fast}Hayasaka:{/fast} Be all right! We've had enough dead already!!{n}		draft
+S:ms000d:0:22:166	{fast}Emi:{/fast} Just a little farther!{n}		draft
+S:ms000d:0:22:198	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:22:206	But I'm worried about Nekomusume! Let's hurry!{n}We've had enough dead already!{n}		draft
+S:ms000d:0:22:272	{fast}Kamikawa:{/fast} I'm worried about Nekomusume-san! Let's hurry!{n}There have been enough deaths already!{n}		draft
+S:ms000d:0:22:350	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:22:361	{fast}Emi:{/fast} But I'm worried about Nekomusume-san!{n}We've had enough dead already!!{n}		draft
+S:ms000d:0:22:432	{fast}Kamikawa:{/fast} Only a little farther!!{n}		draft
+S:ms000d:0:22:474	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:22:496	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:22:504	Just a little farther...{n}		draft
+S:ms000d:0:22:534	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:22:556	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:22:567	{alt}Dantalian's room was only a little farther on.{n}		draft
+S:ms000d:0:22:602	By now Nekomusume must be desperately playing for time.{n}Any delay could cost her life...{n}		draft
+S:ms000d:0:22:736	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:22:744	What are you thinking, at a time like this?!{n}		draft
+S:ms000d:0:22:786	{fast}Emi:{/fast} Someone's life is at stake!!!{n}		draft
+S:ms000d:0:22:835	{fast}Kamikawa:{/fast} Someone's life is at stake, you know?!{n}		draft
+S:ms000d:0:22:882	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:22:890	Someone's life is at stake here!{n}		draft
+S:ms000d:0:22:922	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:22:941	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:22:957	{fast}Kamikawa:{/fast} What are you thinking, at this point?!{n}		draft
+S:ms000d:0:22:1011	{fast}Emi:{/fast} Hey! What are you thinking, at this point?!{n}		draft
+S:ms000d:0:22:1061	{alt}There could be no going back now. To go back meant certain death.{n}		draft
+S:ms000d:0:22:1120	The wise course, then, was whichever gave the better odds of survival.{n}		draft
+S:ms000d:0:24:22	{fast}Baal Soldier:{/fast} Hm? I haven't seen your faces before.{n}		draft
+S:ms000d:0:24:69	New recruits? ...No...{n}		draft
+S:ms000d:0:24:102	{fast}Sonoda:{/fast} Not good. He's onto us.{n}		draft
+S:ms000d:0:24:133	{fast}Sonoda:{/fast} No choice!!{n}		draft
+S:ms000d:0:24:170	{fast}Hayasaka:{/fast} Tch! We can't fail here, of all places!{n}		draft
+S:ms000d:0:24:213	{fast}Hayasaka:{/fast} No choice!!{n}		draft
+S:ms000d:0:24:250	{fast}Kamikawa:{/fast} ...We can't be found out...{n}		draft
+S:ms000d:0:24:283	{fast}Kamikawa:{/fast} No choice!!{n}		draft
+S:ms000d:0:24:320	{fast}Emi:{/fast} ...Uh-oh... He's onto us...{n}		draft
+S:ms000d:0:24:353	{fast}Emi:{/fast} No choice!!{n}		draft
+S:ms000d:0:24:383	{alt}At this rate, the disguise would be seen through...{n}		draft
+S:ms000d:0:24:426	{choice}Fight{choice}Run		draft
+S:ms000d:0:24:460	Running now would only raise the alarm and doom the whole operation.{n}		draft
+S:ms000d:0:24:523	Better, then, to fight and silence this man.{n}		draft
+S:ms000d:0:24:570	 had no choice but to fight.{n}		draft
+S:ms000d:0:25:10	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:25:26	{fast}Hayasaka:{/fast} 		draft
+S:ms000d:0:25:42	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:25:58	{fast}Emi:{/fast} 		draft
+S:ms000d:0:25:66	Having come this far, there's no turning back!!{n}		draft
+S:ms000d:0:25:115	{fast}Hayasaka:{/fast} What's going on in that head of yours?!{n}		draft
+S:ms000d:0:25:159	{fast}Sonoda:{/fast} We've come this far. We can't possibly turn back!{n}		draft
+S:ms000d:0:25:216	{fast}Kamikawa:{/fast} We've come this far. We cannot turn back!!{n}		draft
+S:ms000d:0:25:267	{fast}Emi:{/fast} We've come this far. We can't turn back!!{n}		draft
+S:ms000d:0:25:315	{fast}Hayasaka:{/fast} We've come this far. How could we turn back?!{n}		draft
+S:ms000d:0:25:372	{fast}Sonoda:{/fast} 		draft
+S:ms000d:0:25:386	! What are you thinking?!{n}		draft
+S:ms000d:0:25:438	{fast}Kamikawa:{/fast} 		draft
+S:ms000d:0:25:452	-san?! What are you thinking?!{n}		draft
+S:ms000d:0:25:506	{fast}Emi:{/fast} 		draft
+S:ms000d:0:25:520	-kun?! What are you thinking?!{n}		draft
+S:ms000d:0:25:554	{alt}Having come this far, there could be no turning back...{n}		draft

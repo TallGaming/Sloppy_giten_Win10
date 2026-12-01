@@ -1,0 +1,305 @@
+id	english	fit	status
+S:ms00d1:0:0:14	{choice}Fonts{choice}Tables{choice}???{choice}Space coords{choice}Exit		draft
+S:ms00d1:0:1:14	{choice}Enemy font{choice}NPC font{choice}Background font{choice}Full-screen font{choice}Back		draft
+S:ms00d1:0:2:2	Enemy font{n}		draft
+S:ms00d1:0:2:56	{choice}Enter No.{choice}Next font{choice}Prev font{choice}Next distance{choice}Next palette{choice}Clear window{choice}Back		draft
+S:ms00d1:0:2:174	Enter the font number to show{n}		draft
+S:ms00d1:0:2:254	Minimum value{n}		draft
+S:ms00d1:0:2:347	{delay-off}Font No.: 		draft
+S:ms00d1:0:2:367	 		draft
+S:ms00d1:0:2:373	Distance (FC		draft
+S:ms00d1:0:2:412	{d4:10={d2:25}{d2:20}{d2:25}{d2:31}{choice}{choice}{d2:20}{d2:31}{choice}{choice}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}})  Palette No.: 		draft
+S:ms00d1:0:3:2	NPC font{n}		draft
+S:ms00d1:0:3:60	{choice}Enter No.{choice}Next font{choice}Prev font{choice}Next CGEN{choice}Next palette{choice}Clear window{choice}Back		draft
+S:ms00d1:0:3:182	Enter the font number to show{n}		draft
+S:ms00d1:0:3:262	Minimum value{n}		draft
+S:ms00d1:0:3:353	{delay-off}Font No.: 		draft
+S:ms00d1:0:3:373	(FC		draft
+S:ms00d1:0:3:388	{d4:10={d2:25}{d2:20}{d2:25}{d2:31}{choice}{choice}{d2:20}{d2:31}{choice}{choice}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}})  CGEN No.: 		draft
+S:ms00d1:0:3:412	 Palette No.: 		draft
+S:ms00d1:0:4:2	Background font{n}		draft
+S:ms00d1:0:4:58	{choice}Enter No.{choice}Next font{choice}Prev font{choice}Next CGEN{choice}Next palette{choice}Clear window{choice}Back		draft
+S:ms00d1:0:4:180	Enter the font number to show{n}		draft
+S:ms00d1:0:4:260	Minimum value{n}		draft
+S:ms00d1:0:4:337	{delay-off}Font No.: 		draft
+S:ms00d1:0:4:357	(FC		draft
+S:ms00d1:0:4:372	{d4:10={d2:25}{d2:20}{d2:25}{d2:31}{choice}{choice}{d2:20}{d2:31}{choice}{choice}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}})  CGEN No.: 		draft
+S:ms00d1:0:4:396	 Palette No.: 		draft
+S:ms00d1:0:5:30	{delay-off}To exit, right-click the picture{n}		draft
+S:ms00d1:0:5:149	Window coords X=		draft
+S:ms00d1:0:5:179	, Y=		draft
+S:ms00d1:0:5:189	      {n}		draft
+S:ms00d1:0:5:253	Space coords X=		draft
+S:ms00d1:0:5:271	, Y=		draft
+S:ms00d1:0:5:281	, Z=		draft
+S:ms00d1:0:5:292	      {n}		draft
+S:ms00d1:0:6:14	{choice}Spell table{choice}Items{choice}Enemy check{choice}Get money{choice}Back		draft
+S:ms00d1:0:7:14	{choice}Show only{choice}Show and learn		draft
+S:ms00d1:0:7:99	Spell debug (learn){n}		draft
+S:ms00d1:0:7:185	{choice}Enter No.{choice}Next{choice}Prev{choice}Exit{choice}Learn		draft
+S:ms00d1:0:7:258	Spell debug{n}		draft
+S:ms00d1:0:7:336	{choice}Enter No.{choice}Next{choice}Prev{choice}Exit		draft
+S:ms00d1:0:7:397	Enter a spell number		draft
+S:ms00d1:0:7:442	Max value: 		draft
+S:ms00d1:0:7:450	.{n}		draft
+S:ms00d1:0:7:494	Maximum value{n}		draft
+S:ms00d1:0:7:539	Minimum value{n}		draft
+S:ms00d1:0:7:590	ID: 		draft
+S:ms00d1:0:7:600	 		draft
+S:ms00d1:0:7:636	 		draft
+S:ms00d1:0:7:673	 		draft
+S:ms00d1:0:7:714	 		draft
+S:ms00d1:0:7:755	 		draft
+S:ms00d1:0:7:836	 		draft
+S:ms00d1:0:7:898	Special code: 		draft
+S:ms00d1:0:7:917	Category: 		draft
+S:ms00d1:0:7:992	??		draft
+S:ms00d1:0:7:997	Normal attack		draft
+S:ms00d1:0:7:1004	Normal magic		draft
+S:ms00d1:0:7:1011	Healing magic		draft
+S:ms00d1:0:7:1016	Barrier magic		draft
+S:ms00d1:0:7:1021	Stat change		draft
+S:ms00d1:0:7:1030	HP drain		draft
+S:ms00d1:0:7:1041	MP damage		draft
+S:ms00d1:0:7:1052	MP drain		draft
+S:ms00d1:0:7:1063	EXP drain		draft
+S:ms00d1:0:7:1074	Counter		draft
+S:ms00d1:0:7:1085	Anti-barrier		draft
+S:ms00d1:0:7:1090	Anti-stat change		draft
+S:ms00d1:0:7:1101	Travel magic		draft
+S:ms00d1:0:7:1108	Summoning		draft
+S:ms00d1:0:7:1115	Transformation		draft
+S:ms00d1:0:7:1122	Special magic		draft
+S:ms00d1:0:7:1129	Formula: 		draft
+S:ms00d1:0:7:1158	??		draft
+S:ms00d1:0:7:1163	Magic type		draft
+S:ms00d1:0:7:1168	Melee type		draft
+S:ms00d1:0:7:1175	Shooting type		draft
+S:ms00d1:0:7:1182	Grace type		draft
+S:ms00d1:0:7:1189	Learned by: 		draft
+S:ms00d1:0:7:1320	??		draft
+S:ms00d1:0:7:1325	None		draft
+S:ms00d1:0:7:1330	Agi type		draft
+S:ms00d1:0:7:1337	Zan type		draft
+S:ms00d1:0:7:1344	Damdo type		draft
+S:ms00d1:0:7:1353	Zio type		draft
+S:ms00d1:0:7:1360	Bufu type		draft
+S:ms00d1:0:7:1367	Hama type		draft
+S:ms00d1:0:7:1374	Megido type		draft
+S:ms00d1:0:7:1383	Healing type		draft
+S:ms00d1:0:7:1390	Mind type		draft
+S:ms00d1:0:7:1397	Demon control type		draft
+S:ms00d1:0:7:1404	Forbidden type		draft
+S:ms00d1:0:7:1411	Illusion type		draft
+S:ms00d1:0:7:1418	Black magic type		draft
+S:ms00d1:0:7:1427	Force type		draft
+S:ms00d1:0:7:1434	Barrier type		draft
+S:ms00d1:0:7:1439	Recovery type		draft
+S:ms00d1:0:7:1444	Curse type		draft
+S:ms00d1:0:7:1451	Warrior type		draft
+S:ms00d1:0:7:1458	Beast type		draft
+S:ms00d1:0:7:1463	Bird type		draft
+S:ms00d1:0:7:1468	Great beast type		draft
+S:ms00d1:0:7:1475	Flame type		draft
+S:ms00d1:0:7:1482	Frost type		draft
+S:ms00d1:0:7:1489	Water type		draft
+S:ms00d1:0:7:1494	Poison type		draft
+S:ms00d1:0:7:1499	Dance type		draft
+S:ms00d1:0:7:1506	Song type		draft
+S:ms00d1:0:7:1511	Needle type		draft
+S:ms00d1:0:7:1516	Melee type		draft
+S:ms00d1:0:7:1523	Targets: 		draft
+S:ms00d1:0:7:1549	Random		draft
+S:ms00d1:0:7:1566	Everyone		draft
+S:ms00d1:0:7:1577	 target(s)		draft
+S:ms00d1:0:7:1579	, 		draft
+S:ms00d1:0:7:1591	 time(s) each		draft
+S:ms00d1:0:7:1598	Usable: 		draft
+S:ms00d1:0:7:1622	3		draft
+S:ms00d1:0:7:1627	-		draft
+S:ms00d1:0:7:1643	2		draft
+S:ms00d1:0:7:1648	-		draft
+S:ms00d1:0:7:1664	Btl		draft
+S:ms00d1:0:7:1669	-		draft
+S:ms00d1:0:7:1685	Spc		draft
+S:ms00d1:0:7:1690	-		draft
+S:ms00d1:0:7:1693	Level: 		draft
+S:ms00d1:0:7:1706	Cost: 		draft
+S:ms00d1:0:7:1738	All 		draft
+S:ms00d1:0:7:1747	HP		draft
+S:ms00d1:0:7:1760	All 		draft
+S:ms00d1:0:7:1769	MP		draft
+S:ms00d1:0:7:1772	Range: 		draft
+S:ms00d1:0:7:1815	??		draft
+S:ms00d1:0:7:1820	None		draft
+S:ms00d1:0:7:1825	Area		draft
+S:ms00d1:0:7:1832	Undefined		draft
+S:ms00d1:0:7:1839	Direction		draft
+S:ms00d1:0:7:1844	Front row		draft
+S:ms00d1:0:7:1849	Back row		draft
+S:ms00d1:0:7:1854	Pierce		draft
+S:ms00d1:0:7:1859	All		draft
+S:ms00d1:0:7:1864	List targets: 		draft
+S:ms00d1:0:7:1942	??		draft
+S:ms00d1:0:7:1947	None		draft
+S:ms00d1:0:7:1952	1 from party		draft
+S:ms00d1:0:7:1965	1 enemy		draft
+S:ms00d1:0:7:1972	Self		draft
+S:ms00d1:0:7:1975	Whole party		draft
+S:ms00d1:0:7:1986	All enemies		draft
+S:ms00d1:0:7:1993	Party and all enemies		draft
+S:ms00d1:0:7:2008	1 from COMP		draft
+S:ms00d1:0:7:2021	1 of all allies		draft
+S:ms00d1:0:7:2034	All in COMP		draft
+S:ms00d1:0:7:2045	All allies		draft
+S:ms00d1:0:7:2052	1 party demon		draft
+S:ms00d1:0:7:2069	All party demons		draft
+S:ms00d1:0:7:2084	1 allied demon		draft
+S:ms00d1:0:7:2097	All allied demons		draft
+S:ms00d1:0:7:2108	Affinity: 		draft
+S:ms00d1:0:7:2159	?		draft
+S:ms00d1:0:7:2162	Sword		draft
+S:ms00d1:0:7:2165	Phys		draft
+S:ms00d1:0:7:2168	Fire		draft
+S:ms00d1:0:7:2171	Ice		draft
+S:ms00d1:0:7:2174	Wind		draft
+S:ms00d1:0:7:2177	Elec		draft
+S:ms00d1:0:7:2180	Holy		draft
+S:ms00d1:0:7:2183	Mind		draft
+S:ms00d1:0:7:2186	Forbid		draft
+S:ms00d1:0:7:2189	Magic		draft
+S:ms00d1:0:7:2192	Cures: 		draft
+S:ms00d1:0:7:2351	?		draft
+S:ms00d1:0:7:2354	None		draft
+S:ms00d1:0:7:2359	Dead		draft
+S:ms00d1:0:7:2362	Dying		draft
+S:ms00d1:0:7:2367	Out Cold		draft
+S:ms00d1:0:7:2372	Stone		draft
+S:ms00d1:0:7:2377	Paralyze		draft
+S:ms00d1:0:7:2382	Frozen		draft
+S:ms00d1:0:7:2387	Possessed		draft
+S:ms00d1:0:7:2392	Zombie		draft
+S:ms00d1:0:7:2395	Curse		draft
+S:ms00d1:0:7:2400	Stun		draft
+S:ms00d1:0:7:2405	Suffocate		draft
+S:ms00d1:0:7:2410	Bind		draft
+S:ms00d1:0:7:2415	Sleep		draft
+S:ms00d1:0:7:2420	Fear		draft
+S:ms00d1:0:7:2425	Poison		draft
+S:ms00d1:0:7:2428	Hallucination		draft
+S:ms00d1:0:7:2433	Charm		draft
+S:ms00d1:0:7:2438	Panic		draft
+S:ms00d1:0:7:2443	Dance		draft
+S:ms00d1:0:7:2448	Shock		draft
+S:ms00d1:0:7:2453	Chill		draft
+S:ms00d1:0:7:2458	Burn		draft
+S:ms00d1:0:7:2463	Blind		draft
+S:ms00d1:0:7:2468	Mute		draft
+S:ms00d1:0:7:2473	Doze		draft
+S:ms00d1:0:7:2480	Berserk		draft
+S:ms00d1:0:7:2487	High		draft
+S:ms00d1:0:7:2492	Happy		draft
+S:ms00d1:0:7:2497	Tipsy		draft
+S:ms00d1:0:7:2504	Drunk		draft
+S:ms00d1:0:7:2509	Slime		draft
+S:ms00d1:0:7:2514	Venom		draft
+S:ms00d1:0:7:2519	Vampire		draft
+S:ms00d1:0:7:2524	Wound		draft
+S:ms00d1:0:7:2529	Special({d4:10={d2:25}{d2:20}{d2:25}{d2:31}{choice}{choice}{d2:20}{d2:31}{choice}{choice}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}})		draft
+S:ms00d1:0:7:2538	Extra effect: 		draft
+S:ms00d1:0:7:2701	?		draft
+S:ms00d1:0:7:2704	None		draft
+S:ms00d1:0:7:2709	Dead		draft
+S:ms00d1:0:7:2712	Dying		draft
+S:ms00d1:0:7:2717	Out Cold		draft
+S:ms00d1:0:7:2722	Stone		draft
+S:ms00d1:0:7:2727	Paralyze		draft
+S:ms00d1:0:7:2732	Frozen		draft
+S:ms00d1:0:7:2737	Possessed		draft
+S:ms00d1:0:7:2742	Zombie		draft
+S:ms00d1:0:7:2745	Curse		draft
+S:ms00d1:0:7:2750	Stun		draft
+S:ms00d1:0:7:2755	Suffocate		draft
+S:ms00d1:0:7:2760	Bind		draft
+S:ms00d1:0:7:2765	Sleep		draft
+S:ms00d1:0:7:2770	Fear		draft
+S:ms00d1:0:7:2775	Poison		draft
+S:ms00d1:0:7:2778	Hallucination		draft
+S:ms00d1:0:7:2783	Charm		draft
+S:ms00d1:0:7:2788	Panic		draft
+S:ms00d1:0:7:2793	Dance		draft
+S:ms00d1:0:7:2798	Shock		draft
+S:ms00d1:0:7:2803	Chill		draft
+S:ms00d1:0:7:2808	Burn		draft
+S:ms00d1:0:7:2813	Blind		draft
+S:ms00d1:0:7:2818	Mute		draft
+S:ms00d1:0:7:2823	Doze		draft
+S:ms00d1:0:7:2830	Berserk		draft
+S:ms00d1:0:7:2837	High		draft
+S:ms00d1:0:7:2842	Happy		draft
+S:ms00d1:0:7:2847	Tipsy		draft
+S:ms00d1:0:7:2854	Drunk		draft
+S:ms00d1:0:7:2859	Slime		draft
+S:ms00d1:0:7:2864	Venom		draft
+S:ms00d1:0:7:2869	Vampire		draft
+S:ms00d1:0:7:2874	Wound		draft
+S:ms00d1:0:7:2879	Special({d4:10={d2:25}{d2:20}{d2:25}{d2:31}{choice}{choice}{d2:20}{d2:31}{choice}{choice}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}})		draft
+S:ms00d1:0:7:2888	Distance: 		draft
+S:ms00d1:0:7:2912	{d4:10={d2:25}{d2:20}{d2:25}{d2:31}{choice}{choice}{d2:20}{d2:31}{choice}{choice}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}{d3:235}{d3:236}{d2:23}{d2:25}}-		draft
+S:ms00d1:0:8:2	Full-screen font{n}		draft
+S:ms00d1:0:8:60	{choice}Enter No.{choice}Next font{choice}Prev font{choice}Next CGEN{choice}Next palette{choice}Clear window{choice}Back		draft
+S:ms00d1:0:8:186	Enter the font number to show{n}		draft
+S:ms00d1:0:8:272	Minimum value{n}		draft
+S:ms00d1:0:11:73	{choice}Run again{choice}Exit		draft
+S:ms00d1:0:12:35	Text		draft
+S:ms00d1:0:13:0	Called{n}		draft
+S:ms00d1:0:13:38	Next call in 		draft
+S:ms00d1:0:13:90	 d 		draft
+S:ms00d1:0:13:102	 h 		draft
+S:ms00d1:0:13:110	 min.		draft
+S:ms00d1:0:14:2	Enemy data check{n}		draft
+S:ms00d1:0:14:88	{choice}Enter No.{choice}Next{choice}Prev{choice}Ally{choice}Exit		draft
+S:ms00d1:0:14:163	Enter a demon number		draft
+S:ms00d1:0:14:208	Max value: 		draft
+S:ms00d1:0:14:216	 (exclusive){n}		draft
+S:ms00d1:0:14:246	The value is 32 or more{n}		draft
+S:ms00d1:0:14:300	Maximum value{n}		draft
+S:ms00d1:0:14:347	Minimum value{n}		draft
+S:ms00d1:0:14:380	ID: 		draft
+S:ms00d1:0:14:390	 		draft
+S:ms00d1:0:14:556	Own file{n}		draft
+S:ms00d1:0:14:576	 		draft
+S:ms00d1:0:14:615	Table{n}		draft
+S:ms00d1:0:14:649	 		draft
+S:ms00d1:0:14:724	Level: 		draft
+S:ms00d1:0:14:737	Race: 		draft
+S:ms00d1:0:14:750	Pantheon: 		draft
+S:ms00d1:0:14:763	Alignment: 		draft
+S:ms00d1:0:14:785	L		draft
+S:ms00d1:0:14:798	N		draft
+S:ms00d1:0:14:811	D		draft
+S:ms00d1:0:14:816	?		draft
+S:ms00d1:0:14:818	/		draft
+S:ms00d1:0:14:836	L		draft
+S:ms00d1:0:14:849	N		draft
+S:ms00d1:0:14:862	C		draft
+S:ms00d1:0:14:867	?		draft
+S:ms00d1:0:15:0	Item info{n}		draft
+S:ms00d1:0:15:78	{choice}Enter No.{choice}Next{choice}Prev{choice}Get{choice}Exit		draft
+S:ms00d1:0:15:206	Enter an item number		draft
+S:ms00d1:0:15:251	Max value: 		draft
+S:ms00d1:0:15:259	.{n}		draft
+S:ms00d1:0:15:303	Maximum value{n}		draft
+S:ms00d1:0:15:344	Minimum value{n}		draft
+S:ms00d1:0:15:381	ID: 		draft
+S:ms00d1:0:15:391	 		draft
+S:ms00d1:0:15:403	Price: 		draft
+S:ms00d1:0:15:430	Kind: 		draft
+S:ms00d1:0:15:440	 		draft
+S:ms00d1:0:15:452	Cursed: 		draft
+S:ms00d1:0:15:462	 		draft
+S:ms00d1:0:15:474	Level: 		draft
+S:ms00d1:0:15:503	Broken: {d4:13={d3:235}{d3:236}{d2:23}{d2:25}}{n}		draft
+S:ms00d1:0:16:14	{choice}Get MAG{choice}Get Macca{choice}Exit		draft
+S:ms00d1:0:16:75	Enter MAG		draft
+S:ms00d1:0:16:115	Enter Macca		draft

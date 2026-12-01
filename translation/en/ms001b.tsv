@@ -1,0 +1,307 @@
+id	english	fit	status
+S:ms001b:0:0:9	{alt}The elevator is on 1F right now. The stairs will be faster!{n}		draft
+S:ms001b:0:1:51	:{/fast} 		draft
+S:ms001b:0:1:61	-kun. That way leads outside.{n}This is no time for detours!{n}		draft
+S:ms001b:0:1:129	:{/fast} If we don't hurry, we really will be late.{n}Let's go to the squad room!{n}		draft
+S:ms001b:0:1:220	:{/fast} We have to get to Emi-san's room, quickly.{n}		draft
+S:ms001b:0:1:289	:{/fast} Let's hurry back to the squad room.{n}		draft
+S:ms001b:0:1:353	{fast}Guard Robot:{/fast} Danger beyond this point.{n}		draft
+S:ms001b:0:1:400	No passage without authorization.{n}		draft
+S:ms001b:0:1:529	{alt}The wreck of the guard robot lies here...{n}		draft
+S:ms001b:0:1:573	{alt}The wreck of the guard robot lies here...{n}		draft
+S:ms001b:0:1:608	There is still a smell of gas.{n}		draft
+S:ms001b:0:1:633	It would be wise to get out of here quickly.{n}		draft
+S:ms001b:0:1:720	{fast}Hayasaka:{/fast} Hey, 		draft
+S:ms001b:0:1:740	.{n}There's no telling how long we'll end up wandering the outer world.{n}		draft
+S:ms001b:0:1:792	{fast}Hayasaka:{/fast} Let's go to the food store and take all the food we can carry.{n}		draft
+S:ms001b:0:1:857	{fast}Hayasaka:{/fast} And I don't feel safe with this gear...{n}The demons outside are bound to be strong.{n}		draft
+S:ms001b:0:1:919	{fast}Hayasaka:{/fast} If we don't stop by the armory and gear up too,{n}we'll die in a ditch.{n}		draft
+S:ms001b:0:1:999	{alt}Outside the shelter lies a wholly unknown world.{n}		draft
+S:ms001b:0:1:1032	It would be safer to go to the food store and stock up on food.{n}		draft
+S:ms001b:0:1:1086	{alt}Besides, there is no telling if these weapons can stand up{n}to the demons outside. It would be better to go to the armory{n}and get new ones...{n}		draft
+S:ms001b:0:1:1210	{alt}Newton turned back...{n}		draft
+S:ms001b:0:1:1293	{fast}Hayasaka:{/fast} Hey, 		draft
+S:ms001b:0:1:1313	.{n}The demons outside must be a good deal stronger than any so far.{n}		draft
+S:ms001b:0:1:1355	{fast}Hayasaka:{/fast} So let's go to the armory and get new weapons first.{n}		draft
+S:ms001b:0:1:1425	{alt}Outside the shelter lies an unknown world.{n}There is no telling if the present weapons can stand up{n}to the demons outside. Better to go to the armory for new ones...{n}		draft
+S:ms001b:0:1:1572	{fast}Guard Robot:{/fast} Beyond this point danger danger confirmed.{n}		draft
+S:ms001b:0:1:1639	No authorization please pass ID check is...{n}		draft
+S:ms001b:0:1:1688	{alt}............???{n}		draft
+S:ms001b:0:1:1709	{fast}Guard Robot:{/fast} Danger confirmed matching ID{n}		draft
+S:ms001b:0:1:1766	No authorization please pass ID check is...{n}		draft
+S:ms001b:0:1:1819	{alt}The guard robot seems to be broken.{n}		draft
+S:ms001b:0:1:1856	Something like sparks is spitting from it here and there.{n}		draft
+S:ms001b:0:1:1905	{fast}Guard Robot:{/fast} Intruder detected! Intruder detected!!{n}		draft
+S:ms001b:0:1:1970	Extermination mode ON. Extermination mode ON!!{n}		draft
+S:ms001b:0:1:2101	{fast}Guard Robot:{/fast} Danger beyond this point.{n}		draft
+S:ms001b:0:1:2148	No passage without authorization.{n}		draft
+S:ms001b:0:1:2195	 connected the Arm Terminal to the guard robot.{n}		draft
+S:ms001b:0:1:2246	{fast}Guard Robot:{/fast} ...Devil Buster combatant 		draft
+S:ms001b:0:1:2291	ID confirmed. You are cleared to pass.{n}		draft
+S:ms001b:0:1:2346	Please go through.{n}		draft
+S:ms001b:0:1:2428	{alt}To turn back now, and then if the worst should happen{n}to Nishino and the others...{n}		draft
+S:ms001b:0:1:2475	At that thought, 		draft
+S:ms001b:0:1:2493	's feet turned back of their own accord{n}the way they had come.{n}		draft
+S:ms001b:0:1:2535	{fast}Guard Robot:{/fast} Danger beyond this point.{n}		draft
+S:ms001b:0:1:2582	No passage without authorization.{n}		draft
+S:ms001b:0:1:2629	 held up the ID card received from 		draft
+S:ms001b:0:1:2637	 to the robot's electronic eye.{n}		draft
+S:ms001b:0:1:2692	{fast}Guard Robot:{/fast} Emergency passage authorization confirmed.{n}		draft
+S:ms001b:0:1:2751	Please go through.{n}		draft
+S:ms001b:0:1:2829	{fast}Guard Robot:{/fast} Welcome back. Please go through.{n}		draft
+S:ms001b:0:2:19	, for whatever reason, started to turn back partway.{n}		draft
+S:ms001b:0:2:62	But at the door came a halt, and second thoughts...{n}		draft
+S:ms001b:0:2:101	To go back now would mean losing face before 		draft
+S:ms001b:0:2:121	.{n}		draft
+S:ms001b:0:2:142	And Nishino and the others are a worry, after all.{n}		draft
+S:ms001b:0:2:185	 decided to head for the bulkhead door after all...{n}		draft
+S:ms001b:0:2:237	's heart filled with a certain feeling.{n}		draft
+S:ms001b:0:2:272	{choice}Why me...?{choice}Everyone, please be safe!{choice}Yamase, you idiot!		draft
+S:ms001b:0:3:8	, for whatever reason, came as far as the stairs leading down.{n}		draft
+S:ms001b:0:3:57	But at the door came a halt, and second thoughts...{n}		draft
+S:ms001b:0:3:96	To go back now would mean losing face before 		draft
+S:ms001b:0:3:116	.{n}		draft
+S:ms001b:0:3:137	And Nishino and the others are a worry, after all.{n}		draft
+S:ms001b:0:3:188	{choice}Hurry to 1F!!{choice}Everyone, please be safe!{choice}Yamase, you idiot!		draft
+S:ms001b:0:4:57	{fast}Scientist:{/fast} 		draft
+S:ms001b:0:4:84	Hm? Devil Busters?{n}		draft
+S:ms001b:0:4:101	{fast}Scientist:{/fast} Well now... I have not seen any today.{n}		draft
+S:ms001b:0:4:141	Spirit demons start prowling about...{n}calls to Harajuku will not go through...{n}		draft
+S:ms001b:0:4:192	Nothing but strange things lately.{n}		draft
+S:ms001b:0:4:234	This is the facility called the Farm,{n}where the best of biotechnology is brought together.{n}		draft
+S:ms001b:0:4:301	{fast}Scientist:{/fast} All of the shelter's food is produced here.{n}		draft
+S:ms001b:0:4:358	{fast}Scientist:{/fast} To enter the development labs or the Factory you need{n}a visitor's permit from Administration, but anyone is free{n}to come into the tree area here.{n}		draft
+S:ms001b:0:4:472	{fast}Scientist:{/fast} This place, where lenses bring light straight down{n}from the surface to grow trees, means a great deal to us who live{n}in a sealed shelter. A place of rest, you might say.{n}		draft
+S:ms001b:0:4:631	{fast}Scientist:{/fast} Well? A splendid facility, is it not? Ho ho ho!{n}		draft
+S:ms001b:0:4:705	We get a good many children visiting these days.{n}		draft
+S:ms001b:0:4:738	I am quite the favorite myself, you know. Ho ho ho!{n}		draft
+S:ms001b:0:4:800	The Devil Busters' own meals are fancier{n}than the other residents' rations.{n}		draft
+S:ms001b:0:4:851	Above all, the sauteed Special Salmon I developed{n}		draft
+S:ms001b:0:4:910	may fairly be called a masterpiece. Ho ho ho!{n}		draft
+S:ms001b:0:4:1009	I hear the demons have suddenly begun to multiply.{n}		draft
+S:ms001b:0:4:1048	Most of the people on this floor have taken refuge here.{n}		draft
+S:ms001b:0:4:1087	{fast}Scientist:{/fast} But I have seen nothing of the Devil Busters{n}who were on guard.{n}		draft
+S:ms001b:0:4:1138	{fast}Scientist:{/fast} Well, I suppose they are all out dealing with it.{n}We are grateful for that.{n}		draft
+S:ms001b:0:4:1206	{fast}Scientist:{/fast} You too, do your best for us.{n}		draft
+S:ms001b:0:4:1250	How goes it? Has there been any progress?{n}		draft
+S:ms001b:0:4:1296	{fast}Scientist:{/fast} Not yet, then...{n}		draft
+S:ms001b:0:4:1321	Everyone is uneasy. Please settle it as soon as ever you can.{n}		draft
+S:ms001b:0:4:1372	We get a good many children visiting these days.{n}		draft
+S:ms001b:0:4:1405	I am quite the favorite myself, you know. Ho ho ho!{n}		draft
+S:ms001b:0:5:22	{fast}Scholar:{/fast} I-I'm saved...!{n}		draft
+S:ms001b:0:5:51	{fast}Scholar:{/fast} Where are the other residents?{n}		draft
+S:ms001b:0:5:86	{alt}With that, the scholar ran off toward the back of the Farm.{n}		draft
+S:ms001b:0:5:187	{choice}Stop the scholar{choice}Let him go		draft
+S:ms001b:0:5:233	 tried to stop the scholar as he ran for the back.{n}		draft
+S:ms001b:0:5:278	But it was too late. 		draft
+S:ms001b:0:5:290	The scholar vanished into the depths of the Farm...{n}		draft
+S:ms001b:0:5:332	{fast}Nishino:{/fast} Careful!! We don't know what's still in there...!!{n}		draft
+S:ms001b:0:5:375	{fast}Scholar:{/fast} Waaaah!!!{n}		draft
+S:ms001b:0:5:428	{alt}The scholar's scream rang out. The party followed it with wary steps,{n}and before them appeared humans turned demon and soaked in blood,{n}and humans turned zombie...{n}		draft
+S:ms001b:0:5:582	...What lay before them there was a very picture of hell.{n}		draft
+S:ms001b:0:5:627	Amid people's groans and shrill, crossing laughter...{n}		draft
+S:ms001b:0:5:678	Humans turned demon fall on those not yet turned,{n}tear their flesh, and devour them from the head down.{n}		draft
+S:ms001b:0:5:874	 stood rooted, helplessly watching the scene.{n}		draft
+S:ms001b:0:5:925	All at once, something Nishino had once said came to mind.{n}		draft
+S:ms001b:0:5:974	...Demonic possession...{n}		draft
+S:ms001b:0:5:999	With the barrier destroyed, the shelter has lost its spiritual purity,{n}and the possessed turn into demons one after another... he had said.{n}		draft
+S:ms001b:0:5:1083	The hopeless thing he had said then came back as well.{n}		draft
+S:ms001b:0:5:1134	A human who has turned demon has, in most cases, lost even the mind,{n}and there is no way to tell who it once was...{n}		draft
+S:ms001b:0:5:1224	Even if it was once a human being, once it has turned demon,{n}		draft
+S:ms001b:0:5:1275	it is human no longer...{n}		draft
+S:ms001b:0:5:1311	{fast}Hayasaka:{/fast} Wha... what... what is all this?!{n}		draft
+S:ms001b:0:5:1350	{fast}Nishino:{/fast} It is demonic possession...{n}		draft
+S:ms001b:0:5:1381	{fast}Nishino:{/fast} With the barrier destroyed and its spiritual purity gone,{n}		draft
+S:ms001b:0:5:1440	the possessed turn into demons one after another.{n}		draft
+S:ms001b:0:5:1465	{fast}Hayasaka:{/fast} Y-Yamase... what about Yamase?!{n}		draft
+S:ms001b:0:5:1494	{fast}Nishino:{/fast} A human who has turned demon has, in most cases,{n}lost even the mind. There is no way to tell who it once was...{n}		draft
+S:ms001b:0:5:1584	{fast}Nishino:{/fast} What is more... even if it was once a human being,{n}once it has turned demon,{n}		draft
+S:ms001b:0:5:1647	it is human no longer.{n}		draft
+S:ms001b:0:5:1674	{fast}Emi:{/fast} Kill them... Are you saying we can only kill them?!{n}		draft
+S:ms001b:0:5:1723	{fast}Nishino:{/fast} Yes!!{n}For we are Devil Busters...{n}		draft
+S:ms001b:0:5:1931	{alt}Just then the door at the back of the Farm opened,{n}and something came out. With slow steps, it drew near the party.{n}		draft
+S:ms001b:0:5:2065	{alt}Nishino, near death, murmured between labored breaths.{n}		draft
+S:ms001b:0:5:2106	{fast}Nishino:{/fast} ...Yoko... Chita...{n}		draft
+S:ms001b:0:5:2139	{alt}It was...{n}		draft
+S:ms001b:0:5:2156	Nishino's wife, Nishino Yoko, and Chita clinging to her breast:{n}the two cruelly fused by a demon's possession, a pitiful sight.{n}		draft
+S:ms001b:0:5:2278	{fast}Hayasaka:{/fast} Captaaain!!!{n}		draft
+S:ms001b:0:5:2321	{alt}Eyes wide, staring at the demon before him,{n}Hayasaka let out an anguished cry.{n}		draft
+S:ms001b:0:5:2417	{fast}Emi:{/fast} Ah... n-no... it can't be...{n}		draft
+S:ms001b:0:5:2446	{alt}Emi stood frozen, her lips trembling.{n}		draft
+S:ms001b:0:5:2526	:{/fast} N-no... it can't be... Auntie... Chita-kun...{n}		draft
+S:ms001b:0:5:2575	 murmured weakly and stood frozen.{n}		draft
+S:ms001b:0:5:2635	{alt}It was too much: 		draft
+S:ms001b:0:5:2657	 could only stand there, helpless...{n}		draft
+S:ms001b:0:5:2717	Yet even faced with such a thing,{n}		draft
+S:ms001b:0:5:2756	Nishino's face was calm...{n}		draft
+S:ms001b:0:5:2796	, worried, looked at Nishino's face.{n}But, against all expectation, it was calm.{n}		draft
+S:ms001b:0:5:2868	{fast}Nishino:{/fast} 		draft
+S:ms001b:0:5:2885	You were with your mother		draft
+S:ms001b:0:5:2903	{delay-on}... 		draft
+S:ms001b:0:5:2913	{delay-on}to the very end		draft
+S:ms001b:0:5:2933	{delay-on} I'm glad		draft
+S:ms001b:0:5:2947	{delay-on}... Chita...{n}		draft
+S:ms001b:0:5:2973	You were with your mother to the very end... I'm glad, Chita.{n}		draft
+S:ms001b:0:5:3024	{alt}Nishino murmured softly...{n}		draft
+S:ms001b:0:5:3053	{alt}Perhaps in answer to that voice, the demon began to speak{n}in a muffled, eerie voice.{n}		draft
+S:ms001b:0:5:3110	{fast}Demon:{/fast} ...		draft
+S:ms001b:0:5:3126	-kun... if anything happens... anytime...{n}		draft
+S:ms001b:0:5:3161	{fast}Demon:{/fast} ...		draft
+S:ms001b:0:5:3177	-niichan... me too, you know... a Devil Buster...{n}		draft
+S:ms001b:0:5:3206	{fast}Demon:{/fast} ...Dear... take care out there... Daddy... buy me a robot...{n}		draft
+S:ms001b:0:5:3288	{choice}Speak to the demon{choice}End their suffering quickly		draft
+S:ms001b:0:5:3350	 tried speaking to the half-demon...{n}		draft
+S:ms001b:0:5:3379	{fast}Demon:{/fast} Grr... gah... 		draft
+S:ms001b:0:5:3403	-kun... 		draft
+S:ms001b:0:5:3415	-niicha...{n}		draft
+S:ms001b:0:5:3432	{fast}Demon:{/fast} Nii... play wi... I'll be in touch... gah gah...{n}		draft
+S:ms001b:0:5:3475	{alt}A demon that speaks by drawing words out of past memories...{n}It is no longer the Yoko and Chita of old...{n}		draft
+S:ms001b:0:5:3566	{alt}Made into such a shape, and still kept alive...{n}		draft
+S:ms001b:0:5:3617	That is wrong!!{n}		draft
+S:ms001b:0:5:3642	The best course was to give them peace at once, by their own hands.{n}So thinking, 		draft
+S:ms001b:0:5:3704	 quietly readied the weapon again.{n}But the trembling of the hands would not stop...{n}		draft
+S:ms001b:0:5:3798	{fast}Emi:{/fast} N... no... no more! I can't bear this!!!{n}		draft
+S:ms001b:0:5:3882	:{/fast} N... no... no more! I can't bear this!!!{n}		draft
+S:ms001b:0:5:3954	{fast}Hayasaka:{/fast} Ugh... ah... this... this can't be!{n}		draft
+S:ms001b:0:5:4013	It was a scene of hell too cruel for words...{n}		draft
+S:ms001b:0:5:4065	 could not help looking away from so cruel a sight.{n}		draft
+S:ms001b:0:5:4146	{fast}Nishino:{/fast} 		draft
+S:ms001b:0:5:4163	I'm counting on you		draft
+S:ms001b:0:5:4173	{delay-on}... 		draft
+S:ms001b:0:5:4183	{delay-on}Newton		draft
+S:ms001b:0:5:4191	{delay-on}...{n}		draft
+S:ms001b:0:5:4208	{delay-on}{fast}Nishino:{/fast} Yoko		draft
+S:ms001b:0:5:4234	{delay-on} Chita		draft
+S:ms001b:0:5:4252	{delay-on} no		draft
+S:ms001b:0:5:4270	{delay-on} that		draft
+S:ms001b:0:5:4288	{delay-on} demon		draft
+S:ms001b:0:5:4298	{delay-on}...{n}		draft
+S:ms001b:0:5:4314	{fast}Nishino:{/fast} 		draft
+S:ms001b:0:5:4331	Let's go! Newton!{n}		draft
+S:ms001b:0:5:4352	{fast}Nishino:{/fast} 		draft
+S:ms001b:0:5:4363	...Yoko... Chita... 		draft
+S:ms001b:0:5:4383	I will give you peace... now...{n}		draft
+S:ms001b:0:5:4476	{fast}Nishino:{/fast} 		draft
+S:ms001b:0:5:4493	Steady		draft
+S:ms001b:0:5:4505	{delay-on}...! 		draft
+S:ms001b:0:5:4519	{delay-on}Do not... be deceived		draft
+S:ms001b:0:5:4541	{delay-on}...!{n}		draft
+S:ms001b:0:5:4560	{fast}Nishino:{/fast} That is not Yoko		draft
+S:ms001b:0:5:4590	{delay-on} nor Chita.		draft
+S:ms001b:0:5:4604	 It is a demon!{n}Do not		draft
+S:ms001b:0:5:4627	{delay-on} look... away from the enemy		draft
+S:ms001b:0:5:4647	{delay-on}...! 		draft
+S:ms001b:0:5:4659	{delay-on}Here it comes!!{n}		draft
+S:ms001b:0:5:4681	Steady! Do not be deceived by the enemy's psychological attack!{n}		draft
+S:ms001b:0:5:4724	{fast}Nishino:{/fast} What stands before us is neither Yoko nor Chita! It is a demon!!{n}Do not look away from the enemy! Here it comes!!{n}		draft
+S:ms001b:0:5:4834	{fast}Emi:{/fast} R-roger!!{n}		draft
+S:ms001b:0:5:4892	{fast}Hayasaka:{/fast} R-roger!!{n}		draft
+S:ms001b:0:5:4950	{fast}Emi:{/fast} R-roger!!{n}		draft
+S:ms001b:0:5:4992	 nodded, took a fresh grip on the weapon{n}with shaking hands, and stood ready.{n}		draft
+S:ms001b:0:5:5157	{fast}Kanetsugu:{/fast} P-please... h-help me!!{n}		draft
+S:ms001b:0:5:5234	{fast}Nishino:{/fast} Officer 		draft
+S:ms001b:0:5:5248	!!{n}		draft
+S:ms001b:0:5:5284	{fast}Hayasaka:{/fast} Officer 		draft
+S:ms001b:0:5:5298	!!{n}		draft
+S:ms001b:0:5:5334	{fast}Emi:{/fast} Officer 		draft
+S:ms001b:0:5:5348	!!{n}		draft
+S:ms001b:0:5:5392	:{/fast} Father?!{n}		draft
+S:ms001b:0:5:5419	{alt}Kanetsugu's voice comes from the Arm Terminal...{n}		draft
+S:ms001b:0:5:5483	{alt}The voice that came from the Arm Terminal{n}was that of 		draft
+S:ms001b:0:5:5523	's father, Kanetsugu.{n}		draft
+S:ms001b:0:5:5558	{fast}Kanetsugu:{/fast} ...A demon... there is a demon outside!!{n}		draft
+S:ms001b:0:5:5601	{fast}Kanetsugu:{/fast} A tremendous spirit reading...{n}		draft
+S:ms001b:0:5:5634	Th-this is no ordinary demon!!{n}		draft
+S:ms001b:0:5:5691	{fast}Nishino:{/fast} Where are you, sir?!{n}		draft
+S:ms001b:0:5:5755	{fast}Emi:{/fast} Where are you, sir?!{n}		draft
+S:ms001b:0:5:5819	{fast}Hayasaka:{/fast} Where... are you, sir?!{n}		draft
+S:ms001b:0:5:5893	:{/fast} ............{n}		draft
+S:ms001b:0:5:5909	{alt}Kanetsugu's desperate voice comes from the Arm Terminal...{n}		draft
+S:ms001b:0:5:5978	{fast}Kanetsugu:{/fast} ...Th-the control computer room!{n}		draft
+S:ms001b:0:5:6017	...No zombies have gotten onto this floor.{n}		draft
+S:ms001b:0:5:6046	...I locked it down myself.{n}		draft
+S:ms001b:0:5:6069	{fast}Kanetsugu:{/fast} ...I have set the retinal key back to normal.{n}		draft
+S:ms001b:0:5:6110	{fast}Kanetsugu:{/fast} P-please!{n}		draft
+S:ms001b:0:5:6141	Hurry... hurry and come!!!!{n}		draft
+S:ms001b:0:5:6182	{alt}{/alt}Click!!{n}		draft
+S:ms001b:0:5:6203	{alt}...The call was cut off...{n}		draft
+S:ms001b:0:5:6248	{alt}...A man like that... there is no call to save him...{n}		draft
+S:ms001b:0:5:6291	Such was the thought that crossed the minds of those left standing.{n}		draft
+S:ms001b:0:5:6328	But Nishino always used to say:{n}		draft
+S:ms001b:0:5:6351	We who are Devil Busters must never abandon anyone{n}threatened by demons, whatever kind of person they may be...{n}		draft
+S:ms001b:0:5:6433	The party decided to revive the fallen{n}and head for the control computer room.{n}		draft
+S:ms001b:0:5:6569	{fast}Nishino:{/fast} Let's go		draft
+S:ms001b:0:5:6587	{delay-on}... 		draft
+S:ms001b:0:5:6597	{delay-on}Newton		draft
+S:ms001b:0:5:6605	{delay-on}...{n}		draft
+S:ms001b:0:5:6622	{delay-on}{fast}Nishino:{/fast} We are		draft
+S:ms001b:0:5:6648	{delay-on}Devil Busters		draft
+S:ms001b:0:5:6664	{delay-on} all of us		draft
+S:ms001b:0:5:6681	{delay-on}Whoever		draft
+S:ms001b:0:5:6701	{delay-on} it may be		draft
+S:ms001b:0:5:6713	{delay-on}... 		draft
+S:ms001b:0:5:6723	{delay-on}we must help		draft
+S:ms001b:0:5:6737	{delay-on}... them.{n}		draft
+S:ms001b:0:5:6762	{alt}When the call cut off, Newton headed for the medical facility...{n}		draft
+S:ms001b:0:5:6800	{fast}Nishino:{/fast} 		draft
+S:ms001b:0:5:6817	Let's go! Newton!{n}		draft
+S:ms001b:0:5:6838	{fast}Nishino:{/fast} We are Devil Busters.{n}Whatever kind of man he may be, we cannot abandon him!{n}		draft
+S:ms001b:0:5:6908	{fast}Nishino:{/fast} First, we revive everyone at the medical facility!{n}		draft
+S:ms001b:0:5:6955	{fast}Newton:{/fast} Woof!{n}		draft
+S:ms001b:0:5:6979	, my superior... We are Devil Busters:{n}we do not abandon even you...{n}		draft
+S:ms001b:0:5:7127	{fast}Hayasaka:{/fast} 		draft
+S:ms001b:0:5:7144	The control computer room... That's dangerous...{n}		draft
+S:ms001b:0:5:7182	Captain, it's dangerous!{n}		draft
+S:ms001b:0:5:7228	{fast}Emi:{/fast} 		draft
+S:ms001b:0:5:7245	The control computer room... That's dangerous...{n}		draft
+S:ms001b:0:5:7283	Captain, it's dangerous!{n}		draft
+S:ms001b:0:5:7331	:{/fast} A		draft
+S:ms001b:0:5:7349	{delay-on} a man like that{n}		draft
+S:ms001b:0:5:7376	{delay-on} doesn't need		draft
+S:ms001b:0:5:7402	{delay-on} to be saved		draft
+S:ms001b:0:5:7414	{delay-on}...!!{n}		draft
+S:ms001b:0:5:7448	:{/fast} A... a man like that!{n}		draft
+S:ms001b:0:5:7473	There is no need... to save him...!!{n}		draft
+S:ms001b:0:5:7532	{fast}Hayasaka:{/fast} A		draft
+S:ms001b:0:5:7554	{delay-on} a guy like that{n}		draft
+S:ms001b:0:5:7581	{delay-on} doesn't need		draft
+S:ms001b:0:5:7607	{delay-on} any saving		draft
+S:ms001b:0:5:7621	{delay-on}...!!{n}		draft
+S:ms001b:0:5:7647	{fast}Hayasaka:{/fast} A... a guy like that!{n}		draft
+S:ms001b:0:5:7676	There's no need... to save him...!!{n}		draft
+S:ms001b:0:5:7735	{fast}Emi:{/fast} A		draft
+S:ms001b:0:5:7757	{delay-on} a guy like that{n}		draft
+S:ms001b:0:5:7785	{delay-on} doesn't need		draft
+S:ms001b:0:5:7811	{delay-on} to be saved		draft
+S:ms001b:0:5:7823	{delay-on}...!!{n}		draft
+S:ms001b:0:5:7849	{fast}Hayasaka:{/fast} A... a guy like that!{n}		draft
+S:ms001b:0:5:7878	There is no need... to save him...!!{n}		draft
+S:ms001b:0:5:7936	{choice}We must save him, fast{choice}No need to save him		draft
+S:ms001b:0:5:7988	{alt}Even a man like that cannot be left unsaved...{n}		draft
+S:ms001b:0:5:8031	 thought so.{n}		draft
+S:ms001b:0:5:8048	{fast}Nishino:{/fast} 		draft
+S:ms001b:0:5:8083	{delay-on} we must		draft
+S:ms001b:0:5:8103	{delay-on} go and rescue the officer!{n}		draft
+S:ms001b:0:5:8132	{fast}Nishino:{/fast} First		draft
+S:ms001b:0:5:8158	{delay-on} everyone		draft
+S:ms001b:0:5:8176	{delay-on} must be revived...!{n}		draft
+S:ms001b:0:5:8248	.{n}We must go and rescue Officer 		draft
+S:ms001b:0:5:8261	.{n}		draft
+S:ms001b:0:5:8294	{fast}Nishino:{/fast} Whatever kind of man he may be,{n}we who are Devil Busters cannot abandon him!{n}		draft
+S:ms001b:0:5:8374	{fast}Nishino:{/fast} First, everyone must be revived at the medical facility...{n}		draft
+S:ms001b:0:5:8478	{fast}Nishino:{/fast} Do not talk nonsense!!{n}		draft
+S:ms001b:0:5:8513	{fast}Nishino:{/fast} 		draft
+S:ms001b:0:5:8530	Whatever		draft
+S:ms001b:0:5:8546	{delay-on} kind of		draft
+S:ms001b:0:5:8558	{delay-on}... 		draft
+S:ms001b:0:5:8568	{delay-on}man		draft
+S:ms001b:0:5:8586	{delay-on} he may be,{n}we who are		draft
+S:ms001b:0:5:8617	{delay-on} Devil		draft
+S:ms001b:0:5:8635	{delay-on} Busters		draft
+S:ms001b:0:5:8651	{delay-on} cannot		draft
+S:ms001b:0:5:8661	{delay-on}... 		draft
+S:ms001b:0:5:8671	{delay-on}abandon him!{n}		draft
+S:ms001b:0:5:8750	Whatever kind of man he may be,{n}		draft
+S:ms001b:0:5:8781	we who are Devil Busters cannot abandon him!{n}		draft
+S:ms001b:0:5:8822	{fast}Nishino:{/fast} Let's go!{n}		draft
+S:ms001b:0:5:8845	{alt}They all set off for B9F to rescue Kanetsugu.{n}		draft

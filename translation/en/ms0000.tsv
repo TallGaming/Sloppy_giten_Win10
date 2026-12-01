@@ -1,0 +1,417 @@
+id	english	fit	status
+S:ms0000:0:0:0	{alt}There is no one here...{n}		draft
+S:ms0000:0:1:16	{alt}A figure can be seen walking this way from far off...{n}		draft
+S:ms0000:0:1:57	The figure came closer at a quick pace...{n}		draft
+S:ms0000:0:1:100	It was Yamase, of all people.{n}		draft
+S:ms0000:0:1:151	{fast}Yamase:{/fast} Yo...{n}		draft
+S:ms0000:0:1:189	{fast}Yamase:{/fast} Looong time no see!{n}		draft
+S:ms0000:0:1:224	{fast}Yamase:{/fast} Whoa. You're in rough shape. And after you made it out, too.{n}Hayasaka and Kirishima both croaked?!{n}		draft
+S:ms0000:0:1:314	{fast}Yamase:{/fast} Hm? How come I'm alive and hanging around a place like this?{n}		draft
+S:ms0000:0:1:373	{fast}Emi:{/fast} Y-Yamase! You're alive!{n}		draft
+S:ms0000:0:1:420	{fast}Hayasaka:{/fast} ...Y-Yamase, you... You're alive?!{n}		draft
+S:ms0000:0:1:473	{fast}Emi:{/fast} ...Ya... Yamase... you're... alive...{n}		draft
+S:ms0000:0:1:524	{fast}Hayasaka:{/fast} ...Ya... Yamase... you're... alive...?{n}		draft
+S:ms0000:0:1:569	{fast}Yamase:{/fast} Damn right I am!{n}		draft
+S:ms0000:0:1:600	{fast}Yamase:{/fast} When the civvies started getting possessed by demons,{n}		draft
+S:ms0000:0:1:647	I figured, man, this is bad.{n}		draft
+S:ms0000:0:1:676	{fast}Yamase:{/fast} So I got out of the shelter. Just me.{n}		draft
+S:ms0000:0:1:723	So yeah, of course I'm alive.{n}		draft
+S:ms0000:0:1:778	 felt anger welling up inside.{n}		draft
+S:ms0000:0:1:817	But in the instant before the first punch at that smirking face...{n}		draft
+S:ms0000:0:1:870	Another figure abruptly appeared in front of Yamase.{n}		draft
+S:ms0000:0:1:919	{fast}Hayasaka:{/fast} H-how could you... You bastard!{n}		draft
+S:ms0000:0:1:958	{alt}Just as Hayasaka was about to swing at Yamase...{n}		draft
+S:ms0000:0:1:1005	{fast}Emi:{/fast} H-how could you?!{n}		draft
+S:ms0000:0:1:1036	{alt}Just as Emi cried out...{n}		draft
+S:ms0000:0:1:1067	{fast}Hayasaka:{/fast} ...How... could you...!{n}		draft
+S:ms0000:0:1:1112	{alt}Just as the dying Hayasaka groaned...{n}		draft
+S:ms0000:0:1:1149	{fast}Emi:{/fast} ...How... could you...!{n}		draft
+S:ms0000:0:1:1194	{alt}Just as the dying Emi groaned...{n}		draft
+S:ms0000:0:1:1223	A lone figure suddenly appeared in front of Yamase.{n}		draft
+S:ms0000:0:1:1302	{fast}Man:{/fast} I have come to escort you all...{n}		draft
+S:ms0000:0:1:1361	{fast}Man:{/fast} Though with your companions as they are, it would be more accurate{n}		draft
+S:ms0000:0:1:1422	to say that I have come to escort you alone...{n}		draft
+S:ms0000:0:1:1455	{fast}Man:{/fast} What do you say?{n}		draft
+S:ms0000:0:1:1474	If you come with me, I will guarantee your life.{n}		draft
+S:ms0000:0:1:1525	{fast}Man:{/fast} Ah, forgive me. I have not introduced myself. My name is Dantalian.{n}		draft
+S:ms0000:0:1:1643	{fast}Dantalian:{/fast} I have taken the trouble of coming here in person{n}		draft
+S:ms0000:0:1:1700	to welcome a talent such as yourself into our camp.{n}		draft
+S:ms0000:0:1:1730	{fast}Man:{/fast} What do you say?{n}		draft
+S:ms0000:0:1:1749	If you come with me, I will guarantee all of your lives.{n}		draft
+S:ms0000:0:1:1809	{fast}Emi:{/fast} This man...? Something's off about him...{n}		draft
+S:ms0000:0:1:1856	{fast}Emi:{/fast} ...This man... something's... off...!{n}		draft
+S:ms0000:0:1:1901	{fast}Hayasaka:{/fast} ...This guy...? Something's... not right...{n}		draft
+S:ms0000:0:1:1952	{fast}Hayasaka:{/fast} This... guy... something's... wrong...{n}		draft
+S:ms0000:0:1:1999	{fast}Man:{/fast} Oh? The young lady has fine instincts.{n}		draft
+S:ms0000:0:1:2059	{fast}Man:{/fast} Oh ho... You have rather fine instincts...{n}		draft
+S:ms0000:0:1:2181	{fast}Dantalian:{/fast} I am... one who goes by the name Dantalian...{n}		draft
+S:ms0000:0:1:2214	I have taken the trouble of coming here in person{n}		draft
+S:ms0000:0:1:2267	to welcome talents such as yourselves into our camp.{n}		draft
+S:ms0000:0:1:2294	{fast}Yamase:{/fast} Surrender and you live. Otherwise you die in a ditch.{n}		draft
+S:ms0000:0:1:2351	{fast}Yamase:{/fast} I was thinking of you guys when I told Dantalian-sama{n}about the chemical warfare suits.{n}		draft
+S:ms0000:0:1:2427	{fast}Yamase:{/fast} I told him you guys would make it out alive for sure!{n}		draft
+S:ms0000:0:1:2468	{fast}Yamase:{/fast} Surrendering's the smart way to live, if you ask me.{n}		draft
+S:ms0000:0:1:2522	{fast}Hayasaka:{/fast} Like hell!{n}		draft
+S:ms0000:0:1:2554	{fast}Emi:{/fast} As if we'd ever be lackeys for demons!{n}		draft
+S:ms0000:0:1:2586	{fast}Hayasaka:{/fast} Who the hell would be a demon's lackey?!{n}		draft
+S:ms0000:0:1:2633	{fast}Emi:{/fast} You've got to be kidding!{n}		draft
+S:ms0000:0:1:2667	{fast}Hayasaka:{/fast} Ngh...!{n}		draft
+S:ms0000:0:1:2688	As if... I'd ever... be a demon's... lackey...!{n}		query
+S:ms0000:0:1:2735	{fast}Hayasaka:{/fast} ...Like... hell!{n}		draft
+S:ms0000:0:1:2773	{fast}Emi:{/fast} 		draft
+S:ms0000:0:1:2784	{fast}Hayasaka:{/fast} 		draft
+S:ms0000:0:1:2803	{fast}Emi:{/fast} You've... got to be... kidding...!{n}		draft
+S:ms0000:0:1:2840	{fast}Emi:{/fast} 		draft
+S:ms0000:0:1:2857	{fast}Yamase:{/fast} Heh. Idiots.{n}		draft
+S:ms0000:0:1:2886	And here I thought you guys were a little smarter than that.{n}		draft
+S:ms0000:0:1:2943	{fast}Yamase:{/fast} ...Hey, 		draft
+S:ms0000:0:1:2965	. What are you gonna do?{n}		draft
+S:ms0000:0:1:2988	All you gotta do is nod, and those two won't say a word.{n}		draft
+S:ms0000:0:1:3041	I'm telling you I'll save your life here.{n}		draft
+S:ms0000:0:1:3086	 is being urged to surrender by Dantalian and Yamase.{n}		draft
+S:ms0000:0:1:3117	Surrender here, and it will likely mean being taken to the forced labor camp{n}said to be in Shinjuku.{n}		draft
+S:ms0000:0:1:3197	Refuse, and it will likely come to a fight.{n}		draft
+S:ms0000:0:1:3240	And even with a victory, is there any place on this harsh surface{n}		draft
+S:ms0000:0:1:3299	that would take in people from a shelter...?{n}		draft
+S:ms0000:0:1:3346	Besides, it is a long walk to any other shelter.{n}		draft
+S:ms0000:0:1:3385	And the way there is crawling with demons and thugs...{n}		draft
+S:ms0000:0:1:3432	As 		draft
+S:ms0000:0:1:3448	 agonizes over the choice, 		draft
+S:ms0000:0:1:3466	Hayasaka		draft
+S:ms0000:0:1:3478	 and Emi		draft
+S:ms0000:0:1:3495	Emi		draft
+S:ms0000:0:1:3497	 can only watch with bated breath.{n}		draft
+S:ms0000:0:1:3528	{/alt}> What will you do?{n}		draft
+S:ms0000:0:1:3555	{choice}Surrender{choice}Do not surrender		draft
+S:ms0000:0:1:3597	{fast}Dantalian:{/fast} You are wise indeed...{n}		draft
+S:ms0000:0:1:3635	{fast}Hayasaka:{/fast} Y-you're kidding! 		draft
+S:ms0000:0:1:3669	! What the hell are you thinking?!{n}I'll fight them alone if I have to!{n}		draft
+S:ms0000:0:1:3724	{fast}Emi:{/fast} I'm fighting too!{n}		draft
+S:ms0000:0:1:3759	{fast}Emi:{/fast} So... will... I...!{n}		draft
+S:ms0000:0:1:3790	{alt}Emi rose to her feet, close to death as she was.{n}		draft
+S:ms0000:0:1:3830	{fast}Hayasaka:{/fast} Raaagh!{n}		draft
+S:ms0000:0:1:3881	{fast}Emi:{/fast} Y-you can't be serious!{n}		draft
+S:ms0000:0:1:3914	-kun! What on earth are you thinking?!{n}		draft
+S:ms0000:0:1:3949	{fast}Emi:{/fast} I'll fight them alone if I have to!{n}		draft
+S:ms0000:0:1:3991	{fast}Hayasaka:{/fast} Ngh... I... I'm in... too...{n}		draft
+S:ms0000:0:1:4030	{alt}Hayasaka, close to death, rose to his feet.{n}		draft
+S:ms0000:0:1:4064	{fast}Emi:{/fast} Here we go!{n}		draft
+S:ms0000:0:1:4101	{fast}Hayasaka:{/fast} 		draft
+S:ms0000:0:1:4115	...! What... the hell... are you...?!{n}		draft
+S:ms0000:0:1:4152	{fast}Hayasaka:{/fast} L-like... hell...! I'll fight... alone... if I have to!{n}		draft
+S:ms0000:0:1:4217	{alt}Hayasaka, close to death, rose to his feet.{n}		draft
+S:ms0000:0:1:4253	{fast}Emi:{/fast} ...I'm... fighting... too...!{n}		draft
+S:ms0000:0:1:4292	{alt}Emi, too, forced her dying body upright and braced herself.{n}		draft
+S:ms0000:0:1:4340	{fast}Hayasaka:{/fast} ...Better this... than... a demon's... lackey...{n}		draft
+S:ms0000:0:1:4401	{fast}Emi:{/fast} 		draft
+S:ms0000:0:1:4415	-kun...! What... on earth...?!{n}		draft
+S:ms0000:0:1:4452	{fast}Emi:{/fast} Y-you can't... be serious...! I'll... do it alone... if I...!{n}		draft
+S:ms0000:0:1:4513	{alt}Emi, close to death, rose to her feet.{n}		draft
+S:ms0000:0:1:4544	{alt}With that, Hayasaka and the others charged at Dantalian.{n}		draft
+S:ms0000:0:1:4595	{fast}Dantalian:{/fast} How foolish...{n}		draft
+S:ms0000:0:1:4620	{fast}Dantalian:{/fast} Then allow me this one small mercy.{n}		draft
+S:ms0000:0:1:4653	I shall kill you all here, together!{n}		draft
+S:ms0000:0:1:4777	{fast}Dantalian:{/fast} Wh-what strength...!{n}		draft
+S:ms0000:0:1:4808	That I should be brought to this by mere humans!{n}		draft
+S:ms0000:0:1:4859	{fast}Dantalian:{/fast} It appears I underestimated you somewhat.{n}		draft
+S:ms0000:0:1:4906	Next time, however, I will see to it that you regret this foolish choice!{n}		draft
+S:ms0000:0:1:4987	{fast}Yamase:{/fast} Tch! Look what you bastards went and did!{n}		draft
+S:ms0000:0:1:5026	Thanks to you, my whole plan's shot to hell!!{n}		draft
+S:ms0000:0:1:5071	{alt}With those parting words, Dantalian and Yamase left.{n}		draft
+S:ms0000:0:1:5119	{alt}Something like a jeep is approaching from the distance...{n}		draft
+S:ms0000:0:1:5171	The jeep stopped in front of the party,{n}and two men climbed down from its seats.{n}		draft
+S:ms0000:0:1:5302	{fast}Sonoda:{/fast} It looked like there was fighting out this way, so we came over...{n}You look like Devil Busters. What are you doing out here?{n}		draft
+S:ms0000:0:1:5394	{fast}Sonoda:{/fast} No need to be so wary. I'm Sonoda Tetsuya.{n}		draft
+S:ms0000:0:1:5437	And this is Kamikawa Koki.{n}		draft
+S:ms0000:0:1:5464	{alt}Introduced by Sonoda, Kamikawa gave a quick bow.{n}		draft
+S:ms0000:0:1:5505	{fast}Sonoda:{/fast} We're members of Pentagramma... the Resistance, as people call it.{n}I used to be a Devil Buster at Harajuku Shelter myself.{n}That's why I came over when I saw you.{n}		draft
+S:ms0000:0:1:5629	{fast}Sonoda:{/fast} But your friends are in a bad way.{n}Kamikawa-kun. Get the first aid ready.{n}		draft
+S:ms0000:0:1:5693	{fast}Kamikawa:{/fast} Yes.{n}		draft
+S:ms0000:0:1:5712	{alt}Sonoda and Kamikawa unloaded a first aid kit from the jeep{n}and began treating the fallen:{n}		draft
+S:ms0000:0:1:5792	Hayasaka		draft
+S:ms0000:0:1:5823	, Emi		draft
+S:ms0000:0:1:5856	, 		draft
+S:ms0000:0:1:5899	Emi		draft
+S:ms0000:0:1:5930	 and 		draft
+S:ms0000:0:1:5976	.{n}		draft
+S:ms0000:0:1:6001	{fast}Kamikawa:{/fast} ...Phew, thank goodness. We made it in time, Sonoda-san.{n}		draft
+S:ms0000:0:1:6052	{fast}Sonoda:{/fast} Yeah. Just barely.{n}		draft
+S:ms0000:0:1:6103	{fast}Sonoda:{/fast} But 		draft
+S:ms0000:0:1:6128	they're		draft
+S:ms0000:0:1:6137	he's		draft
+S:ms0000:0:1:6154	they're		draft
+S:ms0000:0:1:6163	she's		draft
+S:ms0000:0:1:6172	he's		draft
+S:ms0000:0:1:6176	 beyond anything we can do here... I'm sorry...{n}		draft
+S:ms0000:0:1:6209	{fast}Kamikawa:{/fast} But there is still hope of a revival.{n}		draft
+S:ms0000:0:1:6252	{fast}Sonoda:{/fast} Yeah. If we hurry.{n}		draft
+S:ms0000:0:1:6283	{fast}Sonoda:{/fast} But... how did you end up like this?{n}		draft
+S:ms0000:0:1:6320	{fast}Sonoda:{/fast} You don't seem to be DBs from Harajuku...{n}		draft
+S:ms0000:0:1:6373	{alt}Kamikawa, who had been gathering up the scattered belongings{n}of 		draft
+S:ms0000:0:1:6387	 and the others, called out.{n}		draft
+S:ms0000:0:1:6430	{fast}Kamikawa:{/fast} Sonoda-san. These people are DBs from Hatsudai!{n}		draft
+S:ms0000:0:1:6473	{fast}Sonoda:{/fast} What...? Hatsudai...{n}Don't tell me Hatsudai Shelter fell to the demons too?!{n}		draft
+S:ms0000:0:1:6528	{choice}That's right{choice}...		draft
+S:ms0000:0:1:6570	 turned to Sonoda and flatly recounted{n}the fate that had befallen Hatsudai Shelter.{n}		draft
+S:ms0000:0:1:6625	{fast}Sonoda:{/fast} I see... So even Hatsudai...{n}		draft
+S:ms0000:0:1:6656	{fast}Sonoda:{/fast} Harajuku went the same way: demons got in through D.D.M.{n}I lost everything, just like you, and barely made it up to the surface.{n}		draft
+S:ms0000:0:1:6769	{fast}Sonoda:{/fast} ...At this rate, the other shelters aren't safe anymore either.{n}		draft
+S:ms0000:0:1:6829	 fell silent...{n}		draft
+S:ms0000:0:1:6848	As those painful memories came flooding back, 		draft
+S:ms0000:0:1:6882	 could not help{n}looking away from Sonoda.{n}		draft
+S:ms0000:0:1:6915	{fast}Sonoda:{/fast} ...Sorry. I shouldn't have asked about something so painful.{n}		draft
+S:ms0000:0:1:6960	{fast}Sonoda:{/fast} But I've been through the same thing.{n}		draft
+S:ms0000:0:1:7001	{fast}Hayasaka:{/fast} We're DBs from Hatsudai.{n}		draft
+S:ms0000:0:1:7041	{fast}Emi:{/fast} Hatsudai was... destroyed by a demon called Murmur...{n}		draft
+S:ms0000:0:1:7092	We're the only ones who survived.{n}		draft
+S:ms0000:0:1:7126	{fast}Hayasaka:{/fast} Hatsudai was... wiped out by a demon called Murmur...{n}		draft
+S:ms0000:0:1:7177	We're the only ones who made it out.{n}		draft
+S:ms0000:0:1:7216	{fast}Emi:{/fast} We're... DBs from Hatsudai.{n}		draft
+S:ms0000:0:1:7251	{fast}Emi:{/fast} Hatsudai was... destroyed by a demon called Murmur...{n}		draft
+S:ms0000:0:1:7302	We're the only ones who survived.{n}		draft
+S:ms0000:0:1:7333	{fast}Sonoda:{/fast} What?! Even Hatsudai...{n}		draft
+S:ms0000:0:1:7368	{fast}Sonoda:{/fast} Harajuku went the same way: demons got in through D.D.M.{n}I lost everything, just like you, and barely made it up to the surface.{n}		draft
+S:ms0000:0:1:7486	{fast}Emi:{/fast} ...Mom... Dad...{n}		draft
+S:ms0000:0:1:7524	{fast}Hayasaka:{/fast} ...Emi...{n}		draft
+S:ms0000:0:1:7547	{fast}Hayasaka:{/fast} Then... Emi's... parents are...{n}		draft
+S:ms0000:0:1:7592	{fast}Hayasaka:{/fast} Sonoda-san, it was exactly the same trick at Hatsudai.{n}		draft
+S:ms0000:0:1:7641	{fast}Emi:{/fast} Sonoda-san, it was exactly the same method at Hatsudai.{n}		draft
+S:ms0000:0:1:7682	Demons get in through D.D.M., then spread more demons through the shelter...{n}		query
+S:ms0000:0:1:7740	{fast}Sonoda:{/fast} I knew it...{n}At this rate, the other shelters aren't safe anymore either.{n}		draft
+S:ms0000:0:1:7793	{fast}Sonoda:{/fast} How about it? Why don't you come to Pentagramma?{n}Whether you mean to save the other shelters or free the labor camps,{n}you can't do it on your own, can you?{n}		draft
+S:ms0000:0:1:7894	{fast}Sonoda:{/fast} Pentagramma is an organization of people who share the same cause.{n}You have nothing to lose by joining.{n}		draft
+S:ms0000:0:1:7968	{alt}Kamikawa keeps nodding along.{n}		draft
+S:ms0000:0:1:7999	{fast}Sonoda:{/fast} Mind you, most of Pentagramma's people never lived in a shelter.{n}		draft
+S:ms0000:0:1:8052	{fast}Sonoda:{/fast} So they can't stand our kind, who holed up in the shelters{n}and lived in peace and quiet.{n}		draft
+S:ms0000:0:1:8124	{fast}Sonoda:{/fast} Still, they respect what Devil Busters know about demons.{n}		draft
+S:ms0000:0:1:8185	They'll almost certainly take you in.{n}		draft
+S:ms0000:0:1:8236	{fast}Hayasaka:{/fast} We can't just keep wandering around Tokyo with nowhere to go,{n}and an outfit with the same goal as us is just the break we need.{n}		draft
+S:ms0000:0:1:8342	{fast}Hayasaka:{/fast} Sonoda-san. I'm coming too.{n}I want to get these guys patched up, for one thing...{n}		draft
+S:ms0000:0:1:8411	Let's go, guys.{n}		draft
+S:ms0000:0:1:8440	{fast}Emi:{/fast} We can't just keep wandering around Tokyo with nowhere to go,{n}and a group with the same goal as us is just what we need.{n}		draft
+S:ms0000:0:1:8543	{fast}Emi:{/fast} Besides, I want to get Tatsuya and the others treated soon...{n}		draft
+S:ms0000:0:1:8590	{fast}Emi:{/fast} Sonoda-san. Please take me along too.{n}		draft
+S:ms0000:0:1:8636	Let's go, 		draft
+S:ms0000:0:1:8652	-kun.{n}		draft
+S:ms0000:0:1:8665	{fast}Sonoda:{/fast} All right. If that's settled, let's get going.{n}Everyone, climb in the back of the jeep.{n}		draft
+S:ms0000:0:1:8745	{alt}The party climbed into the back of the jeep.{n}		draft
+S:ms0000:0:1:8800	{fast}Kamikawa:{/fast} It's going to be a bit bumpy, so hold on tight!{n}		draft
+S:ms0000:0:1:8889	{alt}Carrying the party, the jeep made straight for Pentagramma's forward base.{n}		draft
+S:ms0000:0:1:9101	{fast}Dantalian:{/fast} Heh heh heh... Foolish humans...{n}		draft
+S:ms0000:0:1:9231	{alt}Slaps on the cheek brought a bleary awakening. Two men were peering into{n}		draft
+S:ms0000:0:1:9292	's face.{n}		draft
+S:ms0000:0:1:9387	{fast}Sonoda:{/fast} Thank goodness! He's come around!{n}He wasn't even breathing. For a while there I thought...{n}		draft
+S:ms0000:0:1:9459	{fast}Sonoda:{/fast} Ah, no need to be wary. I'm Sonoda Tetsuya.{n}I'm a member of Pentagramma... the Resistance, as people call it.{n}		draft
+S:ms0000:0:1:9529	{fast}Sonoda:{/fast} And that's Kamikawa Koki over there.{n}		draft
+S:ms0000:0:1:9572	{alt}Kamikawa, introduced by Sonoda, could be seen giving a quick bow.{n}		draft
+S:ms0000:0:1:9627	{fast}Sonoda:{/fast} You really took a beating, though.{n}Tell me... which shelter's Devil Buster are you?{n}		draft
+S:ms0000:0:1:9701	{choice}From Hatsudai{choice}Stay silent		draft
+S:ms0000:0:1:9745	 stayed silent...{n}		draft
+S:ms0000:0:1:9764	{fast}Sonoda:{/fast} You are a Devil Buster, aren't you?{n}That Arm Terminal is standard issue for Devil Busters, after all.{n}		draft
+S:ms0000:0:1:9834	{fast}Kamikawa:{/fast} Oh... Look at this...{n}		draft
+S:ms0000:0:1:9857	{alt}The young man called Kamikawa picked a card out of 		draft
+S:ms0000:0:1:9901	's{n}scattered belongings.{n}		draft
+S:ms0000:0:1:9943	{fast}Kamikawa:{/fast} Sonoda-san. This person is from Hatsudai after all.{n}		draft
+S:ms0000:0:1:10000	-san, isn't it?{n}		draft
+S:ms0000:0:1:10017	{fast}Sonoda:{/fast} What?! You're a survivor of Hatsudai Shelter?!{n}		draft
+S:ms0000:0:1:10066	{fast}Sonoda:{/fast} We heard what happened to Hatsudai.{n}Still... to think there was another survivor from Hatsudai!{n}		draft
+S:ms0000:0:1:10156	{choice}There are other survivors?{choice}Stay silent		draft
+S:ms0000:0:1:10210	 turned to Sonoda and flatly recounted{n}the fate that had befallen Hatsudai Shelter.{n}		draft
+S:ms0000:0:1:10265	{fast}Sonoda:{/fast} Yeah, we've heard what happened to Hatsudai...{n}		draft
+S:ms0000:0:1:10307	Still... 		draft
+S:ms0000:0:1:10321	to think there was another survivor from Hatsudai!{n}		draft
+S:ms0000:0:1:10364	{choice}There are other survivors?{choice}Stay silent		draft
+S:ms0000:0:1:10418	 stayed silent...{n}		draft
+S:ms0000:0:1:10437	{fast}Sonoda:{/fast} Before you, two other survivors were found: a man and a woman.{n}		draft
+S:ms0000:0:1:10495	{alt}Survivors of Hatsudai Shelter...{n}		draft
+S:ms0000:0:1:10530	 fought down a racing heart and,{n}praying it was so, put the question to Sonoda.{n}		draft
+S:ms0000:0:1:10601	{fast}Sonoda:{/fast} Yeah. A man and a woman.{n}		draft
+S:ms0000:0:1:10638	{fast}Sonoda:{/fast} Like you, they were wandering Tokyo when we found them,{n}and we had them come to Pentagramma.{n}		draft
+S:ms0000:0:1:10732	{fast}Sonoda:{/fast} Harajuku went the same way: demons got in through D.D.M.{n}I lost everything, just like you, and barely made it up to the surface.{n}		draft
+S:ms0000:0:1:10843	{fast}Sonoda:{/fast} I knew it... 		draft
+S:ms0000:0:1:10863	Then Ochanomizu Shelter, the last one left,{n}won't have been spared either...{n}		draft
+S:ms0000:0:1:10912	{fast}Sonoda:{/fast} How about it? Why don't you come to Pentagramma too?{n}Whether you mean to save the other shelters or free the labor camps,{n}there's no way you can do it alone, is there?{n}		draft
+S:ms0000:0:1:11017	{fast}Sonoda:{/fast} And with those wounds? Keep on like this and you'll die in a ditch.{n}		draft
+S:ms0000:0:1:11078	{fast}Sonoda:{/fast} Pentagramma is an organization of people who share the same cause.{n}You have nothing to lose by joining.{n}		draft
+S:ms0000:0:1:11150	{fast}Kamikawa:{/fast} Besides, the two survivors from Hatsudai are there too.{n}		draft
+S:ms0000:0:1:11199	{fast}Sonoda:{/fast} Mind you, most of Pentagramma's people never lived in a shelter.{n}		draft
+S:ms0000:0:1:11252	{fast}Sonoda:{/fast} So they can't stand our kind, who holed up in the shelters{n}and lived in peace and quiet.{n}		draft
+S:ms0000:0:1:11324	{fast}Sonoda:{/fast} Still, they respect what Devil Busters know about demons.{n}		draft
+S:ms0000:0:1:11385	They'll almost certainly take you in.{n}		draft
+S:ms0000:0:1:11418	{alt}Wandering Tokyo with nowhere to go is not an option.{n}Someone raised in a shelter could hardly last long{n}against the demons and thugs of the outside world.{n}		draft
+S:ms0000:0:1:11551	And an organization with the same goal is, after all, a welcome lifeline.{n}		draft
+S:ms0000:0:1:11600	What to do		draft
+S:ms0000:0:1:11618	{delay-on}?{n}		draft
+S:ms0000:0:1:11637	{choice}Please take me with you!{choice}I can't trust this...		draft
+S:ms0000:0:1:11691	{alt}But is it wise to simply take these men at their word...?{n}		draft
+S:ms0000:0:1:11738	 felt a stir of doubt.{n}		draft
+S:ms0000:0:1:11759	Perhaps sensing as much,{n}Sonoda turned to 		draft
+S:ms0000:0:1:11781	 and spoke with an earnest look.{n}		draft
+S:ms0000:0:1:11816	{fast}Sonoda:{/fast} I think you know this already, but going it alone is pointless.{n}The surface is far more dangerous than you realize.{n}		draft
+S:ms0000:0:1:11920	{fast}Sonoda:{/fast} I'm saying this for your own good.{n}Won't you trust me? I want to help you.{n}		draft
+S:ms0000:0:1:11996	{alt}{/alt}> What will you do?{n}		draft
+S:ms0000:0:1:12019	{choice}Go with Sonoda{choice}Still can't trust him		draft
+S:ms0000:0:1:12081	's doubts still would not fade.{n}		draft
+S:ms0000:0:1:12110	Lips pressed tight, eyes fixed on Sonoda...{n}		draft
+S:ms0000:0:1:12139	{fast}Sonoda:{/fast} But why...? Why are you so set against it?{n}		draft
+S:ms0000:0:1:12176	{fast}Sonoda:{/fast} Please!{n}Won't you trust me? I want to help you.{n}		draft
+S:ms0000:0:1:12250	{choice}Go with Sonoda{choice}Still can't trust him		draft
+S:ms0000:0:1:12329	 and the others climbed into the back of the jeep.{n}		draft
+S:ms0000:0:1:12367	{fast}Sonoda:{/fast} All right. If that's settled, let's get going.{n}Climb in the back of the jeep.{n}		draft
+S:ms0000:0:1:12443	{fast}Sonoda:{/fast} Kamikawa-kun. Give him a hand.{n}		draft
+S:ms0000:0:1:12484	{fast}Kamikawa:{/fast} Yes.{n}Are you all right? Easy now, nice and slow...{n}		draft
+S:ms0000:0:1:12536	, with Kamikawa's help, climbed into the back of the jeep.{n}		draft
+S:ms0000:0:1:12661	{alt}A figure can be seen in the distance...{n}It seems to be coming steadily closer to 		draft
+S:ms0000:0:1:12696	.{n}		draft
+S:ms0000:0:1:12731	Before long, the figure grew clear enough to make out...{n}		draft
+S:ms0000:0:1:12778	Seeing who it was, 		draft
+S:ms0000:0:1:12802	 was stunned.{n}		draft
+S:ms0000:0:1:12819	It was Yamase...{n}		draft
+S:ms0000:0:1:12879	{fast}Newton:{/fast} Rrrr... Grrrrr...{n}		draft
+S:ms0000:0:1:12916	{alt}Newton is straining his limp body with all his might and growling.{n}It is as if he were giving a warning...{n}		draft
+S:ms0000:0:1:13022	{fast}Newton:{/fast} Rrrr... Grrrrr...{n}		draft
+S:ms0000:0:1:13059	{alt}Newton is acting strangely...{n}		draft
+S:ms0000:0:1:13098	Out of the direction Newton had been staring in came Yamase.{n}		draft
+S:ms0000:0:1:13142	A hard look toward where Newton was growling revealed a figure.{n}		draft
+S:ms0000:0:1:13203	It was		draft
+S:ms0000:0:1:13211	{delay-on}... 		draft
+S:ms0000:0:1:13221	{delay-on}Yamase.{n}		draft
+S:ms0000:0:1:13268	{fast}Yamase:{/fast} Looong time no see!{n}		draft
+S:ms0000:0:1:13299	So everybody else croaked?{n}		draft
+S:ms0000:0:1:13333	{fast}Yamase:{/fast} Whoa. 		draft
+S:ms0000:0:1:13355	's dead too?{n}So it's just Newton, huh.{n}		draft
+S:ms0000:0:1:13395	{fast}Yamase:{/fast} Well, I didn't quite see this coming.{n}		draft
+S:ms0000:0:1:13438	{fast}Yamase:{/fast} You've got that "how come he's alive" look, Newton.{n}You're a weird dog, you know. It's like you think the same way people do.{n}		draft
+S:ms0000:0:1:13542	{fast}Yamase:{/fast} See, Newton, when demons started possessing the folks in the Farm,{n}		draft
+S:ms0000:0:1:13611	things got way too hairy, so I bailed out of the shelter on my own.{n}		draft
+S:ms0000:0:1:13656	{fast}Yamase:{/fast} Quick thinking, right?{n}		draft
+S:ms0000:0:1:13685	A little slower and maybe I'd be a demon by now, huh?{n}		draft
+S:ms0000:0:1:13726	{fast}Newton:{/fast} ...Grrrrrrr...{n}		draft
+S:ms0000:0:1:13763	{fast}Yamase:{/fast} Don't glare at me like that. That's what you call survival smarts.{n}		draft
+S:ms0000:0:1:13828	{alt}Just then, a chill filled the air, and a lone man appeared out of nowhere.{n}		draft
+S:ms0000:0:1:13921	{fast}Man:{/fast} Oh my... This is a somewhat unexpected outcome...{n}		draft
+S:ms0000:0:1:13972	{fast}Man:{/fast} As things stand, any welcome into our camp would be wasted.{n}		draft
+S:ms0000:0:1:14033	{fast}Newton:{/fast} Woof woof woof!!{n}		draft
+S:ms0000:0:1:14066	{alt}Newton, who never barks at a human under any circumstances,{n}		draft
+S:ms0000:0:1:14111	barked fiercely, exactly as he does on finding a demon.{n}		draft
+S:ms0000:0:1:14166	{fast}Man:{/fast} What a tiresomely clever dog...{n}		draft
+S:ms0000:0:1:14252	{fast}Dantalian:{/fast} As I thought, a dog sees through any human guise.{n}		draft
+S:ms0000:0:1:14311	{fast}Dantalian:{/fast} We can hardly welcome a dog such as this into our camp...{n}...Shall I simply kill it?{n}		draft
+S:ms0000:0:1:14387	{fast}Yamase:{/fast} 		draft
+S:ms0000:0:1:14401	-kuuun. You're a wreck, huh.{n}		draft
+S:ms0000:0:1:14434	{fast}Yamase:{/fast} Like that, there'd be no point in me... I mean, in us coming here.{n}Lemme patch you up a little.{n}		draft
+S:ms0000:0:1:14534	{alt}Yamase treated 		draft
+S:ms0000:0:1:14548	's wounds...{n}		draft
+S:ms0000:0:1:14569	{fast}Yamase:{/fast} There. That's a whole lot better, right?{n}		draft
+S:ms0000:0:1:14634	 has Yamase to thank for the first aid...{n}But where on earth had he been all this time...?{n}		draft
+S:ms0000:0:1:14707	{fast}Yamase:{/fast} Huh? Where've I been, you wanna know?{n}		draft
+S:ms0000:0:1:14746	When demons started possessing the folks in the Farm,{n}things got way too hairy, so I bailed out of the shelter on my own.{n}		draft
+S:ms0000:0:1:14836	{fast}Yamase:{/fast} Quick thinking, right?{n}		draft
+S:ms0000:0:1:14865	A little slower and maybe I'd be a demon by now, huh?{n}		draft
+S:ms0000:0:1:14914	 felt anger welling up inside.{n}		draft
+S:ms0000:0:1:14953	But in the instant before the first punch at that smirking face...{n}		draft
+S:ms0000:0:1:15006	Another figure abruptly appeared in front of Yamase.{n}		draft
+S:ms0000:0:1:15077	{fast}Man:{/fast} I have come to escort you...{n}		draft
+S:ms0000:0:1:15120	{fast}Man:{/fast} What do you say?{n}		draft
+S:ms0000:0:1:15139	If you come with me, I will guarantee your life.{n}		draft
+S:ms0000:0:1:15195	{fast}Newton:{/fast} Woof woof woof!!{n}		draft
+S:ms0000:0:1:15228	{alt}Something is wrong with Newton...{n}		draft
+S:ms0000:0:1:15255	Newton, who never barks at a human under any circumstances,{n}		draft
+S:ms0000:0:1:15298	was barking fiercely, exactly as he does on finding a demon.{n}		draft
+S:ms0000:0:1:15355	{fast}Man:{/fast} What a tiresomely clever dog...{n}		draft
+S:ms0000:0:1:15392	{fast}Newton:{/fast} ...Grrrrrrr...{n}		draft
+S:ms0000:0:1:15429	{alt}Newton, close to death, is growling at the man with open hostility...{n}		draft
+S:ms0000:0:1:15480	{fast}Man:{/fast} What a tiresomely clever dog...{n}		draft
+S:ms0000:0:1:15512	{alt}A man who appeared out of nowhere...{n}Come along, he says, and life is guaranteed.{n}		draft
+S:ms0000:0:1:15570	Something is off... Something is not right... about this man...{n}		draft
+S:ms0000:0:1:15615	{fast}Man:{/fast} Oh ho... You appear to doubt me...{n}		draft
+S:ms0000:0:1:15670	{fast}Man:{/fast} Should I say that you have rather fine instincts...?{n}		draft
+S:ms0000:0:1:15778	{fast}Dantalian:{/fast} I am... one who goes by the name Dantalian...{n}		draft
+S:ms0000:0:1:15811	I have taken the trouble of coming here in person{n}to welcome a talent such as yourself into our camp.{n}		draft
+S:ms0000:0:1:15880	{fast}Yamase:{/fast} Surrender and you live. Otherwise you die in a ditch.{n}		draft
+S:ms0000:0:1:15937	{fast}Yamase:{/fast} I was thinking of you when I told Dantalian-sama{n}about the chemical warfare suits.{n}		draft
+S:ms0000:0:1:16010	{fast}Yamase:{/fast} I told him you'd make it out alive for sure!{n}		draft
+S:ms0000:0:1:16049	{fast}Yamase:{/fast} Surrendering's the smart way to live, if you ask me.{n}		draft
+S:ms0000:0:1:16106	 is being urged to surrender by Dantalian and Yamase.{n}		draft
+S:ms0000:0:1:16137	Surrender here, and it will likely mean being taken to the forced labor camp{n}said to be in Shinjuku.{n}		draft
+S:ms0000:0:1:16217	Refuse, and it will likely come to a fight.{n}		draft
+S:ms0000:0:1:16260	And even with a victory, is there any place on this harsh surface{n}that would take in people from a shelter...?{n}		draft
+S:ms0000:0:1:16362	Besides, it is a long walk to any other shelter.{n}		draft
+S:ms0000:0:1:16401	And the way there is crawling with demons and thugs...{n}		draft
+S:ms0000:0:1:16448	{/alt}> What will you do?{n}		draft
+S:ms0000:0:1:16475	{choice}Surrender{choice}Do not surrender		draft
+S:ms0000:0:1:16524	{alt}On the verge of surrendering, 		draft
+S:ms0000:0:1:16544	...{n}		draft
+S:ms0000:0:1:16555	But Hayasaka and Emi lay there, fallen... They would never surrender.{n}The thought would not go away, and the resolve to surrender wavered.{n}		draft
+S:ms0000:0:1:16675	{fast}Dantalian:{/fast} ...Oh ho... You appear to be wavering...{n}		draft
+S:ms0000:0:1:16716	{fast}Dantalian:{/fast} You are without doubt a fine talent...{n}Yet to waver at this late hour is hardly the mark of wisdom.{n}		draft
+S:ms0000:0:1:16814	{fast}Dantalian:{/fast} ...Very well.{n}As a special favor, I shall let you go. Together with your companions.{n}		draft
+S:ms0000:0:1:16890	{fast}Dantalian:{/fast} Oh, there is no need to worry.{n}I shall send you to join your companions this very instant!{n}		draft
+S:ms0000:0:1:16978	 was about to surrender...{n}		draft
+S:ms0000:0:1:17001	But is this really the right thing...? If it were Father...{n}		draft
+S:ms0000:0:1:17038	At that thought, 		draft
+S:ms0000:0:1:17056	 could not go through with surrendering...{n}		draft
+S:ms0000:0:1:17085	{fast}Dantalian:{/fast} ...Oh ho... You appear to be wavering...{n}		draft
+S:ms0000:0:1:17126	{fast}Dantalian:{/fast} You are without doubt a fine talent...{n}Yet to waver at this late hour is hardly the mark of wisdom.{n}		draft
+S:ms0000:0:1:17224	{fast}Dantalian:{/fast} It cannot be helped.{n}I shall have to ask you to die here.{n}		draft
+S:ms0000:0:1:17286	{fast}Dantalian:{/fast} Oh, consider it my one small mercy.{n}Better to die here and now than to wander on and die anyway.{n}It will spare you a good deal of needless suffering.{n}		draft
+S:ms0000:0:1:17418	{fast}Newton:{/fast} Awoooooo!!!{n}		draft
+S:ms0000:0:1:17459	 had no sooner moved to surrender{n}		draft
+S:ms0000:0:1:17484	than Newton, who had been growling, let out a bark and lunged!{n}		draft
+S:ms0000:0:1:17531	{fast}Dantalian:{/fast} ...A tiresomely clever dog to the very end...{n}I shall have you both die here!!{n}		draft
+S:ms0000:0:1:17608	{fast}Dantalian:{/fast} A pity.{n}		draft
+S:ms0000:0:1:17629	I had taken you for someone rather more reasonable...{n}		draft
+S:ms0000:0:1:17674	{fast}Dantalian:{/fast} It cannot be helped.{n}		draft
+S:ms0000:0:1:17699	I shall have you die here!{n}		draft
+S:ms0000:0:1:17819	{fast}Dantalian:{/fast} Ngh...!!{n}		draft
+S:ms0000:0:1:17842	That a single person should bring me to this!{n}		draft
+S:ms0000:0:1:17885	How can this be... I cannot believe it...{n}		draft
+S:ms0000:0:1:17950	{fast}Yamase:{/fast} Tch! Look what you went and did, you bastard!{n}		draft
+S:ms0000:0:1:17989	Thanks to you, my whole plan's shot to hell!!{n}		draft
+S:ms0000:0:1:18034	{alt}With those parting words, Dantalian and Yamase left.{n}		draft
+S:ms0000:0:1:18082	{alt}Something like a jeep is approaching from the distance...{n}		draft
+S:ms0000:0:1:18156	The jeep stopped in front of the party,{n}and two men climbed down from its seats.{n}		draft
+S:ms0000:0:1:18286	{fast}Newton:{/fast} Arf!! Arf!!{n}		draft
+S:ms0000:0:1:18323	{fast}Sonoda:{/fast} A companion animal?{n}		draft
+S:ms0000:0:1:18360	{fast}Kamikawa:{/fast} Sonoda-san!! There's someone over there!!!{n}		draft
+S:ms0000:0:1:18420	{fast}Sonoda:{/fast} Hey! Hang in there!{n}...We might still be in time...{n}		draft
+S:ms0000:0:1:18492	{fast}Sonoda:{/fast} Kamikawa-kun! Get the first aid ready!!{n}And borrow the life-saving unit from that companion animal!{n}		draft
+S:ms0000:0:1:18582	{fast}Kamikawa:{/fast} Right away!!{n}		draft
+S:ms0000:0:1:18660	{alt}Thanks to the men from the jeep, and to Newton, 		draft
+S:ms0000:0:1:18704	{n}narrowly escaped death.{n}		draft
+S:ms0000:0:1:18741	{fast}Sonoda:{/fast} It looked like there was fighting out this way, so we came over...{n}You look like a Devil Buster. What are you doing out here?{n}		draft
+S:ms0000:0:1:18831	{fast}Sonoda:{/fast} No need to be so wary. I'm Sonoda Tetsuya.{n}		draft
+S:ms0000:0:1:18874	And this is Kamikawa Koki.{n}		draft
+S:ms0000:0:1:18901	{alt}Introduced by Sonoda, Kamikawa gave a quick bow.{n}		draft
+S:ms0000:0:1:18942	{fast}Sonoda:{/fast} We're members of Pentagramma... the Resistance, as people call it.{n}I used to be a Devil Buster at Harajuku Shelter myself.{n}That's why I came over when I saw you.{n}		draft
+S:ms0000:0:1:19070	{fast}Sonoda:{/fast} That companion animal... is it yours?{n}It's in pretty bad shape.{n}		draft
+S:ms0000:0:1:19144	{fast}Kamikawa:{/fast} With the gear we have, we should at least manage some first aid.{n}		draft
+S:ms0000:0:1:19211	{fast}Sonoda:{/fast} All right, let's do it. We can't just leave it like this!{n}		draft
+S:ms0000:0:1:19307	{alt}Thanks to the men from the jeep, Newton narrowly escaped death.{n}		draft
+S:ms0000:0:1:19374	{fast}Sonoda:{/fast} You don't seem to be a DB from Harajuku...{n}		draft
+S:ms0000:0:1:19423	{choice}From Hatsudai{choice}Stay wary		draft
+S:ms0000:0:1:19459	{alt}Newton, so ferocious toward the demon, is perfectly calm now.{n}		draft
+S:ms0000:0:1:19518	This man can probably be trusted.{n}		draft
+S:ms0000:0:1:19545	 turned to Sonoda and flatly recounted{n}the fate that had befallen Hatsudai Shelter.{n}		draft
+S:ms0000:0:1:19600	{fast}Sonoda:{/fast} Yeah, we've heard what happened to Hatsudai...{n}		draft
+S:ms0000:0:1:19642	Still... 		draft
+S:ms0000:0:1:19656	to think there was another survivor from Hatsudai!{n}		draft
+S:ms0000:0:1:19699	{choice}There are other survivors?{choice}Stay silent		draft
+S:ms0000:0:1:19753	 stayed silent...{n}		draft
+S:ms0000:0:1:19772	{fast}Sonoda:{/fast} Two others who say they survived Hatsudai Shelter were found{n}before you: a man and a woman.{n}		draft
+S:ms0000:0:1:19844	{alt}Survivors of Hatsudai Shelter...{n}		draft
+S:ms0000:0:1:19879	 fought down a racing heart and,{n}praying it was so, put the question to Sonoda.{n}		draft
+S:ms0000:0:1:19950	{fast}Sonoda:{/fast} Yeah. A man and a woman.{n}		draft
+S:ms0000:0:1:19987	{fast}Sonoda:{/fast} Like you, they were wandering Tokyo when we found them,{n}and we had them come to Pentagramma.{n}		draft
+S:ms0000:0:1:20081	{fast}Sonoda:{/fast} Harajuku went the same way: demons got in through D.D.M.{n}I lost everything, just like you, and barely made it up to the surface.{n}		draft
+S:ms0000:0:1:20192	{fast}Sonoda:{/fast} I knew it... 		draft
+S:ms0000:0:1:20212	Then Ochanomizu Shelter, the last one left,{n}won't have been spared either...{n}		draft
+S:ms0000:0:1:20261	{fast}Sonoda:{/fast} How about it? Why don't you come to Pentagramma too?{n}Whether you mean to save the other shelters or free the labor camps,{n}there's no way you can do it alone, is there?{n}		draft
+S:ms0000:0:1:20366	{fast}Sonoda:{/fast} Pentagramma is an organization of people who share the same cause.{n}You have nothing to lose by joining.{n}		draft
+S:ms0000:0:1:20438	{fast}Kamikawa:{/fast} Besides, the two survivors from Hatsudai are there too.{n}		draft
+S:ms0000:0:1:20487	{fast}Sonoda:{/fast} Mind you, most of Pentagramma's people never lived in a shelter.{n}		draft
+S:ms0000:0:1:20540	{fast}Sonoda:{/fast} So they can't stand our kind, who holed up in the shelters{n}and lived in peace and quiet.{n}		draft
+S:ms0000:0:1:20612	{fast}Sonoda:{/fast} Still, they respect what Devil Busters know about demons.{n}		draft
+S:ms0000:0:1:20673	They'll almost certainly take you in.{n}		draft
+S:ms0000:0:1:20736	{fast}Dantalian:{/fast} ...How foolish...{n}		draft
+S:ms0000:0:1:20761	{alt}...Consciousness slips away...{n}		draft

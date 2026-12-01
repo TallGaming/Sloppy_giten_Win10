@@ -1,0 +1,67 @@
+id	english	fit	status
+S:ms003d:0:6:42	{alt}There is a computer terminal here.{n}Connect the Arm Terminal?{n}		draft
+S:ms003d:0:6:102	{choice}Connect{choice}Leave		draft
+S:ms003d:0:7:6	{/alt}Searching for useful data		draft
+S:ms003d:0:7:28	{delay-on}...{n}{delay-off}{alt}		draft
+S:ms003d:0:8:12	> "		draft
+S:ms003d:0:8:26	", "		draft
+S:ms003d:0:8:40	",{n} "		draft
+S:ms003d:0:8:53	":{n} DAS data for each of these demons has been found.{n} The protection will be removed and a download attempted.{n}		draft
+S:ms003d:0:8:140	{choice}Execute{choice}Cancel		draft
+S:ms003d:0:8:210	> Canceling the download.{n}		draft
+S:ms003d:0:9:6	> AMS data has been found.{n} The protection will be removed and a download attempted.{n}		draft
+S:ms003d:0:9:82	{choice}Execute{choice}Cancel		draft
+S:ms003d:0:9:126	> Canceling the download.{n}		draft
+S:ms003d:0:10:70	> "		draft
+S:ms003d:0:10:79	" has been found.{n}		draft
+S:ms003d:0:10:237	 The protection will be removed and a download attempted.{n}		draft
+S:ms003d:0:10:290	{choice}Execute{choice}Cancel		draft
+S:ms003d:0:10:384	> Canceling the download.{n}		draft
+S:ms003d:0:10:426	> This program is already installed.{n}		draft
+S:ms003d:0:10:480	> A higher version of this program{n} is already installed.{n}		draft
+S:ms003d:0:11:2	> "		draft
+S:ms003d:0:11:12	": DDS data has been found.{n}		draft
+S:ms003d:0:11:61	> The DDS data for "		draft
+S:ms003d:0:11:75	"{n} is already installed.{n}		draft
+S:ms003d:0:11:132	> Insufficient memory. Installation is not possible.{n}		draft
+S:ms003d:0:11:176	 The protection will be removed and a download attempted.{n}		draft
+S:ms003d:0:11:229	{choice}Execute{choice}Cancel		draft
+S:ms003d:0:11:272	> Canceling the download.{n}		draft
+S:ms003d:0:12:2	> No useful data was found.{n}		draft
+S:ms003d:0:13:2	> An information data file has been found.{n} The protection will be removed and the contents displayed.{n}		draft
+S:ms003d:0:13:82	{choice}Execute{choice}Cancel		draft
+S:ms003d:0:13:114	> Please wait a moment		draft
+S:ms003d:0:13:130	{delay-on}...{n}{delay-off}		draft
+S:ms003d:0:13:175	> The protection could not be removed.{n} The contents of the information data file cannot be displayed.{n}		draft
+S:ms003d:0:13:252	> Displaying the contents of the information data file.{n}		draft
+S:ms003d:0:13:308	{choice}Display again{choice}Exit		draft
+S:ms003d:0:13:342	> Canceling the display of the file contents.{n}		draft
+S:ms003d:0:13:386	> Ending the display of the file contents.{n}		draft
+S:ms003d:0:14:2	> Beginning download.{n}		draft
+S:ms003d:0:14:27	Downloading		draft
+S:ms003d:0:14:45	{delay-on}...{n}{delay-off}		draft
+S:ms003d:0:14:90	> The protection could not be removed.{n} The download failed.{n}		draft
+S:ms003d:0:14:151	> Download completed normally.{n}		draft
+S:ms003d:0:15:122	> Report: a 		draft
+S:ms003d:0:15:138	V1		draft
+S:ms003d:0:15:150	V2		draft
+S:ms003d:0:15:162	V3		draft
+S:ms003d:0:15:174	V4		draft
+S:ms003d:0:15:186	V5		draft
+S:ms003d:0:15:190	-type virus program has broken in.{n}		draft
+S:ms003d:0:15:219	> Report: the matching Saver was started and the{n} virus program erased.{n} No system was affected.{n}		draft
+S:ms003d:0:15:331	> Report: an unregistered virus program has broken in.{n}		draft
+S:ms003d:0:15:446	> Report: starting the general-purpose Saver{n} to try to protect each system.{n}		draft
+S:ms003d:0:15:562	> Report: no system was affected.{n}		draft
+S:ms003d:0:16:253	> Report: no system was affected.{n}		draft
+S:ms003d:0:18:0	> Report: the virus program has deleted itself.{n} Checking each system for effects.{n}		draft
+S:ms003d:0:18:82	Checking		draft
+S:ms003d:0:18:100	{delay-on}...{n}{delay-off}		draft
+S:ms003d:0:19:4	> Warning: AMS has been destroyed.{n} It cannot be repaired.{n} The system must be installed again.{n}		draft
+S:ms003d:0:20:4	> Warning: AMS and ANS have been destroyed.{n} They cannot be repaired.{n} The systems must be installed again.{n}		draft
+S:ms003d:0:21:4	> Warning: ANS has been destroyed.{n} It cannot be repaired.{n} The system must be installed again.{n}		draft
+S:ms003d:0:23:28	> Warning: DAS has been destroyed.{n} It cannot be repaired.{n} The system must be installed again.{n}		draft
+S:ms003d:0:24:68	> Warning: the combat programs have been destroyed.{n} They cannot be repaired.{n} The programs must be installed again.{n}		draft
+S:ms003d:0:25:20	> Warning: DCS has been destroyed.{n} It cannot be repaired.{n} The system must be installed again.{n}		draft
+S:ms003d:0:26:7	> Warning: DDS has been destroyed.{n} It cannot be repaired.{n} The system must be installed again.{n}		draft
+S:ms003d:0:27:11	{alt}There is a computer terminal here.{n}It seems it cannot be used without an "Arm Terminal".{n}		draft

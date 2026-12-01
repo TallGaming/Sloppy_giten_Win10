@@ -1,0 +1,493 @@
+id	english	fit	status
+S:ms000e:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms000e:0:1:18	{alt}A demon suddenly appeared before the party.{n}		draft
+S:ms000e:0:1:88	{fast}Demon:{/fast} So this is... 		draft
+S:ms000e:0:1:112	...?{n}		draft
+S:ms000e:0:1:125	{alt}So saying, the demon pointed at 		draft
+S:ms000e:0:1:147	's prone form.{n}		draft
+S:ms000e:0:1:175	{fast}Sonoda:{/fast} That's right. ...But just who are you...?{n}		draft
+S:ms000e:0:1:222	{alt}Sonoda braced himself.{n}		draft
+S:ms000e:0:1:244	{fast}Rui:{/fast} That's right. ...And you... what are you?{n}		draft
+S:ms000e:0:1:284	{fast}Demon:{/fast} ...You're 		draft
+S:ms000e:0:1:306	... aren't you?{n}		draft
+S:ms000e:0:1:329	{choice}Who are you?{choice}Brace for a fight{choice}Wrong person		draft
+S:ms000e:0:1:381	{fast}Demon:{/fast} Whoa there. I've no mind to tangle with you people here.{n}		draft
+S:ms000e:0:1:437	{fast}Demon:{/fast} Playing dumb won't get you anywhere.{n}		draft
+S:ms000e:0:1:474	{fast}Demon:{/fast} I'm only here to deliver a letter from Adonis-sama.{n}Once it's handed over, I've no business with you.{n}		draft
+S:ms000e:0:1:560	{alt}With that, the demon held out an envelope made of white paper,{n}a rare thing these days.{n}		draft
+S:ms000e:0:1:644	Sonoda		draft
+S:ms000e:0:1:654	Rui		draft
+S:ms000e:0:1:656	 took it.{n}		draft
+S:ms000e:0:1:679	{fast}Demon:{/fast} ...So long!{n}		draft
+S:ms000e:0:1:708	{alt}The demon vanished as suddenly as it had appeared.{n}		draft
+S:ms000e:0:1:770	Sonoda		draft
+S:ms000e:0:1:780	Rui		draft
+S:ms000e:0:1:782	 opened the envelope.{n}		draft
+S:ms000e:0:1:810	The letter inside proved to be a written challenge addressed to 		draft
+S:ms000e:0:1:856	.{n}		draft
+S:ms000e:0:1:879	It proposed single combat at the Shinjuku Ground Zero coliseum,{n}to decide which of the two was the stronger.{n}		draft
+S:ms000e:0:1:983	What is more, this was written in a corner of the page...{n}		draft
+S:ms000e:0:1:1036	{fast}Sonoda:{/fast} 		draft
+S:ms000e:0:1:1049	Hey! Take a look at this!!{n}		draft
+S:ms000e:0:1:1082	{alt}Sonoda, reading alongside,		draft
+S:ms000e:0:1:1107	...What?!{n}		draft
+S:ms000e:0:1:1126	{alt}Sonoda's face stiffened as his eyes reached the postscript.{n}		draft
+S:ms000e:0:1:1173	{fast}Rui:{/fast} 		draft
+S:ms000e:0:1:1186	Wait, look here...!{n}		draft
+S:ms000e:0:1:1209	{alt}Rui, reading alongside,		draft
+S:ms000e:0:1:1234	...?!{n}		draft
+S:ms000e:0:1:1247	{alt}Rui's eyes narrowed as they reached the postscript.{n}		draft
+S:ms000e:0:1:1291	 pointed to a corner of the page and called out.{n}This is what was written there...{n}		draft
+S:ms000e:0:1:1353	P.S. Should you decline and fail to appear at Ground Zero, then every day{n}one bystander will be crucified and set before the coliseum entrance...{n}		draft
+S:ms000e:0:1:1466	{fast}Sonoda:{/fast} Damn!! Of all the despicable...!{n}		draft
+S:ms000e:0:1:1509	{fast}Sonoda:{/fast} 		draft
+S:ms000e:0:1:1528	. Looks like we've got no choice but to accept now.{n}It isn't that far from here to Ground Zero.{n}		draft
+S:ms000e:0:1:1610	{fast}Sonoda:{/fast} Let's head for Ground Zero right now,{n}before a single person ends up crucified!!{n}		draft
+S:ms000e:0:1:1678	This leaves us no choice but to accept the challenge!!{n}		draft
+S:ms000e:0:1:1721	{fast}Sonoda:{/fast} 		draft
+S:ms000e:0:1:1740	 and Rui		draft
+S:ms000e:0:1:1744	 must be patched up first,{n}and then it's straight to Ground Zero...!{n}		draft
+S:ms000e:0:1:1789	{fast}Rui:{/fast} ...Hmph... What a cowardly trick to use...{n}		draft
+S:ms000e:0:1:1834	{fast}Rui:{/fast} 		draft
+S:ms000e:0:1:1853	. It looks as if we've been left no choice but to accept.{n}		draft
+S:ms000e:0:1:1910	{fast}Rui:{/fast} He certainly knows how to be a nuisance!{n}		draft
+S:ms000e:0:1:1949	{fast}Rui:{/fast} Come on, let's just get over there and finish him off, quick!{n}		draft
+S:ms000e:0:1:2015	Well, isn't he making a fine nuisance of himself...?{n}		draft
+S:ms000e:0:1:2052	{fast}Rui:{/fast} 		draft
+S:ms000e:0:1:2071	 and Sonoda-kun		draft
+S:ms000e:0:1:2077	 should be patched up first,{n}and then it's best to head for Ground Zero...{n}		draft
+S:ms000e:0:1:2127	{alt}It seems there is no longer any choice but to accept the challenge...{n}		draft
+S:ms000e:0:1:2176	But first, Rui and Sonoda must be treated...{n}		draft
+S:ms000e:0:1:2267	{fast}Man's Voice:{/fast} Aaaaaaaagh!!!{n}		draft
+S:ms000e:0:1:2306	{fast}Sonoda:{/fast} What was that scream just now?!{n}		draft
+S:ms000e:0:1:2341	{fast}Beast's Voice:{/fast} Awooooooooo!!{n}		draft
+S:ms000e:0:1:2392	{fast}Sonoda:{/fast} It came from above!{n}		draft
+S:ms000e:0:1:2419	, let's hurry!!{n}		draft
+S:ms000e:0:1:2471	{fast}Rui:{/fast} Taking Mei-chan in is all very well, but...{n}where are we to stay until the full moon has passed...?{n}		draft
+S:ms000e:0:1:2557	{fast}Rui:{/fast} In her condition, a long journey is out of the question...{n}		draft
+S:ms000e:0:1:2600	{fast}Rui:{/fast} And on top of that, Sonoda-kun and 		draft
+S:ms000e:0:1:2630	 are in this state.{n}		draft
+S:ms000e:0:1:2643	Is there anywhere nearby where we could settle in...?{n}		draft
+S:ms000e:0:1:2680	{fast}Mei:{/fast} ...Onee-chan. My Onii-chan told me about a place once.{n}		draft
+S:ms000e:0:1:2743	{fast}Rui:{/fast} Hm?{n}		draft
+S:ms000e:0:1:2762	{fast}Mei:{/fast} Um, there's a temple called Kishimojin in a place called Zoshigaya.{n}And he said the priest there is kind...{n}		draft
+S:ms000e:0:1:2862	{fast}Rui:{/fast} Kishimojin...{n}		draft
+S:ms000e:0:1:2889	{fast}Rui:{/fast} Yes, all right. Let's go to Kishimojin.{n}		draft
+S:ms000e:0:1:2941	{fast}Rui:{/fast} Taking Mei-chan in is all very well,{n}but where do you mean to stay until the full moon has passed?{n}		draft
+S:ms000e:0:1:3010	{fast}Rui:{/fast} In her condition, we can't very well keep traveling.{n}		draft
+S:ms000e:0:1:3070	{fast}Sonoda:{/fast} ...That's it! An acquaintance of mine should be at Kishimojin.{n}Let's ask them to put us up until the full moon has passed!{n}		draft
+S:ms000e:0:1:3162	{fast}Rui:{/fast} Then that will do.{n}Let's get going.{n}		draft
+S:ms000e:0:1:3211	{fast}Rui:{/fast} Isn't there somewhere we could settle in?{n}		draft
+S:ms000e:0:1:3272	{choice}What about My Citee?{choice}Hmm. What to do		draft
+S:ms000e:0:1:3322	{fast}Rui:{/fast} No. Not there.{n}Think about it. We were cast out of Pentagramma, remember?{n}		draft
+S:ms000e:0:1:3394	{fast}Rui:{/fast} ...Well, less cast out than executed and dead, as far as they know.{n}		draft
+S:ms000e:0:1:3457	{fast}Rui:{/fast} There are plenty of Pentagramma members there. Who knows when they{n}might sniff us out and make trouble for us.{n}		draft
+S:ms000e:0:1:3554	{alt}Somewhere nearby to settle in...{n}		draft
+S:ms000e:0:1:3583	Raised in a shelter, 		draft
+S:ms000e:0:1:3597	 knew of no such place.{n}		draft
+S:ms000e:0:1:3642	{fast}Sonoda:{/fast} Taking Mei-chan in is all very well, but...{n}a long journey is beyond her in that condition...{n}		draft
+S:ms000e:0:1:3710	{fast}Sonoda:{/fast} Somewhere close where we can settle in...{n}		draft
+S:ms000e:0:1:3746	{fast}Sonoda:{/fast} That's it! Kishimojin!{n}I've got a friend there!{n}		draft
+S:ms000e:0:1:3808	{fast}Sonoda:{/fast} Let's have Kishimojin put us up until the full moon has passed.{n}Now that it's settled, let's get moving.{n}		draft
+S:ms000e:0:1:3892	{fast}Sonoda:{/fast} We've got to let Mei-chan rest soon!{n}And they may be able to treat Rui there, too.{n}		draft
+S:ms000e:0:1:3975	{alt}Taking Mei in is all very well, but where is there to stay{n}until the next full moon has passed...?{n}		draft
+S:ms000e:0:1:4071	{choice}My Citee{choice}Somewhere far away{choice}What to do...		draft
+S:ms000e:0:1:4129	The nearest place would be My Citee...{n}		draft
+S:ms000e:0:1:4168	But there are many Resistance people in My Citee.{n}Officially executed or not, trouble could come at any time.{n}		draft
+S:ms000e:0:1:4270	My Citee is best avoided...{n}		draft
+S:ms000e:0:1:4308	Somewhere far away... 		draft
+S:ms000e:0:1:4328	 weighed the idea,{n}but, shelter-raised, 		draft
+S:ms000e:0:1:4356	 could not easily think of a suitable place.{n}		draft
+S:ms000e:0:1:4406	Besides, a long journey would be too much for Mei...{n}		draft
+S:ms000e:0:1:4450	Raised in a shelter, 		draft
+S:ms000e:0:1:4464	 was hardly going to think{n}of a good place that easily...{n}		draft
+S:ms000e:0:1:4524	 was still at a loss when Mei spoke up.{n}		draft
+S:ms000e:0:1:4565	{fast}Mei:{/fast} ...		draft
+S:ms000e:0:1:4583	-oniichan. My Onii-chan told me about a place once.{n}		draft
+S:ms000e:0:1:4634	{fast}Mei:{/fast} There's a temple called Kishimojin in a place called Zoshigaya,{n}and he said the priest there is a kind man.{n}		draft
+S:ms000e:0:1:4734	{alt}Kishimojin should be within reach, even in Mei's condition.{n}		draft
+S:ms000e:0:1:4777	With nowhere in particular to go, 		draft
+S:ms000e:0:1:4803	 took Mei's word{n}and decided to head for Kishimojin.{n}		draft
+S:ms000e:0:1:4855	{fast}Sonoda:{/fast} Now, where to spend the time until the next full moon...{n}		draft
+S:ms000e:0:1:4908	{fast}Sonoda:{/fast} A long journey is out of the question in Mei-chan's condition...{n}		draft
+S:ms000e:0:1:4960	{fast}Sonoda:{/fast} That's it! I know just the place!{n}I should have a friend at Kishimojin,{n}and Rui and 		draft
+S:ms000e:0:1:5027	 may be able to get treated there.{n}		draft
+S:ms000e:0:1:5060	{fast}Sonoda:{/fast} Mei-chan. You can hold out until we get there, can't you?{n}		draft
+S:ms000e:0:1:5109	{fast}Mei:{/fast} Uh-huh!{n}		draft
+S:ms000e:0:1:5132	{fast}Sonoda:{/fast} All right! Then let's get there fast!{n}		draft
+S:ms000e:0:1:5318	{fast}Beast's Voice:{/fast} Awooooooooo...{n}		draft
+S:ms000e:0:1:5371	{alt}From somewhere came a sound like the howl of a beast.{n}		draft
+S:ms000e:0:2:5	{fast}Beast's Voice:{/fast} Awooooooooo...{n}		draft
+S:ms000e:0:2:58	{alt}From somewhere came a sound like the howl of a beast.{n}		draft
+S:ms000e:0:3:8	{fast}Beast's Voice:{/fast} Awooooooooo...{n}		draft
+S:ms000e:0:3:61	{alt}From somewhere came a sound like the howl of a beast.{n}		draft
+S:ms000e:0:3:120	{alt}For an instant, a great black shadow crossed the passage ahead!!{n}		draft
+S:ms000e:0:3:174	{fast}Sonoda:{/fast} What was that just now?!{n}Damn, just what is lurking in this place?!{n}		draft
+S:ms000e:0:3:250	{fast}Rui:{/fast} What...? Just now... What on earth is lurking in here?!{n}		draft
+S:ms000e:0:7:8	{alt}From beyond the door comes the sound of a man sobbing...{n}		draft
+S:ms000e:0:7:64	{fast}Sonoda:{/fast} It's coming from here, just as I thought.{n}		draft
+S:ms000e:0:7:97	, we're going in!!{n}		draft
+S:ms000e:0:7:117	The howling and the rest must have been coming from here, too.{n}		draft
+S:ms000e:0:7:160	 stepped into the room.{n}		draft
+S:ms000e:0:10:25	A small noise came from the back of the room.{n}		draft
+S:ms000e:0:10:66	{fast}Sonoda:{/fast} Who's there?!{n}		draft
+S:ms000e:0:10:97	{fast}Rui:{/fast} Who...?!{n}		draft
+S:ms000e:0:10:123	{/alt}> What will you do?{n}		draft
+S:ms000e:0:10:150	{choice}Who's there?!{choice}Hellooo, anyone home?		draft
+S:ms000e:0:10:194	{alt}Facing the direction of the noise, 		draft
+S:ms000e:0:10:237	Sonoda		draft
+S:ms000e:0:10:242	Rui		draft
+S:ms000e:0:10:244	 called out.{n}		draft
+S:ms000e:0:10:259	{alt}And then... a frightened-looking little girl peeped out from the shadows.{n}		draft
+S:ms000e:0:10:340	{fast}Little Girl:{/fast} ............{n}		draft
+S:ms000e:0:10:365	{alt}The girl stood stock-still, staring at the party with frightened eyes...{n}		draft
+S:ms000e:0:10:426	{fast}Sonoda:{/fast} Hey there... What are you doing in a place like this?{n}		draft
+S:ms000e:0:10:466	{fast}Rui:{/fast} ...? What is such a small child doing in a place like this...{n}		draft
+S:ms000e:0:10:513	{fast}Rui:{/fast} What's the matter...? In a place like this...{n}		draft
+S:ms000e:0:10:551	{/alt}> What will you do?{n}		draft
+S:ms000e:0:10:578	{choice}Speak to her gently{choice}Ignore her		draft
+S:ms000e:0:10:630	 spoke gently, so as not to frighten the girl any further.{n}		draft
+S:ms000e:0:10:683	{fast}Little Girl:{/fast} ............{n}		draft
+S:ms000e:0:10:713	{fast}Sonoda:{/fast} Do you live here?{n}		draft
+S:ms000e:0:10:756	{fast}Rui:{/fast} Do you live here?{n}		draft
+S:ms000e:0:10:784	{alt}The girl said nothing.{n}		draft
+S:ms000e:0:10:824	 found it a bother and decided to ignore the girl.{n}		draft
+S:ms000e:0:10:876	{alt}The girl turned on her heel and vanished into the back again.{n}		draft
+S:ms000e:0:10:925	Then, from the back, the girl's voice could be heard speaking to someone.{n}		draft
+S:ms000e:0:10:982	{fast}Little Girl:{/fast} Onii-chan... Kazumi-oniichan!!{n}		draft
+S:ms000e:0:10:1029	{fast}Man:{/fast} ...What is it, Mei?{n}		draft
+S:ms000e:0:10:1062	{fast}Kazumi:{/fast} You're supposed to be lying down.{n}If you have another attack, you're the one who suffers...{n}		draft
+S:ms000e:0:10:1138	{fast}Mei:{/fast} ...Never mind that. I think we have visitors.{n}		draft
+S:ms000e:0:10:1179	{fast}Kazumi:{/fast} ...Visitors...?{n}		draft
+S:ms000e:0:10:1212	{fast}Sonoda:{/fast} Looks like there's someone else here...{n}		draft
+S:ms000e:0:10:1253	{fast}Rui:{/fast} It seems there's someone else here...{n}		draft
+S:ms000e:0:10:1285	{alt}It seems someone else is here...{n}		draft
+S:ms000e:0:10:1340	{fast}Kazumi:{/fast} ...Who are you people?{n}		draft
+S:ms000e:0:10:1369	{alt}The man fixed the party with a sharp look and spoke flatly.{n}		draft
+S:ms000e:0:10:1434	{fast}Sonoda:{/fast} We're not anyone suspicious, I promise...{n}I'm Sonoda. And this is...{n}		draft
+S:ms000e:0:10:1493	{fast}Rui:{/fast} We're not suspicious people.{n}We were only...{n}		draft
+S:ms000e:0:10:1541	But the man showed not the slightest interest.{n}		draft
+S:ms000e:0:10:1579	Sonoda		draft
+S:ms000e:0:10:1584	Rui		draft
+S:ms000e:0:10:1586	 was cut off mid-sentence by the man's rough words.{n}		draft
+S:ms000e:0:10:1634	{/alt}> What will you do?{n}		draft
+S:ms000e:0:10:1655	{choice}Fumble for words{choice}Introduce yourself		draft
+S:ms000e:0:10:1707	, at a loss for an answer, fumbled for words.{n}		draft
+S:ms000e:0:10:1757	 began with an introduction, then turned to Sonoda and Rui.{n}		draft
+S:ms000e:0:10:1818	But the man showed not the slightest interest.{n}		draft
+S:ms000e:0:10:1857	 was cut off mid-sentence by the man's rough words.{n}		draft
+S:ms000e:0:10:1902	{fast}Kazumi:{/fast} ...I have no business with you people.{n}		draft
+S:ms000e:0:10:1939	{fast}Kazumi:{/fast} You're not wanted here... Go away!!{n}		draft
+S:ms000e:0:10:1974	{alt}The man's words left no room for a reply.{n}		draft
+S:ms000e:0:10:2017	The party had no choice but to leave the room.{n}		draft
+S:ms000e:0:10:2058	A small noise came from the back, and a pretty little girl darted out.{n}		draft
+S:ms000e:0:10:2145	{fast}Little Girl:{/fast} Onii-chan? Kazumi-oniichan, is that you?!{n}		draft
+S:ms000e:0:10:2196	{fast}Little Girl:{/fast} ...Oh?!{n}		draft
+S:ms000e:0:10:2225	{alt}The girl had apparently taken the party's arrival for her brother's return.{n}		draft
+S:ms000e:0:10:2296	Seeing her mistake, she went rigid at once, her face tight with fear.{n}		draft
+S:ms000e:0:10:2381	{fast}Sonoda:{/fast} Hey, what are you doing in a place like this...?{n}		draft
+S:ms000e:0:10:2419	{fast}Rui:{/fast} What are you doing in a place like this...?{n}		draft
+S:ms000e:0:10:2453	{/alt}> What will you do?{n}		draft
+S:ms000e:0:10:2474	{choice}Speak to her gently{choice}Ignore her		draft
+S:ms000e:0:10:2526	 spoke gently, so as not to frighten the girl any further.{n}		draft
+S:ms000e:0:10:2579	{fast}Little Girl:{/fast} ............{n}		draft
+S:ms000e:0:10:2609	{fast}Sonoda:{/fast} Do you live here?{n}		draft
+S:ms000e:0:10:2648	{fast}Sonoda:{/fast} And... what's your name?{n}		draft
+S:ms000e:0:10:2683	{fast}Rui:{/fast} Do you live here?{n}		draft
+S:ms000e:0:10:2714	{fast}Rui:{/fast} You... what's your name?{n}		draft
+S:ms000e:0:10:2744	{alt}The girl stayed silent, as if afraid...{n}		draft
+S:ms000e:0:10:2789	{choice}Ask her name{choice}Ignore her		draft
+S:ms000e:0:10:2840	 found it a bother and decided to ignore the girl.{n}		draft
+S:ms000e:0:10:2894	 found it a bother and decided to ignore the girl.{n}		draft
+S:ms000e:0:10:2935	{fast}Little Girl:{/fast} ...Onii-chan, why did you come to see Mei...?{n}		draft
+S:ms000e:0:10:2992	{alt}It seems the girl's name is Mei.{n}		draft
+S:ms000e:0:10:3049	{choice}Speak to her gently{choice}Keep ignoring her		draft
+S:ms000e:0:10:3101	 went on ignoring the girl... Mei.{n}		draft
+S:ms000e:0:10:3138	Faced with 		draft
+S:ms000e:0:10:3152	's coldness, Mei stayed stiff and frightened.{n}		draft
+S:ms000e:0:10:3203	But soon her face turned earnest, and looking straight at 		draft
+S:ms000e:0:10:3243	,{n}she said...{n}		draft
+S:ms000e:0:10:3278	{alt}Her frightened look did not change,{n}but in a faint voice the girl answered 		draft
+S:ms000e:0:10:3334	Sonoda		draft
+S:ms000e:0:10:3344	Rui		draft
+S:ms000e:0:10:3355	's question.{n}		draft
+S:ms000e:0:10:3380	{fast}Little Girl:{/fast} ...Mei.{n}		draft
+S:ms000e:0:10:3412	{fast}Sonoda:{/fast} So your name is Mei-chan.{n}We're not here to do anything to you. We just...{n}		draft
+S:ms000e:0:10:3496	{fast}Rui:{/fast} So you're Mei-chan.{n}We aren't here to do anything to you. We only...{n}		draft
+S:ms000e:0:10:3577	{alt}Having answered, the girl at once turned earnest and spoke.{n}		draft
+S:ms000e:0:10:3627	{alt}The girl cut 		draft
+S:ms000e:0:10:3640	Sonoda		draft
+S:ms000e:0:10:3645	Rui		draft
+S:ms000e:0:10:3647	 short and spoke with an earnest look.{n}		draft
+S:ms000e:0:10:3686	{fast}Mei:{/fast} On the day of the full moon... you mustn't come here...!{n}		draft
+S:ms000e:0:10:3731	Hurry... Please hurry and go...!{n}		draft
+S:ms000e:0:10:3759	{fast}Sonoda:{/fast} 		draft
+S:ms000e:0:10:3775	{fast}Rui:{/fast} 		draft
+S:ms000e:0:10:3800	{choice}Why?{choice}Then I'll go		draft
+S:ms000e:0:10:3842	 chose simply to do as told.{n}		draft
+S:ms000e:0:10:3877	{fast}Mei:{/fast} ...Please... leave here, quickly...!{n}...Onii-chan will be back...{n}		draft
+S:ms000e:0:10:3955	 left the room, followed by Mei's voice{n}doing its best to sound firm.{n}		draft
+S:ms000e:0:10:4005	But... why is that?{n}		draft
+S:ms000e:0:10:4033	Sonoda		draft
+S:ms000e:0:10:4043	Rui		draft
+S:ms000e:0:10:4054	 turned to Mei and asked in a gentle tone.{n}		draft
+S:ms000e:0:10:4099	Instead of answering, Mei shook her head.{n}		draft
+S:ms000e:0:10:4149	{fast}Sonoda:{/fast} ...You mean you can't tell us why?{n}		draft
+S:ms000e:0:10:4190	{fast}Rui:{/fast} ...You can't tell us why...?{n}		draft
+S:ms000e:0:10:4223	{fast}Mei:{/fast} ...Please go... Please... I'm begging you...{n}...Onii-chan... will come back...{n}		draft
+S:ms000e:0:10:4298	{fast}Sonoda:{/fast} That brother of yours...		draft
+S:ms000e:0:10:4324	{n}He's the one you called Kazumi a moment ago, isn't he?{n}		draft
+S:ms000e:0:10:4353	{fast}Sonoda:{/fast} Does it have something to do with your brother?{n}		draft
+S:ms000e:0:10:4400	{alt}Sonoda		draft
+S:ms000e:0:10:4412	{fast}Rui:{/fast} Your brother...?{n}		draft
+S:ms000e:0:10:4439	The one you called Kazumi a moment ago.{n}		draft
+S:ms000e:0:10:4466	{fast}Rui:{/fast} Could it have something to do with that brother of yours?{n}		draft
+S:ms000e:0:10:4519	{alt}Rui		draft
+S:ms000e:0:10:4540	{choice}Is it about your brother?{choice}Leave quietly		draft
+S:ms000e:0:10:4594	{alt}Asking anything more would be pointless.{n}		draft
+S:ms000e:0:10:4629	 did as Mei said and left the room.{n}		draft
+S:ms000e:0:10:4659	{alt}Onii-chan...{n}		draft
+S:ms000e:0:10:4678	That must be the person called Kazumi whom Mei mentioned earlier.{n}		draft
+S:ms000e:0:10:4727	 asked whether it had something to do with that person.{n}		draft
+S:ms000e:0:10:4776	's question made Mei's face stiffen before their eyes.{n}		draft
+S:ms000e:0:10:4835	Then she clenched both fists tight and, in a voice that was all she could{n}muster yet only a little louder than before,{n}said to 		draft
+S:ms000e:0:10:4926	 and the others:{n}		draft
+S:ms000e:0:10:4949	{fast}Mei:{/fast} Anyway, please, hurry up and get out of here!!{n}		draft
+S:ms000e:0:10:5000	{fast}Mei:{/fast} ...Get out! Don't come here!!{n}		draft
+S:ms000e:0:10:5054	{fast}Sonoda:{/fast} H-hey, wait...{n}		draft
+S:ms000e:0:10:5089	{fast}Rui:{/fast} W-wait, hold o...{n}		draft
+S:ms000e:0:10:5130	 and the others were driven out of the room by the girl.{n}		draft
+S:ms000e:0:10:5189	{fast}Little Girl:{/fast} ...Kff, kff... Koff... Koff, koff...{n}		draft
+S:ms000e:0:10:5240	{alt}The girl suddenly broke into a painful fit of coughing.{n}		draft
+S:ms000e:0:10:5288	{fast}Sonoda:{/fast} Are you all right?{n}		draft
+S:ms000e:0:10:5319	{fast}Rui:{/fast} Hey... are you all right...?{n}		draft
+S:ms000e:0:10:5348	{alt}Just then the door behind them opened and a tall man came in, vacant-eyed.{n}Without a glance at the party, he walked slowly toward the girl.{n}		draft
+S:ms000e:0:10:5500	{fast}Man:{/fast} ...Me... i...{n}		draft
+S:ms000e:0:10:5529	{fast}Mei:{/fast} ...Kazumi... onii... chan... Koff, koff...{n}		draft
+S:ms000e:0:10:5578	{alt}At the sight of the coughing girl, the man spoke to her{n}as though he had suddenly come back to his senses.{n}		draft
+S:ms000e:0:10:5657	{fast}Kazumi:{/fast} Ah...! What's wrong, Mei?! Another attack?!{n}		draft
+S:ms000e:0:10:5704	{fast}Mei:{/fast} ...Uh... Koff, koff, koff!!{n}		draft
+S:ms000e:0:10:5745	{fast}Kazumi:{/fast} Mei, don't talk.{n}I'll get your medicine now... Go to your futon and lie down.{n}		draft
+S:ms000e:0:10:5817	{fast}Mei:{/fast} Okay...{n}		draft
+S:ms000e:0:10:5870	{alt}Coughing painfully, the girl disappeared into the back.{n}		draft
+S:ms000e:0:10:5927	The man fixed a sharp glare on 		draft
+S:ms000e:0:10:5945	 and the others{n}and shouted in open anger.{n}		draft
+S:ms000e:0:10:5980	{fast}Kazumi:{/fast} ...Who are you people...? What were you doing here?!{n}		draft
+S:ms000e:0:10:6036	{fast}Sonoda:{/fast} Uh, we were...{n}		draft
+S:ms000e:0:10:6075	{fast}Rui:{/fast} We weren't doing anything...{n}		draft
+S:ms000e:0:10:6119	{choice}Nothing in particular{choice}Introduce yourself first		draft
+S:ms000e:0:10:6165	{fast}Kazumi:{/fast} Shut up!!{n}		draft
+S:ms000e:0:10:6192	{alt}The man roughly shoved 		draft
+S:ms000e:0:10:6204	 and the others away.{n}		draft
+S:ms000e:0:10:6238	{fast}Sonoda:{/fast} What are you doing?!{n}		draft
+S:ms000e:0:10:6265	{fast}Rui:{/fast} Wha-! What do you think you're doing?!{n}		draft
+S:ms000e:0:10:6300	{fast}Kazumi:{/fast} Get out of here, now!! If you don't, I'll kill the lot of you!!{n}		draft
+S:ms000e:0:10:6369	{alt}The man's fury was such that words were plainly useless.{n}		draft
+S:ms000e:0:10:6440	 and the others had no choice but to leave the room.{n}		draft
+S:ms000e:0:11:72	{fast}Mei:{/fast} Ah...!{n}		draft
+S:ms000e:0:11:97	{fast}Kazumi:{/fast} You people again!{n}		draft
+S:ms000e:0:11:126	{fast}Kazumi:{/fast} I told you to leave... Are your ears just for show?!{n}		draft
+S:ms000e:0:11:179	{fast}Kazumi:{/fast} I have no business with the likes of you... Get out!!{n}		draft
+S:ms000e:0:11:238	 and the others were thrown out.{n}		draft
+S:ms000e:0:11:284	{fast}Mei:{/fast} Why...{n}		draft
+S:ms000e:0:11:309	{fast}Mei:{/fast} Please! Please get out!{n}		draft
+S:ms000e:0:11:350	{fast}Mei:{/fast} Hurry... Get away from here!!{n}		draft
+S:ms000e:0:11:393	 and the others were driven out of the room by the girl.{n}		draft
+S:ms000e:0:12:40	{fast}Mei:{/fast} Oh, it's you...{n}		draft
+S:ms000e:0:12:79	 and the others' visit seemed to startle Mei, and to scare her.{n}		draft
+S:ms000e:0:12:133	{/alt}> What will you do?{n}		draft
+S:ms000e:0:12:160	{choice}Tell a joke{choice}Say hello		draft
+S:ms000e:0:12:208	{fast}Sonoda:{/fast} Hey there, Mei-chan. Hello.{n}		draft
+S:ms000e:0:12:251	Do you remember us, I wonder...?{n}		draft
+S:ms000e:0:12:290	{fast}Sonoda:{/fast} Your brother doesn't seem to like us much, but here we are again!{n}		draft
+S:ms000e:0:12:360	{fast}Rui:{/fast} Mei-chan. Hello!{n}Do you remember us?{n}		draft
+S:ms000e:0:12:424	{fast}Rui:{/fast} Your brother doesn't seem to like us, but we came again anyway...{n}		draft
+S:ms000e:0:12:506	 told a joke to put the frightened Mei at ease.{n}		draft
+S:ms000e:0:12:562	 gave a cheerful hello to put the frightened Mei at ease.{n}		draft
+S:ms000e:0:12:612	{fast}Mei:{/fast} ......		draft
+S:ms000e:0:12:630	 Tee hee hee!{n}		draft
+S:ms000e:0:12:651	{alt}Taken by surprise, Mei looked blank for a moment,{n}then broke into a laugh like the tinkling of a bell.{n}		draft
+S:ms000e:0:12:735	What a relief... Whatever else, Mei had clearly liked it.{n}		draft
+S:ms000e:0:12:791	{/alt}> What will you do?{n}		draft
+S:ms000e:0:12:818	{choice}Ask about her brother Kazumi{choice}Ask about Mei		draft
+S:ms000e:0:12:876	{fast}Sonoda:{/fast} You're cute when you smile, too.{n}By the way... what does your brother do?{n}		draft
+S:ms000e:0:12:939	{fast}Rui:{/fast} Hee hee... How cute you are.{n}		draft
+S:ms000e:0:12:976	{fast}Rui:{/fast} Mei-chan, you live with your brother, don't you?{n}What does he do?{n}		draft
+S:ms000e:0:12:1075	 asked about Kazumi, who seemed to be Mei's brother.{n}		draft
+S:ms000e:0:12:1122	{fast}Mei:{/fast} ............{n}		draft
+S:ms000e:0:12:1145	{alt}The moment the question was asked, Mei's face went hard and stiff again.{n}		draft
+S:ms000e:0:12:1201	{/alt}> What will you do?{n}		draft
+S:ms000e:0:12:1222	{choice}Ask about Mei{choice}Press further		draft
+S:ms000e:0:12:1276	{fast}Sonoda:{/fast} You'd rather not be asked...?{n}		draft
+S:ms000e:0:12:1313	{fast}Sonoda:{/fast} Then you don't have to answer.{n}		draft
+S:ms000e:0:12:1354	{fast}Sonoda:{/fast} Hmm. Then how old are you now, Mei-chan?{n}		draft
+S:ms000e:0:12:1402	{fast}Rui:{/fast} Eh... Oh, what's the matter...?{n}		draft
+S:ms000e:0:12:1439	{fast}Rui:{/fast} ...Well, never mind.{n}Then... how old are you now, Mei-chan?{n}		draft
+S:ms000e:0:12:1506	{alt}That seemed to have been the wrong thing to ask.{n}With little choice, 		draft
+S:ms000e:0:12:1565	 changed the subject to Mei herself.{n}		draft
+S:ms000e:0:12:1605	{alt}That seemed to have been the wrong thing to ask.{n}Even so, 		draft
+S:ms000e:0:12:1650	 went on asking about Kazumi.{n}		draft
+S:ms000e:0:12:1681	Surely he isn't doing anything so bad it can't be spoken of...{n}		draft
+S:ms000e:0:12:1728	{fast}Mei:{/fast} ...Onii-chan isn't bad.{n}		draft
+S:ms000e:0:12:1773	{fast}Mei:{/fast} ...Onii-chan is really, really nice to me!{n}		draft
+S:ms000e:0:12:1830	{alt}Just as Mei finished saying so, Kazumi appeared from behind.{n}		draft
+S:ms000e:0:12:1892	 started by asking how old Mei was.{n}		draft
+S:ms000e:0:12:1929	{fast}Mei:{/fast} ...I don't know...{n}		draft
+S:ms000e:0:12:1958	{alt}Mei gave that answer with a bewildered look.{n}		draft
+S:ms000e:0:12:2000	{/alt}> What will you do?{n}		draft
+S:ms000e:0:12:2021	{choice}Why?{choice}Let it pass		draft
+S:ms000e:0:12:2071	{fast}Sonoda:{/fast} Huh...?{n}		draft
+S:ms000e:0:12:2094	{fast}Sonoda:{/fast} ...I see...{n}		draft
+S:ms000e:0:12:2118	{fast}Rui:{/fast} What...? Why not?{n}		draft
+S:ms000e:0:12:2152	{alt}Puzzled by Mei's odd answer, 		draft
+S:ms000e:0:12:2184	 asked why.{n}		draft
+S:ms000e:0:12:2212	{alt}Not to know one's own age... What an odd thing to say...{n}		draft
+S:ms000e:0:12:2259	Seeing no point in taking it seriously, 		draft
+S:ms000e:0:12:2299	 let Mei's words pass.{n}		draft
+S:ms000e:0:12:2336	{fast}Mei:{/fast} ...Because I just don't know...{n}		draft
+S:ms000e:0:12:2383	{alt}Mei said it looking close to tears.{n}		draft
+S:ms000e:0:12:2426	Just as Mei finished speaking, Kazumi appeared from behind.{n}		draft
+S:ms000e:0:12:2501	{fast}Kazumi:{/fast} You people again!{n}		draft
+S:ms000e:0:12:2530	{fast}Mei:{/fast} Onii-chan...{n}		draft
+S:ms000e:0:12:2559	{fast}Kazumi:{/fast} Mei, haven't I told you too, over and over?!{n}		draft
+S:ms000e:0:12:2604	{fast}Kazumi:{/fast} Don't talk to people you don't know!{n}And you should be lying down! Get back to your futon, now!{n}		draft
+S:ms000e:0:12:2686	{fast}Mei:{/fast} ...I'm sorry...{n}		draft
+S:ms000e:0:12:2721	{alt}Mei hung her head and went off into the back.{n}		draft
+S:ms000e:0:12:2764	{fast}Kazumi:{/fast} You people just don't give up, do you!{n}What reason do you have to go sniffing around us?!{n}		draft
+S:ms000e:0:12:2861	{choice}Why do you think thaaat?{choice}Because you're suspicious		draft
+S:ms000e:0:12:2920	{fast}Sonoda:{/fast} ...Why... do you think that?{n}		draft
+S:ms000e:0:12:2954	{fast}Rui:{/fast} ...Now why would you think that...?{n}		draft
+S:ms000e:0:12:2997	{fast}Kazumi:{/fast} ......		draft
+S:ms000e:0:12:3013	 Because you keep on coming here and asking!{n}		draft
+S:ms000e:0:12:3054	{fast}Kazumi:{/fast} If that's not it, then leave us alone!!{n}		draft
+S:ms000e:0:12:3107	 and the others were thrown out of the room.{n}		draft
+S:ms000e:0:12:3139	......		draft
+S:ms000e:0:12:3147	 That's enough already!{n}		draft
+S:ms000e:0:12:3170	{fast}Kazumi:{/fast} My sister has bad lungs. She needs rest and quiet as it is...{n}		draft
+S:ms000e:0:12:3229	Being dragged about by your idle curiosity is more than we need!{n}		draft
+S:ms000e:0:12:3286	{fast}Kazumi:{/fast} Just leave us alone!!{n}		draft
+S:ms000e:0:12:3347	{fast}Mei:{/fast} Onii-chan? Kazumi-oniichan, is that you?!{n}		draft
+S:ms000e:0:12:3396	{fast}Mei:{/fast} ...Oh?!{n}		draft
+S:ms000e:0:12:3423	{alt}Mei had apparently taken the party's arrival for her brother's return.{n}		draft
+S:ms000e:0:12:3486	Seeing her mistake, she went rigid at once, her face tight with fear.{n}		draft
+S:ms000e:0:12:3561	{fast}Mei:{/fast} On the day of the full moon... you mustn't come here...!{n}		draft
+S:ms000e:0:12:3606	Hurry... Please hurry and go...!{n}		draft
+S:ms000e:0:12:3629	{alt}With that, Mei pushed the party out of the room.{n}		draft
+S:ms000e:0:12:3680	The party had no choice but to leave the room.{n}		draft
+S:ms000e:0:12:3741	{fast}Kazumi:{/fast} ...The full moon... If only the full moon never came... I...{n}		draft
+S:ms000e:0:12:3788	{alt}Kazumi held his head in both hands, muttering on and on.{n}		draft
+S:ms000e:0:12:3848	{/alt}> What will you do?{n}		draft
+S:ms000e:0:12:3875	{choice}Speak to him{choice}Leave him be		draft
+S:ms000e:0:12:3923	{fast}Sonoda:{/fast} Hey?! What's wrong? Hey!{n}		draft
+S:ms000e:0:12:3969	{fast}Rui:{/fast} ...This man...?{n}		draft
+S:ms000e:0:12:3994	{fast}Rui:{/fast} ...It seems there's no use talking to him now...{n}		draft
+S:ms000e:0:12:4042	{alt}Kazumi was plainly not himself; 		draft
+S:ms000e:0:12:4070	 tried speaking to him.{n}		draft
+S:ms000e:0:12:4095	{fast}Kazumi:{/fast} ...At this rate... even Mei, I'll... Mei... Mei...{n}		draft
+S:ms000e:0:12:4144	{alt}Kazumi did not seem to hear a word that was said to him.{n}		draft
+S:ms000e:0:12:4193	The party gave up and left the room.{n}		draft
+S:ms000e:0:12:4227	{alt}With Kazumi plainly not himself, the party gave up on talking{n}and quietly left the room.{n}		draft
+S:ms000e:0:13:45	{fast}Kazumi:{/fast} I told you to leave us alone!!{n}		draft
+S:ms000e:0:13:90	{fast}Kazumi:{/fast} The likes of you... could never understand what we two suffer!!{n}		draft
+S:ms000e:0:13:161	 and the others were thrown out of the room.{n}		draft
+S:ms000e:0:14:43	{fast}Mei:{/fast} Ah...!{n}		draft
+S:ms000e:0:14:66	{alt}Mei looked surprised to see the party, but she no longer seemed afraid.{n}		draft
+S:ms000e:0:14:137	And for once, it was Mei who spoke first.{n}		draft
+S:ms000e:0:14:186	{fast}Mei:{/fast} 		draft
+S:ms000e:0:14:206	Onee		draft
+S:ms000e:0:14:213	Onii		draft
+S:ms000e:0:14:217	-chan, why do you all keep coming to see us?{n}		draft
+S:ms000e:0:14:277	{choice}Somehow you're on my mind{choice}I don't know		draft
+S:ms000e:0:14:327	{fast}Sonoda:{/fast} Well... somehow, you've been on my mind... you know.{n}		draft
+S:ms000e:0:14:363	{fast}Rui:{/fast} ...Somehow... you've been on my mind.{n}		draft
+S:ms000e:0:14:396	{fast}Mei:{/fast} 		draft
+S:ms000e:0:14:416	Onee		draft
+S:ms000e:0:14:423	Onii		draft
+S:ms000e:0:14:427	-chan, you all think... we're strange, don't you?{n}		draft
+S:ms000e:0:14:495	{choice}Well, yes...{choice}Hmm		draft
+S:ms000e:0:14:539	{fast}Sonoda:{/fast} Ah... No, not at all... Really.{n}		draft
+S:ms000e:0:14:577	{fast}Rui:{/fast} Well... yes.{n}Two of you living all alone in a place like this...{n}		draft
+S:ms000e:0:14:641	{fast}Mei:{/fast} Kazumi-oniichan always gets angry when you come, but...{n}that's to protect me.{n}		draft
+S:ms000e:0:14:723	{fast}Mei:{/fast} Um...{n}		draft
+S:ms000e:0:14:750	{fast}Mei:{/fast} It's partly because I'm sick, but it's not just that.{n}Onii-chan and I only have each other in the whole world...{n}		draft
+S:ms000e:0:14:842	If Onii-chan were gone, I couldn't go on living.{n}		draft
+S:ms000e:0:14:893	{fast}Mei:{/fast} That's why Onii-chan gets angry when other people come.{n}		draft
+S:ms000e:0:14:955	{fast}Sonoda:{/fast} I can see that you mean a lot to your brother, but...{n}		draft
+S:ms000e:0:14:1010	why does he get angry when other people come?{n}		draft
+S:ms000e:0:14:1055	{fast}Rui:{/fast} I can see how much your brother cares for you, Mei-chan, but...{n}why does he get angry when other people come?{n}		draft
+S:ms000e:0:14:1151	{fast}Mei:{/fast} Because other people think Onii-chan is bad.{n}And then Onii-chan won't be able to stay with me anymore.{n}		draft
+S:ms000e:0:14:1266	{fast}Sonoda:{/fast} Is your brother doing something bad?{n}		draft
+S:ms000e:0:14:1319	{fast}Rui:{/fast} ...Is your brother someone who does bad things?{n}		draft
+S:ms000e:0:14:1385	{choice}Is he doing something bad?{choice}Hmmm		draft
+S:ms000e:0:14:1431	{fast}Mei:{/fast} Kazumi-oniichan isn't bad!!{n}		draft
+S:ms000e:0:14:1481	{fast}Sonoda:{/fast} Hmm...{n}		draft
+S:ms000e:0:14:1502	Then is he mixed up in something bad?{n}		draft
+S:ms000e:0:14:1543	{fast}Sonoda:{/fast} ...Not that you'd know, I suppose.{n}		draft
+S:ms000e:0:14:1588	{fast}Rui:{/fast} Let me see...{n}		draft
+S:ms000e:0:14:1609	Then maybe he's mixed up in something bad?{n}		draft
+S:ms000e:0:14:1652	{fast}Mei:{/fast} ...Onii-chan... isn't bad...{n}		draft
+S:ms000e:0:14:1697	{alt}Mei looked ready to burst into tears.{n}		draft
+S:ms000e:0:14:1731	Sonoda moved to console her. 		draft
+S:ms000e:0:14:1743	Rui moved to console her. 		draft
+S:ms000e:0:14:1747	Just then, Kazumi came back from outside.{n}		draft
+S:ms000e:0:14:1821	{fast}Sonoda:{/fast} This is bad...{n}		draft
+S:ms000e:0:14:1854	{fast}Rui:{/fast} Oh dear... What timing...{n}		draft
+S:ms000e:0:14:1895	 and the others braced for the outburst sure to come,{n}but instead it was quite calmly that Kazumi spoke to{n}		draft
+S:ms000e:0:14:1956	 and the others.{n}		draft
+S:ms000e:0:14:1973	It may have been imagination, but he looked far more haggard than before.{n}		draft
+S:ms000e:0:14:2024	{fast}Kazumi:{/fast} Mei seems to have taken a liking to you people...{n}		draft
+S:ms000e:0:14:2073	{fast}Kazumi:{/fast} You'll have realized by now: we have no parents.{n}Since we were children, the two of us have lived quietly like this.{n}		draft
+S:ms000e:0:14:2175	{fast}Kazumi:{/fast} I'm asking you, leave us be.{n}Don't destroy what little life we have...		draft
+S:ms000e:0:14:2262	 Please.{n}		draft
+S:ms000e:0:14:2275	{alt}With that, Kazumi looked steadily at 		draft
+S:ms000e:0:14:2299	 and the others.{n}Those eyes, touched with sorrow, were in deadly earnest.{n}		draft
+S:ms000e:0:14:2360	{/alt}> What will you do?{n}		draft
+S:ms000e:0:14:2381	{choice}Ask the reason{choice}Fall silent		draft
+S:ms000e:0:14:2437	 asked Kazumi why contact with outsiders{n}should mean the ruin of the life he and his sister led.{n}		draft
+S:ms000e:0:14:2537	{fast}Kazumi:{/fast} ......		draft
+S:ms000e:0:14:2553	 That, I can't tell you.{n}		draft
+S:ms000e:0:14:2591	{alt}Overwhelmed by those earnest eyes, 		draft
+S:ms000e:0:14:2619	 could say nothing.{n}		draft
+S:ms000e:0:14:2653	Instead, Sonoda		draft
+S:ms000e:0:14:2673	Instead, Rui		draft
+S:ms000e:0:14:2691	 spoke up.{n}		draft
+S:ms000e:0:14:2715	{fast}Sonoda:{/fast} But we might just be able to help you.{n}		draft
+S:ms000e:0:14:2766	{fast}Sonoda:{/fast} We aren't exactly respectable people ourselves.{n}		draft
+S:ms000e:0:14:2807	{fast}Sonoda:{/fast} For something we never did, mind you...{n}		draft
+S:ms000e:0:14:2844	we were driven out of our organization. We're outcasts,{n}wandering Tokyo with nowhere to go.{n}		draft
+S:ms000e:0:14:2911	{fast}Rui:{/fast} We aren't respectable people either.{n}Outcasts... wandering Tokyo with nowhere to go.{n}		draft
+S:ms000e:0:14:2995	{fast}Rui:{/fast} Talking to us might make it a little easier... don't you think?{n}		draft
+S:ms000e:0:14:3046	{fast}Kazumi:{/fast} You're good people...{n}		draft
+S:ms000e:0:14:3079	But even so, I can't tell you.{n}		draft
+S:ms000e:0:14:3126	{fast}Kazumi:{/fast} Besides, telling you wouldn't change anything.{n}		draft
+S:ms000e:0:14:3175	This is my problem, and mine alone.{n}		draft
+S:ms000e:0:14:3205	{fast}Kazumi:{/fast} ...But let me give you one last warning.{n}		draft
+S:ms000e:0:14:3244	{fast}Kazumi:{/fast} On the day of the full moon, it's dangerous to be around here.{n}		draft
+S:ms000e:0:14:3291	{fast}Kazumi:{/fast} Above all, never come near this place...{n}I can't answer for your lives.{n}		draft
+S:ms000e:0:14:3359	{fast}Sonoda:{/fast} Just what is it that you know?{n}		draft
+S:ms000e:0:14:3406	{fast}Rui:{/fast} ...You... Just what do you know...?{n}		draft
+S:ms000e:0:14:3464	{choice}What do you know?{choice}Why?		draft
+S:ms000e:0:14:3506	{fast}Kazumi:{/fast} It's about time I put Mei to bed.{n}		draft
+S:ms000e:0:14:3543	Go now, please...		draft
+S:ms000e:0:14:3561	 Goodbye.{n}		draft
+S:ms000e:0:14:3581	{fast}Sonoda:{/fast} Wait...{n}		draft
+S:ms000e:0:14:3614	{fast}Rui:{/fast} Ah... wait a...{n}		draft
+S:ms000e:0:14:3658	{choice}Wait{choice}We'll do that		draft
+S:ms000e:0:14:3696	{alt}With sorrow in his eyes, Kazumi took Mei and disappeared into the back...{n}		draft
+S:ms000e:0:14:3754	{alt}Kazumi looked at 		draft
+S:ms000e:0:14:3779	Sonoda		draft
+S:ms000e:0:14:3789	Rui		draft
+S:ms000e:0:14:3800	 with sorrowful eyes and shook his head.{n}		draft
+S:ms000e:0:14:3831	Anything more, it seemed, would be wasted breath.{n}		draft
+S:ms000e:0:14:3876	 and the others left the room with a lingering unease.{n}		draft
+S:ms000e:0:14:3951	{fast}Mei:{/fast} Onii-chan, all of you! You mustn't come here!!{n}		draft
+S:ms000e:0:14:4007	{fast}Sonoda:{/fast} Why is that?{n}		draft
+S:ms000e:0:14:4042	{fast}Rui:{/fast} Why on earth not?{n}		draft
+S:ms000e:0:14:4086	{choice}Why on earth?{choice}What's this... all of a sudden?		draft
+S:ms000e:0:14:4128	{fast}Mei:{/fast} Kazumi-oniichan is worried about all of you, too.{n}And so am I!{n}		draft
+S:ms000e:0:14:4204	{fast}Mei:{/fast} So on the day of the full moon, you absolutely mustn't come!{n}Or else Onii-chan will...!!{n}		draft
+S:ms000e:0:14:4287	{fast}Sonoda:{/fast} Mei-chan: your brother and the full moon.{n}Tell us what the one has to do with the other.{n}		draft
+S:ms000e:0:14:4391	{fast}Rui:{/fast} Your brother, and the full moon... What on earth connects them?{n}Tell us. All right?{n}		draft
+S:ms000e:0:14:4502	{choice}What about the full moon?{choice}Your brother will what?		draft
+S:ms000e:0:14:4564	 asked Mei what on earth the full moon had to do with Kazumi.{n}		draft
+S:ms000e:0:14:4630	 asked what her brother would do.{n}		draft

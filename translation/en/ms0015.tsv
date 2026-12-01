@@ -1,0 +1,240 @@
+id	english	fit	status
+S:ms0015:0:1:31	{fast}Jukai:{/fast} You have done a great deal for me. I am grateful...{n}I hope that one day I can repay you in some small way.{n}		draft
+S:ms0015:0:1:109	{fast}Jukai:{/fast} I mean to settle at Gokokuji Temple for a while.{n}If there is anything I can help with, call on me.{n}		draft
+S:ms0015:0:1:199	{fast}Jukai:{/fast} Now, I will take my leave...{n}		draft
+S:ms0015:0:2:30	{fast}Tammuz:{/fast} You go no further!{n}		draft
+S:ms0015:0:2:63	{fast}Tammuz:{/fast} Your going to Chuu would cause us{n}no end of inconvenience, you see...{n}		draft
+S:ms0015:0:2:140	{fast}Tammuz:{/fast} Come what may, I cannot let you pass here.{n}Do not hold it against me...{n}		draft
+S:ms0015:0:2:275	{fast}Tammuz:{/fast} Gh, gahh!!! ...Such power...{n}C-curse it...!!{n}		draft
+S:ms0015:0:2:352	{fast}Voice:{/fast} What a useless creature...{n}		draft
+S:ms0015:0:2:429	{fast}Decarabia:{/fast} I had thought he would do rather better...{n}Perhaps I thought too highly of him.{n}		draft
+S:ms0015:0:2:511	{fast}Decarabia:{/fast} Still, to survive even that explosion... stubborn wretch!{n}		draft
+S:ms0015:0:2:574	{fast}Decarabia:{/fast} No matter.{n}I shall now make you wish you had simply died back then!!{n}		draft
+S:ms0015:0:2:658	{fast}Decarabia:{/fast} Do not blame me... If you must blame something,{n}blame your own devil's luck...{n}		draft
+S:ms0015:0:2:796	{fast}Decarabia:{/fast} Whaaat!!? Th-this cannot be.{n}Where in this creature... is such power...!!{n}		draft
+S:ms0015:0:2:876	{fast}Decarabia:{/fast} Gr... Graaaagh!!!{n}		draft
+S:ms0015:0:2:1043	{alt}From Decarabia's body, 		draft
+S:ms0015:0:2:1065	's left leg came away.{n}		draft
+S:ms0015:0:2:1096	 obtained 		draft
+S:ms0015:0:2:1122	's left leg, glowing a faint white.{n}		draft
+S:ms0015:0:2:1249	{alt}The moment Tammuz's body vanished, an eerie, ear-splitting sound{n}rang out all around.{n}		draft
+S:ms0015:0:2:1328	Then darkness swallowed everything...{n}		draft
+S:ms0015:0:2:1407	When the dark lifted, a misshapen demon stood there.{n}		draft
+S:ms0015:0:2:1450	{fast}Demon:{/fast} ...Skree... skreee...{n}		draft
+S:ms0015:0:2:1479	{alt}Making its eerie noises, the demon glared at the party.{n}Its manner could not, by any stretch, be called friendly.{n}		draft
+S:ms0015:0:2:1569	{fast}Demon:{/fast} .Gg..gg...ggk... Tam... muuz... sla... in...{n}...zz... zzzh... Kadz.. uragi...!!!{n}		draft
+S:ms0015:0:2:1651	{alt}Uttering words like static... or rather, sounds that might be words,{n}the demon fell upon the party!{n}		draft
+S:ms0015:0:2:1787	{fast}Ithaqua:{/fast} ...Skrrreeeaaagh...{n}		draft
+S:ms0015:0:2:1830	{alt}With a sound like static, Ithaqua faded away...{n}		draft
+S:ms0015:0:3:38	's hand tingled with a fine tremor from the Kala Vajra it held...{n}		draft
+S:ms0015:0:3:99	Giving in to that tremor brought a feeling of the body{n}slowly turning to fine particles.{n}		draft
+S:ms0015:0:3:194	Before long, 		draft
+S:ms0015:0:3:212	 was flying through the sky,{n}plunging into a space of dazzling light...{n}		draft
+S:ms0015:0:3:301	A vast sky stretches away...{n}		draft
+S:ms0015:0:4:5	{alt}There is no one here...{n}		draft
+S:ms0015:0:4:23	{alt}Amid a countless demon army stands a single human monk,{n}fighting it with spells of his own.{n}		draft
+S:ms0015:0:4:96	Yet he is not quite alone: among what looked like demons,{n}some Yaksha, Yakshini and others seem to be fighting on the monk's side.{n}		draft
+S:ms0015:0:4:200	Just then, a lone demon stepped into 		draft
+S:ms0015:0:4:212	's path.{n}		draft
+S:ms0015:0:4:274	{fast}Demon:{/fast} Not so fast. We cannot have you siding with that monk just now...{n}		draft
+S:ms0015:0:4:441	{fast}Demon:{/fast} Well, I hardly suppose a single dog like this can do anything...{n}but your master is that 		draft
+S:ms0015:0:4:522	, after all...{n}		draft
+S:ms0015:0:4:539	{fast}Demon:{/fast} One can never be too careful...{n}		draft
+S:ms0015:0:4:578	{fast}Newton:{/fast} ...Grrrrr...!{n}		draft
+S:ms0015:0:4:611	{fast}Demon:{/fast} Have no fear. I shall send you to hell at once, master and all!{n}		draft
+S:ms0015:0:4:669	{fast}Rui:{/fast} ............{n}		draft
+S:ms0015:0:4:690	{fast}Baal Hadad:{/fast} ...I cannot fathom what Bael-sama is thinking...{n}		draft
+S:ms0015:0:4:743	Why...? You could surely have been stopped by force...{n}		draft
+S:ms0015:0:4:796	{fast}Rui:{/fast} ............{n}		draft
+S:ms0015:0:4:817	{fast}Baal Hadad:{/fast} No matter. That you stand against us is certain...{n}I may as well dispose of you while I have the chance!!{n}		draft
+S:ms0015:0:4:930	{choice}Who are you?{choice}Out of my way		draft
+S:ms0015:0:4:968	{fast}Demon:{/fast} My name is Baal Hadad.{n}		draft
+S:ms0015:0:4:1005	{fast}Baal Hadad:{/fast} You... are no lost soul, by the look of you.{n}How you came here I do not know,{n}but we cannot have you in our way just now.{n}		draft
+S:ms0015:0:4:1114	{fast}Baal Hadad:{/fast} Hm... you... I thought I knew that face.{n}You are one of the brats that whelp Adonis had it in for at the Tocho.{n}		draft
+S:ms0015:0:4:1237	{fast}Demon:{/fast} Ha ha ha!! A spirited brat!{n}Had I not stopped you, those countless demons{n}would be feeding on you by now!{n}		draft
+S:ms0015:0:4:1345	{fast}Demon:{/fast} If anything, you ought to thank me... Heh heh heh...{n}In any case, now that you have come here,{n}you shall be an offering to the great Baal Hadad.{n}		draft
+S:ms0015:0:4:1462	{fast}Baal Hadad:{/fast} ...Hm...?{n}		draft
+S:ms0015:0:4:1493	I thought I knew that face.{n}You are the brat Adonis had it in for at the Tocho.{n}		draft
+S:ms0015:0:4:1568	{fast}Baal Hadad:{/fast} Heh heh... to think that stripling would come this far.{n}You have walked a road of carnage, it would seem.{n}		draft
+S:ms0015:0:4:1666	{fast}Baal Hadad:{/fast} Much of the blood you have spilled was no doubt{n}that of our brethren... You shall atone for that sin{n}with the blood that pours from you!{n}		draft
+S:ms0015:0:4:1849	{fast}Baal Hadad:{/fast} Gahh...		draft
+S:ms0015:0:4:1991	 To be... beaten... by a dog... like this...!{n}		draft
+S:ms0015:0:4:2023	 Truly... worthy of As......!{n}		draft
+S:ms0015:0:4:2047	 That... stripling... has come... so far...!{n}Bael-sama... forgive...{n}		draft
+S:ms0015:0:4:2103	{alt}With Baal Hadad fallen, the demon army, its general lost,{n}broke apart and fled in panic toward the earthly world.{n}		draft
+S:ms0015:0:4:2242	{alt}The monk who had been fighting with spells came over.{n}		draft
+S:ms0015:0:4:2285	{fast}Monk:{/fast} You have saved me.{n}My name is Jukai.{n}		draft
+S:ms0015:0:4:2339	{fast}Jukai:{/fast} This is Chuu, where the dead abide until they are reborn{n}into the next world. Even here, as you saw, demons have broken in.{n}		draft
+S:ms0015:0:4:2435	{fast}Jukai:{/fast} With them here, the dead cannot so much as be reborn...{n}		draft
+S:ms0015:0:4:2506	{fast}Jukai:{/fast} I was sent here to fight and hold back their invasion.{n}		draft
+S:ms0015:0:4:2575	{fast}Jukai:{/fast} But how well you brought that demon down!{n}Had you not come, I might be in some fiend's belly by now.{n}You have my deepest thanks!{n}		draft
+S:ms0015:0:4:2694	{fast}Jukai:{/fast} In any case, thanks to you my task here is done.{n}		draft
+S:ms0015:0:4:2767	{fast}Jukai:{/fast} Come, let us leave this place.{n}It is no place for the living, after all.{n}I shall go with you as far as the world below.{n}		draft
+S:ms0015:0:5:76	{alt}From deep within comes a tremendous noise, as of a fierce battle raging...{n}		draft
+S:ms0015:0:7:25	{alt}A shimenawa, a sacred rope of straw, is strung across the passage.{n}		draft
+S:ms0015:0:7:56	{/alt}> What will you do?{n}		draft
+S:ms0015:0:7:77	{choice}Cut the rope{choice}Ignore it and pass{choice}Go back		draft
+S:ms0015:0:7:141	{alt}The party tried to walk on, ignoring the shimenawa.{n}		draft
+S:ms0015:0:7:182	But some strange force was at work,{n}and there was no going beyond the rope.{n}		draft
+S:ms0015:0:7:252	 decided to turn back for now.{n}		draft
+S:ms0015:0:8:29	There is a hole of light that leads to Takamagahara.{n}		draft
+S:ms0015:0:8:64	{/alt}> Go in?{n}		draft
+S:ms0015:0:8:163	The dead are still gathered there, looking lost.{n}		draft
+S:ms0015:0:8:210	{/alt}> What will you do?{n}		draft
+S:ms0015:0:8:231	{choice}Move the rock{choice}Go back		draft
+S:ms0015:0:8:271	A rock this size is not to be moved by human strength.{n}The sensible thing here would be to borrow a demon's.{n}		draft
+S:ms0015:0:8:350	But the one who can call out and command such a demon, 		draft
+S:ms0015:0:8:390	,{n}is unable to act.{n}		draft
+S:ms0015:0:8:414	The party gave up for the time being and left.{n}		draft
+S:ms0015:0:8:452	Is there a demon among the allies strong enough to move that rock...?{n}		draft
+S:ms0015:0:8:499	 looked through the data in the Arm Terminal...{n}		draft
+S:ms0015:0:8:691	While searching for demons of great strength and vitality,{n}		draft
+S:ms0015:0:8:734	, already summoned, stood out.{n}		draft
+S:ms0015:0:8:763	 told 		draft
+S:ms0015:0:8:771	 to move the rock.{n}		draft
+S:ms0015:0:8:804	{delay-on}............{n}		draft
+S:ms0015:0:8:837	 moved the rock splendidly!!{n}		draft
+S:ms0015:0:8:941	With the rock out of the way, a hole of light appeared behind it.{n}		draft
+S:ms0015:0:8:990	It must be the way through to Takamagahara.{n}The dead went gladly into the hole and were gone...{n}		draft
+S:ms0015:0:8:1058	The search found one among the allies, but it is inside the COMP for now.{n}		draft
+S:ms0015:0:8:1115	{/alt}> Summon it?{n}		draft
+S:ms0015:0:8:1155	 decided against calling out a demon and left.{n}		draft
+S:ms0015:0:8:1296	{alt}But the very one needed, 		draft
+S:ms0015:0:8:1312	, is unable to act.{n}		draft
+S:ms0015:0:8:1333	{/alt}> Call out another demon?{n}		draft
+S:ms0015:0:8:1391	But the party has no room to call out any more.{n}		draft
+S:ms0015:0:8:1444	Send someone back into the COMP...?{n}		draft
+S:ms0015:0:8:1491	{choice}Send one back{choice}Don't		draft
+S:ms0015:0:8:1538	 decided against sending a demon back and left...{n}		draft
+S:ms0015:0:8:1614	 called out 		draft
+S:ms0015:0:8:1622	 and told it to move the rock.{n}		draft
+S:ms0015:0:8:1675	 went to call the demon out and found there was not enough MAG.{n}		draft
+S:ms0015:0:8:1736	 being the only hope, there was nothing for it:{n}		draft
+S:ms0015:0:8:1765	 left for the time being.{n}		draft
+S:ms0015:0:8:1793	But none of the present allies had that much strength and vitality.{n}		draft
+S:ms0015:0:8:1838	There was nothing for the party to do but leave.{n}		draft
+S:ms0015:0:8:1900	{alt}It was a vast, domed space.{n}At the back stands a huge rock bound with a shimenawa.{n}		draft
+S:ms0015:0:8:1996	{fast}Man:{/fast} This is no joke... why's the way into Takamagahara blocked...{n}		draft
+S:ms0015:0:8:2081	{fast}Woman:{/fast} Why...?{n}Why do we have to suffer like this even after we're dead...{n}		draft
+S:ms0015:0:8:2161	{alt}The way into Takamagahara seems to be blocked by a great rock.{n}Before it the dead are gathered, at their wits' end.{n}		draft
+S:ms0015:0:8:2265	{/alt}> What will you do?{n}		draft
+S:ms0015:0:8:2286	{choice}Move the rock{choice}Cut the rope{choice}Give up and leave		draft
+S:ms0015:0:8:2365	Rui		draft
+S:ms0015:0:8:2370	Newton		draft
+S:ms0015:0:8:2372	 tried to move the rock...{n}		draft
+S:ms0015:0:8:2397	But it does not budge, as if something were holding it fast.{n}		draft
+S:ms0015:0:8:2464	{/alt}> What will you do?{n}		draft
+S:ms0015:0:8:2485	{choice}Move the rock{choice}Go back		draft
+S:ms0015:0:8:2544	Rui		draft
+S:ms0015:0:8:2549	Newton		draft
+S:ms0015:0:8:2551	 tried pushing and pulling the rock.{n}It is no use. 		draft
+S:ms0015:0:9:11	{alt}There is no one here...{n}		draft
+S:ms0015:0:9:46	{fast}Amaterasu:{/fast} 		draft
+S:ms0015:0:9:68	You have done well... 		draft
+S:ms0015:0:9:129	 and the others find all their wounds healed!!{n}		draft
+S:ms0015:0:9:160	{fast}Amaterasu:{/fast} Had the rock door kept our bond with the world of the living{n}severed, not only could the souls of the dead not ascend:{n}this divine realm itself might have perished.{n}		draft
+S:ms0015:0:9:290	{fast}Amaterasu:{/fast} You have my true thanks...{n}I myself and all the gods of Takamagahara are grateful to you.{n}		draft
+S:ms0015:0:9:380	{fast}Amaterasu:{/fast} As a small token of thanks, "Tokoto no Kajiri"...{n}I bestow this spell upon you.{n}		draft
+S:ms0015:0:9:462	{fast}Amaterasu:{/fast} It is a spell that can call forth my power.{n}Yet using it will drain a great deal of your strength...{n}...Do not use it lightly...{n}		draft
+S:ms0015:0:9:600	{fast}Amaterasu:{/fast} ...Now, we Amatsukami and the Kunitsukami{n}have been at odds since ancient times.{n}		draft
+S:ms0015:0:9:673	{fast}Amaterasu:{/fast} But of late the tyranny of this Bael passes all bearing...{n}		draft
+S:ms0015:0:9:732	And the Hebrew angels who took the field to stop him{n}are steadily widening their own power as well.{n}		draft
+S:ms0015:0:9:820	{fast}Amaterasu:{/fast} As things stand, our power can only wane...{n}		draft
+S:ms0015:0:9:873	{fast}Amaterasu:{/fast} And so we mean to make peace with the Kunitsukami.{n}		draft
+S:ms0015:0:9:942	{fast}Amaterasu:{/fast} At odds though we have been,{n}we are gods of the same Land of the Sun.{n}		draft
+S:ms0015:0:9:1007	To stay divided at such a time is as good as baring our weakness...{n}		draft
+S:ms0015:0:9:1066	{fast}Amaterasu:{/fast} We cannot let Bael and the gods of the Hebrews{n}trample this land any longer.{n}		draft
+S:ms0015:0:9:1147	{fast}Amaterasu:{/fast} Whatever it takes, this country must be protected...{n}		draft
+S:ms0015:0:9:1196	{fast}Amaterasu:{/fast} Therefore I mean to send an envoy of peace to the Kunitsukami.{n}		draft
+S:ms0015:0:9:1265	{fast}Amaterasu:{/fast} You who restored the bond between this divine realm{n}and the world of the living, 		draft
+S:ms0015:0:9:1321	.{n}		draft
+S:ms0015:0:9:1328	I would have you go to the Kunitsukami as that envoy.{n}		draft
+S:ms0015:0:9:1379	{fast}Amaterasu:{/fast} As you restored our bond with the human world,{n}so, I am sure, you will restore our bond with the Kunitsukami...{n}		draft
+S:ms0015:0:9:1487	{fast}Amaterasu:{/fast} What say you? Will you do it?{n}		draft
+S:ms0015:0:9:1538	{choice}I will{choice}No		draft
+S:ms0015:0:9:1585	{fast}Amaterasu:{/fast} Oh! You will...!{n}I am most thankful...{n}		draft
+S:ms0015:0:9:1645	{fast}Amaterasu:{/fast} Yamato-Takeru shall go with you.{n}Make full use of him.{n}		draft
+S:ms0015:0:9:1721	{fast}Amaterasu:{/fast} Then I leave the envoy's task in your hands...{n}		draft
+S:ms0015:0:9:1838	{fast}Amaterasu:{/fast} I beg you... If you go, it will surely go well...{n}		draft
+S:ms0015:0:9:1913	{choice}Agree{choice}Flatly refuse		draft
+S:ms0015:0:9:1951	{fast}Amaterasu:{/fast} I see... You too are on a journey that will not wait...{n}		draft
+S:ms0015:0:9:2006	{fast}Amaterasu:{/fast} No, to ask an outsider to settle our own trouble{n}was our fault to begin with.{n}		draft
+S:ms0015:0:9:2098	{fast}Amaterasu:{/fast} Forgive me... Walk your own road.{n}I shall find someone else to send as envoy...{n}		draft
+S:ms0015:0:9:2184	Thanks to you, the peace talks with the Kunitsukami{n}were concluded without mishap.{n}		draft
+S:ms0015:0:9:2249	{fast}Amaterasu:{/fast} All of this is your doing...{n}I shall not forget what I owe you...{n}		draft
+S:ms0015:0:9:2321	I leave the envoy's task in your hands...{n}		draft
+S:ms0015:0:9:2363	, how goes your journey since?{n}By the day, Bael's side sends in ever stronger forces.{n}		draft
+S:ms0015:0:9:2437	{fast}Amaterasu:{/fast} You too must be ever on your guard.{n}		draft
+S:ms0015:0:10:346	 set the Onyx in the Fudo statue's eye.{n}		draft
+S:ms0015:0:10:417	Set one in the other eye as well?{n}		draft
+S:ms0015:0:11:346	 set the Diamond in the Fudo statue's eye.{n}		draft
+S:ms0015:0:11:421	Set one in the other eye as well?{n}		draft
+S:ms0015:0:12:346	 set the Ruby in the Fudo statue's eye.{n}		draft
+S:ms0015:0:12:411	Set one in the other eye as well?{n}		draft
+S:ms0015:0:13:74	{fast}Jukai:{/fast} Then give that blue stone here...{n}		draft
+S:ms0015:0:13:121	{alt}Jukai set the Sapphires into both eyes of the Fudo.{n}		draft
+S:ms0015:0:13:214	{fast}Jukai:{/fast} With this, a soul can be breathed into the Fudo.{n}		draft
+S:ms0015:0:13:275	{fast}Jukai:{/fast} Once souls dwell in the Fudo of the five colors, they will revive{n}and be able to wipe out the barriers upon this land.{n}		draft
+S:ms0015:0:13:365	{fast}Jukai:{/fast} It is the least this humble monk can do in thanks...{n}		draft
+S:ms0015:0:13:414	{alt}So saying, Jukai stepped before the Fudo statue{n}and began to chant a mantra.{n}		draft
+S:ms0015:0:13:481	The mantra rolled on, strong and sure...{n}		draft
+S:ms0015:0:13:523	How much time had passed...?{n}An astral Fudo appeared in the air!!{n}		draft
+S:ms0015:0:13:591	As Jukai chanted the mantra's last phrase, the astral form vanished{n}as if drawn into the Fudo statue...{n}		draft
+S:ms0015:0:13:704	The Fudo statue, a soul within it now, looks down with far greater might on{n}		draft
+S:ms0015:0:13:757	 and the others...{n}		draft
+S:ms0015:0:13:780	{fast}Jukai:{/fast} Now a soul dwells in this Fudo, but...{n}It means nothing unless the other Fudo are given souls too.{n}		draft
+S:ms0015:0:13:868	{fast}Jukai:{/fast} Well, we must be off to the remaining Fudo...{n}		draft
+S:ms0015:0:14:346	 set the Topaz in the Fudo statue's eye.{n}		draft
+S:ms0015:0:14:417	Set one in the other eye as well?{n}		draft
+S:ms0015:0:15:0	{alt}Both eyes of the Fudo statue are hollow, as if gouged out with something.{n}		draft
+S:ms0015:0:15:53	Set in new eyes?{n}		draft
+S:ms0015:0:16:0	{alt}One eye of the Fudo statue is still hollow...{n}		draft
+S:ms0015:0:16:45	Set in new eyes?{n}		draft
+S:ms0015:0:17:0	{alt}With its eyes of jewels, the Fudo statue{n}looks down on 		draft
+S:ms0015:0:17:34	 and the others...{n}		draft
+S:ms0015:0:18:4	{alt}Inside the main hall, Jukai stepped forward and began the rite.{n}		draft
+S:ms0015:0:18:63	The mantra rolled on, strong and sure...{n}		draft
+S:ms0015:0:18:105	How much time had passed...?{n}An astral Fudo appeared in the air!!{n}		draft
+S:ms0015:0:18:173	As Jukai chanted the mantra's last phrase, the astral form vanished{n}as if drawn into the Fudo statue...{n}		draft
+S:ms0015:0:18:286	The Fudo statue, a soul within it now, looks down with far greater might on{n}		draft
+S:ms0015:0:18:339	 and the others...{n}		draft
+S:ms0015:0:19:0	{alt}The Fudo statue, a soul within it now, looks down with far greater might on{n}		draft
+S:ms0015:0:19:55	 and the others...{n}		draft
+S:ms0015:0:20:8	 thought to set in an eye, but had no suitable jewel.{n}		draft
+S:ms0015:0:22:61	The moment the astral form entered the Fudo,{n}the flow of energy seemed to change greatly.{n}		draft
+S:ms0015:0:22:141	 and the others feel power surging through their bodies as well.{n}		draft
+S:ms0015:0:22:191	{fast}Jukai:{/fast} This Fudo is the last.{n}With it, the Fudo of the five colors are fully revived...{n}		draft
+S:ms0015:0:22:259	{fast}Jukai:{/fast} Now that the Fudo have raised their own barrier,{n}every barrier within it will have been undone.{n}		draft
+S:ms0015:0:22:347	{fast}Jukai:{/fast} With this my task is ended...{n}I do not think we shall meet again...{n}		draft
+S:ms0015:0:22:419	{alt}With those words, Jukai left the main hall.{n}		draft
+S:ms0015:0:22:464	The party followed at once, but Jukai was already nowhere to be seen...{n}		draft
+S:ms0015:0:22:513	Suddenly, Rui spoke up.{n}		draft
+S:ms0015:0:22:544	{fast}Rui:{/fast} If the barriers are gone, this is our chance...{n}Right now we might be able to steal your precious 		draft
+S:ms0015:0:22:609	-chan's head.{n}		draft
+S:ms0015:0:22:646	{fast}Rui:{/fast} I know a secret way in... 		draft
+S:ms0015:0:22:680	Let's go, 		draft
+S:ms0015:0:22:696	!{n}		draft
+S:ms0015:0:22:733	{fast}Jukai:{/fast} Now a soul has entered this Fudo...{n}		draft
+S:ms0015:0:22:778	{fast}Jukai:{/fast} 		draft
+S:ms0015:0:22:794	-dono. Let us go on to the next Fudo.{n}		draft
+S:ms0015:0:23:0	{alt}There is a warp in space here...{n}From this spot one could return to the world of the living.{n}		draft
+S:ms0015:0:23:50	> What will you do?{n}		draft
+S:ms0015:0:23:69	{choice}Return to the world of the living{choice}Stay		draft
+S:ms0015:0:24:0	{alt}A voice is heard from nowhere...{n}		draft
+S:ms0015:0:24:37	{fast}Voice:{/fast} Of the three boxes, choose but one...{n}		draft
+S:ms0015:0:24:86	{fast}Voice:{/fast} Once you have chosen, you cannot choose again...{n}...Think well...{n}		draft
+S:ms0015:0:25:26	> Who will cut it?{n}		draft
+S:ms0015:0:25:281	 is unable to act.{n}		draft
+S:ms0015:0:25:425	 swung 		draft
+S:ms0015:0:25:432	 down at the shimenawa!{n}		draft
+S:ms0015:0:25:469	Without a sound, the shimenawa was cut clean in two and fell to the ground.{n}		draft
+S:ms0015:0:25:550	 swung the weapon in hand down at the shimenawa.{n}		draft
+S:ms0015:0:25:605	But with a sharp crack,{n}		draft
+S:ms0015:0:25:644	 felt a shock run through the body.{n}		draft
+S:ms0015:0:25:671	And the shimenawa, as if nothing had happened, shows not a scratch.{n}		draft
+S:ms0015:0:25:766	 swung a weapon down at the great rock!{n}		draft
+S:ms0015:0:25:801	But the rock did not so much as chip, let alone crack...{n}		draft
+S:ms0015:0:26:40	Member		draft
+S:ms0015:0:28:0	{alt}Suddenly, a voice rang out all around!{n}		draft
+S:ms0015:0:28:31	{fast}Voice:{/fast} To pass here, a token is required...{n}		draft
+S:ms0015:0:28:68	{fast}Voice:{/fast} Nor is there only one token...{n}If you would go deeper, gather the three tokens...{n}		draft

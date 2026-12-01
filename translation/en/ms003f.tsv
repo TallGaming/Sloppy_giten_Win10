@@ -1,0 +1,77 @@
+id	english	fit	status
+S:ms003f:0:0:4	{alt}There is no one in the room.{n}A burner for incense has been set here.{n}		draft
+S:ms003f:0:1:14	{choice}Burn incense{choice}Leave		draft
+S:ms003f:0:2:34	The incense has all been used up.{n}		draft
+S:ms003f:0:2:58	Which incense will you burn?{n}		draft
+S:ms003f:0:3:40	Incense     Held		draft
+S:ms003f:0:3:157	Balm of Life		draft
+S:ms003f:0:3:188	Warrior		draft
+S:ms003f:0:3:221	Earth		draft
+S:ms003f:0:3:254	Heaven		draft
+S:ms003f:0:3:285	Spirit		draft
+S:ms003f:0:3:318	Sorcery		draft
+S:ms003f:0:3:351	Scholar		draft
+S:ms003f:0:3:384	Devotion		draft
+S:ms003f:0:3:417	Gale		draft
+S:ms003f:0:3:450	Artisan		draft
+S:ms003f:0:3:483	Noble		draft
+S:ms003f:0:3:516	Luck		draft
+S:ms003f:0:3:547	Timeless		draft
+S:ms003f:0:4:0	Balm of Life: 		draft
+S:ms003f:0:4:68	 recovered.{n}		draft
+S:ms003f:0:4:139	 was revived.{n}		draft
+S:ms003f:0:5:0	Warrior Incense: 		draft
+S:ms003f:0:5:28	's Strength rose.{n}		draft
+S:ms003f:0:6:0	Earth Incense: 		draft
+S:ms003f:0:6:28	's Vitality rose.{n}		draft
+S:ms003f:0:7:0	Heaven Incense: 		draft
+S:ms003f:0:7:26	's Intuition rose.{n}		draft
+S:ms003f:0:8:0	Spirit Incense: 		draft
+S:ms003f:0:8:28	's Willpower rose.{n}		draft
+S:ms003f:0:9:0	Sorcery Incense: 		draft
+S:ms003f:0:9:28	's Magic rose.{n}		draft
+S:ms003f:0:10:0	Scholar Incense: 		draft
+S:ms003f:0:10:28	's Intelligence rose.{n}		draft
+S:ms003f:0:11:0	Devotion Incense: 		draft
+S:ms003f:0:11:28	's Grace rose.{n}		draft
+S:ms003f:0:12:0	Gale Incense: 		draft
+S:ms003f:0:12:28	's Agility rose.{n}		draft
+S:ms003f:0:13:0	Artisan Incense: 		draft
+S:ms003f:0:13:28	's Dexterity rose.{n}		draft
+S:ms003f:0:14:0	Noble Incense: 		draft
+S:ms003f:0:14:28	's Charisma rose.{n}		draft
+S:ms003f:0:15:0	Luck Incense: 		draft
+S:ms003f:0:15:26	 felt a little luckier... or so it seemed.{n}		draft
+S:ms003f:0:16:93	No member can use it.{n}		draft
+S:ms003f:0:16:131	Who will use it?{n}		draft
+S:ms003f:0:16:242	A strange fragrance fills the air...{n}		draft
+S:ms003f:0:17:40	Member		draft
+S:ms003f:0:18:75	's HP and MP were restored.{n}		draft
+S:ms003f:0:19:12	Nothing happened.{n}		draft
+S:ms003f:0:20:2	A strange fragrance fills the air...{n}		draft
+S:ms003f:0:20:45	 and the others lost consciousness.{n}		draft
+S:ms003f:0:20:118	 and the others regained consciousness.{n}		draft
+S:ms003f:0:24:0	{fast}Maitreya:{/fast} You wish for healing, then...{n}		draft
+S:ms003f:0:24:49	Then...{n}		draft
+S:ms003f:0:24:60	Calm your mind... and let your body be at ease...{n}		draft
+S:ms003f:0:24:111	{choice}Do as he says{choice}Call off the healing		draft
+S:ms003f:0:24:174	{fast}Maitreya:{/fast} Oh...?{n}		draft
+S:ms003f:0:24:205	It seems none of you is in need of healing...{n}		draft
+S:ms003f:0:24:251	{fast}Maitreya:{/fast} Then I shall begin...{n}		draft
+S:ms003f:0:24:290	{alt}Maitreya held out a hand over 		draft
+S:ms003f:0:24:312	 and the others{n}and began to chant something under his breath.{n}		draft
+S:ms003f:0:24:393	{fast}Maitreya:{/fast} ............		draft
+S:ms003f:0:24:419	 That should do.{n}		draft
+S:ms003f:0:24:443	{fast}Maitreya:{/fast} Whenever you wish for healing, come again at any time...{n}		draft
+S:ms003f:0:24:512	{fast}Maitreya:{/fast} You need not hesitate in the least.{n}		draft
+S:ms003f:0:25:26	{fast}Angel:{/fast} You have done well to come.{n}		draft
+S:ms003f:0:25:63	{choice}Ask for healing{choice}Leave		draft
+S:ms003f:0:25:172	{fast}Angel:{/fast} There is no need for that. 		draft
+S:ms003f:0:25:201	{fast}Angel:{/fast} Offer your prayers to the Lord.{n}		draft
+S:ms003f:0:25:240	{alt}Light fills the chapel...{n}		draft
+S:ms003f:0:25:300	{fast}Angel:{/fast} You must not forget your thanks to the Lord. Come. 		draft
+S:ms003f:0:25:349	{fast}Angel:{/fast} I see. Well, then. 		draft
+S:ms003f:0:25:373	Go on your way.{n}		draft
+S:ms003f:0:28:105	No member can use it.{n}		draft
+S:ms003f:0:28:143	Who will use it?{n}		draft
+S:ms003f:0:28:254	A strange fragrance fills the air...{n}		draft

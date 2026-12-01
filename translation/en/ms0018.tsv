@@ -1,0 +1,262 @@
+id	english	fit	status
+S:ms0018:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms0018:0:1:0	{alt}The elevator has been destroyed...{n}		draft
+S:ms0018:0:2:9	{alt}The inside of the shelter had been cruelly laid waste.{n}		draft
+S:ms0018:0:2:46	The walls, half melted as if seared by some unnatural heat, told{n}a grim truth: this shelter too, like Harajuku and Hatsudai,{n}had been attacked by demons...{n}		draft
+S:ms0018:0:2:187	Then, all at once, a vision of a winged being appeared ahead...!{n}		draft
+S:ms0018:0:2:265	{fast}Phanuel:{/fast} Child of man... I am the angel Phanuel...{n}		draft
+S:ms0018:0:2:345	{fast}Phanuel:{/fast} Oh, how terrible...{n}		draft
+S:ms0018:0:2:382	First, let me heal you all...{n}		draft
+S:ms0018:0:2:451	{fast}Phanuel:{/fast} This shelter stands at this very moment on the brink{n}of destruction at the hands of a demon named Aim.{n}		draft
+S:ms0018:0:2:531	{fast}Phanuel:{/fast} So terrible was it that, though my brethren forbade me{n}to intervene, I could not look away, and so I guard this place.{n}		draft
+S:ms0018:0:2:649	{fast}Phanuel:{/fast} But... 		draft
+S:ms0018:0:2:675	Aim's power is great, and my own{n}can protect this shelter no longer...{n}		draft
+S:ms0018:0:2:749	{fast}Phanuel:{/fast} I managed to move the few surviving residents to the lowest{n}level of the shelter, but that has left them shut in under siege...{n}		draft
+S:ms0018:0:2:867	{fast}Phanuel:{/fast} Even with matters come to this, not one of my brethren{n}will lift a hand to save this shelter...{n}		draft
+S:ms0018:0:2:973	{fast}Phanuel:{/fast} Lamentable as it is, they only say that to meddle in the{n}affairs of the human world is taboo...{n}		draft
+S:ms0018:0:2:1073	{fast}Phanuel:{/fast} ...Even as we speak, the flames Aim commands{n}are closing in on the residents, little by little.{n}		draft
+S:ms0018:0:2:1162	{fast}Phanuel:{/fast} Now... 		draft
+S:ms0018:0:2:1190	nothing remains but to wait for ruin...		draft
+S:ms0018:0:2:1214	{n}I can see no salvation anywhere.{n}		draft
+S:ms0018:0:2:1245	{fast}Phanuel:{/fast} ...And yet there is one faint hope.{n}		draft
+S:ms0018:0:2:1296	{fast}Phanuel:{/fast} It is... 		draft
+S:ms0018:0:2:1328	-dono... your own rare power.{n}		draft
+S:ms0018:0:2:1359	{fast}Phanuel:{/fast} I learned of you from the way Aim spoke,{n}and I have been waiting for you to come.{n}		draft
+S:ms0018:0:2:1444	{fast}Phanuel:{/fast} I no longer have the strength left to fight Aim.{n}		draft
+S:ms0018:0:2:1507	{fast}Phanuel:{/fast} You surely have power enough to fight him.{n}		draft
+S:ms0018:0:2:1562	Please, will you not defeat Aim in my place?{n}		draft
+S:ms0018:0:2:1617	{choice}Accept{choice}Refuse!		draft
+S:ms0018:0:2:1665	{fast}Phanuel:{/fast} Thank you...!{n}Now I can give myself wholly to protecting the residents.{n}		draft
+S:ms0018:0:2:1733	{fast}Phanuel:{/fast} Then please defeat Aim as quickly as you can!{n}I am counting on you...{n}		draft
+S:ms0018:0:2:1811	{alt}The vision of Phanuel vanished...{n}		draft
+S:ms0018:0:2:1866	{fast}Phanuel:{/fast} What?! Ah... Was it a mistake after all{n}to ask this of a child of man...?{n}		draft
+S:ms0018:0:2:1962	{fast}Phanuel:{/fast} You have come too late...{n}It is all over now...{n}		draft
+S:ms0018:0:2:2036	{fast}Phanuel:{/fast} This shelter has already been destroyed{n}by a loathsome demon... by the hand of Aim...{n}		draft
+S:ms0018:0:2:2132	{fast}Phanuel:{/fast} I could not stand by and watch this shelter perish{n}at a demon's hands, so I came to this place to guard it, but...{n}		draft
+S:ms0018:0:2:2234	{fast}Phanuel:{/fast} My power was not enough, and the residents, every one...{n}		draft
+S:ms0018:0:2:2285	{fast}Phanuel:{/fast} Ah! If only you had come a little sooner!{n}		draft
+S:ms0018:0:2:2348	{fast}Phanuel:{/fast} ...No. Rather than that...{n}		draft
+S:ms0018:0:2:2389	if only I had been stronger...!{n}		draft
+S:ms0018:0:2:2451	{alt}A vision of Phanuel appeared...{n}		draft
+S:ms0018:0:2:2519	{fast}Phanuel:{/fast} ...You were too late...{n}It is all over now...{n}		draft
+S:ms0018:0:2:2585	{fast}Phanuel:{/fast} ...Had my brethren lent their strength,{n}it would never have come to this...{n}		draft
+S:ms0018:0:2:2658	{fast}Phanuel:{/fast} No... if only I had been stronger...{n}		draft
+S:ms0018:0:2:2809	{fast}Man:{/fast} This shelter is under reconstruction at the moment.{n}It is very dangerous, so no one but the workers may enter.{n}		draft
+S:ms0018:0:3:27	{alt}Bodies lie sprawled about the room...{n}{/alt}		draft
+S:ms0018:0:4:40	{alt}In the room, Aim was hurling flames at the door to break it down{n}and force a way deeper in.{n}		draft
+S:ms0018:0:4:109	But, perhaps through Phanuel's power, the door would not give...{n}		draft
+S:ms0018:0:4:164	{fast}Aim:{/fast} Tch! That rotten angel!{n}		draft
+S:ms0018:0:4:203	{fast}Aim:{/fast} But for that angel, I would have burned{n}this shelter to ashes long ago...!{n}		draft
+S:ms0018:0:4:272	{fast}Aim:{/fast} Hm? What is this? Who are you?{n}		draft
+S:ms0018:0:4:315	{fast}Aim:{/fast} ...I see. So you have come because that angel begged you to?{n}		draft
+S:ms0018:0:4:394	{fast}Aim:{/fast} How pitiful...{n}Had you not heeded a rotten angel's plea, you need not have died here...{n}		draft
+S:ms0018:0:4:476	{fast}Aim:{/fast} Well, so be it.{n}To let that angel and the humans inside hear your death cries,{n}and drive them to despair, will be sport of its own.{n}		draft
+S:ms0018:0:4:578	{fast}Aim:{/fast} Here I come!!{n}If you must curse someone, curse the selfish angels...{n}		draft
+S:ms0018:0:4:710	{fast}Aim:{/fast} ...Urgh... That my flames should be beaten!!{n}		draft
+S:ms0018:0:4:755	What... power...!{n}		draft
+S:ms0018:0:4:789	{fast}Aim:{/fast} No wonder the angel placed such hopes in you...{n}		draft
+S:ms0018:0:4:851	{fast}Aim:{/fast} ...Curse it... A little longer, and this shelter... was mine...!{n}Gahh!!!{n}		draft
+S:ms0018:0:4:975	{alt}A vision of Phanuel appeared...{n}		draft
+S:ms0018:0:4:1016	{fast}Phanuel:{/fast} Thank you... child of man...{n}Thanks to you, the residents who took refuge have all been saved...{n}		draft
+S:ms0018:0:4:1094	{fast}Phanuel:{/fast} It may take a little time,{n}but this place too will surely rise again...{n}		draft
+S:ms0018:0:4:1171	{fast}Phanuel:{/fast} Come, let me see you to the exit.{n}...Thank you...{n}		draft
+S:ms0018:0:5:94	{alt}A vision of Phanuel appeared...{n}		draft
+S:ms0018:0:5:135	{fast}Phanuel:{/fast} Child of man... I have been waiting for you...{n}		draft
+S:ms0018:0:5:180	{fast}Phanuel:{/fast} Thanks to all of you, this shelter was spared destruction{n}and, as you see, has been rebuilding...{n}		draft
+S:ms0018:0:5:266	{fast}Phanuel:{/fast} Let me too offer my thanks... Thank you...{n}		draft
+S:ms0018:0:5:315	{fast}Phanuel:{/fast} I have had a room made ready for you in this shelter.{n}The largest room on B7F is yours...{n}Please, use it as you wish...{n}		draft
+S:ms0018:0:5:434	{fast}Phanuel:{/fast} ...I must go now...{n}...Truly, thank you...{n}		draft
+S:ms0018:0:5:519	{alt}Phanuel vanished...{n}		draft
+S:ms0018:0:6:22	{fast}Worker:{/fast} 		draft
+S:ms0018:0:6:40	It's hard work repairing everything Aim wrecked!{n}		draft
+S:ms0018:0:6:82	I just happened to overhear this...{n}They say Shinjuku's been done in by demons!{n}		draft
+S:ms0018:0:7:0	{fast}Woman:{/fast} 		draft
+S:ms0018:0:7:16	The rebuilding's been pushed along so fast{n}that this floor has gotten quite lively again!{n}		draft
+S:ms0018:0:7:89	They say Bael's Castle has gone up in Shinjuku...{n}		draft
+S:ms0018:0:7:124	{fast}Woman:{/fast} I wonder if the demons will come after this place again...{n}		draft
+S:ms0018:0:7:170	I hear there's something called a research city in Kanda.{n}What on earth could they be researching, in times like these?{n}		draft
+S:ms0018:0:8:0	{fast}Boy:{/fast} 		draft
+S:ms0018:0:8:18	...Aim was so scary...{n}		draft
+S:ms0018:0:8:42	Hey, mister. What'll we do if another demon comes?{n}Will you beat it for us, mister?{n}		draft
+S:ms0018:0:9:22	{fast}Woman:{/fast} 		draft
+S:ms0018:0:9:38	When Aim's flames were closing in, I thought I was done for...{n}		draft
+S:ms0018:0:9:86	They say Akihabara is full of mutants and half-demons!{n}		draft
+S:ms0018:0:9:137	{fast}Woman:{/fast} ...I wouldn't want to live in a place like that.{n}		draft
+S:ms0018:0:10:0	{fast}Woman:{/fast} 		draft
+S:ms0018:0:10:16	So many people died in Aim's attack...{n}		draft
+S:ms0018:0:10:56	Even now, somewhere, people are being tormented by demons...{n}		draft
+S:ms0018:0:10:105	{fast}Woman:{/fast} O Lord... I pray, save them...{n}		draft
+S:ms0018:0:11:0	{fast}Young Man:{/fast} 		draft
+S:ms0018:0:11:16	Nearly all the Devil Busters here died fighting Aim.{n}		draft
+S:ms0018:0:11:71	{fast}Young Man:{/fast} On top of that, even the able-bodied men among{n}the noncombatants were called up, so the only males left here now{n}are the weak and the children.{n}		draft
+S:ms0018:0:11:182	I hear there is a religious group in Ginza called Mother Venus.{n}		draft
+S:ms0018:0:11:231	{fast}Young Man:{/fast} They say that if you go to its temple, the priestesses{n}teach you the goddess's motherly love...{n}		draft
+S:ms0018:0:12:0	{fast}Woman:{/fast} 		draft
+S:ms0018:0:12:16	You're the one who saved this shelter!{n}Thank you so much!{n}		draft
+S:ms0018:0:12:65	That you'd speak to someone like me so many times...		draft
+S:ms0018:0:12:105	{n}I'm so touched!!{n}		draft
+S:ms0018:0:13:0	{fast}Little Girl:{/fast} 		draft
+S:ms0018:0:13:18	You know what? When a demon was about to kill me,{n}an angel saved me!{n}Scooped me right up, whoosh, and saved me!{n}		draft
+S:ms0018:0:13:123	Hey, angels live up above the sky, right?{n}I wonder if the angel will come again?{n}		draft
+S:ms0018:0:14:28	{fast}Woman:{/fast} This is your room.{n}Please use it as you like.{n}		draft
+S:ms0018:0:14:147	 and the others set up the personal bio-tank...{n}		draft
+S:ms0018:0:14:182	{/alt}> What will you do?{n}		draft
+S:ms0018:0:14:228	{choice}Preserve the parts{choice}Revive 		draft
+S:ms0018:0:14:252	{choice}Rest{choice}Go out		draft
+S:ms0018:0:14:315	{choice}Preserve the parts{choice}Rest{choice}Go out		draft
+S:ms0018:0:14:380	{choice}Rest{choice}Go out		draft
+S:ms0018:0:14:506	's revival will have to wait: some of the parts have dried up.{n}They must be regenerated at Kusaka's...{n}		draft
+S:ms0018:0:14:586	> Take all the parts along?{n}		draft
+S:ms0018:0:14:661	left arm... 		draft
+S:ms0018:0:14:679	left leg... 		draft
+S:ms0018:0:14:697	right leg... 		draft
+S:ms0018:0:14:715	right arm... 		draft
+S:ms0018:0:14:733	chest... 		draft
+S:ms0018:0:14:751	abdomen...{n}		draft
+S:ms0018:0:14:762	{alt}These parts were taken out...{n}		draft
+S:ms0018:0:14:1047	's parts are all lifted carefully out of the bio-tanks.{n}Each one pulses as if it were alive on its own.{n}		draft
+S:ms0018:0:14:1137	Laid gently on the table, the parts are brought close together...{n}		draft
+S:ms0018:0:14:1190	Soon her body gives off a soft, pale light, and the severed edges{n}of the parts knit together at a tremendous rate...{n}		draft
+S:ms0018:0:14:1290	She was once more as beautiful as she had been in the shelter.{n}		draft
+S:ms0018:0:14:1353	 slowly opened her eyes and looked at 		draft
+S:ms0018:0:14:1381	.{n}		draft
+S:ms0018:0:14:1402	's eyes found 		draft
+S:ms0018:0:14:1414	 and filled with joy.{n}		draft
+S:ms0018:0:14:1451	But only for a moment. 		draft
+S:ms0018:0:14:1473	 fainted.{n}It must be because she has no heart.{n}		draft
+S:ms0018:0:14:1513	And yet she responded as she did.{n}It can only be called a miracle.{n}		draft
+S:ms0018:0:14:1591	Rui, who had watched it all from start to finish, spoke...{n}		draft
+S:ms0018:0:14:1634	{fast}Rui:{/fast} Amazing... Even without a heart, look at her...{n}		draft
+S:ms0018:0:14:1681	{fast}Rui:{/fast} She was glad to see you... She remembered, all right.{n}Of course she did... You're the one she loves.{n}		draft
+S:ms0018:0:14:1771	{fast}Rui:{/fast} Even dead, she wouldn't want to forget that...{n}		draft
+S:ms0018:0:14:1818	{alt}Rui turned her back and walked toward the door.{n}There she stopped, turned around, and looked straight at 		draft
+S:ms0018:0:14:1901	.{n}		draft
+S:ms0018:0:14:1936	{fast}Rui:{/fast} Goodbye, 		draft
+S:ms0018:0:14:1958	. Next time, let's meet at Bael's Castle.{n}		draft
+S:ms0018:0:14:1991	{alt}With only that, Rui walked away.{n}		draft
+S:ms0018:0:14:2059	{alt}She cannot be revived yet: some of the parts are not here.{n}The parts must all be brought together in one place...{n}		draft
+S:ms0018:0:14:2145	What is more, some parts have dried up.{n}They must be regenerated at Kusaka's...{n}		draft
+S:ms0018:0:14:2209	> Take along the parts that are here?{n}		draft
+S:ms0018:0:14:2316	left arm...{n}		draft
+S:ms0018:0:14:2372	left leg...{n}		draft
+S:ms0018:0:14:2428	right leg...{n}		draft
+S:ms0018:0:14:2484	right arm...{n}		draft
+S:ms0018:0:14:2540	chest...{n}		draft
+S:ms0018:0:14:2596	abdomen...{n}		draft
+S:ms0018:0:14:2662	 thought of doing so, but was carrying no parts to store.{n}		draft
+S:ms0018:0:14:2744	 stored the parts securely in the bio-tank.{n}		draft
+S:ms0018:0:14:2809	But...{n}		draft
+S:ms0018:0:14:2850	 tried to store the parts, but the ones carried along{n}had dried up.{n}		draft
+S:ms0018:0:14:2947	left arm...{n}		draft
+S:ms0018:0:14:2983	right arm...{n}		draft
+S:ms0018:0:14:3019	left leg...{n}		draft
+S:ms0018:0:14:3055	right leg...{n}		draft
+S:ms0018:0:14:3091	chest...{n}		draft
+S:ms0018:0:14:3125	abdomen...{n}		draft
+S:ms0018:0:14:3134	These parts have dried up.{n}		draft
+S:ms0018:0:14:3173	Something must be done to regenerate them...{n}		draft
+S:ms0018:0:14:3211	{alt}A pleasant drowsiness steals in...{n}		draft
+S:ms0018:0:15:22	{fast}Woman:{/fast} 		draft
+S:ms0018:0:15:38	So you are the one who defeated that demon of flame!{n}		draft
+S:ms0018:0:15:81	{fast}Woman:{/fast} Now my husband, who was a Devil Buster, can rest in peace...{n}		draft
+S:ms0018:0:15:123	They say Roppongi is under the thumb of demons.{n}If you go there, please do take care...{n}		draft
+S:ms0018:0:16:22	{fast}Young Man:{/fast} 		draft
+S:ms0018:0:16:38	A lot of people died because of Aim...{n}This shelter's Devil Busters were wiped out.{n}		draft
+S:ms0018:0:16:98	{fast}Young Man:{/fast} What are we supposed to do the next time demons attack...?{n}		draft
+S:ms0018:0:16:144	I hear there are corpse collectors in the outside world.{n}Does anybody really buy dead bodies...?{n}		draft
+S:ms0018:0:16:220	{fast}Young Man:{/fast} And even if somebody does, what would they use a body for?{n}		draft
+S:ms0018:0:17:50	{fast}Woman:{/fast} I hear that last demon got into the shelter{n}through the computers.{n}		draft
+S:ms0018:0:17:113	{fast}Woman:{/fast} To think demons could be so cunning...{n}		draft
+S:ms0018:0:17:152	{fast}Boy:{/fast} Mommyyy. I wanna play a game.{n}		draft
+S:ms0018:0:17:201	{fast}Woman:{/fast} Stop that! What if another demon comes?{n}As it is, there's no virus protection running right now!{n}		draft
+S:ms0018:0:17:302	{fast}Boy:{/fast} Outside the shelter, there's people called half-demons too, right?{n}		draft
+S:ms0018:0:17:365	{fast}Boy:{/fast} I wanna try making friends with one.{n}		draft
+S:ms0018:0:17:406	{fast}Woman:{/fast} Stop it! There you go, saying things like that again!{n}Humans and half-demons can't be friends!{n}		draft
+S:ms0018:0:17:486	{fast}Boy:{/fast} That's a lie!{n}If you talk to them really, really hard, you can be friends for sure!{n}		draft
+S:ms0018:0:18:0	{fast}Man:{/fast} 		draft
+S:ms0018:0:18:16	The floors around here took heavy damage, you see.{n}They're still a long way from repaired.{n}		draft
+S:ms0018:0:18:71	I hear you can pick up cyber parts cheap in Akihabara.{n}But cheap or not, it's all for nothing if they turn out to be duds.{n}		draft
+S:ms0018:0:19:0	{fast}Boy:{/fast} 		draft
+S:ms0018:0:19:18	The demons killed lots of my friends...{n}		draft
+S:ms0018:0:19:60	They say there's a big hospital in the outside world.{n}Umm... Sorry, I forgot the name.{n}		draft
+S:ms0018:0:20:0	{fast}Woman:{/fast} 		draft
+S:ms0018:0:20:16	When the demons attacked the shelter, the people of high rank{n}thought only of saving themselves, and left those of us{n}in the working class to our fate!{n}		draft
+S:ms0018:0:20:128	{fast}Woman:{/fast} But the angel saved even someone like me...{n}		draft
+S:ms0018:0:20:187	God's love truly is the same for all!{n}		draft
+S:ms0018:0:20:221	They say that somewhere in Tokyo there is a city{n}the angels watch over at all times.{n}		draft
+S:ms0018:0:20:284	{fast}Woman:{/fast} Ah, how wonderful it would be to live there!{n}		draft
+S:ms0018:0:21:22	{fast}Young Man:{/fast} 		draft
+S:ms0018:0:21:38	So you're the one who saved this shelter!{n}Thank you!{n}		draft
+S:ms0018:0:21:75	I hear there's an aquarium in Shinagawa,{n}built before the Great Cataclysm.{n}The fish inside are long dead, of course.{n}		draft
+S:ms0018:0:21:167	{fast}Young Man:{/fast} Just the building's left. A really creepy place, they say.{n}		draft
+S:ms0018:0:22:22	{fast}Young Woman:{/fast} 		draft
+S:ms0018:0:22:38	They say Aim was sent in through D.D.M.{n}Honestly, who would think up a program like that!{n}		draft
+S:ms0018:0:22:111	In Ginza there's, umm... what was it called?{n}Anyway, there's a great temple of some religion or other, they say.{n}		draft
+S:ms0018:0:23:0	{fast}Woman:{/fast} 		draft
+S:ms0018:0:23:16	I hear you're the one who beat that Aim?{n}		draft
+S:ms0018:0:23:53	{fast}Woman:{/fast} Just what you'd expect of someone the angel chose!{n}You're not like the rest of us somehow.{n}		draft
+S:ms0018:0:23:122	They say there's a town guarded by angels,{n}but only the chosen get to live there.{n}		draft
+S:ms0018:0:23:192	{fast}Woman:{/fast} I wonder how one gets chosen...?{n}		draft
+S:ms0018:0:24:0	{fast}Man:{/fast} 		draft
+S:ms0018:0:24:16	The Devil Busters fought Aim and were wiped out to a man.{n}		draft
+S:ms0018:0:24:55	{fast}Man:{/fast} They looked so strong to us...{n}But to a demon, they were frail little things...{n}		draft
+S:ms0018:0:24:134	I hear Ginza has a cult that worships some goddess called Ishtar.{n}But there are plenty who worship Bael there too, they say.{n}		draft
+S:ms0018:0:24:226	{fast}Man:{/fast} The strange thing is, the two never fight each other, I'm told.{n}		draft
+S:ms0018:0:25:0	{fast}Man:{/fast} 		draft
+S:ms0018:0:25:16	That accursed Aim got into the shelter through D.D.M.{n}		draft
+S:ms0018:0:25:71	{fast}Man:{/fast} We never dreamed a demon would make use{n}of that system itself.{n}		draft
+S:ms0018:0:25:143	Ichigaya used to be an army shelter, but after the army was gone,{n}a doctor named Kusaka settled in there, I hear.{n}		draft
+S:ms0018:0:25:223	{fast}Man:{/fast} So now it's Dr. Kusaka's laboratory,{n}the high temple of cybernetic treatment, they say.{n}		draft
+S:ms0018:0:26:0	{fast}Boy:{/fast} 		draft
+S:ms0018:0:26:18	When Aim got this far, we could hear him trying{n}to break the door down, all the way downstairs.{n}		draft
+S:ms0018:0:26:87	{fast}Boy:{/fast} I was sooo scared!{n}		draft
+S:ms0018:0:26:129	They say the savior lives in a place called Otemachi!{n}I bet the savior's really cool...{n}		draft
+S:ms0018:0:27:22	{fast}Woman:{/fast} 		draft
+S:ms0018:0:27:38	The Devil Busters did nothing but stay shut up inside the shelter,{n}so when a strong demon shows up, they can't deal with it properly!{n}		draft
+S:ms0018:0:27:120	{fast}Woman:{/fast} Even with Aim, all they did was charge in recklessly{n}and get themselves killed!{n}		draft
+S:ms0018:0:27:192	They say the group called Mother Venus and the one called{n}Hammer of Ishtar both worship a goddess named Ishtar.{n}		draft
+S:ms0018:0:27:284	{fast}Woman:{/fast} Worshiping the same god yet split into two sects,{n}and both in the same town at that: it's a very odd thing, isn't it?{n}		draft
+S:ms0018:0:28:22	{fast}Woman:{/fast} 		draft
+S:ms0018:0:28:38	You're the one who beat Aim, aren't you?{n}		draft
+S:ms0018:0:28:109	{fast}Woman:{/fast} I knew it! There's something different about you!{n}		draft
+S:ms0018:0:28:167	{fast}Woman:{/fast} Oh, come on! Don't be so modest!{n}I know aaall about it!{n}		draft
+S:ms0018:0:28:232	There seems to be a cult in Otemachi that looks up to a savior.{n}You'd be popular if you went there, wouldn't you?{n}		draft
+S:ms0018:0:29:0	{fast}Little Girl:{/fast} 		draft
+S:ms0018:0:29:18	Lots and lots of people died because of the demons...{n}		draft
+S:ms0018:0:29:61	{fast}Little Girl:{/fast} My daddy told me to stay right here the whole time...{n}So I stayed here the whole time, and I didn't die... but Daddy...{n}		draft
+S:ms0018:0:29:166	Daddy always used to say this.{n}		draft
+S:ms0018:0:29:193	"No experience beats real combat."{n}		draft
+S:ms0018:0:30:50	{fast}Woman:{/fast} You are the one who defeated Aim for us!{n}Thank you so much!{n}		draft
+S:ms0018:0:30:112	{fast}Woman:{/fast} Come on! You say a proper thank-you too.{n}		draft
+S:ms0018:0:30:165	{fast}Little Girl:{/fast} Thank you, mister!{n}		draft
+S:ms0018:0:30:197	{fast}Woman:{/fast} I hear there is a facility in Ichigaya that could be{n}called the high temple of cybernetic treatment.{n}		draft
+S:ms0018:0:30:270	{fast}Woman:{/fast} Its level of skill is said to be very high, but...{n}		draft
+S:ms0018:0:30:319	{fast}Little Girl:{/fast} It costs lots and lots of money to match, they say!{n}		draft
+S:ms0018:0:31:22	{fast}Young Woman:{/fast} 		draft
+S:ms0018:0:31:38	Aim's attack was just terrible!{n}The flames kept closing in, and things were blowing up everywhere...{n}		draft
+S:ms0018:0:31:117	Akihabara sounds like a really lively place,{n}but it's full of mutants and half-demons, isn't it?{n}		draft
+S:ms0018:0:31:201	{fast}Young Woman:{/fast} If not for that, I'd like to go there once.{n}Oh, and on condition that I meet no demons on the way.{n}		draft
+S:ms0018:0:31:293	{fast}Young Woman:{/fast} I wish the demons would hurry up and vanish from the world...{n}		draft
+S:ms0018:0:32:22	{fast}Young Man:{/fast} 		draft
+S:ms0018:0:32:38	This shelter was lucky, an angel protected it, but Hatsudai{n}and Harajuku and those got wiped out, didn't they?{n}		draft
+S:ms0018:0:32:123	The aquarium in Shinagawa is a ruin now, but before{n}the Great Cataclysm it was a beautiful one, I hear.{n}		draft
+S:ms0018:0:33:22	{fast}Boy:{/fast} 		draft
+S:ms0018:0:33:40	So you're the one who beat the demon, mister!{n}You're just as cool as that angel!{n}		draft
+S:ms0018:0:33:119	The big boy from across the way told me...{n}The Mother Venus people, they're all about something called free sex!{n}		draft
+S:ms0018:0:33:219	{fast}Boy:{/fast} ...By the way... what's free sex?{n}		draft
+S:ms0018:0:34:0	{fast}Woman:{/fast} 		draft
+S:ms0018:0:34:16	Thanks to Phanuel-sama, the lowest level was left almost unharmed.{n}		draft
+S:ms0018:0:34:68	They say the Shibuya area is under the angels' protection,{n}so demons are few there and it is fairly safe.{n}		draft
+S:ms0018:0:35:22	{fast}Woman:{/fast} 		draft
+S:ms0018:0:35:38	Most of the men of this shelter died in Aim's attack...{n}		draft
+S:ms0018:0:35:91	{fast}Woman:{/fast} Ah, what are we to do now...{n}		draft
+S:ms0018:0:35:129	I hear Roppongi has become one great pleasure quarter.{n}...Ugh, how filthy!!{n}		draft
+S:ms0018:0:36:22	{fast}Woman:{/fast} 		draft
+S:ms0018:0:36:38	So you are the one who defeated Aim for us!{n}		draft
+S:ms0018:0:36:79	{fast}Woman:{/fast} Just as one would expect of the angel's chosen!{n}		draft
+S:ms0018:0:36:130	I hear an eerie castle has risen on top of the Shinjuku Tocho.{n}Bael's Castle, I believe it was...{n}		draft
+S:ms0018:0:36:194	{fast}Woman:{/fast} Was Bael not defeated once already?{n}		draft
+S:ms0018:0:36:240	What happened here has shown me how great the Lord's power is.{n}I never had any faith before, but from now on{n}I mean to live believing in the Lord.{n}		draft
+S:ms0018:0:37:0	{alt}A sign on the elevator door reads "Under Inspection"...{n}		draft
+S:ms0018:0:40:62	{fast}Worker:{/fast} This shelter is currently under reconstruction.{n}It is very dangerous, so no one but the workers may enter.{n}		draft
+S:ms0018:0:40:150	{fast}Worker:{/fast} I will see you out of the shelter...{n}		draft

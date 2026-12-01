@@ -1,0 +1,207 @@
+id	english	fit	status
+S:ms00de:0:0:6	 is sizing things up{n}		draft
+S:ms00de:0:2:20	{d3:3}		draft
+S:ms00de:0:2:42	 swung a blade at the allies!{n}		draft
+S:ms00de:0:2:72	 turned the blade on themself{n}		draft
+S:ms00de:0:2:88	 slashed at 		draft
+S:ms00de:0:2:96	{d3:38}{n}		draft
+S:ms00de:0:2:108	 		draft
+S:ms00de:0:2:116	attacked with {d3:1}{n}		draft
+S:ms00de:0:2:130	slashed wildly with {d3:1}{n}		draft
+S:ms00de:0:2:152	 is cutting itself to pieces{n}		draft
+S:ms00de:0:2:179	 is slashing at its allies{n}		draft
+S:ms00de:0:2:203	 came at you{n}slashing with {d3:1}{n}		draft
+S:ms00de:0:2:224	's {d3:1} flashes{n}		draft
+S:ms00de:0:3:0	{d3:3}		draft
+S:ms00de:0:3:15	 started attacking themself{n}		draft
+S:ms00de:0:3:40	 came at 		draft
+S:ms00de:0:3:48	{d3:38}{n}		draft
+S:ms00de:0:3:62	 started attacking the allies!{n}		draft
+S:ms00de:0:3:76	's attack{n}		draft
+S:ms00de:0:3:90	 is attacking itself{n}		draft
+S:ms00de:0:3:109	 is attacking its allies{n}		draft
+S:ms00de:0:3:121	's attack{n}		draft
+S:ms00de:0:4:20	{d3:3}		draft
+S:ms00de:0:4:35	 aimed the gun at themself{n}		draft
+S:ms00de:0:4:60	 aimed the gun at 		draft
+S:ms00de:0:4:68	{d3:38}{n}		draft
+S:ms00de:0:4:76	 aimed the gun at the allies{n}		draft
+S:ms00de:0:4:94	's {d3:2} spat fire{n}		draft
+S:ms00de:0:4:112	 fired away with {d3:2}{n}		draft
+S:ms00de:0:4:138	 aimed the gun at itself{n}		draft
+S:ms00de:0:4:155	 aimed the gun at its allies{n}		draft
+S:ms00de:0:4:173	's shot{n}		draft
+S:ms00de:0:4:187	 fired away{n}		draft
+S:ms00de:0:5:0	{d3:3}		draft
+S:ms00de:0:5:15	 is tormenting themself{n}		draft
+S:ms00de:0:5:44	 pounced on 		draft
+S:ms00de:0:5:55	 pounced on the allies		draft
+S:ms00de:0:5:62	 pounced on the enemy		draft
+S:ms00de:0:5:66	!{n}		draft
+S:ms00de:0:5:84	 is writhing{n}		draft
+S:ms00de:0:5:105	 pounced on its allies!{n}		draft
+S:ms00de:0:5:121	 pounced on you{n}		draft
+S:ms00de:0:6:20	{d3:3}		draft
+S:ms00de:0:6:35	 beat themself{n}		draft
+S:ms00de:0:6:64	 brought {d3:1} down on 		draft
+S:ms00de:0:6:75	 brought {d3:1} down on the allies		draft
+S:ms00de:0:6:82	 brought {d3:1} down on the enemy		draft
+S:ms00de:0:6:86	!{n}		draft
+S:ms00de:0:6:112	 is beating itself{n}		draft
+S:ms00de:0:6:139	 brought {d3:1} down on its allies{n}		draft
+S:ms00de:0:6:163	 swung {d3:1} at you{n}		draft
+S:ms00de:0:7:20	{d3:3}		draft
+S:ms00de:0:7:29	 lunged with {d3:1}{n}		draft
+S:ms00de:0:7:42	Their own body		draft
+S:ms00de:0:7:69	An ally		draft
+S:ms00de:0:7:74	The enemy		draft
+S:ms00de:0:7:76	 took the thrust{n}		draft
+S:ms00de:0:7:92	 is stabbing itself{n}		draft
+S:ms00de:0:7:115	 is stabbing its allies{n}		draft
+S:ms00de:0:7:131	's thrust!{n}		draft
+S:ms00de:0:8:20	{d3:3}		draft
+S:ms00de:0:8:29	's {d3:1} whistles through the air,{n}		draft
+S:ms00de:0:8:48	Their own body		draft
+S:ms00de:0:8:75	An ally		draft
+S:ms00de:0:8:80	The enemy		draft
+S:ms00de:0:8:82	 takes the lash{n}		draft
+S:ms00de:0:8:100	 is whipping itself{n}		draft
+S:ms00de:0:8:123	 is whipping its allies{n}		draft
+S:ms00de:0:8:139	's lash!{n}		draft
+S:ms00de:0:9:0	{d3:3}		draft
+S:ms00de:0:9:9	{d3:39}		draft
+S:ms00de:0:9:17	themself,{n}		draft
+S:ms00de:0:9:44	, 		draft
+S:ms00de:0:9:49	the allies, 		draft
+S:ms00de:0:9:53	{d3:0}		draft
+S:ms00de:0:9:64	, for itself,{n}{d3:0}		draft
+S:ms00de:0:9:81	, for its allies,{n}{d3:0}		draft
+S:ms00de:0:9:95	's 		draft
+S:ms00de:0:10:0	{d3:3}{d3:39}		draft
+S:ms00de:0:10:24	everyone, 		draft
+S:ms00de:0:10:37	themself, 		draft
+S:ms00de:0:10:50	, 		draft
+S:ms00de:0:10:55	targeted the enemy and 		draft
+S:ms00de:0:10:57	{d3:0}		draft
+S:ms00de:0:10:69	targeted you and 		draft
+S:ms00de:0:10:88	targeted itself and{n}		draft
+S:ms00de:0:10:94	targeted its allies and{n}		draft
+S:ms00de:0:10:99	{d3:0}		draft
+S:ms00de:0:11:0	{d3:3}		draft
+S:ms00de:0:11:9	 {d3:0}		draft
+S:ms00de:0:11:16	's 		draft
+S:ms00de:0:12:0	{d3:3}		draft
+S:ms00de:0:12:9	 		draft
+S:ms00de:0:12:18	aimed at the enemy and 		draft
+S:ms00de:0:12:26	{d3:0}		draft
+S:ms00de:0:12:38	's 		draft
+S:ms00de:0:12:49	 aimed at you and {d3:0}		draft
+S:ms00de:0:13:0	{d3:3}'s eyes flashed!{n}		draft
+S:ms00de:0:14:0	{d3:3}'s passionate kiss{n}		draft
+S:ms00de:0:15:0	{d3:3} grinned...{n}		draft
+S:ms00de:0:16:0	{d3:3} screamed!{n}		draft
+S:ms00de:0:17:0	{d3:3} let out a growl{n}		draft
+S:ms00de:0:18:0	{d3:3} howled in a terrifying voice!{n}		draft
+S:ms00de:0:19:0	{d3:3} muttered a curse...{n}		draft
+S:ms00de:0:20:0	Foul words spilled from {d3:3}'s mouth{n}		draft
+S:ms00de:0:21:0	{d3:3} breathed a swirling blaze!{n}		draft
+S:ms00de:0:22:0	{d3:3} breathed 		draft
+S:ms00de:0:22:9	{d3:38}{n}		draft
+S:ms00de:0:23:0	{d3:3} began a bewitching dance{n}		draft
+S:ms00de:0:24:0	{d3:3} began a merry dance{n}		draft
+S:ms00de:0:25:0	{d3:3} broke into a wild dance{n}		draft
+S:ms00de:0:26:0	{d3:3} sang a lively song{n}		draft
+S:ms00de:0:27:0	{d3:3} sang a soothing song{n}		draft
+S:ms00de:0:28:0	{d3:3}'s bewitching voice echoes in your heart{n}		draft
+S:ms00de:0:29:0	{d3:3} began shouting like a madman{n}		draft
+S:ms00de:0:30:0	{d3:3} started singing something{n}...It is truly unbearable to hear{n}		draft
+S:ms00de:0:31:0	{d3:3} put up 		draft
+S:ms00de:0:31:11	 in front{n}		draft
+S:ms00de:0:32:0	{d3:3} is fading away{n}		draft
+S:ms00de:0:33:0	{d3:3} spewed 		draft
+S:ms00de:0:33:9	{d3:38}{n}		draft
+S:ms00de:0:34:0	{d3:3} is ablaze{n}		draft
+S:ms00de:0:35:0	{d3:3}		draft
+S:ms00de:0:35:9	 reached out a cursed hand{n}		draft
+S:ms00de:0:35:31	's cold hand touched you{n}		draft
+S:ms00de:0:36:0	Pat, pat....{n}		draft
+S:ms00de:0:37:0	{d3:3}		draft
+S:ms00de:0:37:9	 cast 		draft
+S:ms00de:0:37:16	{d3:38}{n}		draft
+S:ms00de:0:37:26	's 		draft
+S:ms00de:0:38:0	{d3:3}		draft
+S:ms00de:0:38:9	 lunged with bared fangs{n}		draft
+S:ms00de:0:38:23	 bared its fangs and lunged at you{n}		draft
+S:ms00de:0:39:0	{d3:3}		draft
+S:ms00de:0:39:9	 lunged with its claws{n}		draft
+S:ms00de:0:39:23	 lunged at you with its claws{n}		draft
+S:ms00de:0:40:0	{d3:3}		draft
+S:ms00de:0:40:9	 landed a 		draft
+S:ms00de:0:40:16	 attack{n}		draft
+S:ms00de:0:40:32	's 		draft
+S:ms00de:0:40:39	 attack{n}		draft
+S:ms00de:0:41:0	{d3:3}'s sword swept across, and{n}the return stroke swiftly 		draft
+S:ms00de:0:41:50	slashed the enemy!{n}		draft
+S:ms00de:0:41:64	slashed at you!{n}		draft
+S:ms00de:0:42:0	{d3:3}'s sword traced a circle and 		draft
+S:ms00de:0:42:27	cut into the enemy!{n}		draft
+S:ms00de:0:42:41	cut into you!{n}		draft
+S:ms00de:0:43:0	The gale from {d3:3}'s furious wingbeats 		draft
+S:ms00de:0:43:31	assails the enemy{n}		draft
+S:ms00de:0:43:47	assails you{n}		draft
+S:ms00de:0:44:0	{d3:3} is 		draft
+S:ms00de:0:44:10	on guard		draft
+S:ms00de:0:44:44	for some reason the enemy		draft
+S:ms00de:0:44:62	its ally 		draft
+S:ms00de:0:44:75	for some reason 		draft
+S:ms00de:0:44:87	's shield		draft
+S:ms00de:0:46:0	{d3:3} is wandering around{n}		draft
+S:ms00de:0:47:0	{d3:3} is issuing a warning{n}		draft
+S:ms00de:0:48:0	{d3:3} wears a faint smirk{n}		draft
+S:ms00de:0:49:0	{d3:3} stifled a yawn{n}		draft
+S:ms00de:0:50:0	{d3:3} has their eyes closed{n}		draft
+S:ms00de:0:51:0	{d3:3}		draft
+S:ms00de:0:51:10	 and the others put Guardian Uniforms{n}on over their gear{n}		draft
+S:ms00de:0:51:58	 and the others took off the Guardian Uniforms{n}		draft
+S:ms00de:0:52:6	 summoned 		draft
+S:ms00de:0:52:14	{d3:38}{n}		draft
+S:ms00de:0:53:0	{d3:8}{n}		draft
+S:ms00de:0:54:0	{d3:8} on 		draft
+S:ms00de:0:54:8	themself		draft
+S:ms00de:0:54:28	everyone		draft
+S:ms00de:0:54:30	{d3:38}{n}		draft
+S:ms00de:0:55:0	{d3:30}		draft
+S:ms00de:0:55:8	themself		draft
+S:ms00de:0:55:27	 to drink		draft
+S:ms00de:0:55:32	everyone to drink		draft
+S:ms00de:0:55:36	{d3:38}{n}		draft
+S:ms00de:0:56:0	{d3:30}		draft
+S:ms00de:0:56:8	themself		draft
+S:ms00de:0:56:29	 to eat		draft
+S:ms00de:0:56:34	everyone to eat		draft
+S:ms00de:0:56:38	{d3:38}{n}		draft
+S:ms00de:0:57:0	{d3:31}{n}		draft
+S:ms00de:0:58:0	{d3:32}{n}		draft
+S:ms00de:0:59:0	{d3:33}{n}		draft
+S:ms00de:0:60:0	{d3:34}{n}		draft
+S:ms00de:0:61:0	{d3:35}{n}		draft
+S:ms00de:0:62:0	{d3:36}{n}		draft
+S:ms00de:0:63:6	 noticed you!{n}		draft
+S:ms00de:0:64:0	{d3:3} is performing 		draft
+S:ms00de:0:64:9	{d3:38}{n}		draft
+S:ms00de:0:65:0	{d3:3} unleashed 		draft
+S:ms00de:0:65:9	{d3:38}{n}		draft
+S:ms00de:0:66:0	{d3:37}{n}		draft
+S:ms00de:0:67:0	{d3:3} made a wish upon 		draft
+S:ms00de:0:67:9	{d3:38}{n}		draft
+S:ms00de:0:68:0	{d3:3} released the magic power of 		draft
+S:ms00de:0:68:9	{d3:38}{n}		draft
+S:ms00de:0:69:12	A wind barrier was raised{n}		draft
+S:ms00de:0:70:12	An anti-lightning barrier was raised{n}		draft
+S:ms00de:0:71:0	{d3:3}		draft
+S:ms00de:0:71:9	 launched 		draft
+S:ms00de:0:71:16	{d3:38}{n}		draft
+S:ms00de:0:71:26	 launched 		draft
+S:ms00de:0:71:33	 at you{n}		draft
+S:ms00de:0:72:0	{d3:3} unleashed 		draft
+S:ms00de:0:72:9	{d3:38}{n}		draft

@@ -1,0 +1,209 @@
+id	english	fit	status
+S:ms0001:0:0:87	Abandoning the shelter and going outside is out of the question.{n}		draft
+S:ms0001:0:0:128	Something has to be done about the demons, and fast...{n}		draft
+S:ms0001:0:0:158	Leaving the shelter requires permission from Administration.{n}		draft
+S:ms0001:0:0:193	Besides, there would be no point in going out.{n}		draft
+S:ms0001:0:0:347	{alt}Fierce sounds of battle carry all the way here from beyond the bulkhead.{n}		draft
+S:ms0001:0:0:404	But from this side of a door as thick as the bulkhead, all iron and lead,{n}there is nothing to be done.{n}		draft
+S:ms0001:0:0:475	Just then, a familiar voice came over the radio.{n}		draft
+S:ms0001:0:0:528	{fast}Emi:{/fast} Administration, please, we need backup!{n}		draft
+S:ms0001:0:0:563	The demon destroyed the keypad. We can't open it from this side.{n}		draft
+S:ms0001:0:0:606	{fast}Emi:{/fast} We can't open it from this side!!{n}		draft
+S:ms0001:0:0:637	Why isn't anyone answering?!{n}		draft
+S:ms0001:0:0:666	{fast}Hayasaka:{/fast} That electric blast must've fried the radio too.{n}		draft
+S:ms0001:0:0:715	{fast}Hayasaka:{/fast} The output's dropped, so the signal isn't{n}reaching inside the shelter!{n}		draft
+S:ms0001:0:0:767	{fast}Yamase:{/fast} The demon data's all wrong!{n}		draft
+S:ms0001:0:0:800	Dammit!! Those senile old farts in the Lab!{n}		draft
+S:ms0001:0:0:837	Nobody said this thing was this strong...{n}		draft
+S:ms0001:0:0:866	{fast}Yamase:{/fast} Gah!!{n}		draft
+S:ms0001:0:0:891	{fast}Nishino:{/fast} Yamase!!{n}		draft
+S:ms0001:0:0:918	{alt}A terrible burst of static rings out, as if something struck the radio.{n}		draft
+S:ms0001:0:0:971	Then voices came over the radio again, though harder to hear than before.{n}		draft
+S:ms0001:0:0:1044	{fast}Emi:{/fast} Somebody!! Somebody, send backup!!!{n}		draft
+S:ms0001:0:0:1091	{alt}Snapped back to reality by Emi's voice, 		draft
+S:ms0001:0:0:1125	 remembered the radio.{n}		draft
+S:ms0001:0:0:1170	{choice}Use the radio{choice}Wait and listen		draft
+S:ms0001:0:1:10	{alt}Deciding against making contact, 		draft
+S:ms0001:0:1:44	 went back to listening{n}to Nishino and the others over the radio.{n}		draft
+S:ms0001:0:1:102	{fast}Yamase:{/fast} Dammiiit!!{n}Guns aren't doing a damn thing!{n}		draft
+S:ms0001:0:1:156	What the hell is this thing?!{n}		draft
+S:ms0001:0:1:181	{fast}Nishino:{/fast} Yamase!! Look out!!{n}		draft
+S:ms0001:0:1:218	{fast}Yamase:{/fast} Gwaah!!{n}		draft
+S:ms0001:0:1:243	Y-you're... kidding... Ha... haha...{n}...There's something... sticking out of my		draft
+S:ms0001:0:1:290	{delay-on}... gut...{n}		draft
+S:ms0001:0:1:309	{delay-on}{fast}Emi:{/fast} Yamaseee!!{n}		draft
+S:ms0001:0:1:340	{fast}Nishino:{/fast} Is he conscious?!{n}		draft
+S:ms0001:0:1:365	{fast}Emi:{/fast} H-he's... not!!{n}		draft
+S:ms0001:0:1:394	{fast}Nishino:{/fast} Kirishima! Hayasaka!{n}		draft
+S:ms0001:0:1:417	Get Yamase over to this side, whatever it takes!{n}		draft
+S:ms0001:0:1:446	I'll hold that thing off in the meantime!!{n}		draft
+S:ms0001:0:1:475	{fast}Hayasaka:{/fast} Roger!!{n}		draft
+S:ms0001:0:1:503	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:1:517	!! The ID is 58147!{n}Stay calm and enter it!!{n}		draft
+S:ms0001:0:1:618	{alt}From what comes over the radio, Yamase has clearly been badly wounded.{n}		draft
+S:ms0001:0:1:669	{/alt}> What will you do?{n}		draft
+S:ms0001:0:1:696	{choice}Use the radio{choice}Wait and listen		draft
+S:ms0001:0:2:10	{alt}Deciding against making contact, 		draft
+S:ms0001:0:2:44	 went back to listening{n}		draft
+S:ms0001:0:2:69	to Nishino and the others over the radio.{n}		draft
+S:ms0001:0:2:106	{fast}Emi:{/fast} Aaaaah!!{n}		draft
+S:ms0001:0:2:137	{fast}Hayasaka:{/fast} Emi! Emi!! Emiii!!!{n}		draft
+S:ms0001:0:2:178	{fast}Nishino:{/fast} Hayasaka, calm down!!{n}		draft
+S:ms0001:0:2:209	{fast}Nishino:{/fast} The enemy has slowed down.{n}		draft
+S:ms0001:0:2:238	Carry Kirishima over here!!{n}		draft
+S:ms0001:0:2:267	{fast}Hayasaka:{/fast} R-roger!{n}		draft
+S:ms0001:0:2:292	{fast}Nishino:{/fast} How is she?{n}		draft
+S:ms0001:0:2:319	{fast}Hayasaka:{/fast} It looks like... it went right through... her chest.{n}		draft
+S:ms0001:0:2:358	{fast}Nishino:{/fast} Is there no heartbeat?!!{n}		draft
+S:ms0001:0:2:391	{fast}Hayasaka:{/fast} ............{n}		draft
+S:ms0001:0:2:416	{fast}Hayasaka:{/fast} Th-there... there is one!!{n}		draft
+S:ms0001:0:2:447	{fast}Nishino:{/fast} Good! If it missed the heart, there is still hope.{n}		draft
+S:ms0001:0:2:498	{fast}Hayasaka:{/fast} B-but there isn't a moment to lose!{n}		draft
+S:ms0001:0:2:533	{fast}Nishino:{/fast} I know that!{n}		draft
+S:ms0001:0:2:558	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:2:577	! Stay calm and enter the ID...!!{n}		draft
+S:ms0001:0:2:613	...But with no means of contact,{n}all we can do is pray that the one we left behind,{n}		draft
+S:ms0001:0:2:656	, notices us...{n}		draft
+S:ms0001:0:2:693	{fast}Hayasaka:{/fast} The enemy...!{n}		draft
+S:ms0001:0:2:716	The enemy's getting ready to attack again!!{n}		draft
+S:ms0001:0:2:753	{fast}Nishino:{/fast} Forgive me... Yoko... Chita...{n}		draft
+S:ms0001:0:2:798	{alt}The radio carries every raw moment of the desperate fight.{n}		draft
+S:ms0001:0:2:845	Just then, several sets of heavy footsteps approached from behind.{n}		draft
+S:ms0001:0:3:35	:{/fast} This is 		draft
+S:ms0001:0:3:47	!{n}		draft
+S:ms0001:0:3:60	-san is calling for backup.{n}		draft
+S:ms0001:0:3:89	And I'm right behind the bulkhead!{n}		draft
+S:ms0001:0:3:136	{fast}Emi:{/fast} 		draft
+S:ms0001:0:3:150	...-kun?{n}		draft
+S:ms0001:0:3:165	{fast}Emi:{/fast} 		draft
+S:ms0001:0:3:179	-kun, it's you!!{n}		draft
+S:ms0001:0:3:198	{fast}Hayasaka:{/fast} Open the bulkhead door!{n}We'll be wiped out at this rate!!{n}		draft
+S:ms0001:0:3:252	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:3:266	!{n}Keep calm and act carefully.{n}		draft
+S:ms0001:0:3:298	{fast}Nishino:{/fast} Listen. It's under a cover and hard to spot,{n}but there's an ID keypad to the left of the door.{n}		draft
+S:ms0001:0:3:368	{fast}Nishino:{/fast} Enter the ID on that keypad and this door will open.{n}		draft
+S:ms0001:0:3:429	{fast}Yamase:{/fast} ...Got it...!{n}...Right in... the gut...!{n}		draft
+S:ms0001:0:3:483	{fast}Yamase:{/fast} ...You... bastard...{n}		draft
+S:ms0001:0:3:514	It's not... doin' a		draft
+S:ms0001:0:3:532	{delay-on}... thing...{n}		draft
+S:ms0001:0:3:551	{delay-on}{fast}Emi:{/fast} Yamase!! Don't push yourself!!!{n}		draft
+S:ms0001:0:3:600	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:3:614	! Can you hear me?!{n}		draft
+S:ms0001:0:3:635	Come in!!{n}		draft
+S:ms0001:0:3:664	:{/fast} I hear you!{n}		draft
+S:ms0001:0:3:697	{fast}Nishino:{/fast} Good! Now enter the ID.{n}		draft
+S:ms0001:0:3:734	Ready? The number is 58147.{n}		draft
+S:ms0001:0:3:771	{fast}Nishino:{/fast} Hayasaka, now! Get around behind it!!{n}		draft
+S:ms0001:0:3:818	Kirishima! You cover Hayasaka!!{n}		draft
+S:ms0001:0:3:849	{fast}Hayasaka:{/fast} Roger!{n}		draft
+S:ms0001:0:3:870	{fast}Emi:{/fast} Be careful!!{n}		draft
+S:ms0001:0:4:35	:{/fast} This is 		draft
+S:ms0001:0:4:47	!{n}		draft
+S:ms0001:0:4:60	-san is calling for backup.{n}		draft
+S:ms0001:0:4:89	And I'm right behind the bulkhead!{n}		draft
+S:ms0001:0:4:136	{fast}Emi:{/fast} 		draft
+S:ms0001:0:4:150	...-kun?{n}		draft
+S:ms0001:0:4:165	{fast}Emi:{/fast} 		draft
+S:ms0001:0:4:179	-kun, it's you!!{n}		draft
+S:ms0001:0:4:198	{fast}Hayasaka:{/fast} Open the bulkhead door!{n}We'll be wiped out at this rate!!{n}		draft
+S:ms0001:0:4:252	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:4:266	!{n}Keep calm and act carefully.{n}		draft
+S:ms0001:0:4:298	{fast}Nishino:{/fast} Listen. It's under a cover and hard to spot,{n}but there's an ID keypad to the left of the door.{n}		draft
+S:ms0001:0:4:368	{fast}Nishino:{/fast} Enter the ID on that keypad and this door will open.{n}		draft
+S:ms0001:0:4:429	{fast}Yamase:{/fast} Hell yeah! Got it right in the gut!{n}		draft
+S:ms0001:0:4:474	Huh? You bastard!{n}		draft
+S:ms0001:0:4:499	That didn't do a damn thing!!{n}		draft
+S:ms0001:0:4:526	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:4:540	! Can you hear me?!{n}		draft
+S:ms0001:0:4:561	Come in!!{n}		draft
+S:ms0001:0:4:590	:{/fast} I hear you!{n}		draft
+S:ms0001:0:4:623	{fast}Nishino:{/fast} Good! Now enter the ID.{n}		draft
+S:ms0001:0:4:660	Ready? The number is 58147.{n}		draft
+S:ms0001:0:4:697	{fast}Nishino:{/fast} Hayasaka, now! Get around behind it!!{n}		draft
+S:ms0001:0:4:744	Kirishima! You cover Hayasaka!!{n}		draft
+S:ms0001:0:4:773	{fast}Hayasaka:{/fast} Roger!{n}		draft
+S:ms0001:0:4:794	{fast}Emi:{/fast} Be careful!!{n}		draft
+S:ms0001:0:8:65	{fast}Male DB Member:{/fast} It's dangerous here! Leave at once!{n}		draft
+S:ms0001:0:8:259	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:8:273	... no, 		draft
+S:ms0001:0:8:287	-kun. You did well.{n}		draft
+S:ms0001:0:8:312	{fast}Emi:{/fast} Thank you, 		draft
+S:ms0001:0:8:330	-kun. You saved us.{n}		draft
+S:ms0001:0:8:357	{fast}Hayasaka:{/fast} What a mess that was. The demon intel was wrong.{n}		draft
+S:ms0001:0:8:408	{fast}Hayasaka:{/fast} Those stuffy Lab scholars do nothing but stare at computers.{n}		draft
+S:ms0001:0:8:469	They don't know the first thing about real combat.{n}		draft
+S:ms0001:0:8:512	{fast}Yamase:{/fast} Damn right! And it almost got us killed, too!{n}		draft
+S:ms0001:0:8:569	"Sorry, we got it wrong" doesn't cut it!!{n}		draft
+S:ms0001:0:8:608	{fast}Nishino:{/fast} Don't say that. We did manage a Devil Analyze.{n}		draft
+S:ms0001:0:8:651	We will report to the Lab later and hand over proper data.{n}		draft
+S:ms0001:0:8:696	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:8:710	-kun.{n}		draft
+S:ms0001:0:8:721	I will report what you did today to Administration myself.{n}		draft
+S:ms0001:0:8:764	{fast}Emi:{/fast} With luck, you might even pass by special exception!{n}		draft
+S:ms0001:0:8:815	{fast}Newton:{/fast} Woof, woof!{n}		draft
+S:ms0001:0:8:846	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:8:860	-kun, come to the squad room on B5F later.{n}		draft
+S:ms0001:0:8:909	I think I will have good news for you.{n}		draft
+S:ms0001:0:8:946	{fast}Nishino:{/fast} Now, we have to report to Administration.{n}		draft
+S:ms0001:0:8:987	We'll be on our way.{n}		draft
+S:ms0001:0:8:1144	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:8:1158	... no, 		draft
+S:ms0001:0:8:1172	-kun. You did well.{n}		draft
+S:ms0001:0:8:1197	{fast}Nishino:{/fast} Yamase's injury is my responsibility. Don't let it trouble you.{n}		draft
+S:ms0001:0:8:1256	In fact, both you and 		draft
+S:ms0001:0:8:1272	 did your best. You have my sincere thanks.{n}		draft
+S:ms0001:0:8:1309	{fast}Emi:{/fast} The demon intel was wrong!{n}		draft
+S:ms0001:0:8:1344	The responsibility lies with the Lab, not with you, Captain!{n}		draft
+S:ms0001:0:8:1387	{fast}Hayasaka:{/fast} That's right, Captain!!{n}		draft
+S:ms0001:0:8:1418	Thanks to that mistake, every one of us nearly died!!{n}		draft
+S:ms0001:0:8:1467	{fast}Hayasaka:{/fast} None of this is on you, Captain...{n}		draft
+S:ms0001:0:8:1504	{fast}Nishino:{/fast} ...No. That is not so.{n}		draft
+S:ms0001:0:8:1537	{fast}Nishino:{/fast} I am the one who relied on the data and misjudged.{n}		draft
+S:ms0001:0:8:1582	Even if the data was wrong, that does not change.{n}		draft
+S:ms0001:0:8:1629	{fast}Hayasaka:{/fast} Captain...{n}		draft
+S:ms0001:0:8:1650	{fast}Nishino:{/fast} The Analyze itself was a success.{n}		draft
+S:ms0001:0:8:1679	I will report to the Lab later and hand over proper data.{n}		draft
+S:ms0001:0:8:1726	{fast}Hayasaka:{/fast} You're too good-natured, Captain...{n}		draft
+S:ms0001:0:8:1765	{fast}Nishino:{/fast} ...		draft
+S:ms0001:0:8:1783	-kun.{n}		draft
+S:ms0001:0:8:1792	I will report what you did today to Administration myself.{n}		draft
+S:ms0001:0:8:1835	{fast}Hayasaka:{/fast} Good for you, 		draft
+S:ms0001:0:8:1857	.{n}		draft
+S:ms0001:0:8:1864	With luck, you could even pass by special exception.{n}		draft
+S:ms0001:0:8:1911	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:8:1925	-kun.{n}		draft
+S:ms0001:0:8:1934	Come to the squad room on B5F later.{n}		draft
+S:ms0001:0:8:1979	I hope to have good news for you... but I cannot promise.{n}		draft
+S:ms0001:0:8:2030	{fast}Nishino:{/fast} And if you can, go and see Yamase before that.{n}		draft
+S:ms0001:0:8:2089	I mean to stop by myself right after this.{n}		draft
+S:ms0001:0:8:2124	{fast}Nishino:{/fast} Now, we have to report to Administration.{n}		draft
+S:ms0001:0:8:2165	We'll be on our way.{n}		draft
+S:ms0001:0:8:2337	{fast}Male DB Member:{/fast} You there! Step aside!{n}		draft
+S:ms0001:0:8:2386	{fast}Female DB Member:{/fast} Devil Buster Unit 1 will handle the rescue.{n}		draft
+S:ms0001:0:8:2443	You can go back. It is in safe hands.{n}		draft
+S:ms0001:0:8:2567	{fast}Hayasaka:{/fast} Emi's... Emi's been hurt.{n}		draft
+S:ms0001:0:8:2598	It's bad. I have to get her to the medical facility, fast...{n}		draft
+S:ms0001:0:8:2645	{fast}Hayasaka:{/fast} If anything happens to Emi...{n}		draft
+S:ms0001:0:8:2680	Those Lab bastards... I'll kill them!!{n}		draft
+S:ms0001:0:8:2744	{alt}Hayasaka lifted Emi with ease and carried her off.{n}		draft
+S:ms0001:0:8:2785	Newton follows after them, looking worried...{n}		draft
+S:ms0001:0:8:2846	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:8:2860	... So it's you.{n}		draft
+S:ms0001:0:8:2871	I'm afraid Kirishima and Yamase are both badly wounded.{n}		draft
+S:ms0001:0:8:2914	{fast}Nishino:{/fast} The demon intel was wrong.{n}		draft
+S:ms0001:0:8:2949	But... I am the one who relied on the data and misjudged...{n}		draft
+S:ms0001:0:8:2994	{fast}Nishino:{/fast} The responsibility is mine. I am not fit to be captain...{n}		draft
+S:ms0001:0:8:3039	{alt}With that, Nishino stared grimly at his own clenched fist.{n}		draft
+S:ms0001:0:8:3100	After a while, he turned back to 		draft
+S:ms0001:0:8:3132	 and spoke again.{n}		draft
+S:ms0001:0:8:3155	{fast}Nishino:{/fast} 		draft
+S:ms0001:0:8:3169	, I'm sorry to have worried you.{n}		draft
+S:ms0001:0:8:3196	Unit 1 is getting Yamase ready to be moved to the medical facility.{n}		draft
+S:ms0001:0:8:3267	{fast}Nishino:{/fast} As for Kirishima, Hayasaka took her, as you saw.{n}		draft
+S:ms0001:0:8:3316	Neither of them is in danger of dying... You can rest easy.{n}		draft
+S:ms0001:0:8:3359	{fast}Nishino:{/fast} Now, I have to report to Administration.{n}		draft
+S:ms0001:0:8:3400	I'll be on my way.{n}		draft
+S:ms0001:0:8:3425	{fast}Nishino:{/fast} Ah, that's right...{n}		draft
+S:ms0001:0:8:3472	{fast}Nishino:{/fast} If you don't mind, would you stay with Hayasaka?{n}		draft
+S:ms0001:0:8:3523	He looked badly shaken. Give him some support.{n}		draft
+S:ms0001:0:8:3570	I'm counting on you.{n}		draft

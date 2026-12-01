@@ -1,0 +1,106 @@
+id	english	fit	status
+S:ms0055:0:0:18	{alt}The mangled bodies of Devil Busters lie strewn about...{n}		draft
+S:ms0055:0:0:65	:{/fast} W-wait, 		draft
+S:ms0055:0:0:87	-kun.{n}		draft
+S:ms0055:0:0:104	The squad room we want isn't this way. It's on B5F.{n}		draft
+S:ms0055:0:0:163	:{/fast} If we don't hurry we'll be late!{n}Come on, quickly!{n}		draft
+S:ms0055:0:0:228	We're in the middle of the lecture.{n}		draft
+S:ms0055:0:0:263	:{/fast} We have to get to Emi-san's room, quickly.{n}		draft
+S:ms0055:0:0:324	Our unit's squad room is on B5F.{n}		draft
+S:ms0055:0:0:367	:{/fast} Let's get back to the squad room on B5F,{n}before anyone says anything.{n}		draft
+S:ms0055:0:0:545	{fast}Male DB Member:{/fast} This is a Devil Buster squad room.{n}As a rule, civilians are not allowed in.{n}		draft
+S:ms0055:0:0:623	{fast}Female DB Member:{/fast} If your exam is over, go back to your room{n}and wait for the result. This is no playground for children.{n}		draft
+S:ms0055:0:0:743	{fast}Female DB Member:{/fast} Oh, a new face from Nishino-san's unit.{n}		draft
+S:ms0055:0:0:802	{fast}Male DB Member:{/fast} Should you be wandering around here?{n}Unit 2 is supposed to be on duty on B5F.{n}		draft
+S:ms0055:0:0:888	{fast}Female DB Member:{/fast} That's right.{n}A new recruit has no business slacking off.{n}		draft
+S:ms0055:0:0:956	{fast}Female DB Member:{/fast} Do you have business with Devil Buster Unit 1?{n}		draft
+S:ms0055:0:0:1018	{fast}Male DB Member:{/fast} Do you have some business with us, Devil Buster Unit 3?{n}		draft
+S:ms0055:0:1:38	{fast}Scholar:{/fast} No! No!! Authorized personnel only!!{n}		draft
+S:ms0055:0:1:101	{fast}Scholar:{/fast} Some of the research done here is classified.{n}We can't have people wandering in as they please!{n}		draft
+S:ms0055:0:2:35	{fast}DB Examiner:{/fast} Now, wait here a little longer until the results are out.{n}		draft
+S:ms0055:0:2:104	{fast}DB Examiner:{/fast} But no idle talk, and no one is to leave the room unbidden.{n}		draft
+S:ms0055:0:2:173	That is all!{n}		draft
+S:ms0055:0:2:287	{fast}Male Candidate:{/fast} My heart's about to burst.{n}They say the Devil Buster entrance exam is brutal... Ahh!{n}		draft
+S:ms0055:0:2:394	{fast}Female Candidate:{/fast} This is my second try, you know.{n}If I fail this time, I'll apply to be an operator or something.{n}		draft
+S:ms0055:0:2:519	:{/fast} Let's sit down too.{n}		draft
+S:ms0055:0:2:558	{fast}Announcement:{/fast} Candidate No. 1225, Akimoto Tota-kun.{n}		draft
+S:ms0055:0:2:613	Leave the meeting room promptly and report to the Lab with the examiner.{n}		draft
+S:ms0055:0:2:696	{fast}Male Candidate:{/fast} Gyah! I-it's my turn.{n}Oh God, please, please let me have passed... Uuugh.{n}		draft
+S:ms0055:0:2:793	{fast}Announcement:{/fast} Candidate No. 0818, Tomita Yasuko-kun.{n}Leave the meeting room promptly and report to Administration{n}with the examiner.{n}		draft
+S:ms0055:0:2:930	{fast}Female Candidate:{/fast} No way! My turn already?!{n}Oh, whatever happens, happens!! Well, I'm off first!{n}		draft
+S:ms0055:0:2:1023	{fast}Announcement:{/fast} Candidate No. 1101, 		draft
+S:ms0055:0:2:1067	-kun.{n}Leave the meeting room promptly and come to the Devil Buster squad room.{n}		draft
+S:ms0055:0:2:1153	:{/fast} ...It's my turn.{n}Well then, 		draft
+S:ms0055:0:2:1186	-kun, I'll go on ahead.{n}		draft
+S:ms0055:0:2:1228	 is gone now too.{n}Only one left. Time seems to crawl by, dreadfully slow...{n}		draft
+S:ms0055:0:2:1316	{alt}Suddenly a thunderous roar rang out!{n}It seems to have come from the direction of the armory.{n}		draft
+S:ms0055:0:2:1376	{choice}Go and see{choice}Stay and wait		draft
+S:ms0055:0:2:1420	{fast}Voice:{/fast} Candidate No. 0916, 		draft
+S:ms0055:0:2:1452	{n}That concludes the exam. Stand by in your room.{n}		draft
+S:ms0055:0:2:1516	{fast}DB Member:{/fast} That concludes your exam.{n}Go back to your room and wait for the result.{n}		draft
+S:ms0055:0:2:1629	 rushed out of the room.{n}		draft
+S:ms0055:0:2:1704	{fast}Scholar:{/fast} ...A Devil Buster!?{n}		draft
+S:ms0055:0:2:1768	{choice}I've come to help{choice}...		draft
+S:ms0055:0:2:1804	{fast}Scholar:{/fast} I-I'm saved!! I thought it was all over for me!!{n}		draft
+S:ms0055:0:2:1855	{fast}Scholar:{/fast} Zombies appeared out of nowhere, and I've been hiding here{n}ever since. The lines are dead too... Ah, I'm saved at last.{n}		draft
+S:ms0055:0:2:1956	 said nothing...{n}		draft
+S:ms0055:0:2:1979	{fast}Scholar:{/fast} Y-you there, why don't you say something?{n}D-don't tell me...!! A z-...!?{n}		draft
+S:ms0055:0:2:2049	{alt}The scholar is backing away.{n}		draft
+S:ms0055:0:2:2076	There is no point in causing any more alarm.{n}		draft
+S:ms0055:0:2:2111	 said that this floor's zombies had been wiped out and that,{n}after a blood test, the scholar was to join the evacuated residents.{n}		draft
+S:ms0055:0:2:2205	{fast}Scholar:{/fast} The ZMV test, yes.{n}No zombie has laid a scratch on me, but well, that is your job.{n}I'll do as you say.{n}		draft
+S:ms0055:0:2:2312	{fast}Scholar:{/fast} Phew, now at last I can catch my breath somewhere decent.{n}		draft
+S:ms0055:0:2:2377	 decided to go back for now.{n}		draft
+S:ms0055:0:2:2399	{fast}Nishino:{/fast} You are safe now.{n}		draft
+S:ms0055:0:2:2424	{fast}Scholar:{/fast} I-I'm saved!! I thought it was all over for me!!{n}		draft
+S:ms0055:0:2:2475	{fast}Scholar:{/fast} Zombies appeared out of nowhere, and I've been hiding here{n}ever since. The lines are dead too... Ah, I'm saved at last.{n}		draft
+S:ms0055:0:2:2563	{fast}Nishino:{/fast} Good! We go back to B7F for now!{n}		draft
+S:ms0055:0:2:2604	{fast}Scholar:{/fast} Phew, at last I can catch my breath somewhere decent.{n}		draft
+S:ms0055:0:2:2657	{fast}Nishino:{/fast} But before that, we must ask you to take a blood test.{n}		draft
+S:ms0055:0:2:2706	{fast}Scholar:{/fast} The ZMV test, yes.{n}No zombie has laid a scratch on me, but well, that is your job.{n}I'll do as you say.{n}		draft
+S:ms0055:0:2:2813	{fast}Nishino:{/fast} Thank you for your cooperation.{n}		draft
+S:ms0055:0:2:2846	{fast}Nishino:{/fast} Now, let us go back.{n}		draft
+S:ms0055:0:2:2871	{fast}Everyone:{/fast} Roger!{n}		draft
+S:ms0055:0:3:37	{fast}Emi:{/fast} Welding the door!{n}		draft
+S:ms0055:0:3:64	{fast}Nishino:{/fast} Good! Kirishima, Hayasaka: weld the other elevators and the stairs!{n}		draft
+S:ms0055:0:3:133	{fast}Nishino:{/fast} We head for the armory!{n}		draft
+S:ms0055:0:3:168	{fast}Everyone:{/fast} Roger!{n}		draft
+S:ms0055:0:3:312	{alt}Unless this is welded shut, it will all have been for nothing.{n}		draft
+S:ms0055:0:3:363	 welded the door to B7F shut.{n}		draft
+S:ms0055:0:3:415	{fast}Emi:{/fast} Welding the door!{n}		draft
+S:ms0055:0:3:491	{fast}Emi:{/fast} OK, it's done!{n}		draft
+S:ms0055:0:3:512	{fast}Nishino:{/fast} Good! Now we go and wipe out the zombies!{n}		draft
+S:ms0055:0:3:555	{fast}Everyone:{/fast} Roger!!{n}		draft
+S:ms0055:0:3:616	{fast}Emi:{/fast} Cutting the weld on the door...{n}		draft
+S:ms0055:0:3:654	{fast}Emi:{/fast} OK, it's done!{n}		draft
+S:ms0055:0:4:77	 cut the weld...{n}		draft
+S:ms0055:0:4:103	{fast}Emi:{/fast} Cutting the weld...!{n}		draft
+S:ms0055:0:4:141	{alt}The doors are welded firmly shut...{n}		draft
+S:ms0055:0:5:31	{alt}Being attacked by demons in the confines of an elevator would be too much.{n}		draft
+S:ms0055:0:5:96	The stairs would be safer.{n}		draft
+S:ms0055:0:5:126	{fast}Emi:{/fast} The elevator's dangerous. Let's take the stairs.{n}		draft
+S:ms0055:0:5:180	{alt}The doors are welded firmly shut...{n}		draft
+S:ms0055:0:6:4	{alt}Just outside the control computer room, 		draft
+S:ms0055:0:6:36	 bumped into someone.{n}		draft
+S:ms0055:0:6:81	{fast}Miri:{/fast} Fatherrr!!!{n}		draft
+S:ms0055:0:6:136	{fast}Karin:{/fast} Now, now, Miri! Wait!{n}		draft
+S:ms0055:0:6:177	{fast}Miri:{/fast} Come on, hurry, hurry! Father!{n}You promised, remember? Take me to the Faaarm!{n}		draft
+S:ms0055:0:6:271	{alt}The two of them went on into the control computer room...{n}		draft
+S:ms0055:0:6:340	:{/fast} That child is my sister. My half-sister, though...{n}		draft
+S:ms0055:0:6:391	:{/fast} My father was seeing that woman... Karin-san...{n}before he divorced my mother,{n}and Miri was born right after they parted.{n}		draft
+S:ms0055:0:6:497	:{/fast} I couldn't forgive my father's arrogance, his selfishness...{n}and I couldn't forgive him for betraying my mother,{n}who had served him without a word...{n}		draft
+S:ms0055:0:6:593	So I left that house.{n}		draft
+S:ms0055:0:6:632	:{/fast} Someone like my father, sitting alone where it's safe{n}and toying with other people's lives as if by right:{n}I never, ever want to become a person like that!{n}		draft
+S:ms0055:0:6:742	:{/fast} ...That's why I volunteered for the Devil Busters.{n}		draft
+S:ms0055:0:6:775	{alt}The words had poured out in a rush, but realizing that what she had{n}just said was nothing but unseemly griping, 		draft
+S:ms0055:0:6:848	 blushed.{n}		draft
+S:ms0055:0:6:873	:{/fast} I... I'm not myself today. I'm sorry.{n}		draft
+S:ms0055:0:6:918	-kun, going on like that about things that don't concern you.{n}		draft
+S:ms0055:0:6:971	:{/fast} Um, w-well then, I'll take my leave.{n}		draft
+S:ms0055:0:6:1018	{alt}Ashamed of her own behavior, 		draft
+S:ms0055:0:6:1042	 walked away.{n}		draft
+S:ms0055:0:7:8	:{/fast} W-wait, 		draft
+S:ms0055:0:7:30	-kun.{n}This is no time for detours!{n}		draft
+S:ms0055:0:7:84	:{/fast} If we don't hurry, we really will be late.{n}Let's go to the squad room!{n}		draft
+S:ms0055:0:7:175	:{/fast} We have to get to Emi-san's room, quickly.{n}		draft
+S:ms0055:0:7:244	:{/fast} Let's hurry back to the squad room.{n}		draft

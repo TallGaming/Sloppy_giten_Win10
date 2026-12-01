@@ -1,0 +1,38 @@
+id	english	fit	status
+S:ms0112:0:0:0	{fast}Receptionist:{/fast} Is there anything else I can do for you?{n}		draft
+S:ms0112:0:1:0	{fast}Receptionist:{/fast} Welcome to our clinic.{n}I must say first that we do not accept non-human patients.{n}		draft
+S:ms0112:0:1:110	Now, how may we help you?{n}		draft
+S:ms0112:0:2:0	{fast}Receptionist:{/fast} No one appears to have physical or mental damage.{n}		draft
+S:ms0112:0:3:0	{fast}Receptionist:{/fast} No one appears to show any physical or mental abnormality.{n}		draft
+S:ms0112:0:4:0	{fast}Receptionist:{/fast} Please specify the items and quantities to purchase.{n}		draft
+S:ms0112:0:5:0	{fast}Receptionist:{/fast} If you buy all of these, you will not be able to carry them.{n}		draft
+S:ms0112:0:6:0	{fast}Receptionist:{/fast} Is this satisfactory?{n}		draft
+S:ms0112:0:7:0	{fast}Receptionist:{/fast} Your funds are insufficient for the stated amount.{n}		draft
+S:ms0112:0:8:0	{fast}Receptionist:{/fast} At that amount our profit would be far too small.{n}We would like you to pay the price as stated.{n}		draft
+S:ms0112:0:9:0	{fast}Receptionist:{/fast} That is reasonable.{n}		draft
+S:ms0112:0:10:0	{fast}Receptionist:{/fast} We use this in our own clinic. Its quality is guaranteed.{n}		draft
+S:ms0112:0:11:0	{fast}Receptionist:{/fast} Hmm, not at that price... But for about this much...{n}		draft
+S:ms0112:0:12:0	{fast}Receptionist:{/fast} We will begin treatment. Please come to the treatment room.{n}		draft
+S:ms0112:0:13:0	{fast}Receptionist:{/fast} If you act while damaged or impaired,{n}you may not get the results you expect. Please take care.{n}		draft
+S:ms0112:0:14:0	{fast}Receptionist:{/fast} If you act while damaged or impaired,{n}you may not get the results you expect. Please take care.{n}		draft
+S:ms0112:0:15:0	{fast}Receptionist:{/fast} Items of this kind will not have the expected effect{n}if used incorrectly. Please take care.{n}		draft
+S:ms0112:0:16:0	{fast}Receptionist:{/fast} ...Please refrain from visiting without a purpose.{n}		draft
+S:ms0112:0:17:0	{fast}Receptionist:{/fast} ...Incidentally...{n}		draft
+S:ms0112:0:18:0	{fast}Doctor:{/fast} By my examination, none of you has any damage to body or mind.{n}		draft
+S:ms0112:0:19:0	{fast}Doctor:{/fast} And whom am I to treat?{n}		draft
+S:ms0112:0:20:0	{fast}Doctor:{/fast} I see no physical or mental abnormality in any of you.{n}		draft
+S:ms0112:0:21:0	{fast}Doctor:{/fast} Will this do?{n}		draft
+S:ms0112:0:22:0	{fast}Doctor:{/fast} Will this do?{n}		draft
+S:ms0112:0:23:0	{fast}Doctor:{/fast} Your funds appear insufficient for the stated amount.{n}		draft
+S:ms0112:0:24:0	{fast}Doctor:{/fast} At that amount our profit would be far too small.{n}I would prefer you pay the price as stated.{n}		draft
+S:ms0112:0:25:0	{fast}Doctor:{/fast} Well, that is reasonable.{n}		draft
+S:ms0112:0:26:0	{fast}Doctor:{/fast} We will begin treatment. This way.{n}		draft
+S:ms0112:0:27:0	{fast}Doctor:{/fast} At that amount our profit would be small.{n}...Still, I do understand your position.{n}		draft
+S:ms0112:0:27:98	Let us meet halfway... How would this amount be?{n}		draft
+S:ms0112:0:28:0	{fast}Doctor:{/fast} Oh... by the way...{n}		draft
+S:ms0112:0:29:0	Note: info MSG goes here.{n}		draft
+S:ms0112:0:30:0	No one here seems to need treatment.{n}		draft
+S:ms0112:0:31:0	Is there anything else?{n}		draft
+S:ms0112:0:32:0	What seems to be the trouble?{n}		draft
+S:ms0112:0:33:0	Are you sure you don't want those injuries looked at?{n}		draft
+S:ms0112:0:34:0	Are you sure you don't want to be examined?{n}		draft

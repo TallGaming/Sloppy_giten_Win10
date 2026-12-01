@@ -1,0 +1,23 @@
+id	english	fit	status
+S:ms0101:0:0:0	You still want something?{n}		draft
+S:ms0101:0:1:0	What do you want?{n}		draft
+S:ms0101:0:2:0	Hurry up and pick.{n}		draft
+S:ms0101:0:3:0	Bring stuff we actually deal in.{n}		draft
+S:ms0101:0:4:0	Show me the goods already.{n}		draft
+S:ms0101:0:5:0	What? You got no money?{n}		draft
+S:ms0101:0:6:0	That's what you want, huh?{n}		draft
+S:ms0101:0:7:0	You're carrying way too much stuff, pal.{n}		draft
+S:ms0101:0:8:0	No way.{n}		draft
+S:ms0101:0:9:0	Like I'd sell at that price.{n}...Hmph. How about this?{n}		draft
+S:ms0101:0:10:0	Well, that's about right.{n}		draft
+S:ms0101:0:11:0	Here. Take good care of it.{n}		draft
+S:ms0101:0:12:0	This it, then?{n}		draft
+S:ms0101:0:13:0	Is your brain rotten or what?{n}		draft
+S:ms0101:0:14:0	Think a little before you open your mouth.{n}Stuff like this goes for about this much. That's the going rate.{n}		draft
+S:ms0101:0:15:0	Hmph. Fine, I'll buy it.{n}		draft
+S:ms0101:0:16:0	Bring me better stuff next time.{n}		draft
+S:ms0101:0:17:0	...Whoa, hold on.{n}		draft
+S:ms0101:0:18:0	Come back with money.{n}		draft
+S:ms0101:0:19:0	I don't want junk.{n}		draft
+S:ms0101:0:20:0	Don't come in here if you've got no business!{n}		draft
+S:ms0101:0:21:2	{fast}Clerk:{/fast} Here, have this. Keep it.{n}		draft

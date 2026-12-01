@@ -1,0 +1,11 @@
+id	english	fit	status
+S:ms00a3:0:1:0	> Welcome to Ikebukuro Terminal{n}		draft
+S:ms00a3:0:3:0	Please wait		draft
+S:ms00a3:0:3:14	{delay-on}...{n}{delay-off}		draft
+S:ms00a3:0:3:32	> No AMS map data is registered here.{n}		draft
+S:ms00a3:0:3:74	> AMS map data found.{n}  Starting the download.{n}		draft
+S:ms00a3:0:3:138	{choice}Execute{choice}Cancel		draft
+S:ms00a3:0:3:170	Downloading		draft
+S:ms00a3:0:3:188	{delay-on}...{n}{delay-off}		draft
+S:ms00a3:0:3:205	> Download completed normally.{n}		draft
+S:ms00a3:0:3:242	> Canceling the download.{n}		draft

@@ -1,0 +1,234 @@
+id	english	fit	status
+S:ms0002:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms0002:0:1:0	{alt}Bodies have been laid out here...{n}		draft
+S:ms0002:0:2:0	{alt}...Already dead, it seems.{n}		draft
+S:ms0002:0:3:0	{alt}...The body has been torn apart and eaten.{n}		draft
+S:ms0002:0:4:0	{fast}Woman:{/fast} It's horrible in there...{n}You must have seen it too. So many of us were killed...{n}		draft
+S:ms0002:0:5:0	{fast}Man:{/fast} Dammit!{n}Demons, traps... we walked right into them, and look at us now.{n}		draft
+S:ms0002:0:5:62	{fast}Man:{/fast} Some of us are still fighting in there!{n}Go and help them! Please!{n}		draft
+S:ms0002:0:6:0	{fast}Man:{/fast} This is Bael's stronghold, all right. It's a hard fight...{n}We did everything we could, but...{n}		draft
+S:ms0002:0:7:0	{fast}Young Man:{/fast} They're all dead...{n}Dammit... Dammiiit!!{n}		draft
+S:ms0002:0:8:0	{fast}Man:{/fast} We managed to drive the demons back as far as 3F...{n}		draft
+S:ms0002:0:8:43	{fast}Man:{/fast} It's fairly safe up to there,{n}but the floors above are still being fought over.{n}		draft
+S:ms0002:0:9:0	{fast}Woman:{/fast} Oh! You're the reinforcements!{n}Hurry and back up the units that are fighting!{n}		draft
+S:ms0002:0:10:0	{fast}Young Man:{/fast} Dammit...! Damn you, Bael...!{n}		draft
+S:ms0002:0:11:30	{fast}Hayasaka:{/fast} No way can we be the only ones to run!{n}Let's go back!{n}		draft
+S:ms0002:0:11:115	{fast}Sonoda:{/fast} Keep going and we're outside.{n}But there's no way we can be the only ones to run!{n}		draft
+S:ms0002:0:11:183	...Let's go back.{n}		draft
+S:ms0002:0:11:223	{fast}Kamikawa:{/fast} We can't possibly be the only ones to run...!{n}		draft
+S:ms0002:0:11:272	...Let's go back.{n}		draft
+S:ms0002:0:11:314	{fast}Emi:{/fast} We can't just run away on our own!{n}		draft
+S:ms0002:0:11:363	...Let's go back.{n}		draft
+S:ms0002:0:11:385	{alt}This way lies the exit.{n}But this was no time to be going outside.{n}		draft
+S:ms0002:0:11:453	Leaving now would be certain to cost more lives.{n}		draft
+S:ms0002:0:11:504	 turned back.{n}		draft
+S:ms0002:0:12:24	{fast}Emi:{/fast} That way leads outside!{n}We can't be the only ones to run!{n}		draft
+S:ms0002:0:12:84	{fast}Emi:{/fast} Let's go back!{n}		draft
+S:ms0002:0:12:134	{fast}Sonoda:{/fast} That way leads outside!{n}We can't be the only ones to run!{n}		draft
+S:ms0002:0:12:198	{fast}Sonoda:{/fast} Let's go back!{n}		draft
+S:ms0002:0:12:246	{fast}Hayasaka:{/fast} That way leads outside!{n}We can't be the only ones to run!{n}		draft
+S:ms0002:0:12:310	{fast}Hayasaka:{/fast} Let's go back!{n}		draft
+S:ms0002:0:12:358	{fast}Kamikawa:{/fast} That way leads outside!{n}We cannot be the only ones to run!{n}		draft
+S:ms0002:0:12:422	{fast}Kamikawa:{/fast} Let's go back!{n}		draft
+S:ms0002:0:12:448	{alt}Keep going and the way leads outside...{n}		draft
+S:ms0002:0:12:479	But to slip outside alone in the middle of so vital an operation...{n}		draft
+S:ms0002:0:12:544	 thought better of it and turned back.{n}		draft
+S:ms0002:0:13:14	The party entered a hall that must once have been a parking garage.{n}		draft
+S:ms0002:0:13:69	It reeked of blood and gunsmoke,{n}telling of the fierce fighting that had taken place.{n}		draft
+S:ms0002:0:13:145	The hall reeks of blood and gunsmoke...{n}		draft
+S:ms0002:0:13:215	{fast}Emi:{/fast} 		draft
+S:ms0002:0:13:229	-kun... what are you planning to do?{n}		draft
+S:ms0002:0:13:273	{fast}Sonoda:{/fast} 		draft
+S:ms0002:0:13:287	...? What are you planning to do?{n}		draft
+S:ms0002:0:13:333	{fast}Hayasaka:{/fast} 		draft
+S:ms0002:0:13:347	. What are you up to?{n}		draft
+S:ms0002:0:13:391	{fast}Kamikawa:{/fast} 		draft
+S:ms0002:0:13:405	-san... what do you mean to do?{n}		draft
+S:ms0002:0:14:0	{fast}Young Man:{/fast} Reinforcements! Are we glad to see you!{n}		draft
+S:ms0002:0:15:0	{fast}Bomber:{/fast} ...Leave me alone!{n}I... I don't wanna fight anymore...{n}		draft
+S:ms0002:0:16:0	{fast}Young Man:{/fast} I hear an elite unit just went into the south tower.{n}I hope they pull it off...{n}		draft
+S:ms0002:0:17:0	{fast}Young Man:{/fast} So many of my friends have died...{n}For their sake too, we have to bring Bael down, no matter what!{n}		draft
+S:ms0002:0:18:0	{fast}Man:{/fast} Perhaps we attacked this place too soon...{n}		draft
+S:ms0002:0:18:57	{fast}Man:{/fast} Had we built up our forces a little more first,{n}we need not have lost so many...{n}		draft
+S:ms0002:0:19:0	{fast}Woman:{/fast} They say an elite unit went into the south tower,{n}but that's still unknown territory.{n}		draft
+S:ms0002:0:19:81	{fast}Woman:{/fast} It's dangerous...{n}		draft
+S:ms0002:0:20:24	{fast}Sonoda:{/fast} That door leads outside.{n}We don't have the time... We're going back!{n}		draft
+S:ms0002:0:20:115	{fast}Hayasaka:{/fast} That door leads outside.{n}We've got no time. Let's go back!{n}		draft
+S:ms0002:0:20:206	{fast}Kamikawa:{/fast} That door leads outside...{n}...There is no time. Let's go back.{n}		draft
+S:ms0002:0:20:295	{fast}Emi:{/fast} That door leads outside...{n}We're out of time. Let's go back.{n}		draft
+S:ms0002:0:20:362	{alt}This way lies the exit.{n}But this was no time to be going outside.{n}		draft
+S:ms0002:0:20:430	Leaving now would be certain to cost more lives.{n}		draft
+S:ms0002:0:20:481	 turned back.{n}		draft
+S:ms0002:0:21:0	{fast}Woman:{/fast} I can't take any more...{n}Why does this have to happen to me...{n}		draft
+S:ms0002:0:22:0	{fast}Man:{/fast} It's Bael's castle, all right. These demons are tough!{n}I never thought my gun would be that useless!{n}		draft
+S:ms0002:0:23:0	{fast}Young Man:{/fast} From the floor above you can get into the north and south towers.{n}But there is still a lot we don't know about the towers.{n}		draft
+S:ms0002:0:24:0	{fast}Man:{/fast} Pentagramma has never seen fighting this bad in all its history...{n}		draft
+S:ms0002:0:24:59	{fast}Man:{/fast} So all our combat experience came from a very small world...{n}		draft
+S:ms0002:0:25:0	{fast}Young Man:{/fast} You're the reinforcements! All right!{n}With you here, it's like having a hundred more of us!{n}		draft
+S:ms0002:0:26:0	{fast}Bomber:{/fast} All these guys, dropping one after another...{n}Are people really this fragile...{n}		draft
+S:ms0002:0:27:0	{fast}Man:{/fast} I'm lucky first aid was enough for this wound.{n}Some guys died because help didn't reach them in time.{n}		draft
+S:ms0002:0:28:0	{fast}Bomber:{/fast} Even my special homemade bombs didn't do much good.{n}Maybe I should've gone all out with the powder.{n}		draft
+S:ms0002:0:29:0	{fast}Young Man:{/fast} Dammit! If you people had gotten here sooner,{n}he might not have had to die...{n}...Dammit...{n}		draft
+S:ms0002:0:30:0	{fast}Woman:{/fast} You're the reinforcements!{n}We're about to send a second assault unit into the tower!{n}		draft
+S:ms0002:0:30:82	{fast}Woman:{/fast} Please, go with them!!{n}		draft
+S:ms0002:0:31:0	{fast}Man:{/fast} Friends who stood beside you yesterday fall silent forever...{n}		draft
+S:ms0002:0:31:65	{fast}Man:{/fast} That's all war is...{n}		draft
+S:ms0002:0:32:0	{fast}Young Man:{/fast} It's no good... I... I can't fight anymore...{n}N-no more fighting! I've had enough!! ...Uaah...{n}		draft
+S:ms0002:0:33:116	{fast}Man:{/fast} So you are the reinforcements!{n}		draft
+S:ms0002:0:33:151	{fast}Man:{/fast} As you know, Bael is holed up on the top floor of this tower.{n}		draft
+S:ms0002:0:33:218	{fast}Man:{/fast} We sent in a strike team, but they cannot do it alone.{n}		draft
+S:ms0002:0:33:275	Join up with them and carry the operation forward together.{n}		draft
+S:ms0002:0:33:318	{fast}Woman:{/fast} Another unit will take the north tower.{n}The south tower is yours.{n}		draft
+S:ms0002:0:33:400	{fast}Man:{/fast} We're counting on you!!{n}		draft
+S:ms0002:0:33:427	{fast}Party:{/fast} Roger!!{n}		draft
+S:ms0002:0:33:518	{fast}Man:{/fast} Oh, you're back.{n}Want to get patched up?{n}		draft
+S:ms0002:0:33:605	{fast}Man:{/fast} ...That should do it...{n}		draft
+S:ms0002:0:33:634	{fast}Man:{/fast} Hurry to the south tower and help the advance unit!{n}		draft
+S:ms0002:0:33:700	{fast}Man:{/fast} I see... Die and it's all for nothing, remember.{n}If things look bad, come back here!{n}		draft
+S:ms0002:0:34:0	{fast}Man:{/fast} We'll handle this tower!{n}You take the south tower!{n}		draft
+S:ms0002:0:35:0	{fast}Young Man:{/fast} S-stay back! Stay away from me!{n}I wouldn't even taste good. So... please don't kill me!{n}		draft
+S:ms0002:0:36:49	{alt}Bodies lie strewn in a pool of blood...{n}Among them, one man was still barely alive.{n}		draft
+S:ms0002:0:36:131	{fast}Man:{/fast} Ah... the reinforcements...{n}		draft
+S:ms0002:0:36:168	{fast}Man:{/fast} As you can see, we're a sorry sight. And we'd made it this far...{n}I... can't... move anymore...{n}		draft
+S:ms0002:0:36:244	{fast}Man:{/fast} I'm sorry... At least... take these with you...{n}		draft
+S:ms0002:0:36:295	{alt}With that, the man held out three kinds of ammunition...{n}		draft
+S:ms0002:0:36:386	{fast}Man:{/fast} ...I see... No sense... weighing yourself down... with it.{n}You're sure... you don't want it...?{n}		draft
+S:ms0002:0:36:480	{choice}Yes{choice}I'll take it after all		draft
+S:ms0002:0:36:604	{fast}Man:{/fast} ...I see... No sense... weighing yourself down... with it.{n}But... you're sure... you don't want it...?{n}		draft
+S:ms0002:0:36:702	{choice}Yes{choice}I'll take it after all		draft
+S:ms0002:0:36:825	{fast}Man:{/fast} ...I see... No sense... weighing yourself down... with it.{n}But... you're sure... you don't want it...?{n}		draft
+S:ms0002:0:36:923	{choice}Yes{choice}I'll take it after all		draft
+S:ms0002:0:36:1005	{fast}Man:{/fast} And... take these too...{n}...They're no use... to us... anymore...{n}		draft
+S:ms0002:0:36:1083	{alt}With that, the man pointed to a Ceramic Blade and{n}a Battle Chainsaw lying beside him.{n}		draft
+S:ms0002:0:36:1210	{fast}Man:{/fast} ...I see... No sense... weighing yourself down... with it.{n}But... you're sure... you don't want it...?{n}		draft
+S:ms0002:0:36:1308	{choice}Yes{choice}I'll take it after all		draft
+S:ms0002:0:36:1405	{fast}Man:{/fast} ...I see... No sense... weighing yourself down... with it.{n}But... you're sure... you don't want it...?{n}		draft
+S:ms0002:0:36:1503	{choice}Yes{choice}I'll take it after all		draft
+S:ms0002:0:36:1557	{fast}Man:{/fast} Sorry this is all I can do...{n}You people... avenge these men for me...{n}		draft
+S:ms0002:0:36:1640	{fast}Man:{/fast} Where are you going...?{n}		draft
+S:ms0002:0:36:1671	Bael is right ahead. Avenge these men...{n}		draft
+S:ms0002:0:37:51	{fast}Hayasaka:{/fast} 		draft
+S:ms0002:0:37:64	Turning back after coming this far would only wear us down more...{n}The only way is forward...{n}		draft
+S:ms0002:0:37:117	Hey! 		draft
+S:ms0002:0:37:131	! Where do you think you're going?!{n}Bael's right in front of us! Turn back now and we fail everybody!!{n}		draft
+S:ms0002:0:37:230	{fast}Sonoda:{/fast} 		draft
+S:ms0002:0:37:243	Turning back now would only wear down our strength.{n}There's no pulling out anymore...{n}		draft
+S:ms0002:0:37:306	, turn back now and it all comes to nothing.{n}We'd be failing everyone who died!!{n}		draft
+S:ms0002:0:37:397	{fast}Emi:{/fast} 		draft
+S:ms0002:0:37:410	Bael is right ahead.{n}We can't turn back now...{n}		draft
+S:ms0002:0:37:457	-kun, what's wrong?{n}Bael's right ahead. Let's see this through!{n}		draft
+S:ms0002:0:37:526	{fast}Kamikawa:{/fast} 		draft
+S:ms0002:0:37:539	To turn back after coming all this way...{n}But I'm not sure I could make it back alone...{n}		draft
+S:ms0002:0:37:593	{fast}Kamikawa:{/fast} ...Then I'll go forward...!{n}		draft
+S:ms0002:0:37:631	-san, what is the matter?{n}Bael is right ahead.{n}		draft
+S:ms0002:0:37:671	{fast}Kamikawa:{/fast} If we turn back here...{n}we could never face the world again.{n}		draft
+S:ms0002:0:37:732	There is no point in turning back here.{n}Bael is right ahead...{n}		draft
+S:ms0002:0:38:30	{alt}A young man and a group of demons stand at the crossing.{n}		draft
+S:ms0002:0:38:75	{fast}Adonis:{/fast} Well, well. So good of you to come...{n}		draft
+S:ms0002:0:38:118	{fast}Adonis:{/fast} Oops, I forgot to introduce myself... I am Adonis.{n}		draft
+S:ms0002:0:38:181	{fast}Adonis:{/fast} You came to defeat Bael-sama, didn't you?{n}		draft
+S:ms0002:0:38:230	{fast}Adonis:{/fast} Heh... Turn back while you still can.{n}Bael-sama is not someone the likes of you could ever defeat.{n}		draft
+S:ms0002:0:38:308	{fast}Adonis:{/fast} If you insist, you will have to get past me first.{n}Not that I think you can, mind you...{n}		draft
+S:ms0002:0:38:406	{fast}Adonis:{/fast} ...Oh? You're in tatters.{n}There's no fun in beating people in that state. Let me heal you.{n}		draft
+S:ms0002:0:38:499	{alt}Adonis cast a healing spell on 		draft
+S:ms0002:0:38:517	 and the others.{n}		draft
+S:ms0002:0:38:540	{fast}Adonis:{/fast} Now that you're fit again,{n}why don't you start by fighting my darling servants?{n}		draft
+S:ms0002:0:38:627	{alt}At his words, the demons waiting behind him attacked!{n}		draft
+S:ms0002:0:38:847	{fast}Adonis:{/fast} I-impossible... My servants, beaten...!{n}		draft
+S:ms0002:0:38:906	{fast}Adonis:{/fast} H-heh, heh heh!! Well done, beating my servants!!{n}I-it would be no fun otherwise!!{n}		draft
+S:ms0002:0:38:1003	{alt}Once again, Adonis cast a healing spell on 		draft
+S:ms0002:0:38:1027	 and the others.{n}		draft
+S:ms0002:0:38:1050	{fast}Adonis:{/fast} I won't have it said that I let my servants wear you down{n}		draft
+S:ms0002:0:38:1125	and then finished you off! I-I refuse!{n}		draft
+S:ms0002:0:38:1144	{fast}Adonis:{/fast} This time you face me!{n}		draft
+S:ms0002:0:38:1183	{fast}Adonis:{/fast} N-not that all of you together could beat me anyway!{n}		draft
+S:ms0002:0:38:1321	{fast}Adonis:{/fast} Ngh! Wh-what strength...{n}		draft
+S:ms0002:0:38:1368	{fast}Adonis:{/fast} ...You're not bad at all.{n}		draft
+S:ms0002:0:38:1413	{fast}Adonis:{/fast} I got a little careless today,{n}but n-next time it won't go this way!{n}		draft
+S:ms0002:0:38:1494	{alt}With that parting shot, Adonis vanished.{n}		draft
+S:ms0002:0:38:1576	{fast}Sonoda:{/fast} Hm? There's something shining where he ran off...{n}		draft
+S:ms0002:0:38:1633	{alt}Sonoda picked up something shining from where Adonis had fled.{n}		draft
+S:ms0002:0:38:1692	{fast}Sonoda:{/fast} Th-this is...! The orb said to raise even the dead!!{n}		draft
+S:ms0002:0:38:1747	{fast}Sonoda:{/fast} But why would a guy like that have something this precious...{n}		draft
+S:ms0002:0:38:1794	{fast}Sonoda:{/fast} Never mind. Everyone's in tatters.{n}No sense in saving it. I'm using it right now!{n}		draft
+S:ms0002:0:38:1886	{alt}Sonoda used the orb!{n}		draft
+S:ms0002:0:38:1936	{fast}Kamikawa:{/fast} Hm? There's something shining where he ran off...{n}		draft
+S:ms0002:0:38:1993	{alt}Kamikawa picked up something shining from where Adonis had fled.{n}		draft
+S:ms0002:0:38:2052	{fast}Kamikawa:{/fast} Th-this is...! It's the orb said to raise even the dead!!{n}		draft
+S:ms0002:0:38:2107	But why would someone like that have something this precious...{n}		draft
+S:ms0002:0:38:2146	{fast}Kamikawa:{/fast} But with this I can heal everyone!{n}There is no sense in saving it.{n}Here goes!{n}		draft
+S:ms0002:0:38:2233	{alt}Kamikawa used the orb!{n}		draft
+S:ms0002:0:38:2283	{fast}Emi:{/fast} Huh? There's something shining where he ran off...{n}		draft
+S:ms0002:0:38:2340	{alt}Emi picked up something shining from where Adonis had fled.{n}		draft
+S:ms0002:0:38:2399	{fast}Emi:{/fast} Th-this is...! It's the orb they say raises even the dead!!{n}		draft
+S:ms0002:0:38:2452	I never thought it really existed...{n}		draft
+S:ms0002:0:38:2477	{fast}Emi:{/fast} But with this I can heal everybody!{n}Nothing good comes of saving it.{n}Here goes!{n}		draft
+S:ms0002:0:38:2560	{alt}Emi used the orb!{n}		draft
+S:ms0002:0:38:2610	{fast}Hayasaka:{/fast} Hm? There's something shining where he ran off...{n}		draft
+S:ms0002:0:38:2667	{alt}Hayasaka picked up something shining from where Adonis had fled.{n}		draft
+S:ms0002:0:38:2726	{fast}Hayasaka:{/fast} Th-this is...! Hey! This is amazing!{n}It's the orb they say can raise the dead!!{n}		draft
+S:ms0002:0:38:2802	{fast}Hayasaka:{/fast} Who'd have thought it really existed!{n}With this I can bring everybody back!{n}		draft
+S:ms0002:0:38:2860	{fast}Hayasaka:{/fast} Here goes!{n}		draft
+S:ms0002:0:38:2883	{alt}Hayasaka used the orb!{n}		draft
+S:ms0002:0:38:2909	{alt}Something is shining where Adonis left.{n}		draft
+S:ms0002:0:38:2960	 picked it up.{n}		draft
+S:ms0002:0:38:2983	It was an orb, glowing beautifully...{n}		draft
+S:ms0002:0:38:3022	 took the orb in hand, and it suddenly blazed with light.{n}Dazzled, 		draft
+S:ms0002:0:38:3076	 shut both eyes.{n}		draft
+S:ms0002:0:38:3100	When they opened again, the orb was gone from 		draft
+S:ms0002:0:38:3118	's hand.{n}		draft
+S:ms0002:0:38:3149	But unbelievably, Sonoda and the others who fell in the last fight{n}had come back to life!{n}What is more, 		draft
+S:ms0002:0:38:3208	's own wounds were gone without a trace.{n}		draft
+S:ms0002:0:38:3247	{fast}Hayasaka:{/fast} So it's finally time to meet Bael face to face...{n}		draft
+S:ms0002:0:38:3288	{fast}Sonoda:{/fast} Yeah.{n}		draft
+S:ms0002:0:38:3309	{fast}Emi:{/fast} For everyone who has died so far... we can't lose!!{n}		draft
+S:ms0002:0:38:3364	{fast}Kamikawa:{/fast} ...Let's go!{n}		draft
+S:ms0002:0:39:27	{fast}Hayasaka:{/fast} So that's... Bael...!{n}		draft
+S:ms0002:0:39:58	{fast}Bael:{/fast} So you have come... I did not think anyone would reach this place...{n}It seems this "Resistance" is not to be made light of...{n}		draft
+S:ms0002:0:39:144	{fast}Sonoda:{/fast} Say whatever you like.{n}		draft
+S:ms0002:0:39:175	{fast}Hayasaka:{/fast} For everyone who died because of you, 		draft
+S:ms0002:0:39:227	we're taking you down!!{n}		draft
+S:ms0002:0:39:248	{fast}Bael:{/fast} Insolence.{n}Do not grow conceited merely because you bested the likes of Adonis.{n}		draft
+S:ms0002:0:39:328	{fast}Bael:{/fast} With such strength as yours, you cannot hope to defeat me.{n}		draft
+S:ms0002:0:39:391	{fast}Bael:{/fast} No matter. As a reward for coming this far,{n}I shall send every one of you to the next world together!!{n}		draft
+S:ms0002:0:39:520	{fast}Bael:{/fast} Graaaaagh...{n}		draft
+S:ms0002:0:39:553	{alt}Bael crashed to the ground...{n}		draft
+S:ms0002:0:39:607	{alt}It must be the effect of the awakening...{n}Somehow, 		draft
+S:ms0002:0:39:640	's body was entirely unharmed...{n}		draft
+S:ms0002:0:39:909	Bael has fallen at last to 		draft
+S:ms0002:0:39:929	 and the others.{n}		draft
+S:ms0002:0:39:940	They look back on those days of hardship and savor the victory.{n}		draft
+S:ms0002:0:39:991	But 		draft
+S:ms0002:0:39:1001	 will never come back...{n}		draft
+S:ms0002:0:39:1026	{fast}Bael:{/fast} Ngh... To be bested by mere humans...!{n}If it has come to this, I shall take you with me!!{n}		draft
+S:ms0002:0:39:1110	{alt}The dying Bael thrust savagely at 		draft
+S:ms0002:0:39:1130	!{n}		draft
+S:ms0002:0:39:1159	{fast}Kamikawa:{/fast} 		draft
+S:ms0002:0:39:1173	-san!! Look out!!{n}		draft
+S:ms0002:0:39:1200	{alt}In that instant, Kamikawa moved. 		draft
+S:ms0002:0:39:1221	{n}With the last of his strength, he lunged. 		draft
+S:ms0002:0:39:1260	 was shoved clear!!{n}		draft
+S:ms0002:0:39:1290	{fast}Kamikawa:{/fast} ...Ngh... hahh...{n}		draft
+S:ms0002:0:39:1323	{alt}...Bael's blow has gone straight through Kamikawa's chest...{n}		draft
+S:ms0002:0:39:1358	{fast}Kamikawa:{/fast} 		draft
+S:ms0002:0:39:1372	-sa...n... thank... goodness...{n}		draft
+S:ms0002:0:39:1403	{alt}Kamikawa smiled quietly, and his eyes closed.{n}		draft
+S:ms0002:0:39:1446	All the strength drains from Kamikawa's body...{n}		draft
+S:ms0002:0:39:1493	 could do nothing but cry out Kamikawa's name...{n}		draft
+S:ms0002:0:39:1530	Just then, Resistance reinforcements came running in{n}through the entrance to the hall.{n}		draft
+S:ms0002:0:39:1585	{fast}Man:{/fast} Are you all right?!{n}		draft
+S:ms0002:0:39:1613	...Wh-what?! You people beat Bael?!{n}		draft
+S:ms0002:0:39:1660	{fast}Woman:{/fast} What?! N-no way! He's really dead...!!{n}		draft
+S:ms0002:0:39:1719	{fast}Man:{/fast} Well done!{n}		draft
+S:ms0002:0:39:1742	{fast}Man:{/fast} "Impressed" doesn't begin to cover it! You're heroes!!{n}		draft
+S:ms0002:0:39:1799	{fast}Woman:{/fast} Hey, what's with the long faces...{n}		draft
+S:ms0002:0:39:1850	{alt}Only then did the reinforcements notice that Kamikawa was dead...{n}		draft
+S:ms0002:0:39:1891	{fast}Man:{/fast} Kamikawa...?{n}		draft
+S:ms0002:0:39:1922	 told them how Kamikawa had died...{n}		draft
+S:ms0002:0:39:1955	{fast}Man:{/fast} I see... But it was a fine way to die.{n}We'll take him back to base and give him a proper funeral...{n}		draft
+S:ms0002:0:39:2037	{fast}Woman:{/fast} Yes...{n}		draft
+S:ms0002:0:39:2064	{alt}Silence falls over the group...{n}		draft
+S:ms0002:0:39:2097	{fast}Woman:{/fast} ...Moping here forever won't bring Kamikawa-kun back!{n}Come on! Let's hurry back to base!{n}		draft
+S:ms0002:0:39:2195	{fast}Man:{/fast} With Bael beaten, the demons should quiet down too.{n}		draft
+S:ms0002:0:39:2250	{fast}Woman:{/fast} Kamikawa-kun's death will not be in vain.{n}		draft
+S:ms0002:0:39:2297	{fast}Man:{/fast} All right! Back to base to report to the Leader!!{n}		draft

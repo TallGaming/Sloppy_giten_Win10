@@ -1,0 +1,258 @@
+id	english	fit	status
+S:ms600e:0:0:0	You have fallen for me?{n}		draft
+S:ms600e:0:1:0	Funny one.{n}		draft
+S:ms600e:0:2:0	I do not have such tastes.{n}		draft
+S:ms600e:0:3:0	Let me call you Aniki.{n}		draft
+S:ms600e:0:4:0	Do more!{n}		draft
+S:ms600e:0:5:0	Good.{n}		draft
+S:ms600e:1:0:0	I do not want to see your face!{n}		draft
+S:ms600e:1:1:0	This one is irritating!!{n}		draft
+S:ms600e:1:2:0	You have something to say?{n}		draft
+S:ms600e:1:3:0	You must lower your head more!{n}		draft
+S:ms600e:1:4:0	Good. That is acceptable.{n}		draft
+S:ms600e:1:5:0	There will be blood!{n}		draft
+S:ms600e:1:6:0	Words are useless. Give me the goods!{n}		draft
+S:ms600e:1:7:0	I like you!{n}		draft
+S:ms600e:1:8:0	You seem interesting.{n}		draft
+S:ms600e:1:9:0	Do not get cocky.{n}		draft
+S:ms600e:1:10:0	Y-you!!{n}		draft
+S:ms600e:1:11:0	T-today,{n}I will stop at this much!{n}		draft
+S:ms600e:1:12:0	They do not see us, it seems!{n}		draft
+S:ms600e:1:13:0	Next time we meet, be ready!{n}		draft
+S:ms600e:1:14:0	Beware of nights with no moon!{n}		draft
+S:ms600e:1:15:0	You say I am too small to see?{n}		draft
+S:ms600e:1:16:0	I cannot forgive this.{n}		draft
+S:ms600e:1:17:0	Just because you are big...{n}		draft
+S:ms600e:1:18:0	Are you not too full of yourself?{n}		draft
+S:ms600e:1:19:0	Ngh! Infuriating one!!{n}		draft
+S:ms600e:1:20:0	You. I cannot trust you.{n}		draft
+S:ms600e:1:21:0	Your eyes are laughing!{n}		draft
+S:ms600e:1:22:0	Hmph. What now!{n}		draft
+S:ms600e:1:23:0	Hey. You really cannot see me?{n}		draft
+S:ms600e:1:24:0	Hey. You. Yes, you.{n}		draft
+S:ms600e:1:25:0	Now is the time!{n}		draft
+S:ms600e:2:0:0	Eyesore!{n}		draft
+S:ms600e:2:1:0	You. Devil Buster?{n}		draft
+S:ms600e:2:2:0	Let me go.{n}		draft
+S:ms600e:2:3:0	A present. For you.{n}		draft
+S:ms600e:2:4:0	Do not ask the impossible.{n}		draft
+S:ms600e:2:5:0	Cheer up.{n}		draft
+S:ms600e:2:6:0	Perhaps... 		draft
+S:ms600e:2:7:0	That is good.{n}		draft
+S:ms600e:2:8:0	Please.{n}		draft
+S:ms600e:2:9:0	Spare my life, at least.{n}		draft
+S:ms600e:3:0:13	...		draft
+S:ms600e:3:0:38	...{n}		draft
+S:ms600e:3:1:0	Will you wrestle sumo?{n}		draft
+S:ms600e:3:2:0	The best!{n}		draft
+S:ms600e:3:3:0	I win!{n}		draft
+S:ms600e:3:4:0	I lose!{n}		draft
+S:ms600e:3:5:0	You are unwell?{n}		draft
+S:ms600e:3:6:0	My languid mood. You ruined it.{n}		draft
+S:ms600e:3:7:0	Leave me alone...{n}		draft
+S:ms600e:4:0:0	You. What are you?{n}		draft
+S:ms600e:4:1:0	You want me to join you?{n}		draft
+S:ms600e:4:2:0	Then, 		draft
+S:ms600e:4:3:0	You look greedy. You want something?{n}		draft
+S:ms600e:4:4:0	I see.{n}		draft
+S:ms600e:4:5:0	Farewell!{n}		draft
+S:ms600e:4:6:0	What do you want?{n}		draft
+S:ms600e:4:7:0	I am 		draft
+S:ms600e:4:7:12	 		draft
+S:ms600e:4:7:20	.{n}From now on, we work together!{n}		draft
+S:ms600e:4:8:0	I give you this!{n}		draft
+S:ms600e:4:9:0	Sorry, but 		draft
+S:ms600e:4:10:0	I have none now.{n}		draft
+S:ms600e:4:11:0	Instead.{n}		draft
+S:ms600e:4:12:0	You give me something?{n}		draft
+S:ms600e:4:13:0	I cannot work with you.{n}		draft
+S:ms600e:4:14:0	No. I refuse.{n}		draft
+S:ms600e:4:15:0	Sorry...{n}		draft
+S:ms600e:4:16:0	What is your business?{n}		draft
+S:ms600e:4:17:0	You still have business?{n}		draft
+S:ms600e:4:18:0	Selfish one!{n}		draft
+S:ms600e:4:19:0	I cannot keep up with you!{n}		draft
+S:ms600e:4:20:0	Fine.{n}		draft
+S:ms600e:4:21:0	I will beat your spirit straight!{n}		draft
+S:ms600e:4:22:0	Naive!{n}		draft
+S:ms600e:4:23:0	Wh... what are you doing?!{n}		draft
+S:ms600e:4:24:0	Stop!!{n}		draft
+S:ms600e:4:25:0	Do not mock me!{n}		draft
+S:ms600e:4:26:0	Nothing to talk about with you!{n}		draft
+S:ms600e:4:27:0	You only wanted to talk?{n}		draft
+S:ms600e:4:28:0	Then try!{n}		draft
+S:ms600e:4:29:0	Awooo!{n}		draft
+S:ms600e:4:29:27	 let out a howl{n}		draft
+S:ms600e:4:30:0	I will obey anything. So spare me.{n}		draft
+S:ms600e:4:31:0	Remember this!{n}		draft
+S:ms600e:4:32:0	Thank you.{n}		draft
+S:ms600e:4:33:0	But 		draft
+S:ms600e:4:34:0	I will tell you.{n}		draft
+S:ms600e:4:35:0	Something good... 		draft
+S:ms600e:4:36:0	Boring!{n}		draft
+S:ms600e:4:37:0	One of my kind. Here.{n}		draft
+S:ms600e:4:38:0	My kind. Unwell.{n}		draft
+S:ms600e:4:39:0	M... my kind!{n}		draft
+S:ms600e:4:40:0	Unforgivable!!{n}		draft
+S:ms600e:4:41:0	I heal my kind.{n}		draft
+S:ms600e:4:42:0	Heal them properly.{n}		draft
+S:ms600e:4:43:0	Give my regards to my kind.{n}		draft
+S:ms600e:4:44:0	Betraying my kind. Not allowed.{n}		draft
+S:ms600e:4:45:0	Allies full. You remove one?{n}		draft
+S:ms600e:4:46:0	Interesting!{n}		draft
+S:ms600e:4:47:0	I will take your flesh!{n}		draft
+S:ms600e:4:48:0	I will not forget you.{n}		draft
+S:ms600e:4:49:0	I have no business with you.{n}		draft
+S:ms600e:4:50:6	 is what I will take.{n}		draft
+S:ms600e:4:51:6	 is what you will give.{n}		draft
+S:ms600e:4:52:0	I will take a magic stone.{n}		draft
+S:ms600e:4:53:0	A Gem!{n}		draft
+S:ms600e:4:54:0	Talking to this one is no good.{n}		draft
+S:ms600e:4:55:0	Everyone! We go back!{n}		draft
+S:ms600e:4:56:0	It is you! The one doing cruel things!{n}		draft
+S:ms600e:4:57:0	Do not ignore me!{n}		draft
+S:ms600e:4:58:0	I cannot trust you.{n}		draft
+S:ms600e:4:59:2	 is fine to talk to.{n}But being ignored is unforgivable!{n}		draft
+S:ms600e:4:60:0	I am in the way?{n}		draft
+S:ms600e:4:61:0	Show sincerity.{n}		draft
+S:ms600e:4:62:0	You are a good one.{n}		draft
+S:ms600e:4:63:0	Hmph. Now I feel bad!{n}		draft
+S:ms600e:4:64:0	Enough!{n}		draft
+S:ms600e:4:65:0	I do not like hearing such things.{n}		draft
+S:ms600e:4:66:0	You want me to throw away my reason?{n}		draft
+S:ms600e:4:66:33	I may not look it, but I am a beast demon.{n}If it comes to that, there will be trouble!{n}		draft
+S:ms600e:4:67:0	This. I return it to you.{n}		draft
+S:ms600e:4:68:0	...I have{n}proud fangs!!{n}		draft
+S:ms600e:4:69:0	What!{n}		draft
+S:ms600e:4:70:0	You do not have it!{n}		draft
+S:ms600e:4:71:0	You say MAG is not enough?{n}		draft
+S:ms600e:4:72:0	You say Macca is not enough?{n}		draft
+S:ms600e:4:73:0	It cannot be helped.{n}		draft
+S:ms600e:4:74:0	Enough... 		draft
+S:ms600e:4:75:0	This time... 		draft
+S:ms600e:4:76:0	This is not enough.{n}		draft
+S:ms600e:4:77:0	One more... 		draft
+S:ms600e:4:78:0	Heartless one!{n}I cannot stay with you.{n}		draft
+S:ms600e:4:79:0	Please. Make me your ally.{n}		draft
+S:ms600e:4:80:0	Understood.{n}		draft
+S:ms600e:4:81:0	You mean to kill me?{n}		draft
+S:ms600e:4:82:0	I will be your ally.{n}So spare me!{n}		draft
+S:ms600e:4:83:0	Fool!{n}		draft
+S:ms600e:4:84:0	At least, this.{n}		draft
+S:ms600e:4:85:0	You do not want to fight?{n}		draft
+S:ms600e:4:86:0	You say betray my kind?{n}		draft
+S:ms600e:4:87:0	I give this. So forgive me.{n}		draft
+S:ms600e:4:88:0	What do you say now?{n}		draft
+S:ms600e:4:89:0	I will forget the past.{n}		draft
+S:ms600e:4:90:0	I will hear you.{n}		draft
+S:ms600e:4:91:0	You betrayed me!!{n}		draft
+S:ms600e:4:92:0	I know you.{n}		draft
+S:ms600e:4:93:0	I do not know you.{n}		draft
+S:ms600e:4:94:0	Rude one!{n}		draft
+S:ms600e:4:95:0	I will remember.{n}		draft
+S:ms600e:4:96:0	So I do not matter.{n}		draft
+S:ms600e:4:97:0	One like you?{n}		draft
+S:ms600e:4:98:0	Can you defeat me?{n}		draft
+S:ms600e:4:99:0	I forgive you.{n}		draft
+S:ms600e:4:100:0	Hypocrite.{n}		draft
+S:ms600e:4:101:0	Pitiful...{n}		draft
+S:ms600e:4:102:0	This goes nowhere!{n}		draft
+S:ms600e:4:103:0	Try your best.{n}		draft
+S:ms600e:4:104:0	However, 		draft
+S:ms600e:4:105:0	As the rumors say... 		draft
+S:ms600e:4:106:0	Cruel one.{n}		draft
+S:ms600e:4:107:0	You lost your memory?{n}		draft
+S:ms600e:4:108:0	Hmm.{n}		draft
+S:ms600e:4:109:0	You make me laugh.{n}		draft
+S:ms600e:4:110:0	Take this!{n}		draft
+S:ms600e:4:111:0	I hate lies!{n}		draft
+S:ms600e:4:112:0	True?{n}		draft
+S:ms600e:4:113:0	I will trust you.{n}		draft
+S:ms600e:4:114:0	First, 		draft
+S:ms600e:4:115:0	By the way, 		draft
+S:ms600e:4:116:0	Regrettable.{n}		draft
+S:ms600e:4:117:0	So it was you.{n}		draft
+S:ms600e:4:118:0	You are nothing much.{n}		draft
+S:ms600e:4:119:0	I want to go with you too.{n}Will you take me?{n}		draft
+S:ms600e:4:120:0	Enough allies?{n}		draft
+S:ms600e:4:121:0	Until next time.{n}		draft
+S:ms600e:4:122:0	It was fun.{n}		draft
+S:ms600e:4:123:0	Die!{n}		draft
+S:ms600e:4:124:0	I give you charity.{n}		draft
+S:ms600e:4:125:0	You are you. That is fine.{n}		draft
+S:ms600e:4:126:0	Put down the gun.{n}		draft
+S:ms600e:4:127:0	Why not come closer?{n}		draft
+S:ms600e:4:128:0	I will come to you.{n}		draft
+S:ms600e:4:129:0	You are honest.{n}		draft
+S:ms600e:4:130:0	To hear this from a mere human...{n}		draft
+S:ms600e:4:131:0	Now we can talk properly.{n}		draft
+S:ms600e:4:132:0	You say you cannot trust me.{n}		draft
+S:ms600e:4:133:0	My kind will not stay silent.{n}		draft
+S:ms600e:4:134:0	You accept that?{n}		draft
+S:ms600e:4:135:0	What a creature.{n}		draft
+S:ms600e:4:136:0	Yes. That is good.{n}		draft
+S:ms600e:4:137:0	You have nerve.{n}		draft
+S:ms600e:4:138:0	I thought so.{n}		draft
+S:ms600e:4:139:0	I may consider it.{n}		draft
+S:ms600e:4:140:0	I have no time for that.{n}		draft
+S:ms600e:4:141:0	It does not concern me.{n}		draft
+S:ms600e:4:142:0	You mean to use me for fusion?{n}		draft
+S:ms600e:4:143:0	You are in such trouble?{n}		draft
+S:ms600e:4:144:0	Why, for you?{n}		draft
+S:ms600e:4:145:0	Heh heh heh... 		draft
+S:ms600e:4:146:0	More! Give more!{n}		draft
+S:ms600e:4:147:0	Filthy killer!{n}		draft
+S:ms600e:4:148:6	! It is you!{n}Are you doing well?{n}		draft
+S:ms600e:4:149:0	Do not come!{n}		draft
+S:ms600e:4:150:0	I will let you go.{n}		draft
+S:ms600e:4:151:0	I will show true power!{n}		draft
+S:ms600e:4:152:0	Flesh! I want human flesh!!{n}		draft
+S:ms600e:4:153:0	I feel bad. The worst!{n}		draft
+S:ms600e:4:154:0	I need no charity from you!{n}		draft
+S:ms600e:4:155:0	A good moon. My back is tingling.{n}		draft
+S:ms600e:4:156:0	I accept no pity from you!{n}		draft
+S:ms600e:4:157:0	As if you{n}could understand how I feel!{n}		draft
+S:ms600e:4:158:0	I will not listen to anything.{n}		draft
+S:ms600e:4:159:0	Earlier, 		draft
+S:ms600e:4:160:0	Such a thing will not fool me!{n}		draft
+S:ms600e:4:161:0	I will make you remember!{n}		draft
+S:ms600e:4:162:0	You waste my kindness...{n}		draft
+S:ms600e:5:0:0	You come relying on my power?{n}		draft
+S:ms600e:5:1:0	You are not greedy.{n}		draft
+S:ms600e:5:2:6	! It is you!{n}I am a fan.{n}		draft
+S:ms600e:5:3:0	You have a good eye.{n}		draft
+S:ms600e:5:4:0	If you win a test of strength,{n}		draft
+S:ms600e:5:5:0	I join you.{n}		draft
+S:ms600e:5:6:0	Break this.{n}		draft
+S:ms600e:5:7:0	Shake my hand.{n}		draft
+S:ms600e:5:8:6	-sama. What is your business?{n}		draft
+S:ms600e:5:9:0	Strange one.{n}		draft
+S:ms600e:6:0:0	Tormenting you{n}would be a good distraction!{n}		draft
+S:ms600e:6:1:0	I will kill you!{n}		draft
+S:ms600e:6:2:0	Wrong one?{n}		draft
+S:ms600e:6:3:0	I will do so.{n}		draft
+S:ms600e:8:0:0	I defeat you and raise my clan's name!{n}		draft
+S:ms600e:8:1:0	A joke.{n}		draft
+S:ms600e:8:2:0	No point fighting a weak one.{n}		draft
+S:ms600e:8:3:0	You look strong.{n}		draft
+S:ms600e:8:4:0	Heh heh heh heh heh!{n}		draft
+S:ms600e:8:5:0	Not one word from you?{n}		draft
+S:ms600e:8:6:0	Yes. Yes.{n}		draft
+S:ms600e:8:7:0	You made me laugh.{n}		draft
+S:ms600e:8:8:0	You are patient too.{n}		draft
+S:ms600e:8:9:0	Oh. Scary.{n}		draft
+S:ms600e:8:10:0	Humans should behave.{n}		draft
+S:ms600e:8:11:0	Remember me from now on.{n}		draft
+S:ms600e:8:12:0	Today I am in a good mood.{n}		draft
+S:ms600e:8:13:0	You truly fear me, yes?{n}		draft
+S:ms600e:11:0:0	Humans say even hell's judgment{n}depends on money, yes?{n}I agree with those words!{n}		draft
+S:ms600e:11:1:0	There is profit, yes?{n}		draft
+S:ms600e:11:2:0	You make me strong?{n}		draft
+S:ms600e:11:3:0	You fuse me with a cute girl?{n}		draft
+S:ms600e:11:4:0	Good!{n}		draft
+S:ms600e:13:0:0	You treat demons{n}the same as you humans?{n}		draft
+S:ms600e:13:1:0	You kill demons without care?{n}		draft
+S:ms600e:13:2:0	Demons may not exist?{n}		draft
+S:ms600e:14:0:0	Why do humans kill each other?{n}		draft
+S:ms600e:14:1:0	What do you think?{n}		draft
+S:ms600e:14:2:0	Only humans matter?{n}		draft

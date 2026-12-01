@@ -1,0 +1,164 @@
+id	english	fit	status
+S:ms003a:0:16:0	Nothing happened.{n}		draft
+S:ms003a:0:17:0	?!{n}		draft
+S:ms003a:0:17:41	's HP was restored.{n}		draft
+S:ms003a:0:18:0	?!{n}		draft
+S:ms003a:0:18:49	's HP and MP were restored.{n}		draft
+S:ms003a:0:19:26	?!{n}		draft
+S:ms003a:0:19:66	 was poisoned.{n}		draft
+S:ms003a:0:20:13	?!{n}		draft
+S:ms003a:0:20:53	 was struck by a potent venom.{n}		draft
+S:ms003a:0:21:13	?!{n}		draft
+S:ms003a:0:21:53	 was paralyzed.{n}		draft
+S:ms003a:0:22:13	?!{n}		draft
+S:ms003a:0:22:49	Was it the curse of the spring's guardian? The body was paralyzed.{n}		draft
+S:ms003a:0:23:0	?!{n}		draft
+S:ms003a:0:23:36	A powerful curse turned the body to stone.{n}		draft
+S:ms003a:0:24:0	No change can be seen.{n}		draft
+S:ms003a:0:25:132	?!{n}		draft
+S:ms003a:0:25:170	 began to glow gold.{n}		draft
+S:ms003a:0:25:207	 and the others obtained 		draft
+S:ms003a:0:25:216	Gold Bar		draft
+S:ms003a:0:25:226	?{n}		draft
+S:ms003a:0:26:0	?!{n}		draft
+S:ms003a:0:26:52	{fast}Spirit of the Spring:{/fast} ... I am the spirit who dwells in this spring.{n}		draft
+S:ms003a:0:26:311	{fast}Spirit of the Spring:{/fast} Did you just throw in this 		draft
+S:ms003a:0:26:360	?{n}Or was it this 		draft
+S:ms003a:0:26:420	?!{n}		draft
+S:ms003a:0:26:463	{choice}I forget		draft
+S:ms003a:0:26:523	{choice}I forget		draft
+S:ms003a:0:26:583	{choice}I forget		draft
+S:ms003a:0:26:610	{fast}Spirit of the Spring:{/fast} What you dropped was this 		draft
+S:ms003a:0:26:646	silver 		draft
+S:ms003a:0:26:659	?{n}Or was it this 		draft
+S:ms003a:0:26:676	golden 		draft
+S:ms003a:0:26:689	?!{n}		draft
+S:ms003a:0:26:710	{choice}Gold{choice}Silver{choice}Both{choice}Neither		draft
+S:ms003a:0:26:794	{fast}Spirit of the Spring:{/fast} How... irresponsible.{n}Can you not keep track even of your own belongings?{n}		draft
+S:ms003a:0:26:872	{fast}Spirit of the Spring:{/fast} What you dropped was this 		draft
+S:ms003a:0:26:917	.{n}... You would do well to keep your wits about you.{n}		draft
+S:ms003a:0:26:988	{fast}Spirit of the Spring:{/fast} I see. Then it is this ordinary 		draft
+S:ms003a:0:26:1035	.{n}You may take it with you.{n}		draft
+S:ms003a:0:26:1062	{fast}Spirit of the Spring:{/fast} ?... I see. Then I shall return this to you.{n}My, what honesty. Admirable, admirable...{n}		draft
+S:ms003a:0:26:1151	{fast}Spirit of the Spring:{/fast} ... Mm. I knew that you would choose that answer.{n}To one as sincere as you, I shall grant this...{n}		draft
+S:ms003a:0:26:1240	{fast}Spirit of the Spring:{/fast} Fool! You let greed blind you!{n}What have you been doing all this while!!{n}		draft
+S:ms003a:0:26:1311	{fast}Spirit of the Spring:{/fast} Heh heh heh... Quite the honest one, are you not?{n}... I like you. As you wish, I shall let you have this.{n}		draft
+S:ms003a:0:26:1416	{fast}Spirit of the Spring:{/fast} ... Lying will not do. Or have you forgotten?{n}This is the one you dropped, is it not.{n}		draft
+S:ms003a:0:26:1499	{fast}Spirit of the Spring:{/fast} ... Hm. I thought you would choose that answer.{n}Witless fool. I will waste no more time on you.{n}		draft
+S:ms003a:0:26:1582	{fast}Spirit of the Spring:{/fast} Foolish... Take this and be gone.{n}		draft
+S:ms003a:0:26:1630	{fast}Spirit of the Spring:{/fast} ...{n}		draft
+S:ms003a:0:26:1655	{fast}Spirit of the Spring:{/fast} To say as much is honest too, in its own way.{n}But take care that your self-will does not bring you to ruin.{n}		draft
+S:ms003a:0:26:1794	{alt}The spirit of the spring left 		draft
+S:ms003a:0:26:1819	 behind{n}and vanished into the spring once more...{n}		draft
+S:ms003a:0:26:1926	{alt}The spirit left 		draft
+S:ms003a:0:26:1981	 behind and vanished into the spring.{n}		draft
+S:ms003a:0:27:231	{alt}A spring lies here, brimming with crystal-clear water.{n}At a step toward it, a voice came out of nowhere.{n}		draft
+S:ms003a:0:27:311	{fast}Voice:{/fast} Halt, young man. Are you one who would defile my spring?{n}		draft
+S:ms003a:0:27:400	{fast}Voice:{/fast} Halt, young man. None may set foot in my spring.{n}Begone at once!{n}		draft
+S:ms003a:0:27:486	{choice}Leave{choice}Refuse to leave		draft
+S:ms003a:0:27:528	{fast}Voice:{/fast} Then what is your business?{n}		draft
+S:ms003a:0:27:563	{choice}I want to use the spring{choice}Nothing in particular		draft
+S:ms003a:0:27:709	{fast}Voice:{/fast} Hm... I cannot promise it will be of use to you.{n}If that does not trouble you, use it as you please.{n}		draft
+S:ms003a:0:27:810	{fast}Voice:{/fast} Then pay 		draft
+S:ms003a:0:27:824	 Macca.{n}		draft
+S:ms003a:0:27:855	{choice}Pay{choice}Decline		draft
+S:ms003a:0:27:903	{fast}Voice:{/fast} ... Not enough Macca? Then there is nothing to discuss.{n}I cannot let you use the spring. Leave.{n}		draft
+S:ms003a:0:27:994	{fast}Voice:{/fast} Received. Then use it as you please.{n}		draft
+S:ms003a:0:27:1044	{fast}Voice:{/fast} Then leave this place.{n}		draft
+S:ms003a:0:27:1084	{fast}Voice:{/fast} Is that so... Then as keeper, it is my duty to bury you all.{n}Are you prepared?!{n}		draft
+S:ms003a:0:28:15	A spring lies here, dyed deep red with its keeper's blood.{n}		draft
+S:ms003a:0:28:54	In the crystal-clear water of the spring... two young women are soaking.{n}		draft
+S:ms003a:0:28:122	{fast}Spring Girl Alpha:{/fast} Oh.{n}		draft
+S:ms003a:0:28:155	{fast}Spring Girl Beta:{/fast} My.{n}		draft
+S:ms003a:0:28:188	{fast}Spring Girls:{/fast} Welcooome.{n}		draft
+S:ms003a:0:28:233	{fast}Spring Girl Alpha:{/fast} (Mmm, a customer. It's been a while.){n}		draft
+S:ms003a:0:28:292	{fast}Spring Girl Beta:{/fast} (... I'm a little nervouuus.){n}		draft
+S:ms003a:0:28:348	{fast}Spring Girl Alpha:{/fast} Oh.{n}(Ugh.){n}		draft
+S:ms003a:0:28:390	{fast}Spring Girl Beta:{/fast} My.{n}(Eek.){n}		draft
+S:ms003a:0:28:436	{fast}Spring Girls:{/fast} Welcooome.{n}		draft
+S:ms003a:0:28:481	{fast}Spring Girl Alpha:{/fast} (Back again...){n}		draft
+S:ms003a:0:28:520	{fast}Spring Girl Beta:{/fast} (Wh-what do we do...?){n}		draft
+S:ms003a:0:28:563	{fast}Spring Girl Alpha:{/fast} (Hey! Don't you go losing your nerve!){n}		draft
+S:ms003a:0:28:619	{fast}Spring Girl Beta:{/fast} (R-right, we can't go on like this. ... After all, we're){n}		draft
+S:ms003a:0:28:688	{fast}Spring Girls:{/fast} (professionals!){n}		draft
+S:ms003a:0:28:727	{fast}Spring Girl Alpha:{/fast} (So, same as always, okay?){n}		draft
+S:ms003a:0:28:772	{fast}Spring Girl Beta:{/fast} (Okaaay.){n}		draft
+S:ms003a:0:28:809	{fast}Spring Girl Alpha:{/fast} Thiiis{n}		draft
+S:ms003a:0:28:840	{fast}Spring Girl Beta:{/fast} spriiing{n}		draft
+S:ms003a:0:28:873	{fast}Spring Girls:{/fast} is good fooor{n}		draft
+S:ms003a:0:28:926	{choice}Keep listening{choice}Drink the water{choice}Throw in a weapon{choice}Leave		draft
+S:ms003a:0:28:1010	{choice}Drink the water{choice}Throw in a weapon{choice}Leave		draft
+S:ms003a:0:28:1103	A spring lies here, brimming with crystal-clear water.{n}		draft
+S:ms003a:0:28:1142	{choice}Drink the water{choice}Throw in a weapon{choice}Leave		draft
+S:ms003a:0:29:2	{alt}Who will drink?{n}		draft
+S:ms003a:0:29:35	 took a drink of the spring water.{n}		draft
+S:ms003a:0:29:70	{delay-on}.{n}.{n}.{n}{delay-off}		draft
+S:ms003a:0:30:29	 was thrown into the spring.{n}		draft
+S:ms003a:0:30:54	{delay-on}...........{delay-off}		draft
+S:ms003a:0:33:40	Member		draft
+S:ms003a:0:34:71	You have no weapon that can be thrown into the spring.{n}		draft
+S:ms003a:0:35:40	Item		draft
+S:ms003a:0:38:0	{alt}A spring lies here, brimming with crystal-clear water.{n}At a step toward it, a voice came out of nowhere.{n}		draft
+S:ms003a:0:38:80	{fast}Voice:{/fast} Stay a moment, young man. That is a fine sword you carry.{n}		draft
+S:ms003a:0:38:149	{choice}It's nothing special{choice}Not at all		draft
+S:ms003a:0:38:189	{fast}Voice:{/fast} That is the famed blade itself: Ame-no-Murakumo, beyond doubt.{n}... Will you not yield it to me?{n}		draft
+S:ms003a:0:38:271	{choice}I'd rather not{choice}Out of the question		draft
+S:ms003a:0:38:309	{fast}Voice:{/fast} I entreat you, make an exception!{n}		draft
+S:ms003a:0:38:357	{choice}No. Way.{choice}Over my dead body		draft
+S:ms003a:0:38:405	{fast}Haagenti:{/fast} ... Grrr... Then I shall take it by force!{n}		draft
+S:ms003a:0:38:453	{fast}Haagenti:{/fast} Then die!{n}		draft
+S:ms003a:0:39:2	{fast}Spring Girl Alpha:{/fast} stiff shoulders, eye straaain,{n}		draft
+S:ms003a:0:39:47	{fast}Spring Girl Beta:{/fast} back pain, neuralgia and the liiike.{n}		draft
+S:ms003a:0:39:92	{fast}Spring Girls:{/fast} It eases them aaall.{n}		draft
+S:ms003a:0:39:131	{fast}Spring Girls:{/fast} The water iiis{n}		draft
+S:ms003a:0:39:166	{fast}Spring Girl Alpha:{/fast} in Celsiuuus,{n}		draft
+S:ms003a:0:39:199	{fast}Spring Girl Beta:{/fast} two degrees!{n}		draft
+S:ms003a:0:39:232	{fast}Spring Girls:{/fast} Mmm, so cooold.{n}		draft
+S:ms003a:0:39:277	{fast}Spring Girls:{/fast} The water quality iiis{n}		draft
+S:ms003a:0:39:312	{fast}Spring Girl Alpha:{/fast} mildly acidiiic,{n}		draft
+S:ms003a:0:39:347	{fast}Spring Girl Beta:{/fast} with just the right amount of sliiime in it.{n}		draft
+S:ms003a:0:39:404	{fast}Spring Girls:{/fast} Just slippery enough to feel niiice.{n}		draft
+S:ms003a:0:39:471	{choice}Drink the water{choice}Throw in a weapon{choice}Leave		draft
+S:ms003a:0:40:2	{alt}Who will drink?{n}		draft
+S:ms003a:0:40:46	 took a drink of the spring water.{n}		draft
+S:ms003a:0:40:75	{alt}Slurrrp...{n}		draft
+S:ms003a:0:40:105	{fast}Spring Girl Alpha:{/fast} ...{n}(Ugh! What's with this guy? We're still talking!){n}		draft
+S:ms003a:0:40:176	{fast}Spring Girl Alpha:{/fast} ...{n}(Wh... what? What is this guy's deal...?){n}		draft
+S:ms003a:0:40:233	{fast}Spring Girl Beta:{/fast} ...{n}(... No way...){n}		draft
+S:ms003a:0:40:280	{fast}Spring Girl Alpha:{/fast} ...{n}(... Pervert... pervert...){n}		draft
+S:ms003a:0:40:330	{fast}Spring Girl Beta:{/fast} ...{n}(... sniffle...){n}		draft
+S:ms003a:0:40:378	{alt}... Glug, glug...{n}		draft
+S:ms003a:0:40:404	{fast}Spring Girl Alpha:{/fast} ...{n}(...){n}		draft
+S:ms003a:0:40:444	{fast}Spring Girl Beta:{/fast} ...{n}(...){n}		draft
+S:ms003a:0:40:487	{fast}Spring Girl Alpha:{/fast} ...{n}(... Pervert... pervert, pervert, PERVERT!){n}		draft
+S:ms003a:0:40:553	{fast}Spring Girl Beta:{/fast} ...{n}(... Mommy...){n}		draft
+S:ms003a:0:40:603	{alt}... Gulp.{n}		draft
+S:ms003a:0:40:620	{fast}Spring Girls:{/fast} ...{n}(Somebodyyy, help uuus.){n}		draft
+S:ms003a:0:41:40	 was thrown into the spring.{n}		draft
+S:ms003a:0:41:64	{fast}Spring Girl Alpha:{/fast} ...{n}(Whoa! What's this guy doing? Looking for a fight?){n}		draft
+S:ms003a:0:41:126	{fast}Spring Girl Beta:{/fast} ...{n}(Eek...){n}		draft
+S:ms003a:0:41:170	{fast}Spring Girl Alpha:{/fast} ...{n}(... Can't read this one... What's going on in that head?){n}		draft
+S:ms003a:0:41:240	{fast}Spring Girl Beta:{/fast} ...{n}(Um... what shall we do with this 		draft
+S:ms003a:0:41:290	...?){n}		draft
+S:ms003a:0:41:301	{fast}Spring Girl Alpha:{/fast} ...{n}(You give it back.){n}		draft
+S:ms003a:0:41:353	{fast}Spring Girl Beta:{/fast} ...{n}(?! Whaaat? Why meee?){n}		draft
+S:ms003a:0:41:411	{fast}Spring Girl Alpha:{/fast} ...{n}(... Again... this guy again!){n}		draft
+S:ms003a:0:41:465	{fast}Spring Girl Beta:{/fast} ...{n}(... sob... sniff...){n}		draft
+S:ms003a:0:41:515	{fast}Spring Girl Alpha:{/fast} ...{n}(Go on, hand it over and be done!){n}		draft
+S:ms003a:0:41:579	{fast}Spring Girl Beta:{/fast} ...{n}(Whaaat, me again? Couldn't you do it for once, Senpai...?){n}		draft
+S:ms003a:0:41:656	{fast}Spring Girl Alpha:{/fast} ... U-um... this... is yours, isn't it?{n}(Just! Do! It!){n}		draft
+S:ms003a:0:41:734	{fast}Spring Girl Beta:{/fast} ... Um... h-here you are...{n}(... Ooh... s-so scaryyy...){n}		draft
+S:ms003a:0:41:823	 was received.{n}		draft
+S:ms003a:0:41:842	{fast}Spring Girl Alpha:{/fast} ...{n}(...){n}		draft
+S:ms003a:0:41:882	{fast}Spring Girl Beta:{/fast} ...{n}(...){n}		draft
+S:ms003a:0:41:922	{fast}Spring Girls:{/fast} ...{n}(What on earth was thaaat?!){n}		draft
+S:ms003a:0:42:10	{fast}Spring Girl Alpha:{/fast} stiff shoulders, eye strai... oh?{n}		draft
+S:ms003a:0:42:61	{fast}Spring Girl Beta:{/fast} ... They've gone and left.{n}		draft
+S:ms003a:0:42:106	{fast}Spring Girls:{/fast} 		draft
+S:ms003a:0:42:131	... Sigh.{n}(Crushed.){n}		draft
+S:ms003a:0:42:156	... Phew.{n}		draft
+S:ms003a:0:42:170	{fast}Spring Girls:{/fast} Thank you for your custooom.{n}		draft
+S:ms003a:0:42:217	{fast}Spring Girls:{/fast} ...{n}		draft
+S:ms003a:0:42:248	{fast}Spring Girls:{/fast} 		draft
+S:ms003a:0:42:273	... Sigh.{n}		draft
+S:ms003a:0:42:288	Th-this is exhausting...{n}		draft

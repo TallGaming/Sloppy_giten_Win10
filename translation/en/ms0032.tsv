@@ -1,0 +1,294 @@
+id	english	fit	status
+S:ms0032:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms0032:0:1:35	{fast}Vepar:{/fast} Oh...? That a mere human should come all the way here...{n}How well you have done to come so far!{n}		draft
+S:ms0032:0:1:105	{fast}Vepar:{/fast} Or so I would like to say...{n}		draft
+S:ms0032:0:1:144	{fast}Vepar:{/fast} To enter my castle unbidden and run riot in it... What insolence!{n}		draft
+S:ms0032:0:1:231	I cannot let it pass...{n}		draft
+S:ms0032:0:1:273	{choice}Apologize{choice}I didn't know{choice}Enough talk! Prepare yourself!		draft
+S:ms0032:0:1:329	{fast}Vepar:{/fast} Ho ho ho ho... Quite an honest lad, are you not?{n}		draft
+S:ms0032:0:1:390	{fast}Vepar:{/fast} But not every matter in this world is mended by an apology...{n}		draft
+S:ms0032:0:1:471	{choice}I won't hear it{choice}What would you have me do?		draft
+S:ms0032:0:1:517	{fast}Vepar:{/fast} ...Oh? ...How very bold you are...{n}		draft
+S:ms0032:0:1:564	{fast}Vepar:{/fast} Do you mean that your apology just now was false?{n}		draft
+S:ms0032:0:1:623	{choice}Exactly!{choice}That's not what I meant		draft
+S:ms0032:0:1:663	{fast}Vepar:{/fast} What!!{n}		draft
+S:ms0032:0:1:692	{fast}Vepar:{/fast} Heh heh... Ho ho ho ho ho!!{n}What an amusing lad!{n}		draft
+S:ms0032:0:1:750	{fast}Vepar:{/fast} No human has ever spoken so to me before!{n}I shall at least hear your business!{n}		draft
+S:ms0032:0:1:842	{fast}Vepar:{/fast} Why have you come before me?{n}		draft
+S:ms0032:0:1:899	{choice}To strike you down{choice}No real reason		draft
+S:ms0032:0:1:943	{fast}Vepar:{/fast} Oh... A fearless lad...{n}You came all this way just to strike me down, you say?{n}		draft
+S:ms0032:0:1:1031	{fast}Vepar:{/fast} But... why would you strike me down?{n}		draft
+S:ms0032:0:1:1092	{choice}Demons are unforgivable!{choice}Give back my sweetheart's body{choice}No more talk{choice}It is fate		draft
+S:ms0032:0:1:1185	{fast}Vepar:{/fast} Oh ho ho ho...!!{n}You say that it is fate?!{n}		draft
+S:ms0032:0:1:1253	{fast}Vepar:{/fast} There you are mistaken...{n}		draft
+S:ms0032:0:1:1286	For it is here that you shall fall by my hand!{n}		draft
+S:ms0032:0:1:1342	{fast}Vepar:{/fast} Hmph...! A sense of justice, is it...?{n}		draft
+S:ms0032:0:1:1393	{fast}Vepar:{/fast} What worthless feelings humans do carry...!{n}		draft
+S:ms0032:0:1:1454	{fast}Vepar:{/fast} If you are so sure of yourself, I shall be your opponent!!{n}Repent of your own recklessness!!{n}		draft
+S:ms0032:0:1:1547	{fast}Vepar:{/fast} ...Now... your sweetheart's body, you say...?{n}		draft
+S:ms0032:0:1:1592	I know of no such thing.{n}		draft
+S:ms0032:0:1:1629	{fast}Vepar:{/fast} To begin with, is this not the first time we two have met?{n}		draft
+S:ms0032:0:1:1704	{fast}Vepar:{/fast} Cease your idle accusations!!{n}		draft
+S:ms0032:0:1:1757	{fast}Vepar:{/fast} Mistaken or not, this outrage cannot be forgiven!{n}You shall atone for it with your life!!{n}		draft
+S:ms0032:0:1:1874	{fast}Vepar:{/fast} ...So you would strike me down, come what may!{n}		draft
+S:ms0032:0:1:1925	{fast}Vepar:{/fast} ...Very well. If you insist so far, I shall be your opponent!{n}I, too, was growing bored...{n}		draft
+S:ms0032:0:1:2017	{fast}Vepar:{/fast} From here on, however you may beg, I shall not forgive you...{n}Prepare yourself!!{n}		draft
+S:ms0032:0:1:2108	{fast}Vepar:{/fast} ...What a strange one...{n}You broke into my castle and ran riot for no purpose at all?{n}		draft
+S:ms0032:0:1:2198	{fast}Vepar:{/fast} ...Unforgivable...{n}		draft
+S:ms0032:0:1:2231	{fast}Vepar:{/fast} Such a thing would not pass even in the human world, would it?{n}You must make fitting amends.{n}		draft
+S:ms0032:0:1:2327	{fast}Vepar:{/fast} As amends... I shall have your life!{n}		draft
+S:ms0032:0:1:2383	{fast}Vepar:{/fast} What, then? Do you think an apology alone settles the matter?{n}...You are naive...{n}		draft
+S:ms0032:0:1:2467	{fast}Vepar:{/fast} One who broke into my castle and even laid hands on my kindred{n}cannot be forgiven for a single word of apology!{n}		draft
+S:ms0032:0:1:2579	{fast}Vepar:{/fast} Your body... I shall sink it beneath the water,{n}as some small offering for the repose of my kindred!!{n}		draft
+S:ms0032:0:1:2666	{choice}Fight{choice}Run		draft
+S:ms0032:0:1:2700	{fast}Vepar:{/fast} A fine resolve... You are a worthy opponent...{n}		draft
+S:ms0032:0:1:2755	Here I come!!!{n}		draft
+S:ms0032:0:1:2781	 tried to run...{n}		draft
+S:ms0032:0:1:2800	But the door that led in was shut fast...{n}		draft
+S:ms0032:0:1:2835	{fast}Vepar:{/fast} Oh...? Having come this far, you mean to flee?{n}What a coward of a lad.{n}		draft
+S:ms0032:0:1:2913	{fast}Vepar:{/fast} But flight is useless.{n}I have already sealed the door you entered by.{n}		draft
+S:ms0032:0:1:2993	{fast}Vepar:{/fast} Your luck ran out when you came before me.{n}		draft
+S:ms0032:0:1:3056	{fast}Vepar:{/fast} You, too, are a man, are you not?{n}Then stake it all on your one chance in ten thousand, and fight me fairly!!{n}		draft
+S:ms0032:0:1:3166	{fast}Vepar:{/fast} Here I come!!{n}		draft
+S:ms0032:0:1:3196	{fast}Vepar:{/fast} Heh heh heh... An honest lad.{n}A rare thing these days, is it not?{n}		draft
+S:ms0032:0:1:3268	{fast}Vepar:{/fast} Why, it is a simple matter.{n}Your life. Shall you not atone with that?{n}		draft
+S:ms0032:0:1:3344	{fast}Vepar:{/fast} Were I to devour you, I should gain no little power...{n}Then I would be no less than Bael and his kind...{n}		draft
+S:ms0032:0:1:3444	{fast}Vepar:{/fast} ...Come! Offer yourself up to me quietly!!{n}		draft
+S:ms0032:0:1:3508	{fast}Vepar:{/fast} You did not know...?{n}You came all this way without knowing?{n}		draft
+S:ms0032:0:1:3574	{fast}Vepar:{/fast} Yet that you laid hands on my kindred I cannot forgive!!{n}		draft
+S:ms0032:0:1:3639	{choice}They attacked me{choice}Say nothing		draft
+S:ms0032:0:1:3677	{fast}Vepar:{/fast} Hmm... One brushes off the sparks that fall on one... 		draft
+S:ms0032:0:1:3725	Is that it...?{n}		draft
+S:ms0032:0:1:3746	{fast}Vepar:{/fast} There is reason in that as well.{n}		draft
+S:ms0032:0:1:3781	{fast}Vepar:{/fast} But I, too, am the one who rules this place.{n}Were I to stay silent while my kindred are struck down,{n}my name would be disgraced...{n}		draft
+S:ms0032:0:1:3891	{fast}Vepar:{/fast} Well? Can you brush off this spark that is I?{n}		draft
+S:ms0032:0:1:3958	{choice}Fight{choice}Run		draft
+S:ms0032:0:1:4000	 said nothing...{n}		draft
+S:ms0032:0:1:4019	{fast}Vepar:{/fast} ...Whatever the reason, I, too, am the one who rules this land.{n}Were I to stay silent while my kindred are struck down,{n}my name would be disgraced...{n}		draft
+S:ms0032:0:1:4137	{fast}Vepar:{/fast} Unless you fight and defeat me, you cannot leave this place.{n}Should you chance to win, I shall yield you this life with good grace!!{n}		draft
+S:ms0032:0:1:4266	{fast}Vepar:{/fast} Do you hate demons?{n}		draft
+S:ms0032:0:1:4319	{choice}I hate them!{choice}Not really{choice}The world belongs to humans		draft
+S:ms0032:0:1:4379	{fast}Vepar:{/fast} Ho ho ho ho ho!!{n}That there are still those who hold such notions...{n}		draft
+S:ms0032:0:1:4455	{fast}Vepar:{/fast} How foolish...{n}One look at the state of this world should show you the truth...{n}		draft
+S:ms0032:0:1:4545	{fast}Vepar:{/fast} With your strength alone, nothing can be done...{n}Give it up... 		draft
+S:ms0032:0:1:4610	along with your lives...{n}		draft
+S:ms0032:0:1:4642	{fast}Vepar:{/fast} Hatred... Do not think to defeat me with hatred alone!{n}I shall not fall to the likes of you!!{n}		draft
+S:ms0032:0:1:4750	{fast}Vepar:{/fast} It is you who should prepare yourself!!{n}		draft
+S:ms0032:0:1:4805	{fast}Vepar:{/fast} You... are one who slays demons for sport?{n}...Then I shall show no mercy!!{n}		draft
+S:ms0032:0:1:4877	{fast}Vepar:{/fast} I am not like those you have faced until now!!{n}Prepare yourself!!{n}		draft
+S:ms0032:0:1:4939	{alt}Vepar attacked!!{n}		draft
+S:ms0032:0:1:5024	{fast}Vepar:{/fast} Ohh... How can this be...{n}I cannot believe it... that a human should hold such power...{n}		draft
+S:ms0032:0:1:5108	{fast}Vepar:{/fast} ...You are the first... ever to see my true form...{n}Prepare yourself...!!{n}		draft
+S:ms0032:0:1:5240	{fast}Vepar:{/fast} ...A waste... such a waste...{n}Had I but gained your power, 		draft
+S:ms0032:0:1:5305	{delay-on}how... great... 		draft
+S:ms0032:0:1:5321	{delay-on}Ngh!!{n}		draft
+S:ms0032:0:2:0	{alt}Demons are swimming in the tank...{n}		draft
+S:ms0032:0:3:5	{alt}There is the body of a demi-human...{n}		draft
+S:ms0032:0:3:64	{fast}Rabbit:{/fast} Those who make Alice-sama sad will not be forgiven!!{n}		draft
+S:ms0032:0:3:115	{alt}The Rabbit attacked!!{n}		draft
+S:ms0032:0:3:192	{fast}Rabbit:{/fast} Welcome.{n}Alice-sama is on the top floor...{n}		draft
+S:ms0032:0:5:34	{alt}Inside the room, Alice turned sorrowful eyes on 		draft
+S:ms0032:0:5:74	 and the others.{n}		draft
+S:ms0032:0:5:95	{fast}Alice:{/fast} Why would you do such a thing?{n}Don't take Alice's precious treasure away...{n}		draft
+S:ms0032:0:5:161	{fast}Alice:{/fast} ...It's mean... so mean...{n}		draft
+S:ms0032:0:5:200	{alt}With that, Alice began to cry...{n}		draft
+S:ms0032:0:5:237	{fast}Alice:{/fast} So mean... unfor... givable... unforgivable... unforgivable!!{n}		draft
+S:ms0032:0:5:292	{alt}In that instant, Alice shoved 		draft
+S:ms0032:0:5:318	{n}out of the room with a strength no child should have.{n}		draft
+S:ms0032:0:5:368	{fast}Kazumi:{/fast} 		draft
+S:ms0032:0:5:382	-kun!!{n}		draft
+S:ms0032:0:5:403	{fast}Sanshiro:{/fast} 		draft
+S:ms0032:0:5:417	!!{n}		draft
+S:ms0032:0:5:457	{alt}Inside the room was a lovely young girl in old-fashioned clothes.{n}		draft
+S:ms0032:0:5:534	{fast}Girl:{/fast} Oh? New guests! Welcome!{n}		draft
+S:ms0032:0:5:592	{fast}Girl:{/fast} Oh! The Prince is with you.{n}Then are you the Prince's friends too, Onii-chan?{n}		draft
+S:ms0032:0:5:689	{fast}Girl:{/fast} But... the Onii-chan over there seems to be hurting...{n}		draft
+S:ms0032:0:5:738	{fast}Girl:{/fast} Wait, I'll make you better right now!{n}		draft
+S:ms0032:0:5:777	{alt}As she spoke the girl held out her hand, and sparkling light{n}spilled from her palm and wrapped around the party.{n}		draft
+S:ms0032:0:5:865	It was the very picture of magic in a fairy tale...{n}		draft
+S:ms0032:0:5:930	The party was healed by the girl's mysterious power.{n}		draft
+S:ms0032:0:5:967	{fast}Girl:{/fast} There, all better now. It doesn't hurt anymore, does it?{n}		draft
+S:ms0032:0:5:1031	{fast}Girl:{/fast} But... the doggy over there seems to be hurting...{n}		draft
+S:ms0032:0:5:1083	{fast}Girl:{/fast} What might your names be?{n}		draft
+S:ms0032:0:5:1134	{choice}Give your name{choice}Say nothing		draft
+S:ms0032:0:5:1178	 politely gave a name.{n}		draft
+S:ms0032:0:5:1205	{fast}Sanshiro:{/fast} I'm Soma Sanshiro.{n}		draft
+S:ms0032:0:5:1234	{fast}Girl:{/fast} 		draft
+S:ms0032:0:5:1250	-san and Soma Sanshiro-san! What funny names!{n}		draft
+S:ms0032:0:5:1300	{fast}Girl:{/fast} And the doggy there?{n}		draft
+S:ms0032:0:5:1347	 introduced Newton.{n}		draft
+S:ms0032:0:5:1368	{fast}Girl:{/fast} So he's called Newton! What a cool name.{n}Nice to meet you, Newton!{n}		draft
+S:ms0032:0:5:1434	{fast}Newton:{/fast} Woof!{n}		draft
+S:ms0032:0:5:1457	{fast}Girl:{/fast} I'm Alice. I live here.{n}		draft
+S:ms0032:0:5:1511	 stayed silent...{n}		draft
+S:ms0032:0:5:1530	{fast}Girl:{/fast} ...You won't tell me?{n}I... I'm called Alice!{n}		draft
+S:ms0032:0:5:1594	{fast}Alice:{/fast} There! I told you my name!{n}It's not fair for you to keep quiet! Come on, tell me?{n}		draft
+S:ms0032:0:5:1682	{alt}The girl is looking straight at 		draft
+S:ms0032:0:5:1706	 and the others.{n}With a wry smile, Sanshiro gave Alice his name.{n}		draft
+S:ms0032:0:5:1770	{fast}Sanshiro:{/fast} The name's Soma Sanshiro.{n}		draft
+S:ms0032:0:5:1803	{alt}After that, being the only one to give no name would hardly do.{n}		draft
+S:ms0032:0:5:1848	 reluctantly gave a name.{n}		draft
+S:ms0032:0:5:1873	{fast}Girl:{/fast} 		draft
+S:ms0032:0:5:1889	-san and Soma Sanshiro-san! What funny names!{n}		draft
+S:ms0032:0:5:1939	{fast}Girl:{/fast} And the doggy there?{n}		draft
+S:ms0032:0:5:1986	 introduced Newton.{n}		draft
+S:ms0032:0:5:2007	{fast}Girl:{/fast} So he's called Newton! What a cool name.{n}Nice to meet you, Newton!{n}		draft
+S:ms0032:0:5:2073	{fast}Newton:{/fast} Woof!{n}		draft
+S:ms0032:0:5:2096	{fast}Alice:{/fast} I've lived here for a long, long time.{n}		draft
+S:ms0032:0:5:2147	{choice}Where are your parents?{choice}Aren't you lonely?		draft
+S:ms0032:0:5:2187	{fast}Alice:{/fast} ...I don't have any...{n}		draft
+S:ms0032:0:5:2216	{fast}Alice:{/fast} But I'm not lonely at all.{n}Everyone is kind, and besides... I have my Prince!{n}		draft
+S:ms0032:0:5:2289	{fast}Alice:{/fast} I'm not lonely at all!{n}Everyone is kind, and besides... I have my Prince!{n}		draft
+S:ms0032:0:5:2368	{alt}With that, Alice gave Kazumi her very best smile.{n}		draft
+S:ms0032:0:5:2429	{fast}Alice:{/fast} Oh! It's almost time for tea.{n}Let's have a tea party together!{n}		draft
+S:ms0032:0:5:2517	{alt}At Alice's words, card soldiers appeared out of nowhere,{n}set out the tea, and went away...{n}		draft
+S:ms0032:0:5:2611	{fast}Alice:{/fast} Here you are.{n}		draft
+S:ms0032:0:5:2650	{choice}Have tea{choice}Decline		draft
+S:ms0032:0:5:2696	 gratefully accepted the invitation.{n}		draft
+S:ms0032:0:5:2733	All through the tea party, Alice chattered happily about nothing much,{n}smiling a little girl's smile.{n}		draft
+S:ms0032:0:5:2819	Before anyone noticed, a good deal of time had passed.{n}		draft
+S:ms0032:0:5:2864	> What will you do?{n}		draft
+S:ms0032:0:5:2887	{choice}Talk some more{choice}Leave now		draft
+S:ms0032:0:5:2931	 enjoyed talking with Alice...{n}		draft
+S:ms0032:0:5:2962	Before long, 		draft
+S:ms0032:0:5:2976	 was drawn into Alice's stories{n}and forgot the passing of time...{n}		draft
+S:ms0032:0:5:3040	How long had it gone on like that...{n}		draft
+S:ms0032:0:5:3081	 noticed that a good deal of time had passed{n}and came back to earth with a start.{n}		draft
+S:ms0032:0:5:3140	Seeing this, Alice's face clouded with disappointment.{n}		draft
+S:ms0032:0:5:3187	{fast}Alice:{/fast} That face... You're going home already, aren't you?{n}But that's all right. I already have a wonderful Prince!!{n}		draft
+S:ms0032:0:5:3273	{fast}Alice:{/fast} But... come again, promise!!{n}		draft
+S:ms0032:0:5:3316	{fast}Alice:{/fast} Alice likes fun things... and just hates being lonely!!{n}		draft
+S:ms0032:0:5:3383	{fast}Alice:{/fast} So... please. Come again, promise...!!{n}		draft
+S:ms0032:0:5:3441	 thanked her courteously and decided to leave.{n}		draft
+S:ms0032:0:5:3482	{fast}Alice:{/fast} What? You're going home already...?{n}...Grown-ups are such busy people...{n}		draft
+S:ms0032:0:5:3552	{fast}Alice:{/fast} You could just live here forever, you know...{n}But that's all right. I already have a wonderful Prince!!{n}		draft
+S:ms0032:0:5:3644	{fast}Alice:{/fast} But come again... promise!!{n}		draft
+S:ms0032:0:5:3687	{fast}Alice:{/fast} 		draft
+S:ms0032:0:5:3705	My Prince!! And Onii-chan and everyone too!!{n}		draft
+S:ms0032:0:5:3742	{fast}Alice:{/fast} You've made friends. I'm so glad!{n}		draft
+S:ms0032:0:5:3781	{alt}Alice smiles like a sunflower...{n}		draft
+S:ms0032:0:5:3822	{fast}Alice:{/fast} Then let's all have a tea party to celebrate!{n}		draft
+S:ms0032:0:5:3899	{alt}At Alice's words, card soldiers appeared out of nowhere,{n}set out the tea, and went away...{n}		draft
+S:ms0032:0:5:3991	{fast}Kazumi:{/fast} ...Alice...{n}		draft
+S:ms0032:0:5:4028	 and Kazumi, unable to bring up their real purpose,{n}had tea with Alice...{n}		draft
+S:ms0032:0:5:4091	{fast}Alice:{/fast} Say, Onii-chan, you should live here with us too!{n}We'd have a tea party every day and live happily...{n}		draft
+S:ms0032:0:5:4185	{fast}Alice:{/fast} It would be such fun, I just know it! Wouldn't it?{n}		draft
+S:ms0032:0:5:4231	My Prince! Let's have a tea party again later.{n}		draft
+S:ms0032:0:5:4268	{fast}Alice:{/fast} You come too, Onii-chan! Promise!{n}		draft
+S:ms0032:0:5:4313	{fast}Alice:{/fast} Oh! You came to see me again!{n}		draft
+S:ms0032:0:5:4373	{fast}Alice:{/fast} But... the Onii-chan over there... seems to be hurting.{n}Alice will make it all better!{n}		draft
+S:ms0032:0:5:4449	{alt}Sparkling light spilled from Alice's palm and wrapped around the party.{n}It was like something out of a fairy tale...{n}		draft
+S:ms0032:0:5:4567	The party was healed by the girl's mysterious power.{n}		draft
+S:ms0032:0:5:4604	{fast}Girl:{/fast} All better now. It doesn't hurt anymore, does it?{n}		draft
+S:ms0032:0:5:4645	{fast}Girl:{/fast} Now! Let's have our tea party!{n}		draft
+S:ms0032:0:7:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:7:60	Dear me. Alice-sama is smitten with the Prince again today...{n}		draft
+S:ms0032:0:9:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:9:60	Alice-sama is on the top floor.{n}Oh my. It is nearly time for the tea party.{n}		draft
+S:ms0032:0:11:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:11:60	Another merry tea party today for Alice-sama and the Prince!{n}		draft
+S:ms0032:0:13:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:13:60	The tea has brewed to perfection again today!{n}Today's tea party is sure to be a delight too!{n}		draft
+S:ms0032:0:16:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:16:60	When Alice-sama is sad, we grow sad as well.{n}		draft
+S:ms0032:0:18:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:18:60	When Alice-sama is happy, we are merry as well.{n}		draft
+S:ms0032:0:19:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:19:60	Alice-sama's smile, like a sunflower!{n}She is just like an angel!{n}		draft
+S:ms0032:0:20:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:20:60	Alice-sama loves tea parties!{n}And when the Prince joins her, her delight knows no bounds.{n}		draft
+S:ms0032:0:22:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:22:60	My, my, you there!{n}In such filthy clothes...!{n}		draft
+S:ms0032:0:22:100	{fast}Card Soldier:{/fast} Please do not soil Alice-sama's dress!{n}		draft
+S:ms0032:0:23:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:23:60	The sight of Alice-sama's smile sets the heart at ease...{n}		draft
+S:ms0032:0:25:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:25:60	The Prince came here only recently.{n}		draft
+S:ms0032:0:25:91	{fast}Card Soldier:{/fast} Alice-sama took a liking to him,{n}and so he is staying here as our guest.{n}		draft
+S:ms0032:0:26:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:26:60	Honored guest, have you attended Alice-sama's tea party yet?{n}		draft
+S:ms0032:0:27:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:27:60	Zzzzz... Snnk... pfff...{n}		draft
+S:ms0032:0:27:91	{alt}The card soldier is sound asleep...{n}		draft
+S:ms0032:0:30:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:30:60	Alice-sama is in the room at the far end.{n}		draft
+S:ms0032:0:31:34	{fast}Kazumi:{/fast} 		draft
+S:ms0032:0:31:48	!! Is that you, 		draft
+S:ms0032:0:31:64	-kun!? What are you doing here?{n}		draft
+S:ms0032:0:31:97	 briefly explained what had led here.{n}		draft
+S:ms0032:0:31:136	{fast}Kazumi:{/fast} So that's how it was... While I kept up my training journey, I also{n}went on looking for Alice, as I had promised Dr. Hirasawa.{n}		draft
+S:ms0032:0:31:236	{fast}Kazumi:{/fast} And this is where I finally tracked her down.{n}		draft
+S:ms0032:0:31:281	{fast}Kazumi:{/fast} But... the trouble is, I've ended up under house arrest.{n}It seems she's taken a liking to me.{n}		draft
+S:ms0032:0:31:371	{fast}Kazumi:{/fast} If I try to leave alone, those card soldiers bring me back.{n}		draft
+S:ms0032:0:31:436	If I try to leave with her, she sobs so hard nothing can be done,{n}and soon the card soldiers come running... Over and over.{n}		draft
+S:ms0032:0:31:544	{fast}Kazumi:{/fast} I could probably take her out by force...{n}but I have a bad feeling about it.{n}		draft
+S:ms0032:0:31:630	{fast}Kazumi:{/fast} It was the same with Mei once: behind Alice,{n}I sense a smell of "death" that will not wash away.{n}		draft
+S:ms0032:0:31:722	{fast}Kazumi:{/fast} All she wants is to live here happily, with no one to scold her...{n}		draft
+S:ms0032:0:31:801	{fast}Kazumi:{/fast} I thought dragging her back unwise, so I stayed with her a while...{n}		draft
+S:ms0032:0:31:870	{fast}Kazumi:{/fast} But it's about time. Somehow I have to get out of here.{n}I must keep my promise to the Doctor... and I'm worried about Mei, too.{n}		draft
+S:ms0032:0:31:972	{fast}Kazumi:{/fast} 		draft
+S:ms0032:0:31:986	-kun...{n}If you were with us, she might come along quietly.{n}		draft
+S:ms0032:0:31:1042	{fast}Kazumi:{/fast} Will you lend me a hand?{n}		draft
+S:ms0032:0:31:1083	{choice}Agree{choice}Refuse		draft
+S:ms0032:0:31:1117	{fast}Kazumi:{/fast} ...I see.{n}You have things of your own that you must do. It can't be helped.{n}		draft
+S:ms0032:0:31:1185	{fast}Kazumi:{/fast} I'll try to think of something a little longer.{n}		draft
+S:ms0032:0:31:1231	{fast}Kazumi:{/fast} 		draft
+S:ms0032:0:31:1245	-kun.{n}I still haven't come up with any good plan.{n}		draft
+S:ms0032:0:31:1295	{fast}Kazumi:{/fast} She must be missing home by now, but with me,{n}I think a good part of it is sheer stubbornness.{n}		draft
+S:ms0032:0:31:1377	{fast}Kazumi:{/fast} If you, a total stranger, helped,{n}I think she would come along quietly.{n}		draft
+S:ms0032:0:31:1460	{fast}Kazumi:{/fast} What do you say... Will you lend me a hand?{n}		draft
+S:ms0032:0:31:1507	{choice}Agree{choice}Refuse		draft
+S:ms0032:0:31:1541	{fast}Kazumi:{/fast} Thank you! I owe you one.{n}Though it seems I'm forever in your debt...!{n}		draft
+S:ms0032:0:32:18	{fast}Card Soldier:{/fast} 		draft
+S:ms0032:0:32:60	Since the Prince arrived, Alice-sama laughs more than ever...{n}It warms the heart to see.{n}		draft
+S:ms0032:0:33:4	{alt}A girl's voice comes from out of nowhere...{n}		draft
+S:ms0032:0:33:41	{fast}Voice:{/fast} Taking my precious Prince away is so mean... unforgivable...{n}		draft
+S:ms0032:0:33:104	{fast}Voice:{/fast} My Prince... come back to me...{n}		draft
+S:ms0032:0:33:147	{alt}An unseen force pushes the party back!{n}		draft
+S:ms0032:0:33:184	{fast}Kazumi:{/fast} That voice is Alice! ...But what is this force?{n}		draft
+S:ms0032:0:33:229	Alice... What on earth is happening to Alice?{n}		draft
+S:ms0032:0:33:274	{fast}Kazumi:{/fast} It can't... be... she's possessed by a demon...!!{n}		draft
+S:ms0032:0:33:317	{fast}Kazumi:{/fast} 		draft
+S:ms0032:0:33:331	-kun, let's go back to Alice!{n}If a demon has possessed her, there isn't a moment to lose.{n}We have to save her somehow!!{n}		draft
+S:ms0032:0:33:443	{fast}Kazumi:{/fast} You must know it too!{n}A person possessed by a demon has their soul eaten away by it, bit by bit.{n}		draft
+S:ms0032:0:33:519	{fast}Kazumi:{/fast} Unless the demon is driven out of the body at once,{n}the harm can never be undone...{n}		draft
+S:ms0032:0:33:594	{fast}Kazumi:{/fast} Let's hurry!!{n}		draft
+S:ms0032:0:34:4	{alt}Out of the room went 		draft
+S:ms0032:0:34:30	.{n}		draft
+S:ms0032:0:34:39	And then Alice came out of the room, tears streaming...{n}		draft
+S:ms0032:0:34:108	{fast}Alice:{/fast} Taking my Prince away... 		draft
+S:ms0032:0:34:154	I'll never let you do that!!!{n}		draft
+S:ms0032:0:34:181	{alt}Alice's cry was the signal: card soldiers appeared out of nowhere{n}and attacked!{n}		draft
+S:ms0032:0:34:455	{alt}Every attacker from fairyland had fallen to 		draft
+S:ms0032:0:34:495	 and the others.{n}		draft
+S:ms0032:0:34:506	Alice stood before the door, her face still wet with tears.{n}		draft
+S:ms0032:0:34:551	{fast}Alice:{/fast} ...I just hate grown-ups!!{n}		draft
+S:ms0032:0:34:594	{alt}The moment Alice screamed, white light engulfed everything!{n}		draft
+S:ms0032:0:34:691	{alt}When the light faded and eyes opened, the girl Alice was gone,{n}and in her place stood a bewitching woman...{n}		draft
+S:ms0032:0:34:775	{fast}Alice:{/fast} ...Unforgivable... My Prince... my Prince is mine alone...{n}I won't give him to anyone!!{n}		draft
+S:ms0032:0:34:853	{alt}With a scream, Alice attacked!!{n}		draft
+S:ms0032:0:34:947	{fast}Alice:{/fast} I... only... wanted fun... every day... with no one in my way...{n}		draft
+S:ms0032:0:35:22	{alt}There is the body of a demi-human...{n}		draft
+S:ms0032:0:37:25	{fast}Rui:{/fast} ............{n}		draft
+S:ms0032:0:37:48	{alt}Rui turned sharply away and ran off as if in flight...{n}		draft
+S:ms0032:0:38:68	{alt}Once again Rui appeared before the party.{n}		draft
+S:ms0032:0:38:108	Suddenly, a dazzling light shone out from Rui's body!{n}		draft
+S:ms0032:0:38:425	When the light faded, 		draft
+S:ms0032:0:38:445	's wounds were gone without a trace!{n}		draft
+S:ms0032:0:38:474	But something is wrong with Rui.{n}		draft
+S:ms0032:0:38:503	's eyes are met by Rui's, and in hers lies a deep shadow...{n}		draft
+S:ms0032:0:38:546	{fast}Rui:{/fast} 		draft
+S:ms0032:0:38:560	... between the sweetheart you lost and me...		draft
+S:ms0032:0:38:590	{n}which do you choose?{n}		draft
+S:ms0032:0:38:621	{choice}Where did that come from...?{choice}Where have you been?{choice}Why ask such a thing?		draft
+S:ms0032:0:38:685	{fast}Rui:{/fast} Can you love two women... at the same time?{n}		draft
+S:ms0032:0:38:726	{alt}Rui made no reply to 		draft
+S:ms0032:0:38:738	's words.{n}		draft
+S:ms0032:0:38:765	The shadow deep in Rui's eyes is growing darker still...{n}		draft
+S:ms0032:0:38:810	{fast}Rui:{/fast} Am I a stand-in for your sweetheart?{n}Do you take me in only because you're lonely?{n}		draft
+S:ms0032:0:38:878	{choice}Maybe so{choice}That's not true		draft
+S:ms0032:0:38:958	{fast}Rui:{/fast} If you love me, if you want me...{n}		draft
+S:ms0032:0:38:1037	{fast}Rui:{/fast} Look only at me... no, run from me...{n}I can't kill you... no, I'll end up killing you...{n}Ahh, I don't know... I just don't know!!{n}		draft
+S:ms0032:0:38:1135	{alt}With that, Rui ran off...{n}		draft
+S:ms0032:0:39:12	Those who make Alice-sama sad will not be forgiven!!{n}		draft
+S:ms0032:0:39:51	{alt}The card soldier attacked!!{n}		draft

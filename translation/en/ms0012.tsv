@@ -1,0 +1,218 @@
+id	english	fit	status
+S:ms0012:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms0012:0:2:23	{fast}Shuten Doji:{/fast} Beyond here lie Hiruko-sama's private chambers.{n}It's no place for a mere human to stroll into!{n}		draft
+S:ms0012:0:2:107	{fast}Shuten Doji:{/fast} Be off with you, at once!!{n}		draft
+S:ms0012:0:3:3	{fast}Take-Minakata:{/fast} Hiruko-sama is within.{n}		draft
+S:ms0012:0:3:56	It need hardly be said... but see that you give no offense.{n}		draft
+S:ms0012:0:4:108	{fast}Take-Minakata:{/fast} Ohh... 		draft
+S:ms0012:0:4:138	-dono!!{n}What a state you are in...{n}		draft
+S:ms0012:0:4:168	{fast}Take-Minakata:{/fast} ...Bring the secret elixir!{n}		draft
+S:ms0012:0:4:207	{fast}Take-Minakata:{/fast} ...Be at ease. This is a secret elixir of our people...{n}It will restore even the most gravely wounded on the instant...{n}		draft
+S:ms0012:0:4:315	{alt}Take-Minakata sprinkled the secret elixir over 		draft
+S:ms0012:0:4:337	...!{n}		draft
+S:ms0012:0:4:362	And in an instant, 		draft
+S:ms0012:0:4:382	 was completely healed!!{n}		draft
+S:ms0012:0:4:399	{fast}Take-Minakata:{/fast} Come, Yamato-Takeru-no-Mikoto... and the rest of you, too...{n}		draft
+S:ms0012:0:4:470	{alt}The party sprinkled on the secret elixir and were completely healed!!{n}		draft
+S:ms0012:0:4:515	{fast}Take-Minakata:{/fast} ...Now we may talk matters over properly.{n}		draft
+S:ms0012:0:4:580	Now, 		draft
+S:ms0012:0:4:592	-dono. What is this proposal of the Amatsukami?{n}		draft
+S:ms0012:0:4:725	{fast}Take-Minakata:{/fast} Ohh... Yamato-Takeru-no-Mikoto...!{n}What has befallen you...!{n}		draft
+S:ms0012:0:4:791	{fast}Take-Minakata:{/fast} ...Bring the secret elixir!{n}		draft
+S:ms0012:0:4:830	{fast}Take-Minakata:{/fast} ...Be at ease. This is a secret elixir of our people...{n}It will restore even the most gravely wounded on the instant...{n}		draft
+S:ms0012:0:4:938	{alt}Take-Minakata sprinkled the secret elixir over Yamato-Takeru...!{n}		draft
+S:ms0012:0:4:991	And in an instant, Yamato-Takeru was completely healed!!{n}		draft
+S:ms0012:0:4:1034	{fast}Take-Minakata:{/fast} Come, 		draft
+S:ms0012:0:4:1064	-dono... and the rest of you, too...{n}		draft
+S:ms0012:0:4:1110	 gave Take-Minakata Amaterasu's proposal, word for word.{n}		draft
+S:ms0012:0:4:1165	{fast}Take-Minakata:{/fast} It is hard to believe at once...{n}Yet it comes from you, who bear the Three Sacred Treasures{n}and have Yamato-Takeru-no-Mikoto at your side.{n}		draft
+S:ms0012:0:4:1271	{fast}Take-Minakata:{/fast} There can be no room for doubt...{n}		draft
+S:ms0012:0:4:1314	{fast}Take-Minakata:{/fast} But while Amaterasu's true intent is unclear,{n}we cannot accept the offer with open arms.{n}		draft
+S:ms0012:0:4:1416	{fast}Yamato-Takeru:{/fast} Do you say that Amaterasu-Omikami-sama is not to be trusted?!{n}		draft
+S:ms0012:0:4:1491	{fast}Take-Minakata:{/fast} It is not that.{n}Plainly, to go on as rivals serves neither side.{n}		draft
+S:ms0012:0:4:1573	{fast}Take-Minakata:{/fast} With demons ruling the land, for us Kunitsukami too{n}this offer is more welcome than I can say...{n}		draft
+S:ms0012:0:4:1675	{fast}Take-Minakata:{/fast} And Amaterasu-Omikami herself, of course,{n}will have decided knowing that full well.{n}		draft
+S:ms0012:0:4:1768	{fast}Yamato-Takeru:{/fast} Then why...{n}		draft
+S:ms0012:0:4:1805	{fast}Take-Minakata:{/fast} For that very reason we wish to be sure of her true intent.{n}		draft
+S:ms0012:0:4:1870	{fast}Take-Minakata:{/fast} Hiruko-sama is gone and I have taken up his will;{n}in a choice that decides the fate of the Kunitsukami,{n}no error can be allowed now...{n}		draft
+S:ms0012:0:4:1982	{fast}Yamato-Takeru:{/fast} Yet however you hold out here as you are,{n}against the demons you are far too few...{n}How hard the fight goes, one can judge without looking.{n}		draft
+S:ms0012:0:4:2098	{fast}Yamato-Takeru:{/fast} This is no longer a question of Kunitsukami and Amatsukami.{n}		draft
+S:ms0012:0:4:2171	It is a question of whether this Japan is defended or not.{n}		draft
+S:ms0012:0:4:2206	{fast}Take-Minakata:{/fast} ............{n}		draft
+S:ms0012:0:4:2237	{fast}Yamato-Takeru:{/fast} Even supposing our side harbored some design,{n}it would not be set in motion before the demons fall, would it?{n}		draft
+S:ms0012:0:4:2337	{fast}Take-Minakata:{/fast} ...We humbly accept the offer.{n}		draft
+S:ms0012:0:4:2390	{fast}Take-Minakata:{/fast} Truly, this is no time for the Kunitsukami{n}and the Amatsukami to be at odds.{n}		draft
+S:ms0012:0:4:2471	{fast}Take-Minakata:{/fast} At any cost, Japan must be defended from the demons' hands.{n}If only to keep faith with Hiruko-sama's will...{n}		draft
+S:ms0012:0:4:2598	{fast}Yamato-Takeru:{/fast} 		draft
+S:ms0012:0:4:2622	-dono...{n}		draft
+S:ms0012:0:4:2633	{fast}Yamato-Takeru:{/fast} I shall now return to Takamagahara{n}and report this to Amaterasu-Omikami.{n}		draft
+S:ms0012:0:4:2726	{fast}Yamato-Takeru:{/fast} I have put you to much trouble,{n}but thanks to it I can carry back good news.{n}		draft
+S:ms0012:0:4:2809	{fast}Yamato-Takeru:{/fast} Then...{n}		draft
+S:ms0012:0:4:2838	I take my leave.{n}		draft
+S:ms0012:0:4:2940	{fast}Take-Minakata:{/fast} Remembering Hiruko-sama's wishes, even though it means{n}joining hands with the Amatsukami, this was the right choice.{n}		draft
+S:ms0012:0:4:3056	{fast}Take-Minakata:{/fast} To you I am truly grateful.{n}		draft
+S:ms0012:0:4:3103	{fast}Take-Minakata:{/fast} The hard part lies ahead.{n}What will come of it I cannot tell, but I mean to do all that can be done.{n}		draft
+S:ms0012:0:4:3206	{fast}Take-Minakata:{/fast} While humans such as you still live in the Land of the Sun,{n}then this country's future is far from lost...{n}		draft
+S:ms0012:0:4:3304	{fast}Take-Minakata:{/fast} We must not be outdone!		draft
+S:ms0012:0:4:3348	 Ha ha ha ha!!{n}		draft
+S:ms0012:0:4:3417	{fast}Hiruko:{/fast} So you are the one said to have beaten every opponent,{n}and Take-Minakata too...{n}		draft
+S:ms0012:0:4:3496	{fast}Hiruko:{/fast} I see...		draft
+S:ms0012:0:4:3520	 For a human of these days, you have a good face.{n}		draft
+S:ms0012:0:4:3557	{fast}Hiruko:{/fast} Yet to go to such lengths in the wish to meet me,{n}you must have reason enough?{n}		draft
+S:ms0012:0:4:3637	{fast}Hiruko:{/fast} If you have a wish, speak it without reserve.{n}		draft
+S:ms0012:0:4:3696	{/alt}> What will you do?{n}		draft
+S:ms0012:0:4:3723	{choice}Speak of the magatama{choice}Hesitate		draft
+S:ms0012:0:4:3775	 spoke of the Yasakani Magatama, which Hiruko was said to hold.{n}		draft
+S:ms0012:0:4:3840	{fast}Hiruko:{/fast} Indeed...{n}The Yasakani Magatama is in my keeping.{n}		draft
+S:ms0012:0:4:3910	{fast}Hiruko:{/fast} And you say that you desire this magatama?{n}		draft
+S:ms0012:0:4:3981	{choice}Yes{choice}Hesitate		draft
+S:ms0012:0:4:4011	{fast}Hiruko:{/fast} Why do you hold back?{n}		draft
+S:ms0012:0:4:4046	{fast}Hiruko:{/fast} I too would grant your wish, if it lies within my power.{n}		draft
+S:ms0012:0:4:4123	{fast}Hiruko:{/fast} There is no need for reserve... Speak.{n}		draft
+S:ms0012:0:4:4175	{fast}Hiruko:{/fast} Why do you hold back?{n}		draft
+S:ms0012:0:4:4210	{fast}Hiruko:{/fast} Well, which is it?{n}		draft
+S:ms0012:0:4:4235	Do you say that you desire the Yasakani Magatama?{n}		draft
+S:ms0012:0:4:4292	{choice}Yes{choice}Hesitate		draft
+S:ms0012:0:4:4322	{fast}Hiruko:{/fast} Beaten by a human, they will strive{n}all the harder to better themselves.{n}		draft
+S:ms0012:0:4:4401	{fast}Hiruko:{/fast} You have raised the spirit of all us Kunitsukami;{n}that service is greater than you suppose.{n}		draft
+S:ms0012:0:4:4497	{fast}Hiruko:{/fast} As its reward, to bestow this magatama,{n}for which I now have no use, is no trouble at all.{n}		draft
+S:ms0012:0:4:4679	{fast}Hiruko:{/fast} All the more so when it is to one who lacks only the magatama{n}of the Three Sacred Treasures: there is no cause to hesitate.{n}		draft
+S:ms0012:0:4:4788	{fast}Hiruko:{/fast} All the more so when it is to one who bears the sword{n}of the Three Sacred Treasures: there is no cause to hesitate.{n}		draft
+S:ms0012:0:4:4876	{fast}Hiruko:{/fast} I let you into Ariake because I wished to see with my own eyes{n}what manner of human could win the sacred treasures.{n}		draft
+S:ms0012:0:4:5000	{fast}Hiruko:{/fast} Now, receive it...{n}		draft
+S:ms0012:0:4:5135	{fast}Decarabia:{/fast} Brought low, and not a shadow of the old glory left... I see.{n}		draft
+S:ms0012:0:4:5204	{fast}Decarabia:{/fast} The decline of the Kunitsukami moves all who behold it.{n}You have my sympathy...{n}		draft
+S:ms0012:0:4:5315	{fast}Take-Minakata:{/fast} You...! How did you get inside this barrier?!{n}		draft
+S:ms0012:0:4:5370	{fast}Take-Minakata:{/fast} No demon of your kind should be able to set foot in Ariake!!{n}		draft
+S:ms0012:0:4:5476	{fast}Decarabia:{/fast} I may not look it, but I am a master of magic circles, you see.{n}No barrier of any kind has any effect on me.{n}		draft
+S:ms0012:0:4:5574	Regrettably for you...{n}		draft
+S:ms0012:0:4:5621	{fast}Hiruko:{/fast} ............{n}		draft
+S:ms0012:0:4:5677	{fast}Decarabia:{/fast} This is... yes, please think of it as a kind of terrorism.{n}		draft
+S:ms0012:0:4:5742	{fast}Decarabia:{/fast} You no longer frighten us in the least, mind you...{n}but you are an eyesore. Quite a considerable one.{n}		draft
+S:ms0012:0:4:5836	{fast}Decarabia:{/fast} I am sorry to say...{n}		draft
+S:ms0012:0:4:5871	{fast}Decarabia:{/fast} we shall be hastening the hour of your ruin a little!!{n}		draft
+S:ms0012:0:4:5926	{alt}With that, Decarabia hurled an enormous bomb straight at Hiruko!!{n}		draft
+S:ms0012:0:4:6025	{fast}Hiruko:{/fast} !!!!{n}		draft
+S:ms0012:0:4:6059	{alt}The Kunitsukami are thrown into confusion...{n}		draft
+S:ms0012:0:4:6084	Paying them no heed, Decarabia is already fading away{n}within the light of his own pentagram.{n}		draft
+S:ms0012:0:4:6199	{/alt}> What will you do?!{n}		draft
+S:ms0012:0:4:6236	{choice}Leap into the light{choice}Throw yourself on the bomb		draft
+S:ms0012:0:4:6304	 leapt into the light!!{n}		draft
+S:ms0012:0:4:6389	 dived onto the bomb!!{n}		draft
+S:ms0012:0:5:26	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:5:49	One who can best Take-Minakata-sama{n}has no more need to fight in this arena.{n}		draft
+S:ms0012:0:5:122	{fast}Mutant:{/fast} No one here is a match for you any longer...{n}		draft
+S:ms0012:0:5:174	...Will you enter the bouts?{n}		draft
+S:ms0012:0:5:203	{/alt}> What will you do?{n}		draft
+S:ms0012:0:5:224	{choice}Enter{choice}Do not enter		draft
+S:ms0012:0:5:262	{fast}Mutant:{/fast} ...I see.{n}		draft
+S:ms0012:0:5:299	{fast}Mutant:{/fast} Then do as you please...{n}		draft
+S:ms0012:0:5:349	{fast}Mutant:{/fast} ...I see.{n}		draft
+S:ms0012:0:5:386	{fast}Mutant:{/fast} Then do as you please...{n}		draft
+S:ms0012:0:5:467	{fast}White Serpent:{/fast} You must apply yourself more...{n}		draft
+S:ms0012:0:5:566	{fast}Shuten Doji:{/fast} Never mind... It isn't that you're weak... Heh heh heh!{n}		draft
+S:ms0012:0:5:654	{fast}Take-Minakata:{/fast} To have fought your way this far: you are no mean fighter.{n}		draft
+S:ms0012:0:5:723	{fast}Take-Minakata:{/fast} One so strong must, for the last bout, try a match with me!{n}		draft
+S:ms0012:0:5:852	{fast}Take-Minakata:{/fast} A good fight, all in all.{n}		draft
+S:ms0012:0:5:895	You fight with no small nerve!{n}		draft
+S:ms0012:0:5:944	{fast}Take-Minakata:{/fast} Whenever the mood takes you again, I shall gladly face you!!{n}		draft
+S:ms0012:0:5:1040	{fast}Take-Minakata:{/fast} A fearsome fellow.{n}To think there is a human with such strength...{n}		draft
+S:ms0012:0:5:1116	{fast}Take-Minakata:{/fast} You have won every bout and bested me;{n}Hiruko-sama will surely be glad to receive you.{n}		draft
+S:ms0012:0:5:1220	{fast}Take-Minakata:{/fast} Follow me...{n}		draft
+S:ms0012:0:6:22	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:6:50	I think it a wonderful thing that the Amatsukami and the Kunitsukami{n}are joining hands.{n}		draft
+S:ms0012:0:6:117	{fast}Mutant:{/fast} With demons ruling the land, the gods of Japan could never hope{n}to win while divided among themselves.{n}The alliance is exactly the right decision.{n}		draft
+S:ms0012:0:6:255	{fast}{/fast}With demons ruling the land, the gods of Japan could never hope{n}to win while divided among themselves.{n}		draft
+S:ms0012:0:6:357	{fast}Mutant:{/fast} Should they not set their quarrel aside for now{n}and stand united against the demons?{n}		draft
+S:ms0012:0:6:449	{fast}Mutant:{/fast} That, I believe, would in no way betray the will{n}of Hiruko-sama, who wished to protect the Kunitsukami.{n}		draft
+S:ms0012:0:6:558	{fast}{/fast}It has been a long time since I saw a human whole in every limb.{n}		draft
+S:ms0012:0:6:621	{fast}Mutant:{/fast} But... to have been admitted here to Ariake{n}means there is something special about you as well.{n}		draft
+S:ms0012:0:6:718	{fast}Mutant:{/fast} Otherwise Hiruko-sama would never let an outsider{n}inside the barrier.{n}		draft
+S:ms0012:0:7:22	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:7:50	What we will do from here, no one can say for certain.{n}But we mean to strive with all our might{n}to be worthy of the late Hiruko-sama's will.{n}		draft
+S:ms0012:0:7:180	Since Hiruko-sama's death Take-Minakata-sama has succeeded him,{n}and Ariake has become a stronger land than ever, a true stronghold.{n}		draft
+S:ms0012:0:7:282	{fast}Mutant:{/fast} But as things stand, nothing is resolved.{n}Is there no good plan that could somehow mend the situation...?{n}		draft
+S:ms0012:0:7:379	{fast}{/fast}This is the land that Hiruko-sama rules...{n}		draft
+S:ms0012:0:7:428	{fast}Mutant:{/fast} Here live the few Kunitsukami who remain,{n}and we mutants.{n}		draft
+S:ms0012:0:8:22	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:8:50	I hear that peace has been made.{n}From now on the Amatsukami too will no doubt descend to this land.{n}		draft
+S:ms0012:0:8:128	{fast}Mutant:{/fast} How it will end, no one yet knows,{n}but at last our time has begun to move!{n}		draft
+S:ms0012:0:8:235	{fast}{/fast}What is to become of us now...{n}		draft
+S:ms0012:0:8:283	To stand against the demons, the Kunitsukami and we mutants{n}fight daily in the arena and strive to better one another.{n}		draft
+S:ms0012:0:8:387	{fast}Mutant:{/fast} Facing the demons and barely holding this land together as we are,{n}it is all that we can do.{n}		draft
+S:ms0012:0:9:22	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:9:50	No ordinary human could have accomplished so much.{n}		draft
+S:ms0012:0:9:95	Just who are you?{n}		draft
+S:ms0012:0:9:131	I still cannot believe that Hiruko-sama is dead...{n}		draft
+S:ms0012:0:9:185	{fast}{/fast}Hiruko-sama does not grant audiences so easily.{n}		draft
+S:ms0012:0:9:246	If you wish to meet Hiruko-sama, first go to the arena.{n}		draft
+S:ms0012:0:9:303	{fast}Mutant:{/fast} Whoever wins through receives words of praise{n}from Hiruko-sama in person, every time.{n}		draft
+S:ms0012:0:9:394	{fast}Mutant:{/fast} Win through, and I expect you will be received.{n}		draft
+S:ms0012:0:10:22	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:10:45	Are you in difficulty, unable to return to the far shore?{n}		draft
+S:ms0012:0:10:122	{fast}Mutant:{/fast} Very well...{n}By my power I shall send you all to the far shore...{n}		draft
+S:ms0012:0:10:200	{fast}Mutant:{/fast} ...Then... take care...{n}		draft
+S:ms0012:0:10:259	{fast}Mutant:{/fast} I see...{n}You are one whom Hiruko-sama admitted.{n}		draft
+S:ms0012:0:10:329	{fast}Mutant:{/fast} Please stay as long as you wish...{n}		draft
+S:ms0012:0:10:385	I cannot help fearing what is to come.{n}		draft
+S:ms0012:0:11:22	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:11:50	Remembering Hiruko-sama's will, this peace is a most joyful thing.{n}		draft
+S:ms0012:0:11:115	{fast}Mutant:{/fast} Yet when the gods join hands and stand against the demons,{n}what will there be for us to do?{n}		draft
+S:ms0012:0:11:206	{fast}Mutant:{/fast} We mutants may have to become a wandering people once again...{n}		draft
+S:ms0012:0:11:290	We are the ones who bear the true shadow of this ruined Tokyo.{n}		draft
+S:ms0012:0:11:335	We are children of the Great Cataclysm.{n}		draft
+S:ms0012:0:11:360	{fast}Mutant:{/fast} Our first mothers were carrying us when the Great Cataclysm came,{n}and so we were born into this land, misshapen.{n}		draft
+S:ms0012:0:11:482	{fast}Mutant:{/fast} Humans, demons, even the sound-bodied parents who bore us:{n}all have shunned us and used us ill...{n}		draft
+S:ms0012:0:11:606	{fast}Mutant:{/fast} So we looked for a place where we could live.{n}Some sold their souls to science; others gathered{n}around Hiruko-sama, whose lot was like our own...{n}		draft
+S:ms0012:0:12:22	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:12:50	Whatever course lies ahead, we mean to keep Hiruko-sama's will{n}and walk on with our eyes fixed firmly upon it.{n}		draft
+S:ms0012:0:12:165	Hiruko-sama will surely be reborn in this land before long.{n}We can only live on, waiting for that day...{n}		draft
+S:ms0012:0:12:258	All who are hurt in the arena have their wounds healed{n}by Hiruko-sama's power once the fight is over.{n}		draft
+S:ms0012:0:12:336	{fast}Mutant:{/fast} To an outsider it may seem a strange and cruel custom,{n}but to fight and so better one another is something we cannot do without,{n}to temper the spirit and strengthen the body.{n}		draft
+S:ms0012:0:13:22	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:13:50	The alliance with the Amatsukami, as things stand,{n}cannot be helped, I know.{n}		draft
+S:ms0012:0:13:109	{fast}Mutant:{/fast} But the Amatsukami have behaved so selfishly;{n}can we truly get along with them...?{n}		draft
+S:ms0012:0:13:213	{fast}Mutant:{/fast} That worry I cannot wipe away.{n}		draft
+S:ms0012:0:13:273	To take Hiruko-sama from us by such foul means...{n}I cannot hate them enough!!{n}		draft
+S:ms0012:0:13:353	{fast}Mutant:{/fast} Ah, Hiruko-sama...!!{n}You above all I wished to protect, at any cost...!!{n}		draft
+S:ms0012:0:13:432	It is rare for a human from outside to visit this land.{n}		draft
+S:ms0012:0:13:473	{fast}Mutant:{/fast} But to have passed the barrier and entered here{n}is proof that you are a guest invited by Hiruko-sama...{n}		draft
+S:ms0012:0:13:565	{fast}Mutant:{/fast} I do not know who you are, but we welcome you.{n}		draft
+S:ms0012:0:14:22	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:14:50	Hiruko-sama, too, would surely have made{n}this alliance with the Amatsukami.{n}		draft
+S:ms0012:0:14:111	{fast}Mutant:{/fast} For all the misgivings, I believe this was not the wrong choice.{n}		draft
+S:ms0012:0:14:203	Take-Minakata-sama has taken up Hiruko-sama's will{n}and is as good to us as ever before.{n}		draft
+S:ms0012:0:14:297	{fast}Mutant:{/fast} ...We are thankful for it.{n}		draft
+S:ms0012:0:14:339	Hiruko-sama sees all that we do with the eye of the heart.{n}		draft
+S:ms0012:0:14:404	{fast}Mutant:{/fast} Hiruko-sama does not care to appear before others{n}and has almost no dealings with any but us,{n}yet even the affairs of the outer world are visible to him.{n}		draft
+S:ms0012:0:15:22	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:15:50	The alliance with the Amatsukami cannot be helped, I think.{n}At the very least, a Japan whose gods are divided{n}works to the demons' advantage...{n}		draft
+S:ms0012:0:15:168	Now that Hiruko-sama is gone...{n}we are about to enter a new age.{n}		draft
+S:ms0012:0:15:228	{fast}Mutant:{/fast} At the very least, however we dig in here as we are,{n}we could never stand against the demons' fury...{n}		draft
+S:ms0012:0:15:330	{fast}Mutant:{/fast} Then...{n}		draft
+S:ms0012:0:15:359	what, in the end, can we do?{n}		draft
+S:ms0012:0:15:404	{fast}Mutant:{/fast} I cannot think of a thing...{n}		draft
+S:ms0012:0:15:454	Hiruko-sama is a great being.{n}		draft
+S:ms0012:0:15:485	{fast}Mutant:{/fast} Hiruko-sama says little, but his thoughts{n}always grasp the truth, and his judgment has never erred.{n}		draft
+S:ms0012:0:15:615	{fast}Mutant:{/fast} To serve under Hiruko-sama is, for us mutants,{n}a very great honor.{n}		draft
+S:ms0012:0:16:0	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:16:28	I hear an alliance has been made with the Amatsukami...{n}		draft
+S:ms0012:0:16:65	{fast}Mutant:{/fast} What... will become of us now?{n}		draft
+S:ms0012:0:16:125	This land, guarded by its barrier, attacked by demons,{n}and Hiruko-sama dead on top of it...{n}		draft
+S:ms0012:0:16:194	{fast}Mutant:{/fast} I still cannot believe it.{n}		draft
+S:ms0012:0:16:244	Hiruko-sama does not care to appear before others.{n}		draft
+S:ms0012:0:16:285	{fast}Mutant:{/fast} But whoever wins through to the end in the arena{n}is always spoken to in person.{n}		draft
+S:ms0012:0:16:377	{fast}Mutant:{/fast} If you wish to meet Hiruko-sama, winning through in the arena{n}is the surest way, such as it is.{n}		draft
+S:ms0012:0:17:0	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:17:28	Since Take-Minakata-sama has agreed to the offer,{n}we can only accept it.{n}		draft
+S:ms0012:0:17:110	{fast}Mutant:{/fast} It would be a lie to say I am not uneasy.{n}Yet it is also true that a faint light of hope can be seen.{n}		draft
+S:ms0012:0:17:200	{fast}Mutant:{/fast} All that remains is to act with care,{n}so as not to betray Hiruko-sama's will.{n}		draft
+S:ms0012:0:17:286	That Hiruko-sama should have died...{n}		draft
+S:ms0012:0:17:326	A visitor from outside! How many years has it been?{n}		draft
+S:ms0012:0:17:377	{fast}Mutant:{/fast} To have entered this land is a sign of Hiruko-sama's approval.{n}Please, make yourself at home.{n}		draft
+S:ms0012:0:18:0	{fast}Mutant:{/fast} 		draft
+S:ms0012:0:18:28	What kind of future awaits us now?{n}At present I can foresee nothing.{n}		draft
+S:ms0012:0:18:109	Ah... Hiruko-sama...!!{n}		draft
+S:ms0012:0:18:135	Once in the arena, think of nothing that comes after;{n}simply give yourself to the fight.{n}		draft
+S:ms0012:0:18:202	{fast}Mutant:{/fast} With idle thoughts in your head, the fight will give you nothing.{n}		draft
+S:ms0012:0:19:0	{fast}Mutant:{/fast} You who take it for granted that a body is whole{n}could never understand how we mutants feel...{n}		draft

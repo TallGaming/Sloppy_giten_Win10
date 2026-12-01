@@ -1,0 +1,212 @@
+id	english	fit	status
+S:ms001d:0:0:0	{fast}Scientist:{/fast} 		draft
+S:ms001d:0:0:17	The Devil Buster who came out of the elevator just now...{n}was acting strangely...{n}		draft
+S:ms001d:0:0:71	{fast}Scientist:{/fast} Hm? Where to, you ask?{n}Off toward the dining hall, on unsteady feet.{n}		draft
+S:ms001d:0:0:147	The shelter's barrier system is working normally...{n}Then where on earth are they getting in...?{n}		draft
+S:ms001d:0:0:195	{fast}Scientist:{/fast} Hm? How long have you been standing there?{n}I was only talking to myself. Pay it no mind.{n}		draft
+S:ms001d:0:0:286	Have you been inside the Farm?{n}		draft
+S:ms001d:0:0:317	A piece of nature, cut out and set down inside the man-made...{n}		draft
+S:ms001d:0:0:358	That's exactly the sort of place it is.{n}		draft
+S:ms001d:0:0:395	You look rather pale, you know.{n}		draft
+S:ms001d:0:0:424	A person needs a moderate amount of exercise, too.{n}		draft
+S:ms001d:0:0:461	A Devil Buster, I see.{n}		draft
+S:ms001d:0:0:472	I'm grateful, mind you, but I can't say I care for the bloodshed.{n}		draft
+S:ms001d:0:0:517	I'm opposed to violence on principle, you see.{n}		draft
+S:ms001d:0:0:551	The big building to the west is the Farm.{n}		draft
+S:ms001d:0:0:592	{fast}Scientist:{/fast} Have you been inside the Farm?{n}		draft
+S:ms001d:0:0:635	If not, do go in and have a look.{n}		draft
+S:ms001d:0:1:0	{fast}Man:{/fast} 		draft
+S:ms001d:0:1:15	A Devil Buster came through here just now, see...{n}Scary look in the eyes, muttering away to nobody...{n}Can someone like that really keep the peace in this shelter?{n}		draft
+S:ms001d:0:1:136	{fast}Man:{/fast} Huh? Where to, you ask?{n}		draft
+S:ms001d:0:1:173	Into the dining hall, by the look of it...		draft
+S:ms001d:0:1:199	 A friend of yours?{n}		draft
+S:ms001d:0:1:231	That DB Blouson!{n}Worn in like that, it's got to be a real vintage piece, right?{n}		draft
+S:ms001d:0:1:291	{fast}Man:{/fast} They're in fashion lately, so everybody's wearing a Blouson, but{n}		draft
+S:ms001d:0:1:358	all shiny and brand-new, like grade-schoolers. Kind of kills it.{n}		draft
+S:ms001d:0:1:421	{fast}Man:{/fast} But you, you've got taste!{n}Very cool. Maybe I'll get my hands on a vintage one too.{n}		draft
+S:ms001d:0:1:509	Outside the shelter, religion's all the rage, I hear.{n}		draft
+S:ms001d:0:1:550	{fast}Man:{/fast} If a notion from the old age like that can catch on,{n}		draft
+S:ms001d:0:1:595	there must still be plenty of savages out there.{n}		draft
+S:ms001d:0:1:640	I hear some people in the outside world{n}are hooked on a religion run by demons.{n}		draft
+S:ms001d:0:1:699	{fast}Man:{/fast} I found this out talking to Harajuku: over that way, they say,{n}		draft
+S:ms001d:0:1:748	there are even labor camps where demons work humans as slaves.{n}		draft
+S:ms001d:0:1:805	{fast}Man:{/fast} The age after the Cataclysm is nowhere near over.{n}		draft
+S:ms001d:0:2:0	{fast}DB Member:{/fast} 		draft
+S:ms001d:0:2:24	Hayasaka? Hayasaka		draft
+S:ms001d:0:2:40	Kirishima? Kirishima		draft
+S:ms001d:0:2:48	 went into the dining hall just a moment ago.{n}		draft
+S:ms001d:0:2:94	Just now... that was 		draft
+S:ms001d:0:2:105	Hayasaka		draft
+S:ms001d:0:2:115	Kirishima		draft
+S:ms001d:0:2:117	... right?{n}		draft
+S:ms001d:0:2:134	{fast}DB Member:{/fast} Just what has happened...?{n}It's like looking at a completely different person!{n}		draft
+S:ms001d:0:2:231	Oh? That's quite an old model of Blouson you're wearing.{n}		draft
+S:ms001d:0:2:282	{fast}DB Member:{/fast} A layman couldn't tell, but on the old DB Blousons{n}the shoulder pads aren't reinforced ceramic.{n}		draft
+S:ms001d:0:2:374	{fast}DB Member:{/fast} Takes me back. My old man used to be a DB too.{n}		draft
+S:ms001d:0:2:431	I was always trying to touch his, and getting scolded for it...{n}		draft
+S:ms001d:0:2:467	I should have kept my old man's Blouson too.{n}		draft
+S:ms001d:0:2:508	You can't get them anymore these days.{n}		draft
+S:ms001d:0:2:543	Spirit demons have been appearing more and more often lately.{n}There has been no serious harm so far, but...{n}		draft
+S:ms001d:0:2:613	{fast}DB Member:{/fast} There's no telling what might happen, or when.{n}Unit 2's confinement may be lifted at short notice.{n}		draft
+S:ms001d:0:2:715	Brains alone won't pass the Devil Buster entrance exam.{n}		draft
+S:ms001d:0:2:752	They look right down to a person's temperament, so passing is hard.{n}		draft
+S:ms001d:0:2:815	Out in the world, I hear the new power, the Resistance,{n}is putting up quite a fight against the demons.{n}		draft
+S:ms001d:0:2:887	{fast}DB Member:{/fast} Unless the Devil Busters stop holing up in the shelters{n}		draft
+S:ms001d:0:2:938	and go out and fight demons too, we'll be Busters in name only.{n}		draft
+S:ms001d:0:3:13	The elevator car had been locked by Emi.{n}		draft
+S:ms001d:0:3:66	It does not look as if it will move from this floor.{n}		draft
+S:ms001d:0:3:103	...This is no time to be going back...{n}		draft
+S:ms001d:0:4:37	{fast}Waitress:{/fast} Welcooome!{n}		draft
+S:ms001d:0:4:85	{fast}Waitress:{/fast} Sir...?{n}		draft
+S:ms001d:0:4:128	 was plainly not normal. The smile left the waitress's face,{n}		draft
+S:ms001d:0:4:183	and her expression went stiff.{n}		draft
+S:ms001d:0:4:211	{/alt}> What will you do?{n}		draft
+S:ms001d:0:4:232	{choice}Order DB meals for 10 people		draft
+S:ms001d:0:4:278	, expressionless, ordered DB meals for 10 people.{n}		draft
+S:ms001d:0:4:325	{fast}Waitress:{/fast} Huh...? All for you, sir, by yourself...?{n}		draft
+S:ms001d:0:4:384	{choice}Shut up and hurry!{choice}Glare in silence...		draft
+S:ms001d:0:4:438	{fast}Waitress:{/fast} R-right away, sir...!{n}		draft
+S:ms001d:0:4:516	{fast}Waitress:{/fast} S-sorry to have kept you waiting...{n}		draft
+S:ms001d:0:4:584	{alt}Everyone in the dining hall seems to have evacuated.{n}		draft
+S:ms001d:0:5:29	{fast}Waitress:{/fast} Welcooome!{n}		draft
+S:ms001d:0:5:94	:{/fast} Wait, 		draft
+S:ms001d:0:5:112	-kun.{n}This is no time to be sitting down to a meal.{n}		draft
+S:ms001d:0:5:176	:{/fast} If we don't hurry, we really will be late.{n}Let's go to the squad room!{n}		draft
+S:ms001d:0:5:267	:{/fast} We have to get to Emi-san's room, quickly.{n}		draft
+S:ms001d:0:5:336	:{/fast} Let's hurry back to the squad room.{n}		draft
+S:ms001d:0:5:372	{fast}Waitress:{/fast} Welcooome!{n}		draft
+S:ms001d:0:5:415	{alt}This is no time to be idling in a place like this.{n}		draft
+S:ms001d:0:5:454	Better get to the squad room, and quickly...{n}		draft
+S:ms001d:0:5:513	{fast}Waitress:{/fast} 		draft
+S:ms001d:0:5:547	That person just now... what was that about...?{n}		draft
+S:ms001d:0:5:578	Oh, sir... would you happen to know the person who just left...?{n}		draft
+S:ms001d:0:5:647	{choice}Well... sort of...{choice}Absolutely not		draft
+S:ms001d:0:5:695	{fast}Waitress:{/fast} What on earth... is wrong with that person?{n}		draft
+S:ms001d:0:5:746	{fast}Waitress:{/fast} DB meals are big enough as it is, and to order for 10 people...{n}		draft
+S:ms001d:0:5:809	Nobody in their right mind does that!{n}		draft
+S:ms001d:0:5:836	{fast}Waitress:{/fast} And those eyes, glaring at me...!{n}		draft
+S:ms001d:0:5:891	...They hardly looked human...{n}		draft
+S:ms001d:0:5:927	{fast}Waitress:{/fast} Oh... I do beg your pardon.{n}You're wearing a DB Blouson, sir, so I just... took you for a colleague...{n}		draft
+S:ms001d:0:5:1031	{fast}Waitress:{/fast} That person just now... DB meals are big enough{n}as it is, and the order was for 10 people.{n}		draft
+S:ms001d:0:5:1116	{fast}Waitress:{/fast} So... when I tried to check, I got the most awful glare...{n}		draft
+S:ms001d:0:5:1187	...Those eyes... they hardly looked human...{n}		draft
+S:ms001d:0:5:1225	What on earth is that person planning to do...?{n}		draft
+S:ms001d:0:5:1269	Welcooome!{n}		draft
+S:ms001d:0:5:1294	{fast}Waitress:{/fast} Today's special iiis		draft
+S:ms001d:0:5:1350	 beef minute steak		draft
+S:ms001d:0:5:1375	 chicken in cream sauce		draft
+S:ms001d:0:5:1394	 white fish fritters with potatoes		draft
+S:ms001d:0:5:1425	 pork stewed in tomato sauce		draft
+S:ms001d:0:5:1454	 grilled salmon with sauteed real spinach		draft
+S:ms001d:0:5:1496	!{n}		draft
+S:ms001d:0:5:1508	Sir, will that be aaall?{n}		draft
+S:ms001d:0:5:1555	{choice}All done{choice}No, not yet		draft
+S:ms001d:0:5:1587	{fast}Waitress:{/fast} Thank you very muuuch!!{n}		draft
+S:ms001d:0:5:1627	{fast}Waitress:{/fast} Then please take your tiiime!{n}		draft
+S:ms001d:0:6:0	{fast}Woman:{/fast} 		draft
+S:ms001d:0:6:20	The meals for Devil Busters are enormous, aren't they?{n}		draft
+S:ms001d:0:6:51	I get full just looking at them.{n}		draft
+S:ms001d:0:6:93	Some people say the ration meals taste bad.{n}		draft
+S:ms001d:0:6:128	But they're clean and safe to eat,{n}and I don't think the taste is all that bad.{n}		draft
+S:ms001d:0:7:5	{fast}DB Member:{/fast} 		draft
+S:ms001d:0:7:29	The pride of the DB meals has to be the natural-yeast bread.{n}		draft
+S:ms001d:0:7:78	No comparing it with the artificial stuff, for smell or for taste.{n}		draft
+S:ms001d:0:7:131	Just now... that was Unit 2's 		draft
+S:ms001d:0:7:152	Hayasaka		draft
+S:ms001d:0:7:157	Kirishima		draft
+S:ms001d:0:7:159	, wasn't it...?{n}		draft
+S:ms001d:0:7:172	{fast}DB Member:{/fast} What on earth... has happened there?{n}That wasn't normal!!{n}		draft
+S:ms001d:0:7:229	Still, spirit-only demons may not be very strong, but with them{n}swarming up inside the shelter like this, the call-outs never stop.{n}		draft
+S:ms001d:0:7:337	{fast}DB Member:{/fast} Administration says it's an abnormal rise in the spiritual{n}magnetic field, not an intrusion from outside, but that's no story{n}to satisfy the residents. What a mess...{n}		draft
+S:ms001d:0:7:468	Eating is part of the job, you know!{n}		draft
+S:ms001d:0:7:497	A man lives or dies by his stamina. Off duty and on... you know.{n}		draft
+S:ms001d:0:8:0	{fast}Man:{/fast} 		draft
+S:ms001d:0:8:15	I e-mailed someone at Harajuku Shelter the other day about{n}a matter I wanted to discuss... and I still haven't had a reply.{n}		draft
+S:ms001d:0:8:107	{fast}Man:{/fast} That's odd...{n}		draft
+S:ms001d:0:8:135	Have you tried going into the elite-only dining room?{n}		draft
+S:ms001d:0:8:174	Talk about rubbing it in.{n}		draft
+S:ms001d:0:8:197	I envy the old age, when there was no class system.{n}		draft
+S:ms001d:0:9:5	{fast}Girl:{/fast} 		draft
+S:ms001d:0:9:25	The other day I watched a movie from the old age over the net.{n}		draft
+S:ms001d:0:9:74	And there was a scene where they cooked outdoors{n}and ate animal meat with the bones still in it...{n}		draft
+S:ms001d:0:9:139	...It gave me the creeps.{n}		draft
+S:ms001d:0:9:169	You're a Devil Buster, aren't you?!{n}		draft
+S:ms001d:0:9:190	{fast}Girl:{/fast} What are those creepy poltergeists, anyway?!{n}		draft
+S:ms001d:0:9:241	{fast}Girl:{/fast} Don't let those things wander around. Get rid of them already!!{n}		draft
+S:ms001d:0:9:315	What is it with all the poltergeists lately?!{n}The Devil Busters are no use at all!!{n}		draft
+S:ms001d:0:9:394	Ahh, life in the shelter is just so dull.{n}		draft
+S:ms001d:0:9:437	I'm sick of it!{n}		draft
+S:ms001d:0:10:0	{fast}Laborer:{/fast} 		draft
+S:ms001d:0:10:17	Even those spirit demons drifting around here are dangerous{n}if they go for the women and kids.{n}...Honestly, I wish the Devil Busters would get their act together.{n}		draft
+S:ms001d:0:10:120	Hardly anyone living in the shelter is citizen class B or below,{n}but that doesn't mean there are none.{n}		draft
+S:ms001d:0:10:190	{fast}Laborer:{/fast} And a good many of them are among us laborers.{n}		draft
+S:ms001d:0:10:243	It's hard to stand by and watch them get discriminated against.{n}		draft
+S:ms001d:0:11:0	{fast}Laborer:{/fast} 		draft
+S:ms001d:0:11:17	Hayasaka-san in the kitchen here is citizen class Rank D, and{n}just the other day some of the elite picked a quarrel{n}over that gap in class.{n}		draft
+S:ms001d:0:11:143	{fast}Laborer:{/fast} In a sealed-up place like this, too.{n}There's nowhere to get away to. It's just too cruel.{n}		draft
+S:ms001d:0:11:220	The elite strut around in private clothes of natural fabric.{n}		draft
+S:ms001d:0:11:283	{fast}Laborer:{/fast} So natural fabric is high-class. How is it any different{n}from the artificial stuff?{n}...Honestly!{n}		draft
+S:ms001d:0:12:0	{fast}DB Member:{/fast} 		draft
+S:ms001d:0:12:34	Hey! Just now... that was Unit 2's 		draft
+S:ms001d:0:12:63	Hayasaka		draft
+S:ms001d:0:12:73	Kirishima		draft
+S:ms001d:0:12:75	, wasn't it?!{n}What on earth is going on?{n}		draft
+S:ms001d:0:12:115	{fast}DB Member:{/fast} DB meals for 10 people!?{n}Even a binge eater doesn't go that far, right?{n}		draft
+S:ms001d:0:12:187	{fast}DB Member:{/fast} And those eyes...		draft
+S:ms001d:0:12:223	 Like the eyes of a lunatic!{n}		draft
+S:ms001d:0:12:258	{fast}DB Member:{/fast} Someone that earnest... what on earth has happened...?{n}		draft
+S:ms001d:0:12:314	Religious groups are springing up all over the outside world,{n}		draft
+S:ms001d:0:12:357	and they say one of them is a cult run by demons.{n}		draft
+S:ms001d:0:12:398	{fast}DB Member:{/fast} Humans joining a religion of demons...{n}I can't understand it at all.{n}		draft
+S:ms001d:0:12:468	Out on a mission, I got into a fight with a believer{n}in a cult run by demons.{n}		draft
+S:ms001d:0:12:531	{fast}DB Member:{/fast} He wouldn't listen to reason at all, so I shot him,{n}		draft
+S:ms001d:0:12:596	and with his dying breath it was "Long live Bael-sama"...{n}		draft
+S:ms001d:0:12:631	Hard to believe that's a fellow human being.{n}		draft
+S:ms001d:0:13:8	{alt}The two reached the direct elevator.{n}		draft
+S:ms001d:0:13:49	Guns held steady, they stared at the elevator doors...{n}		draft
+S:ms001d:0:13:114	A tension as sharp as a drawn thread held the two of them.{n}		draft
+S:ms001d:0:13:190	:{/fast} ...Say, 		draft
+S:ms001d:0:13:206	-kun.{n}		draft
+S:ms001d:0:13:227	:{/fast} That sound... can you hear it?{n}		draft
+S:ms001d:0:13:260	 was right: a low sound had been audible for some time now.{n}		draft
+S:ms001d:0:13:323	:{/fast} ...Oh no! That's the sound of the elevator coming up!!{n}		draft
+S:ms001d:0:13:382	:{/fast} I have to radio the Captain!!{n}		draft
+S:ms001d:0:13:454	:{/fast} This is 		draft
+S:ms001d:0:13:466	.{n}		draft
+S:ms001d:0:13:483	:{/fast} Someone is coming up in the elevator!{n}		draft
+S:ms001d:0:13:534	{fast}Nishino:{/fast} Roger! We have just finished welding the door shut!{n}We are heading your way at once!!{n}		draft
+S:ms001d:0:13:614	{alt}Slowly, the doors opened...{n}		draft
+S:ms001d:0:13:667	There stood Miri, cradling a woman's arm that had been torn off.{n}		draft
+S:ms001d:0:13:730	:{/fast} Th-that ring...! It's... Karin-san's............{n}		draft
+S:ms001d:0:13:775	{alt}At the sight of it, 		draft
+S:ms001d:0:13:797	 swayed and came toppling toward 		draft
+S:ms001d:0:13:821	.{n}		draft
+S:ms001d:0:13:850	{/alt}> What will you do?{n}		draft
+S:ms001d:0:13:871	{choice}Hurry to catch her{choice}Dodge on reflex		draft
+S:ms001d:0:13:919	{alt}As 		draft
+S:ms001d:0:13:931	 collapsed, 		draft
+S:ms001d:0:13:947	 hurried to catch her.{n}		draft
+S:ms001d:0:13:980	's arms held 		draft
+S:ms001d:0:13:996	, lighter than expected, and somehow...{n}		draft
+S:ms001d:0:13:1027	she felt as though she might vanish at any moment.{n}		draft
+S:ms001d:0:13:1073	{alt}As 		draft
+S:ms001d:0:13:1085	 collapsed, 		draft
+S:ms001d:0:13:1113	 dodged aside on reflex to avoid her.{n}		draft
+S:ms001d:0:13:1144	Just then, Nishino and the others came running up.{n}		draft
+S:ms001d:0:13:1209	{fast}Nishino:{/fast} 		draft
+S:ms001d:0:13:1223	, 		draft
+S:ms001d:0:13:1231	-kun must get to the medical facility.{n}Carry her there! We will handle things here!!{n}		draft
+S:ms001d:0:13:1279	{fast}Nishino:{/fast} Once inside the medical facility, be sure to lock the door!{n}		draft
+S:ms001d:0:13:1340	 took 		draft
+S:ms001d:0:13:1348	 up in both arms and nodded without a word.{n}		draft
+S:ms001d:0:13:1441	{alt}The doors are welded firmly shut.{n}		draft
+S:ms001d:0:13:1514	Yet from beyond them comes an ugly sound, as of things hurling themselves{n}		draft
+S:ms001d:0:13:1573	against the doors, countless times over and without pause...{n}		draft
+S:ms001d:0:14:7	This is the room where the chemical warfare suits are stored.{n}		draft
+S:ms001d:0:14:46	A stock of suits, enough for every Devil Buster.{n}		draft
+S:ms001d:0:14:83	They stand there, empty and useless...{n}		draft
+S:ms001d:0:14:111	This is the room where the chemical warfare suits are stored.{n}		draft
+S:ms001d:0:14:150	A stock of suits, enough for every Devil Buster.{n}		draft
+S:ms001d:0:14:187	And the fitting pods stand in a row, kept ready for immediate deployment.{n}		draft
+S:ms001d:0:15:108	{fast}DB Member:{/fast} Spirit demons keep appearing,{n}so we are guarding this floor.{n}		draft
+S:ms001d:0:15:177	{fast}DB Member:{/fast} That said, the places open to civilians are mostly safe.{n}They gather on the upper levels, where the shield is weaker.{n}		draft

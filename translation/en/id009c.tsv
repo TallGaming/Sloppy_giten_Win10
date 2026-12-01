@@ -1,0 +1,15 @@
+id	english	fit	status
+S:id009c:5:0:22	{choice}That's right{choice}Oh, not really		draft
+S:id009c:5:0:113	{fast}Emi:{/fast} What are you talking about?!{n}		draft
+S:id009c:5:0:138	Emi's Megaton Punch connects!!{n}		draft
+S:id009c:5:0:196	{fast}Rui:{/fast} What are you talking about?!{n}		draft
+S:id009c:5:0:221	Rui's iron fist connects!!{n}		draft
+S:id009c:5:0:308	 looks dejected{n}		draft
+S:id009c:5:0:333	{choice}Comfort{choice}Ignore		draft
+S:id009c:5:0:465	{delay-on}.....{n}{delay-off}		draft
+S:id009c:5:0:518	{choice}Hunting demons{choice}Looking for allies{choice}Begging{choice}Nothing...		draft
+S:id009c:12:0:0	At least... 		draft
+S:id009c:15:0:0	I like that modest side of you toooo!{n}		draft
+S:id009c:15:1:0	Won't you come live with me?{n}		draft
+S:id009c:15:2:0	To think you would say that much for me...		draft
+S:id009c:15:3:0	Spare me your empty comfort!{n}		draft

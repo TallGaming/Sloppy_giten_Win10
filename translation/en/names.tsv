@@ -1,0 +1,2990 @@
+id	english	fit
+N:race:0	Unknown	
+N:race:1	Deity	
+N:race:2	Megami	
+N:race:3	Fury	
+N:race:4	Kishin	
+N:race:5	Herald	
+N:race:6	Lady	
+N:race:7	Dragon	
+N:race:8	Avian	
+N:race:9	Avatar	
+N:race:10	Holy	
+N:race:11	Element	
+N:race:12	Divine	
+N:race:13	Descended	
+N:race:14	Snake	
+N:race:15	Flight	
+N:race:16	Beast	
+N:race:17	Yoma	
+N:race:18	Night	
+N:race:19	Suiyo	
+N:race:20	Fairy	
+N:race:21	Tree	
+N:race:22	Femme	
+N:race:23	Touki	
+N:race:24	Brute	
+N:race:25	Jirae	
+N:race:26	Fiend	
+N:race:27	Demonoid	
+N:race:28	Therian	
+N:race:29	Ishtarite	
+N:race:30	Baelite	
+N:race:31	Maniac	
+N:race:32	Soldier	
+N:race:33	Human	
+N:race:34	Dog	
+N:race:35	Foul	
+N:race:36	Puppet	
+N:race:37	Machine	
+N:race:38	Spirit	
+N:race:39	Undead	
+N:race:40	Haunt	
+N:race:41	Jaki	
+N:race:42	Wood	
+N:race:43	Wilder	
+N:race:44	Raptor	
+N:race:45	Drake	
+N:race:46	Minion	
+N:race:47	Fallen	
+N:race:48	Devil	
+N:race:49	Vile	
+N:race:50	Tyrant	
+N:demon-class:0	Unknown	
+N:demon-class:1	Celestial	
+N:demon-class:2	War God	
+N:demon-class:3	Demonkind	
+N:demon-class:4	Angelic	
+N:demon-class:5	Dragonkind	
+N:demon-class:6	Birdkind	
+N:demon-class:7	Beastkind	
+N:demon-class:8	Onikind	
+N:demon-class:9	Elemental	
+N:demon-class:10	Evil Spirit	
+N:demon-class:11	Foulkind	
+N:demon-class:12	Humankind	
+N:demon-class:13	Fiendkind	
+N:demon-class:14	Inanimate	
+N:demon-class:15	Plantkind	
+N:pantheon:0	Unknown	
+N:pantheon:1	Amatsukami	
+N:pantheon:2	Kunitsukami	
+N:pantheon:3	Hebrew	
+N:pantheon:4	Xian	
+N:pantheon:5	Deva	
+N:pantheon:6	Asura	
+N:pantheon:7	Yaksha	
+N:pantheon:8	Rakshasa	
+N:pantheon:9	Aesir	
+N:pantheon:10	Vanir	
+N:pantheon:11	Danu	
+N:pantheon:12	Olympian	
+N:pantheon:13	Titan	
+N:pantheon:14	Gaianess	
+N:pantheon:15	Fomorian	
+N:pantheon:16	Viy	
+N:pantheon:17	None	
+N:pantheon:18	Babel	
+N:pantheon:19	Lewis	
+N:pantheon:20	Totem	
+N:pantheon:21	Ra	
+N:pantheon:22	Yazata	
+N:human-title:0	Fool	
+N:human-title:1	Gifted	
+N:human-title:2	Awakened	
+N:human-title:3	Superhuman	
+N:human-title:4	Adept	
+N:human-title:5	Demigod	
+N:human-title:6	God	
+N:object:p2000	Soma Yukihiko	
+N:object:p2001	Soma Yukihiko_	
+N:object:p2002	Utsumi Shoko	
+N:object:p2003	Utsumi Shoko_	
+N:object:p2004	Asuka Rui	
+N:object:p2005	Nishino Yoshio	
+N:object:p2006	Hayasaka Tatsuya	
+N:object:p2007	Sonoda Tetsuya	
+N:object:p2008	Kamikawa Koki	
+N:object:p2009	Soma Sanshiro	
+N:object:p200a	Yamase Isamu	
+N:object:p200b	Kirishima Emi	
+N:object:p200c	Barbara	
+N:object:p200d	Newton	
+N:object:p200e	Yamada Kazumi	
+N:object:p200f	Jukai	
+N:object:p2010	Nosferatu	
+N:object:p2011	Eye Ball	
+N:object:p2012	Bit Ball	
+N:object:p2013	Highball	
+N:object:p2014	T93-Alpha	
+N:object:p2015	T93-Beta	
+N:object:p2016	Innsmouth	
+N:object:p2017	Weredog	
+N:object:p2018	Werecat	
+N:object:p2019	Werewolf	
+N:object:p201a	Vampir	
+N:object:p201b	Doppelganger	
+N:object:p201c	Slime	
+N:object:p201d	Plasma Ball	
+N:object:p201e	Clap Slime	
+N:object:p201f	Splatter	
+N:object:p2020	Dainichi Nyorai	
+N:object:p2021	Baal Hadad	
+N:object:p2022	Marduk	
+N:object:p2023	Lugh	
+N:object:p2024	Amon	
+N:object:p2025	Kama	
+N:object:p2026	Ishtar	
+N:object:p2027	Amaterasu	
+N:object:p2028	Lakshmi	
+N:object:p2029	Urd	
+N:object:p202a	Ninhursag	
+N:object:p202b	Nike	
+N:object:p202c	Freya	
+N:object:p202d	Ame-no-Uzume	
+N:object:p202e	Brigid	
+N:object:p202f	Suseri-Hime	
+N:object:p2030	Kalki	
+N:object:p2031	Susano-o	
+N:object:p2032	Ares	
+N:object:p2033	Okuninushi	
+N:object:p2034	Yamato-Takeru	
+N:object:p2035	Take-Mikazuchi	
+N:object:p2036	Priyankara	
+N:object:p2037	Take-Minakata	
+N:object:p2038	Hatsuseo-no-Mikoto	Hatsuseo
+N:object:p2039	Tajikarao	
+N:object:p203a	Remiel	
+N:object:p203b	Phanuel	
+N:object:p203c	Raphaela	
+N:object:p203d	Abdiel	
+N:object:p203e	Kukuri-Hime	
+N:object:p203f	Hariti	
+N:object:p2040	Athirat	
+N:object:p2041	Vesta	
+N:object:p2042	Heqet	
+N:object:p2043	Qing Long	
+N:object:p2044	Kingu	
+N:object:p2045	Toyotama-Hime	
+N:object:p2046	Baek Young	
+N:object:p2047	Kaya-no-Hime	
+N:object:p2048	Namuci	
+N:object:p2049	Garuda	
+N:object:p204a	Yatagarasu	
+N:object:p204b	Phoenix	
+N:object:p204c	Jatayu	
+N:object:p204d	Feng Huang	
+N:object:p204e	Suparna	
+N:object:p204f	Kinshicho	
+N:object:p2050	Barong	
+N:object:p2051	Narasimha	
+N:object:p2052	Hakuei	
+N:object:p2053	Shiisaa	
+N:object:p2054	White Serpent	
+N:object:p2055	Apis	
+N:object:p2056	White Fox	
+N:object:p2057	Salamander	
+N:object:p2058	Undine	
+N:object:p2059	Gnome	
+N:object:p205a	Sylph	
+N:object:p205b	Holy Element	
+N:object:p205c	Flame Element	
+N:object:p205d	Aqua Element	
+N:object:p205e	Terra Element	
+N:object:p205f	Aero Element	
+N:object:p2060	Virtue	
+N:object:p2061	Power	
+N:object:p2062	Principality	
+N:object:p2063	Archangel	
+N:object:p2064	Daniel	
+N:object:p2065	Cassiel	
+N:object:p2066	Shamshiel	
+N:object:p2067	Angel	
+N:object:p2068	Holy Ghost	
+N:object:p2069	Watcher	
+N:object:p206a	Morax	
+N:object:p206b	Purson	
+N:object:p206c	Haagenti	
+N:object:p206d	Vepar	
+N:object:p206e	Flauros	
+N:object:p206f	Vine	
+N:object:p2070	Forneus	
+N:object:p2071	Decarabia	
+N:object:p2072	Procel	
+N:object:p2073	Eligor	
+N:object:p2074	Orias	
+N:object:p2075	Vapula	
+N:object:p2076	Abaddon	
+N:object:p2077	Marchosias	
+N:object:p2078	Leraje	
+N:object:p2079	Orobas	
+N:object:p207a	Zepar	
+N:object:p207b	Buer	
+N:object:p207c	Zagan	
+N:object:p207d	Amdusias	
+N:object:p207e	Volac	
+N:object:p207f	Stolas	
+N:object:p2080	Valefor	
+N:object:p2081	Caim	
+N:object:p2082	Pendragon	
+N:object:p2083	Naga Kanya	
+N:object:p2084	Naga Raja	
+N:object:p2085	Hong Long	
+N:object:p2086	Maya	
+N:object:p2087	Ying Long	
+N:object:p2088	Nagi	
+N:object:p2089	Naga	
+N:object:p208a	Nozuchi	
+N:object:p208b	Melusine	
+N:object:p208c	Yato	
+N:object:p208d	Morrigan	
+N:object:p208e	Celaeno	
+N:object:p208f	Macha	
+N:object:p2090	Aello	
+N:object:p2091	Nemain	
+N:object:p2092	Ocypete	
+N:object:p2093	Podarge	
+N:object:p2094	Aellopus	
+N:object:p2095	Nicothoe	
+N:object:p2096	Harpy	
+N:object:p2097	Bogey Raven	
+N:object:p2098	Tammuz	
+N:object:p2099	Cerberus	
+N:object:p209a	Stonka	
+N:object:p209b	Orthrus	
+N:object:p209c	Kuzunoha	
+N:object:p209d	Gabriel's Hound	
+N:object:p209e	Kelpie	
+N:object:p209f	Nekomata	
+N:object:p20a0	Cu Sith	
+N:object:p20a1	Osaki-Gitsune	
+N:object:p20a2	Okon-Gitsune	
+N:object:p20a3	Cait Sith	
+N:object:p20a4	Kitsune	
+N:object:p20a5	Kuda-Gitsune	
+N:object:p20a6	Ganesha	
+N:object:p20a7	Djinn	
+N:object:p20a8	Peri	
+N:object:p20a9	Eros	
+N:object:p20aa	Gandharva	
+N:object:p20ab	Cupid	
+N:object:p20ac	Vila	
+N:object:p20ad	Psyche	
+N:object:p20ae	Keukegen	
+N:object:p20af	Vampire	
+N:object:p20b0	Succubus	
+N:object:p20b1	Lilim	
+N:object:p20b2	Cyak	
+N:object:p20b3	Anahita	
+N:object:p20b4	Apsaras	
+N:object:p20b5	Ariel	
+N:object:p20b6	Rusalka	
+N:object:p20b7	Azumi	
+N:object:p20b8	Nereid	
+N:object:p20b9	Ihika	
+N:object:p20ba	Nymph	
+N:object:p20bb	Mab	
+N:object:p20bc	Cu Chulainn	
+N:object:p20bd	Troll	
+N:object:p20be	Tam Lin	
+N:object:p20bf	Mabel	
+N:object:p20c0	Elf	
+N:object:p20c1	Hobgoblin	
+N:object:p20c2	Jack-o'-Lantern	
+N:object:p20c3	Jack Frost	
+N:object:p20c4	Goblin	
+N:object:p20c5	High Pixie	
+N:object:p20c6	Leprechaun	
+N:object:p20c7	Pixie	
+N:object:p20c8	Will o' Wisp	
+N:object:p20c9	Yggdrasil	
+N:object:p20ca	Alraune	
+N:object:p20cb	Dryad	
+N:object:p20cc	Gypsy Rose	
+N:object:p20cd	Bluebell	
+N:object:p20ce	Primrose	
+N:object:p20cf	Lamashtu	
+N:object:p20d0	Rangda	
+N:object:p20d1	Dakini	
+N:object:p20d2	Gorgon	
+N:object:p20d3	Medusa	
+N:object:p20d4	Lamia	
+N:object:p20d5	Yomotsu-Shikome	
+N:object:p20d6	Yaksha	
+N:object:p20d7	Yakshini	
+N:object:p20d8	Bhutadamara	
+N:object:p20d9	Spartoi	
+N:object:p20da	Goho Doji	
+N:object:p20db	Yomotsu-Ikusa	
+N:object:p20dc	Shuten Doji	
+N:object:p20dd	Purski	
+N:object:p20de	Akuro-o	
+N:object:p20df	Nurikabe	
+N:object:p20e0	Kwancha	
+N:object:p20e1	Bogey	
+N:object:p20e2	Giant	
+N:object:p20e3	Silenus	
+N:object:p20e4	Leshy	
+N:object:p20e5	Tsuchigumo	
+N:object:p20e6	Dwarf	
+N:object:p20e7	Faun	
+N:object:p20e8	Saturnus	
+N:object:p20e9	Kobold	
+N:object:p20ea	Domovoi	
+N:object:p20eb	Knocker	
+N:object:p20ec	Brownie	
+N:object:p20ed	Adonis	
+N:object:p20ee	Demon Student Akira	Demon Kid Akira
+N:object:p20ef	Demon Student Hiroko	Demon Kid Hiroko
+N:object:p20f0	Demon Student Yoshio	Demon Kid Yoshio
+N:object:p20f1	Demon Student Miki	Demon Kid Miki
+N:object:p20f2	Vampir	
+N:object:p20f3	Adonis	
+N:object:p20f4	Adonis	
+N:object:p20f5	Adonis	
+N:object:p20f6	Mother-Child Fusion	Mother and Child
+N:object:p20f7	Innsmouth	
+N:object:p20f8	Alice	
+N:object:p20f9	March Hare	
+N:object:p20fa	Card Soldier	
+N:object:p20fb	Alraune	
+N:object:p20fc	Werewolf	
+N:object:p20fd	Werewolf	
+N:object:p20fe	Werecat	
+N:object:p20ff	Weredog	
+N:object:p2100	Guardian	
+N:object:p2101	Sistrum	
+N:object:p2102	Curare	
+N:object:p2103	Tarantella	
+N:object:p2104	Baal Soldier	
+N:object:p2105	Death Rider	
+N:object:p2106	Cranky	
+N:object:p2107	Interiperi	
+N:object:p2108	Highway Star	
+N:object:p2109	Punks	
+N:object:p210a	Junkie	
+N:object:p210b	Lieutenant	
+N:object:p210c	Sergeant	
+N:object:p210d	Resistance	
+N:object:p210e	Darkness	
+N:object:p210f	Black Ooze	
+N:object:p2110	Golden Slime	
+N:object:p2111	Fog	
+N:object:p2112	Splatter	
+N:object:p2113	Critter	
+N:object:p2114	Plasma Ball	
+N:object:p2115	Clap Slime	
+N:object:p2116	Slime	
+N:object:p2117	Doppelganger	
+N:object:p2118	Christine	
+N:object:p2119	Bone Golem	
+N:object:p211a	T93-Beta	
+N:object:p211b	T92-Beta	
+N:object:p211c	T93-Alpha	
+N:object:p211d	T92-Alpha	
+N:object:p211e	Highball	
+N:object:p211f	Gate Robot	
+N:object:p2120	Bit Ball	
+N:object:p2121	Eye Ball	
+N:object:p2122	Legion	
+N:object:p2123	Phantom	
+N:object:p2124	Pisaca	
+N:object:p2125	Larvae	
+N:object:p2126	Lustbound Spirit	
+N:object:p2127	Lemur	
+N:object:p2128	Entity	
+N:object:p2129	Takurobi	
+N:object:p212a	Earthbound Ghost	
+N:object:p212b	Wandering Ghost	
+N:object:p212c	Onibi	
+N:object:p212d	Poltergeist	
+N:object:p212e	Stamper	
+N:object:p212f	Corpse	
+N:object:p2130	Battalion	
+N:object:p2131	Zombie Mix	
+N:object:p2132	Bodyconian	
+N:object:p2133	Mummy Dead	
+N:object:p2134	Crispy Dead	
+N:object:p2135	Sea Zombie	
+N:object:p2136	Zombie	
+N:object:p2137	Dead Woman	
+N:object:p2138	Dead Man	
+N:object:p2139	Nosferatu	
+N:object:p213a	Ghula	
+N:object:p213b	Man Eater	
+N:object:p213c	Vetala	
+N:object:p213d	Night Stalker	
+N:object:p213e	Hakuma Bu Tu	
+N:object:p213f	Kalu Yaka	
+N:object:p2140	Skeleton	
+N:object:p2141	Riri Yaka	
+N:object:p2142	Preta	
+N:object:p2143	Girimekhala	
+N:object:p2144	Rakshasa	
+N:object:p2145	Wendigo	
+N:object:p2146	Ushi-Oni	
+N:object:p2147	Ogre	
+N:object:p2148	Lakhe	
+N:object:p2149	Amanozako	
+N:object:p214a	Orc Chief	
+N:object:p214b	Redcap	
+N:object:p214c	Barbegazi	
+N:object:p214d	Orc	
+N:object:p214e	Gremlin	
+N:object:p214f	Dark Willow	
+N:object:p2150	Mandragora?	
+N:object:p2151	Behemoth	
+N:object:p2152	Humbaba	
+N:object:p2153	Manticore	
+N:object:p2154	Nalagiri	
+N:object:p2155	Garm	
+N:object:p2156	Nue	
+N:object:p2157	Hellhound	
+N:object:p2158	Apep	
+N:object:p2159	Phanta Cat	
+N:object:p215a	Bogey Dog	
+N:object:p215b	Gurulu Yaksha	
+N:object:p215c	Mort	
+N:object:p215d	Atropos	
+N:object:p215e	Lachesis	
+N:object:p215f	Clotho	
+N:object:p2160	Furiae	
+N:object:p2161	Wipri	
+N:object:p2162	Chonchon	
+N:object:p2163	Ladon	
+N:object:p2164	Basilisk	
+N:object:p2165	Python	
+N:object:p2166	Cockatrice	
+N:object:p2167	Wyvern	
+N:object:p2168	Jabberwock	
+N:object:p2169	Wyrm	
+N:object:p216a	Worm	
+N:object:p216b	Ikazuchi	
+N:object:p216c	Abaddons	
+N:object:p216d	Beelzebub's Thrall	Beelzebub Thrall
+N:object:p216e	Shikigami	
+N:object:p216f	Imp	
+N:object:p2170	Nasu Fly	
+N:object:p2171	Familiar	
+N:object:p2172	Murmur	
+N:object:p2173	Murmur	
+N:object:p2174	Dantalian III	
+N:object:p2175	Ose	
+N:object:p2176	Alloces	
+N:object:p2177	Dantalian II	
+N:object:p2178	Aim	
+N:object:p2179	Bune	
+N:object:p217a	Ipos	
+N:object:p217b	Berith	
+N:object:p217c	Botis	
+N:object:p217d	Sabnock	
+N:object:p217e	Sytry	
+N:object:p217f	Marbas	
+N:object:p2180	Halphas	
+N:object:p2181	Dantalian	
+N:object:p2182	Andras	
+N:object:p2183	Gamigin	
+N:object:p2184	Raum	
+N:object:p2185	Malphas	
+N:object:p2186	Poison Dragon	
+N:object:p2187	Fire Dragon	
+N:object:p2188	Sky Dragon	
+N:object:p2189	Earth Dragon	
+N:object:p218a	Orobas	
+N:object:p218b	Andras	
+N:object:p218c	Freezer	
+N:object:p218d	Lycanthrope	
+N:object:p218e	Lionhead	
+N:object:p218f	Hell Dog	
+N:object:p2190	Undead	
+N:object:p2191	Boogeyman	
+N:object:p2192	Evil Spirit	
+N:object:p2193	Minor Devil	
+N:object:p2194	Messenger	
+N:object:p2195	Cthugha	
+N:object:p2196	Azathoth	
+N:object:p2197	Moloch	
+N:object:p2198	Ithaqua	
+N:object:p2199	Baal	
+N:object:p219a	Astarte	
+N:object:p219b	Belphegor	
+N:object:p219c	Balberith	
+N:object:p219d	Bael	
+N:object:p219e	Baal Zephon	
+N:object:p219f	Ishtar	
+N:object:p21a0	Athirat	
+N:object:p21a1	Morax	
+N:object:p21a2	Haagenti	
+N:object:p21a3	Vepar	
+N:object:p21a4	Vepar	
+N:object:p21a5	Decarabia	
+N:object:p21a6	Abaddon	
+N:object:p21a7	Leraje	
+N:object:p21a8	Lamashtu	
+N:object:p21a9	Ose	
+N:object:p21aa	Aim	
+N:object:p21ab	Ipos	
+N:object:p21ac	Astarte	
+N:object:p21ad	Goat of Plenty	
+N:object:p21ae	Full Moon Dog	
+N:object:p21af	New Moon Dog	
+N:skill:0	No Attack	
+N:skill:1	Sword Attack	
+N:skill:2	Attack	
+N:skill:3	Handgun	
+N:skill:4	Machine Gun	
+N:skill:5	Assault	
+N:skill:6	Blunt Attack	
+N:skill:7	Thrust Attack	
+N:skill:8	Whip Attack	
+N:skill:9	Shotgun	
+N:skill:10	Laser Gun	
+N:skill:11	Attack 11	
+N:skill:12	Attack 12	
+N:skill:13	Attack 13	
+N:skill:14	Attack 14	
+N:skill:15	Attack 15	
+N:skill:16	Agi	
+N:skill:17	Agilao	
+N:skill:18	Agilaon	
+N:skill:19	Agidyon	
+N:skill:20	Maragi	
+N:skill:21	Maragila	
+N:skill:22	Maragion	
+N:skill:23	Agiyard	
+N:skill:24	Zan	
+N:skill:25	Zanma	
+N:skill:26	Zanmaon	
+N:skill:27	Zandyon	
+N:skill:28	Mazan	
+N:skill:29	Mazanma	
+N:skill:30	Mazanmaon	
+N:skill:31	Dahm	
+N:skill:32	Damdo	
+N:skill:33	Damdola	
+N:skill:34	Damdolaon	
+N:skill:35	Zio	
+N:skill:36	Ziola	
+N:skill:37	Zionga	
+N:skill:38	Ziondyne	
+N:skill:39	Mazio	
+N:skill:40	Maziola	
+N:skill:41	Mazionga	
+N:skill:42	Bufu	
+N:skill:43	Bufula	
+N:skill:44	Bufulaon	
+N:skill:45	Bufudyon	
+N:skill:46	Mabufu	
+N:skill:47	Mabufula	
+N:skill:48	Mabufulaon	
+N:skill:49	Harihara	
+N:skill:50	Hama	
+N:skill:51	Mahama	
+N:skill:52	Megi	
+N:skill:53	Megido	
+N:skill:54	Megidolaon	
+N:skill:55	Jericho	
+N:skill:56	Demdoel	
+N:skill:57	Hapirma	
+N:skill:58	Pulinpa	
+N:skill:59	Dormina	
+N:skill:60	Dormin	
+N:skill:61	Marin Karin	
+N:skill:62	Makatranda	
+N:skill:63	Makajam	
+N:skill:64	Shibaboo	
+N:skill:65	Mashibaha	
+N:skill:66	Ilmora	
+N:skill:67	Beria	
+N:skill:68	Tarafoo	
+N:skill:69	Tentarafoo	
+N:skill:70	Mudo	
+N:skill:71	Mudoon	
+N:skill:72	Muzus	
+N:skill:73	Muzdam	
+N:skill:74	Dalapis	
+N:skill:75	Desummon	
+N:skill:76	Madesummon	
+N:skill:77	Tetrazan	
+N:skill:78	Tranzio	
+N:skill:79	Tarunda	
+N:skill:80	Sukunda	
+N:skill:81	Rakunda	
+N:skill:82	Makanda	
+N:skill:83	Tarukaja	
+N:skill:84	Sukukaja	
+N:skill:85	Rakukaja	
+N:skill:86	Makakaja	
+N:skill:87	Mahorogi	
+N:skill:88	Dekaja	
+N:skill:89	Tetraja	
+N:skill:90	Tetra	
+N:skill:91	Makarakarn	
+N:skill:92	Tetrakarn	
+N:skill:93	Noelem	
+N:skill:94	Iluk	
+N:skill:95	Illusio	
+N:skill:96	Mapulinpa	
+N:skill:97	Deil	
+N:skill:98	Magra	
+N:skill:99	Di	
+N:skill:100	Dia	
+N:skill:101	Diarama	
+N:skill:102	Diarahan	
+N:skill:103	Dimar	
+N:skill:104	Medi	
+N:skill:105	Media	
+N:skill:106	Mediarama	
+N:skill:107	Mediarahan	
+N:skill:108	Posumudi	
+N:skill:109	Paraladi	
+N:skill:110	Petradi	
+N:skill:111	Katradi	
+N:skill:112	Recarm	
+N:skill:113	Samarecarm	
+N:skill:114	Recarmdra	
+N:skill:115	Patra	
+N:skill:116	Penpatra	
+N:skill:117	Makatora	
+N:skill:118	Declose	
+N:skill:119	Deshibaboo	
+N:skill:120	Estoma	
+N:skill:121	Traesto	
+N:skill:122	Traport	
+N:skill:123	Trafuri	
+N:skill:124	Samapatra	
+N:skill:125	Sabatoma	
+N:skill:126	Elbow Smash	
+N:skill:127	Knee Kick	
+N:skill:128	Lunge	
+N:skill:129	Double Attack	
+N:skill:130	Disarm	
+N:skill:131	Rock Crusher	
+N:skill:132	Blade Storm	
+N:skill:133	Triple Attack	
+N:skill:134	Grand Cross	
+N:skill:135	Final Judgment	
+N:skill:136	Joy Song	
+N:skill:137	Mad Song	
+N:skill:138	Lullaby	
+N:skill:139	Ruin Song	
+N:skill:140	Charm Song	
+N:skill:141	Fire Wall	
+N:skill:142	Fire Breath	
+N:skill:143	Blazing Body	
+N:skill:144	Blaze Breath	
+N:skill:145	Full Moon Slash	
+N:skill:146	Swallow Blade	
+N:skill:147	Sword Dance	
+N:skill:148	Haze Blade	
+N:skill:149	Swallow Reversal	
+N:skill:150	Warrior's Wheel	
+N:skill:151	Double-Edged Cut	
+N:skill:152	Slumber Blade	
+N:skill:153	Vacuum Slash	
+N:skill:154	Helm Splitter	
+N:skill:155	Soul Drinker	
+N:skill:156	Crouching Dragon	
+N:skill:157	Soaring Dragon	
+N:skill:158	Burninger	
+N:skill:159	Elekinger	
+N:skill:160	Mighty Quit	
+N:skill:161	Frozener	
+N:skill:162	Holy Lights	
+N:skill:163	Darksider	
+N:skill:164	Devil Master	
+N:skill:165	Devil Erase	
+N:skill:166	Deathtouch	
+N:skill:167	Evil Eyes	
+N:skill:168	Glamour Eyes	
+N:skill:169	Cursed Words	
+N:skill:170	Blasphemy	
+N:skill:171	Eye Force	
+N:skill:172	Mockery	
+N:skill:173	Possession	
+N:skill:174	Death Hand	
+N:skill:175	Paral Eyes	
+N:skill:176	Eerie Palm	
+N:skill:177	Vamp	
+N:skill:178	Devil's Kiss	
+N:skill:179	Devil's Kiss	
+N:skill:180	Petra Eyes	
+N:skill:181	Evil Smile	
+N:skill:182	Deadly Drain	
+N:skill:183	Growl	
+N:skill:184	Feral Bite	
+N:skill:185	Feral Claw	
+N:skill:186	Tackle	
+N:skill:187	Keening	
+N:skill:188	Howling	
+N:skill:189	Finisher	
+N:skill:190	Sand Toss	
+N:skill:191	Toxic Sting	
+N:skill:192	Needle Rush	
+N:skill:193	Stun Needle	
+N:skill:194	Shock	
+N:skill:195	Water Wall	
+N:skill:196	Guard	
+N:skill:197	Shield	
+N:skill:198	Sweep	
+N:skill:199	Counterattack	
+N:skill:200	All-Out Slash	
+N:skill:201	Spinning Slash	
+N:skill:202	Panic Voice	
+N:skill:203	Berserking	
+N:skill:204	Hell Thrust	
+N:skill:205	Squash	
+N:skill:206	Rampage	
+N:skill:207	Tail	
+N:skill:208	Talons	
+N:skill:209	Wing Flap	
+N:skill:210	Great Wing Flap	
+N:skill:211	Cat Punch	
+N:skill:212	Cat Kick	
+N:skill:213	Knifehand	
+N:skill:214	Palm Strike	
+N:skill:215	Deep Breathing	
+N:skill:216	Roppara	
+N:skill:217	Oni Slayer	
+N:skill:218	Shadow Bind	
+N:skill:219	Shadow Cut	
+N:skill:220	Yin Wave	
+N:skill:221	Yang Wave	
+N:skill:222	Sweet Breath	
+N:skill:223	Venom Bite	
+N:skill:224	Fog Breath	
+N:skill:225	Venom Claw	
+N:skill:226	Stun Bite	
+N:skill:227	Poison Breath	
+N:skill:228	Stun Claw	
+N:skill:229	Stone Bite	
+N:skill:230	Freeze Gas	
+N:skill:231	Ice Breath	
+N:skill:232	Happy Step	
+N:skill:233	Dance Dance	
+N:skill:234	Fairy Bolt	
+N:skill:235	Sexy Dance	
+N:skill:236	Danse Macabre	
+N:skill:237	Wander	
+N:skill:238	Warning	
+N:skill:239	Teleport	
+N:skill:240	Escape	
+N:skill:241	Call Ally	
+N:skill:242	Self-Destruct	
+N:skill:243	Split	
+N:skill:244	Nosferan	
+N:skill:245	Elec Charge	
+N:skill:246	Stamp	
+N:skill:247	Bomb	
+N:skill:248	Brain Shaker	
+N:skill:249	Thread	
+N:skill:250	Self-Recovery	
+N:skill:251	Preta Orb	
+N:skill:252	Self-Panic	
+N:skill:253	Devil's Laugh	
+N:skill:254	Smirk	
+N:skill:255	Yawn	
+N:skill:256	Cackle	
+N:skill:257	Tornado	
+N:skill:258	Aqua Cutter	
+N:skill:259	Sonic Alarm	
+N:skill:260	Moon Weeper	
+N:skill:261	Fire Wing Flap	
+N:skill:262	Magic Arrow	
+N:skill:263	Slumber Arrow	
+N:skill:264	Fire Arrow	
+N:skill:265	Expel Arrow	
+N:skill:266	Quelling Arrow	
+N:skill:267	Death Curse Arrow	
+N:skill:268	Arrow Amore	
+N:skill:269	Close Eyes	
+N:skill:270	Merge	
+N:skill:271	Vanish	
+N:skill:272	Digestive Acid	
+N:skill:273	Necroman	
+N:skill:274	Zombie Bite	
+N:skill:275	Bubble Hour	
+N:skill:276	Poison Gas	
+N:skill:277	Foresight	
+N:skill:278	Double	
+N:skill:279	Serpent Lash	
+N:skill:280	Serpent Dance	
+N:skill:281	Frog Tongue	
+N:skill:282	Psycho Blast	
+N:skill:283	Bad Drive	
+N:skill:284	Summon Mort	
+N:skill:285	Rot Arrow	
+N:skill:286	Incurable Curse	
+N:skill:287	Piercing Arrow	
+N:skill:288	Arrow Rain	
+N:skill:289	Flame Fang	
+N:skill:290	Burning	
+N:skill:291	Goddess's Smile	
+N:skill:292	Purgatory Blade	
+N:skill:293	Venom Blow	
+N:skill:294	Thunder Spear	
+N:skill:295	Beheading Blade	
+N:skill:296	First Spear	
+N:skill:297	Heaven's Hammer	
+N:skill:298	Tokoto-no-Kajiri	
+N:skill:299	Scissorhand	
+N:skill:300	White Dog's Tongue	
+N:skill:301	Black Dog's Tongue	
+N:skill:302	Thorn Whip	
+N:skill:303	Golden Hand	
+N:skill:304	Super Wing Flap	
+N:skill:305	Tempest	
+N:skill:306	Sacrifire	
+N:skill:307	Holy King's Sword	
+N:skill:308	Aqua Pillar	
+N:item:1	Medicine	
+N:item:2	Ration	
+N:item:3	Medicine Kit	
+N:item:4	Poisonon X	
+N:item:5	Dispara A	
+N:item:6	Adrenaline C	
+N:item:7	Strong Mocha	
+N:item:8	Charm Zap Alpha	
+N:item:9	Ration Pack	
+N:item:10	Grasshopper	
+N:item:11	Ectoplasm	
+N:item:12	Magical Herb	
+N:item:13	Inochi	
+N:item:14	Otabe	
+N:item:15	Regenerate 7	
+N:item:16	Nile Water	
+N:item:17	Oyster Z	
+N:item:18	Nectar Drop	
+N:item:19	Mayutsuba	
+N:item:20	First Aid Kit	
+N:item:21	Choco Brownie	
+N:item:22	Honey Cake	
+N:item:23	Muscle Drink	
+N:item:24	Kintan	
+N:item:25	Bead	
+N:item:26	Angel Hair	
+N:item:27	Kikumusume Sake	
+N:item:28	Onigoroshi Sake	
+N:item:29	Brainwasher	
+N:item:30	Hakkaisan	
+N:item:31	Charred Ihika	
+N:item:32	Makai Korin Sake	
+N:item:33	Kushinada's Jar	
+N:item:34	Life Stone	
+N:item:35	Soma	
+N:item:36	Cup of Soma	
+N:item:37	Extinguisher	
+N:item:38	Antidote P	
+N:item:39	Antidote PP	
+N:item:40	Ox Bezoar	
+N:item:41	Blue Jill	
+N:item:42	Iwanaga's Makeup	
+N:item:43	Revival Bead	
+N:item:44	Balm of Life	
+N:item:45	Poison-B-Gone	
+N:item:46	Numb-B-Gone	
+N:item:47	Wake-U-Up	
+N:item:48	Kill-U-Quick	
+N:item:49	Get-U-High	
+N:item:50	Cure-All Medicine	
+N:item:51	Petit Dagon	
+N:item:52	Oxy Gum	
+N:item:53	Katashiro	
+N:item:54	Venom-B-Gone	
+N:item:55	Beelze-Jelly	
+N:item:56	Warrior Incense	
+N:item:57	Earth Incense	
+N:item:58	Heaven Incense	
+N:item:59	Spirit Incense	
+N:item:60	Sorcery Incense	
+N:item:61	Scholar Incense	
+N:item:62	Devotion Incense	
+N:item:63	Gale Incense	
+N:item:64	Artisan Incense	
+N:item:65	Noble Incense	
+N:item:66	Luck Incense	
+N:item:67	Phytostone	
+N:item:68	Full Moonlight	
+N:item:69	Igniter	
+N:item:70	Hand Grenade	
+N:item:71	M47 Dragon ATM	
+N:item:72	DBW7 Gae Bolg	
+N:item:73	DBW7 Gae Bolg	
+N:item:74	Shimenawa	
+N:item:75	Holy Water	
+N:item:76	Vajra Bell	
+N:item:77	Segaki Rice	
+N:item:78	Preta Orb	
+N:item:79	Kodoku Plate	
+N:item:80	Thunder Okoshi	
+N:item:81	Expel Charm	
+N:item:82	Binding Charm	
+N:item:83	Maragi Stone	
+N:item:84	Mazan Stone	
+N:item:85	Mabufu Stone	
+N:item:86	Mazio Stone	
+N:item:87	Agidyon Stone	
+N:item:88	Zandyon Stone	
+N:item:89	Bufudyon Stone	
+N:item:90	Ziondyne Stone	
+N:item:91	Demon Teaser	
+N:item:92	Thunder God Charm	
+N:item:93	Pomegranate Bell	
+N:item:94	Sakaki	
+N:item:95	Faun Horn	
+N:item:96	GND Frag	
+N:item:97	GND Incendiary	
+N:item:98	GND Freeze	
+N:item:99	GND Smoke	
+N:item:100	GND Sleep Gas	
+N:item:101	GND Poison Gas	
+N:item:102	GND Holy Water	
+N:item:103	GND Seal	
+N:item:104	GND Expel	
+N:item:105	GND Death	
+N:item:106	Magic DJ	
+N:item:107	Decoy Charm	
+N:item:108	Shikigami Charm	
+N:item:109	Scent Ball	
+N:item:110	Magical Incense	
+N:item:111	Speed Incense	
+N:item:112	Dummy 3	
+N:item:113	Core Shield	
+N:item:114	Guardian Set	
+N:item:115	Teddy Bear	
+N:item:116	Dummy 1	
+N:item:117	Dummy 4	
+N:item:118	Timeless Incense	
+N:item:119	Gold Bar?	
+N:item:120	Gold Bar?	
+N:item:121	Dummy 2	
+N:item:122	Necronomicon	
+N:item:123	DDS Ver1.0	
+N:item:124	DCS Ver1.0	
+N:item:125	DCS Buddy-kun	
+N:item:126	ANS Ver1.0	
+N:item:127	ANS Ver2.0	
+N:item:128	ANS Ver2.1	
+N:item:129	AMS Ver1.0	
+N:item:130	DAS Ver1.1	
+N:item:131	ARS Ver1.0	
+N:item:132	DAS Ver1.0	
+N:item:133	DAS Ver2.0	
+N:item:134	Saver I	
+N:item:135	Saver II	
+N:item:136	Saver III	
+N:item:137	Saver IV	
+N:item:138	Saver V	
+N:item:139	DE Burninger	
+N:item:140	DE Elekinger	
+N:item:141	DD Mighty Quit	
+N:item:142	DE Frozener	
+N:item:143	DM Holy Lights	
+N:item:144	DM Darksider	
+N:item:145	DM Devil Master	
+N:item:146	BGM Disc #3	
+N:item:147	BGM Disc #4	
+N:item:148	BGM Disc #5	
+N:item:149	DD Eraser	
+N:item:150	BGM Disc #1	
+N:item:151	Keycard 1	
+N:item:152	Keycard 2	
+N:item:153	Keycard 3	
+N:item:154	Keycard 4	
+N:item:155	Keycard 5	
+N:item:156	Keycard 6	
+N:item:157	Onyx	
+N:item:158	Crystal	
+N:item:159	Aquamarine	
+N:item:160	Moonstone	
+N:item:161	Amethyst	
+N:item:162	Turquoise	
+N:item:163	Rose Quartz	
+N:item:164	Lapis Lazuli	
+N:item:165	Garnet	
+N:item:166	Opal	
+N:item:167	Topaz	
+N:item:168	Pearl	
+N:item:169	Ruby	
+N:item:170	Sapphire	
+N:item:171	Emerald	
+N:item:172	Diamond	
+N:item:173	Lover's Right Leg	
+N:item:174	Lover's Left Leg	
+N:item:175	Lover's Right Arm	
+N:item:176	Lover's Left Arm	
+N:item:177	Lover's Chest	
+N:item:178	Lover's Abdomen	
+N:item:179	Lover's Head	
+N:item:180	Lover's Heart	
+N:item:181	Cyber Leg R	
+N:item:182	Cyber Leg L	
+N:item:183	Cyber Arm R	
+N:item:184	Cyber Arm L	
+N:item:185	Newton's Remains	
+N:item:186	Personal Bio-Tank	
+N:item:187	Kagome Crest	
+N:item:188	Lover's Pendant	
+N:item:189	Scenario Dummy 2	
+N:item:190	Lapis Sigil	
+N:item:191	Higonokami	
+N:item:192	Iron Pipe	
+N:item:193	Twisted Lump	
+N:item:194	Spiked Rod	
+N:item:195	Cursed Takemitsu	
+N:item:196	Rusty Sword	
+N:item:197	Rotten Claw	
+N:item:198	Oak Club	
+N:item:199	Survival Knife	
+N:item:200	Lead Claws	
+N:item:201	Tonfa	
+N:item:202	Combat Knife	
+N:item:203	Zap Wrench	
+N:item:204	Needle Rapier	
+N:item:205	Hound Blade	
+N:item:206	Butcher Blade	
+N:item:207	Jackknife	
+N:item:208	Stun Rod	
+N:item:209	Dull Blade	
+N:item:210	Bronze Sword	
+N:item:211	Beast Claw	
+N:item:212	Lotus Wand	
+N:item:213	Bleeding Sword	
+N:item:214	Flipper	
+N:item:215	Unknown Thorn	
+N:item:216	Naughty Syringe	
+N:item:217	Long Sword	
+N:item:218	Spiral Horn	
+N:item:219	Bagh Nakh	
+N:item:220	Kunai	
+N:item:221	Saber	
+N:item:222	Dangerous Syringe	
+N:item:223	Mace	
+N:item:224	Athame	
+N:item:225	Elbow Blade	
+N:item:226	Warhammer	
+N:item:227	Talwar	
+N:item:228	Aura Cutter	
+N:item:229	Gladius	
+N:item:230	Fairy Hammer	
+N:item:231	Amazon Needle	
+N:item:232	Battle Chainsaw	
+N:item:233	Battle Spear	
+N:item:234	Sharp Claws	
+N:item:235	Ceramic Blade	
+N:item:236	Poison Blade	
+N:item:237	Punishing Needle	
+N:item:238	Naginata	
+N:item:239	Steel Fangs	
+N:item:240	Queen's Whip	
+N:item:241	Morning Moon	
+N:item:242	Ether Blade	
+N:item:243	Katana	
+N:item:244	Hell's Cutter	
+N:item:245	Kris	
+N:item:246	Battle Axe	
+N:item:247	Torture Whip	
+N:item:248	Cursed Claws	
+N:item:249	Flame Rod	
+N:item:250	Ninja Sword	
+N:item:251	Demon Fangs	
+N:item:252	Curse Needle	
+N:item:253	Dead Hand	
+N:item:254	Trigram Axe	
+N:item:255	Soul Basher	
+N:item:256	Tepes	
+N:item:257	Techno Cutter	
+N:item:258	Aura Reaper	
+N:item:259	Fire Sword	
+N:item:260	Murakumo Replica	
+N:item:261	Astral Cutter	
+N:item:262	Water Sword	
+N:item:263	Blade Arm	
+N:item:264	Spider Claw	
+N:item:265	Super Club	
+N:item:266	Stalwart's Spear	
+N:item:267	Numbing Sword	
+N:item:268	Steel Claws	
+N:item:269	Devil Claw	
+N:item:270	Heat Whip	
+N:item:271	Tri-Horn	
+N:item:272	Heat Cutter	
+N:item:273	Licking Whip	
+N:item:274	Summoner's Staff	
+N:item:275	Crimson Nagamaki	
+N:item:276	Aura Buster	
+N:item:277	Go-Go Syringe	
+N:item:278	Tobimaru	
+N:item:279	Horn of Healing	
+N:item:280	Unknown Hand	
+N:item:281	Scorpio Tail	
+N:item:282	Beheading Blade	
+N:item:283	Cross Sword	
+N:item:284	Frost Rod	
+N:item:285	Giant Tusk	
+N:item:286	Ghostfire Sword	
+N:item:287	Rocket Hammer	
+N:item:288	Demon-Wail Spear	
+N:item:289	Deadly Onigoroshi	
+N:item:290	DBW1 Harpe Sword	
+N:item:291	Gold Horn	
+N:item:292	Kotetsu	
+N:item:293	Night Blade	
+N:item:294	Cyber Blade	
+N:item:295	Rainbow Staff	
+N:item:296	Dainsleif	
+N:item:297	Drunken Dream	
+N:item:298	Crowblade	
+N:item:299	Lightning Whip	
+N:item:300	Holy King's Spear	
+N:item:301	DBW6 Answerer	
+N:item:302	Seven-Star Sword	
+N:item:303	Helm Crusher	
+N:item:304	Falling Camellia	
+N:item:305	Knuckle Blaster	
+N:item:306	Staff of the Dead	
+N:item:307	Blade Wire	
+N:item:308	Octo Pike	
+N:item:309	DBW4 Mjolnir	
+N:item:310	Kuchinawa Sword	
+N:item:311	Dragon King's Claw	
+N:item:312	Dustwind Sword	
+N:item:313	Death Blade	
+N:item:314	Diamond Fang	
+N:item:315	Ice Wolf Sword	
+N:item:316	Thunderbolt Sword	
+N:item:317	Megaton Axe	
+N:item:318	DBW5 Gungnir	
+N:item:319	Kusanagi Sword	
+N:item:320	Blue Crystal Staff	
+N:item:321	Fire Dragon Sword	
+N:item:322	Golden Weapon	
+N:item:323	Bizen Osafune	
+N:item:324	Nihil Sword	
+N:item:325	Vajra	
+N:item:326	Masamune	
+N:item:327	World Serpent Fang	
+N:item:328	Muramasa	
+N:item:329	Hecaton Axe	
+N:item:330	Ame-no-Murakumo	
+N:item:331	Druj	
+N:item:332	Stormbringer	
+N:item:333	Maitreya's Sword	
+N:item:334	Gram	
+N:item:335	Futsu-no-Mitama	
+N:item:336	Gae Bolg	
+N:item:337	Sword of Plenty	
+N:item:338	Hinokagutsuchi	
+N:item:339	Dagda's Club	
+N:item:340	Kala Vajra	
+N:item:341	.44 Magnum	
+N:item:342	Desert Eagle	
+N:item:343	DBW3 David's Sling	
+N:item:344	Type 89 Rifle	
+N:item:345	FAMAS	
+N:item:346	Grand Fucker	
+N:item:347	XM177E2	
+N:item:348	M16A2	
+N:item:349	M249 Minimi	
+N:item:350	Tokarev M54	
+N:item:351	AK47	
+N:item:352	AR10	
+N:item:353	L96A1	
+N:item:354	Type 64 Rifle	
+N:item:355	FN FAL	
+N:item:356	SIG SG510	
+N:item:357	Minigun	
+N:item:358	Nambu Super	
+N:item:359	Walther P1	
+N:item:360	Beretta M92F	
+N:item:361	Cz75	
+N:item:362	Uzi	
+N:item:363	Yoshitsune N9	
+N:item:364	Ingram M11	
+N:item:365	MP5KA5	
+N:item:366	Steyr AUG/C	
+N:item:367	Photon Sling	
+N:item:368	Laser Tanegashima	
+N:item:369	Heaven's Fire	
+N:item:370	DBW8 Brionac	
+N:item:371	Hyper Photon	
+N:item:372	DBW9 Laevateinn	
+N:item:373	Excalibur Mk IV	
+N:item:374	Megido Flame	
+N:item:375	Mossberg M500	
+N:item:376	Remington M31	
+N:item:377	SPAS12	
+N:item:378	Devil Basher	
+N:item:379	Fairy Bow	
+N:item:380	Magic Ash Bow	
+N:item:381	Crossbow	
+N:item:382	Short Bow	
+N:item:383	War Bow	
+N:item:384	Divine Bow	
+N:item:385	Amatsu Bow	
+N:item:386	9mm Standard	
+N:item:387	9mm Shock	
+N:item:388	9mm Nerve	
+N:item:389	9mm Banishing	
+N:item:390	9mm Enhanced	
+N:item:391	9mm AP	
+N:item:392	9mm Uranium	
+N:item:393	9mm Adamant	
+N:item:394	7.62mm Standard	
+N:item:395	7.62mm Banishing	
+N:item:396	7.62mm Enhanced	
+N:item:397	7.62mm AP	
+N:item:398	7.62mm Adamant	
+N:item:399	7.62mm Cinnabar	
+N:item:400	5.56mm Standard	
+N:item:401	5.56mm Nerve	
+N:item:402	5.56mm Banishing	
+N:item:403	5.56mm Enhanced	
+N:item:404	5.56mm Adamant	
+N:item:405	5.56mm Cinnabar	
+N:item:406	44MAG Standard	
+N:item:407	44MAG Banishing	
+N:item:408	44MAG AP	
+N:item:409	44MAG Adamant	
+N:item:410	44MAG Cinnabar	
+N:item:411	SS Standard	
+N:item:412	SS Uranium	
+N:item:413	SS Glamour	
+N:item:414	SS Compression	
+N:item:415	SS Photon	
+N:item:416	Arrow	
+N:item:417	Diamond Arrow	
+N:item:418	Flame Arrow	
+N:item:419	Frost Arrow	
+N:item:420	Lust Arrow	
+N:item:421	Sleep Arrow	
+N:item:422	Poison Arrow	
+N:item:423	Expel Arrow	
+N:item:424	Thunder God Arrow	
+N:item:425	Amatsu Arrow	
+N:item:426	Slayer Arrow	
+N:item:427	E-Cartridge 50	
+N:item:428	E-Cartridge 100	
+N:item:429	E-Cartridge 200	
+N:item:430	E-Cartridge 500	
+N:item:431	99 Needles	
+N:item:432	Chemical Warfare Suit	
+N:item:433	Holy Robe	
+N:item:434	Body Tights	
+N:item:435	Frog Suit	
+N:item:436	Cat Suit	
+N:item:437	Raijin Costume	
+N:item:438	10mm Composite	
+N:item:439	Fire Guard	
+N:item:440	Selkie Pelt	
+N:item:441	Thunder Guard	
+N:item:442	Iron Maiden	
+N:item:443	Lobster	
+N:item:444	Phantom Cloak	
+N:item:445	Hellfire Furisode	
+N:item:446	32mm Composite	
+N:item:447	Machino Rosso	
+N:item:448	Nankai Full Plate	
+N:item:449	15mm Reinforced	
+N:item:450	Hidden Dragon Armor	
+N:item:451	Crimson Armor	
+N:item:452	Panzer Suit	
+N:item:453	Rising Dragon Armor	
+N:item:454	15mm Anti-Shock	
+N:item:455	Jagd Armor	
+N:item:456	20mm Spirit Armor	
+N:item:457	Phoenix Aura	
+N:item:458	Jet-Black Armor	
+N:item:459	Armanoid 5	
+N:item:460	Tetra Jammer	
+N:item:461	Tenma Armor	
+N:item:462	Masakado's Armor	
+N:item:463	Yellow Emperor Armor	
+N:item:464	Bishamon Armor	
+N:item:465	Amatsu Armor	
+N:item:466	Head Dummy 1	
+N:item:467	Head Dummy 2	
+N:item:468	Skull	
+N:item:469	Orc Helm	
+N:item:470	Headgear	
+N:item:471	Flesh Mask	
+N:item:472	Head Guard	
+N:item:473	Fairy Hat	
+N:item:474	Iron Bunny	
+N:item:475	Fritz Helm	
+N:item:476	Beast Choker	
+N:item:477	Full-Face	
+N:item:478	TANI Mask	
+N:item:479	Horse Gear	
+N:item:480	Rubber Mask	
+N:item:481	Fairy Helm	
+N:item:482	Face Guard	
+N:item:483	Stone Head	
+N:item:484	Hell Headband	
+N:item:485	Beast Helm	
+N:item:486	Rapide V	
+N:item:487	Horn Helm	
+N:item:488	Arai Skeleton	
+N:item:489	Steel Bunny	
+N:item:490	Adamant Gear	
+N:item:491	Nekomata Ears	
+N:item:492	Metal Crown	
+N:item:493	Red Cap	
+N:item:494	Max Head	
+N:item:495	Masquerade	
+N:item:496	Iron Mask	
+N:item:497	Gargoyle Head	
+N:item:498	Horse Helm	
+N:item:499	Death Mask	
+N:item:500	Baby Face	
+N:item:501	Big Face	
+N:item:502	Dragon Mask	
+N:item:503	Demon's Head	
+N:item:504	Brain Cooler	
+N:item:505	Hallow Temple	
+N:item:506	Dagon Mask	
+N:item:507	Valhalla Helm	
+N:item:508	Golden Mane	
+N:item:509	Sturm Helm	
+N:item:510	Rose Crown	
+N:item:511	Valkyrie Helm	
+N:item:512	Hermes Helm	
+N:item:513	Aegir Helm	
+N:item:514	Gilgamesh's Helm	
+N:item:515	Suzaku Crown	
+N:item:516	Vajra Helm	
+N:item:517	Helm of Plenty	
+N:item:518	Amatsu Helm	
+N:item:519	Body Dummy 2	
+N:item:520	Body Dummy 3	
+N:item:521	Guardian Uniform	
+N:item:522	Rubber Raincoat	
+N:item:523	Survival Vest	
+N:item:524	Ultimate Sarashi	
+N:item:525	Rider Suit	
+N:item:526	Camo Armor	
+N:item:527	Fairy Tunic	
+N:item:528	DB Jacket	
+N:item:529	Leather Armor	
+N:item:530	Small Armor	
+N:item:531	Safe Jacket	
+N:item:532	DB Blouson Model	
+N:item:533	Body Armor	
+N:item:534	Goblin's Shell	
+N:item:535	Magic Feathers	
+N:item:536	Baal's Commander	
+N:item:537	Dwarf Craft	
+N:item:538	Rivet Shoulder	
+N:item:539	Karajishi Happi	
+N:item:540	Petit Leotard	
+N:item:541	Combat Mail	
+N:item:542	Ageha Dress	
+N:item:543	High-Leg Armor	
+N:item:544	Poison Moth Robe	
+N:item:545	Spike Armor	
+N:item:546	Iron Barding	
+N:item:547	Tetra Jamaican	
+N:item:548	Thorns of Love	
+N:item:549	Carbon Armor	
+N:item:550	Bronze Scales	
+N:item:551	Conserva Suit	
+N:item:552	Bloody Feathers	
+N:item:553	Heavy Mail	
+N:item:554	DB Blouson	
+N:item:555	Steel Scales	
+N:item:556	Burial Robe	
+N:item:557	Petit Bondage	
+N:item:558	Crimson Cuirass	
+N:item:559	Steel Barding	
+N:item:560	Metal Jacket	
+N:item:561	Fairy Dress	
+N:item:562	Adamant Armor	
+N:item:563	Cyberne Armor II	
+N:item:564	Devil Corset	
+N:item:565	Demon's Plate	
+N:item:566	Titanium Plates	
+N:item:567	Flame Robe	
+N:item:568	Steel Coffin	
+N:item:569	Naga Armor	
+N:item:570	Phosphor Robe	
+N:item:571	Heavy Metal Jacket	
+N:item:572	Vestment	
+N:item:573	Aqua Dress	
+N:item:574	Aero Dress	
+N:item:575	Sturm Suit	
+N:item:576	Nankai Battlers	
+N:item:577	Miasma Robe	
+N:item:578	Force Jacket	
+N:item:579	Devil's Armor	
+N:item:580	Cosmic Feather	
+N:item:581	Silver Scales	
+N:item:582	Celestial Robe	
+N:item:583	Hellfire Armor	
+N:item:584	Valkyrie Mail	
+N:item:585	Atom Armor	
+N:item:586	Golden Fleece	
+N:item:587	Golden Barding	
+N:item:588	Yakumo Armor	
+N:item:589	Golden Scales	
+N:item:590	Robe of Light	
+N:item:591	Armanoid Sigma	
+N:item:592	Byakko Battlewear	
+N:item:593	Rainbow Scales	
+N:item:594	Armanoid Omega	
+N:item:595	Avalon Armor	
+N:item:596	Gigant Armor	
+N:item:597	Gilgamesh's Armor	
+N:item:598	Armor of Plenty	
+N:item:599	Zohar Armor	
+N:item:600	Valhalla Armor	
+N:item:601	Gaean's Chain	
+N:item:602	Amatsu Cuirass	
+N:item:603	Greasy Gauntlets	
+N:item:604	Leather Gloves	
+N:item:605	Kaiser Knuckle	
+N:item:606	Small Gauntlets	
+N:item:607	DB Gloves	
+N:item:608	Buckler	
+N:item:609	Hyper Work Gloves	
+N:item:610	Digitalis	
+N:item:611	Steel Shield	
+N:item:612	Magic Mittens	
+N:item:613	Doman Gloves	
+N:item:614	Metal Gloves	
+N:item:615	Gauntlets	
+N:item:616	Scale Gauntlets	
+N:item:617	Iron Claw	
+N:item:618	Wings of Wind	
+N:item:619	Monkey's Paw	
+N:item:620	Big Hand	
+N:item:621	Hi-Tech Gloves	
+N:item:622	Nekomata Gloves	
+N:item:623	Aqua Hand	
+N:item:624	Arm Booster	
+N:item:625	Wings of Love	
+N:item:626	Jamming Arm	
+N:item:627	Adamant Arm	
+N:item:628	Demon's Hand	
+N:item:629	Cyber Arm	
+N:item:630	Giant Hand	
+N:item:631	Demian Hands	
+N:item:632	Draupnir	
+N:item:633	Wings of Light	
+N:item:634	Goldfinger	
+N:item:635	Nankai Gauntlets	
+N:item:636	Mania Hands	
+N:item:637	Hellfire Gauntlets	
+N:item:638	Wings of Time	
+N:item:639	Sturm Gloves	
+N:item:640	Jet-Black Gloves	
+N:item:641	Seiryu Gauntlets	
+N:item:642	Valkyrie Arm	
+N:item:643	Death Finger	
+N:item:644	Agni's Hand	
+N:item:645	Gauntlets of Plenty	
+N:item:646	Gilgamesh's Gauntlets	
+N:item:647	Amatsu Gauntlets	
+N:item:648	Nuada's Hand	
+N:item:649	Chick Sandals	
+N:item:650	Leather Sandals	
+N:item:651	Small Boots	
+N:item:652	Leather Boots	
+N:item:653	Safe Boots	
+N:item:654	Jungle Boots	
+N:item:655	DB Boots	
+N:item:656	Lead Horseshoes	
+N:item:657	Ether Boots	
+N:item:658	Attack Boots	
+N:item:659	Blood Claw	
+N:item:660	Wild Legs	
+N:item:661	Rattle Tail	
+N:item:662	Fairy Shoes	
+N:item:663	Scale Tail	
+N:item:664	Big Foot	
+N:item:665	Eagle Claw	
+N:item:666	Jet Boots	
+N:item:667	Bio Boots	
+N:item:668	Sky Heels	
+N:item:669	Super Iron Geta	
+N:item:670	Tetra Legs	
+N:item:671	TAKAI Boots	
+N:item:672	Heavy Metal Horseshoes	
+N:item:673	Steel Scale Tail	
+N:item:674	Assassin Boots	
+N:item:675	Leo Legs	
+N:item:676	Idaten Gaiters	
+N:item:677	Leg Charger	
+N:item:678	Meta Legs	
+N:item:679	Devil Pumps	
+N:item:680	Tail Haken	
+N:item:681	Crusher Boots	
+N:item:682	Cyberne Legs	
+N:item:683	Wind-Cutter Tail	
+N:item:684	Vidar Boots	
+N:item:685	Dancing Heels	
+N:item:686	Sky-Run Horseshoes	
+N:item:687	Beast Legs	
+N:item:688	Fire Claw	
+N:item:689	Astral Boots	
+N:item:690	Demon's Boots	
+N:item:691	Himiko's Sandals	
+N:item:692	Hurricane Tail	
+N:item:693	Horseshoes of Time	
+N:item:694	Dragon Tail	
+N:item:695	Mobile Boots	
+N:item:696	Dragon Legs	
+N:item:697	Sturm Heels	
+N:item:698	Gryphon Claw	
+N:item:699	Hermes' Sandals	
+N:item:700	Trample Boots	
+N:item:701	Gaia Legs	
+N:item:702	Fiend Boots	
+N:item:703	Gilgamesh's Greaves	
+N:item:704	Greaves of Plenty	
+N:item:705	Amatsu Greaves	
+N:item:706	Genbu Greaves	
+N:item:707	Amulet	
+N:item:708	Yasakani Magatama	
+N:item:709	Yata Mirror	
+N:item:710	Rosary	
+N:item:711	White Talisman	
+N:item:712	Black Talisman	
+N:item:713	Pentagram	
+N:item:714	Silver Hiranya	
+N:item:715	Dazaifu Charm	
+N:item:716	Silver Watch	
+N:item:717	Silver Cross	
+N:item:718	Father's Watch	
+N:item:719	Emi's Ring	
+N:item:720	Bracelet	
+N:item:721	Amber Brooch	
+N:item:722	Silver Earrings	
+N:item:723	Amethyst Pendant	
+N:item:724	Unused 2	
+N:item:725	Kishimojin Charm	
+N:item:726	Dragon Jewel	
+N:item:727	Attack Bit	
+N:item:728	Protect Bit	
+N:item:729	Barrier Unit	
+N:item:730	Sight Device	
+N:item:731	Unused 3	
+N:item:732	A.R. Device	
+N:item:733	Newton Blade	
+N:item:734	DB Blade	
+N:item:735	Heat Baton	
+N:item:736	DB Knife	
+N:item:737	Big Jack	
+N:item:738	Spike Whip	
+N:item:739	Chain Whip	
+N:item:740	Holy King's Sword	
+N:item:741	Queen's Spear	
+N:item:742	Death Spear	
+N:item:743	Shears of Yomi	
+N:item:744	Neutron	
+N:area:m0000	Hatsudai Shelter	
+N:area:m0001	Virtual Dungeon	
+N:area:m0002	Subspace	
+N:area:m0003	Togo Shrine Underground	Under Togo Shrine
+N:area:m0004	Yoyogi Labor Camp	
+N:area:m0006	Shinjuku Underground Mall	Shinjuku Underground
+N:area:m0007	Shinjuku Underpass	
+N:area:m0008	Shinjuku Underpass	
+N:area:m0009	Shinjuku Tocho	
+N:area:m000a	My Citee	
+N:area:m000b	Keioh Lumine	
+N:area:m000c	Yomotsu Hirasaka	
+N:area:m000d	Odakyu Hulk	
+N:area:m000e	Olympic Pool	
+N:area:m000f	Olympic Pool	
+N:area:m0010	Harajuku Shelter	
+N:area:m0011	Millennium Head Temple	Millennium Temple
+N:area:m0012	Shanshan City	
+N:area:m0013	Shanshan City	
+N:area:m0014	Ichigaya Shelter	
+N:area:m0015	Tokyo Tower	
+N:area:m0016	Ochanomizu Shelter	
+N:area:m0017	Otemachi Subway Station	Otemachi Station
+N:area:m0018	Millennium Head Temple	Millennium Temple
+N:area:m0019	Yaesu Underground Mall	Yaesu Underground
+N:area:m001a	Ginza Underground Mall	Ginza Underground
+N:area:m001b	Kanda Underground Mall	Kanda Underground
+N:area:m001c	Ochanomizu Subway Station	Ochanomizu Station
+N:area:m001d	Ueno Temple	
+N:area:m001e	Shinbashi Subway Station	Shinbashi Station
+N:area:m001f	Akihabara Station Building	Akihabara Sta. Bldg
+N:area:m0020	Baal Cult Headquarters	Baal Cult HQ
+N:area:m0021	Ameya Plaza	
+N:area:m0022	Ueno Subway Station	Ueno Station
+N:area:m0023	Ohana Yashiki	
+N:area:m0024	Ohana Yashiki	
+N:area:m0025	Asakusa Subway Building	Asakusa Subway Bldg
+N:area:m0026	Asakusa Subway Station	Asakusa Station
+N:area:m0027	Kasumigaseki Subway Station	Kasumigaseki Station
+N:area:m0028	Shibuya	
+N:area:m0029	Shinagawa Hotel	
+N:area:m002a	Shinagawa Aquarium	
+N:area:m002b	Shinagawa Hotel	
+N:area:m002c	Roppongi Subway Station	Roppongi Station
+N:area:m002d	Grand Pleasure Quarter	Pleasure Quarter
+N:area:m002e	Roppongi	
+N:area:m002f	Hall of Shadows	
+N:area:m0030	Shibuya	
+N:area:m0031	Baal Cult Branch	
+N:area:m0032	Mother Venus	
+N:area:m0033	Hammer of Ishtar	
+N:area:m0034	Ebisu Garden	
+N:area:m0035	Bael's Castle	
+N:area:m0036	Takamagahara	
+N:area:m0037	Chuu	
+N:area:m0038	Yomi	
+N:area:m0039	Yurakucho Line	
+N:area:m003a	Higashi-Ikebukuro Subway Station	Higashi-Ikebukuro
+N:area:m003b	Gokokuji Subway Station	Gokokuji Station
+N:area:m003c	Iidabashi Subway Station	Iidabashi Station
+N:area:m003d	Chiyoda Line	
+N:area:m003e	Meiji-Jingumae Station	Meiji-Jingumae Sta.
+N:area:m003f	Marunouchi Line	
+N:area:m0040	Sendagi Subway Station	Sendagi Station
+N:area:m0041	Ginza Line	
+N:area:m0042	Shinagawa Aquarium Station	Aquarium Station
+N:area:m0043	Hibiya Line	
+N:area:m0044	Hibiya Line	
+N:area:m0045	Minowa Subway Station	Minowa Station
+N:area:m0046	Shibaura Pier Station	Shibaura Pier Sta.
+N:area:m0047	Akihabara Subway Station	Akihabara Station
+N:area:m0048	Rinkai New Transit	
+N:area:m0049	Mejiro Fudo	
+N:area:m004a	Meao Fudo	
+N:area:m004b	Meaka Fudo	
+N:area:m004c	Meki Fudo	
+N:area:m004d	Meguro Fudo	
+N:area:m004e	Forbidden Place	
+N:area:m004f	Gokokuji Temple	
+N:area:m0050	Ginza Line	
+N:area:m0051	Yoyogi-Koen Station	
+N:area:m0052	Toyama Shelter	
+N:area:m0053	Millennium Hospital	
+N:area:m0055	Tsukiji Honganji	
+N:area:m0056	Rinkai Coliseum	
+N:area:m0060	Shanshan City	
+N:area:m0061	Shanshan City	
+N:area:m0062	Shinagawa Hotel	
+N:area:m0063	Shinagawa Hotel	
+N:area:m0064	Ohana Yashiki	
+N:area:m0065	Ohana Yashiki	
+N:area:m0066	Ochanomizu Shelter	
+N:area:m0067	Ochanomizu Shelter	
+N:area:m0068	Millennium Head Temple	Millennium Temple
+N:area:m0080	MURAKAMI	
+N:area:m0081	Talk Check	
+N:area:m0082	Hatsudai Shelter	
+N:area:m0083	Resistance Base	
+N:area:m0084	Shinjuku Labor Camp	
+N:area:m0085	Shinjuku Tocho	
+N:area:m0086	Subspace	
+N:area:m0087	Hirasawa Laboratory	
+N:area:m0088	Shinjuku Ground Zero	
+N:area:m0089	Kishimojin	
+N:area:m008a	Ochanomizu Shelter	
+N:area:m008b	Underground Laboratory	Underground Lab
+N:area:m00ff	2D Battle Field	
+N:cell-label:0	Terminal	
+N:cell-label:1	Exit	
+N:cell-label:2	Stairs Up	
+N:cell-label:3	Stairs Down	
+N:cell-label:4	Elevator	
+N:cell-label:5	Elevator	
+N:cell-label:6	Elevator	
+N:cell-label:7	Chute	
+N:cell-label:16	Computer Shop	
+N:cell-label:17	Weapon Shop	
+N:cell-label:18	Transfer Device	
+N:cell-label:19	Pharmacy	
+N:cell-label:20	Cathedral of Shadows	
+N:cell-label:21	Hospital	
+N:cell-label:22	Spring	
+N:cell-label:23	Recovery Point	
+N:cell-label:24	Armor Shop	
+N:cell-label:25	Bar	
+N:cell-label:26	Rag's Shop	
+N:cell-label:27	Item Shop	
+N:cell-label:59	Computer Terminal	
+N:cell-label:61	Stairs Down	
+N:cell-label:69	Spring	
+N:cell-label:70	Spring	
+N:cell-label:71	Spring	
+N:cell-label:80	Stairs Up	
+N:cell-label:81	Stairs Down	
+N:place:1	Nagasaki	
+N:place:2	Minami-Nagasaki	
+N:place:3	Higashi-Nakano	
+N:place:4	Ikebukuro	
+N:place:5	Nishi-Ikebukuro	
+N:place:6	Higashi-Ikebukuro	
+N:place:7	Minami-Ikebukuro	
+N:place:8	Mejiro	
+N:place:9	Mejirodai	
+N:place:10	Kami-Ochiai	
+N:place:11	Naka-Ochiai	
+N:place:12	Shimo-Ochiai	
+N:place:13	Zoshigaya	
+N:place:14	Minami-Otsuka	
+N:place:15	Otsuka	
+N:place:16	Sengoku	
+N:place:17	Koishikawa	
+N:place:18	Hon-Komagome	
+N:place:19	Sendagi	
+N:place:20	Yanaka	
+N:place:21	Hakusan	
+N:place:22	Nishi-Nippori	
+N:place:23	Higashi-Nippori	
+N:place:24	Shitaya	
+N:place:25	Minami-Senju	
+N:place:26	Minowa	
+N:place:27	Nihonzutsumi	
+N:place:28	Kiyokawa	
+N:place:29	Ryusen	
+N:place:30	Asakusa	
+N:place:31	Moto-Asakusa	
+N:place:32	Nishi-Asakusa	
+N:place:33	Asakusabashi	
+N:place:34	Takadanobaba	
+N:place:35	Takada	
+N:place:36	Waseda	
+N:place:37	Kohinata	
+N:place:38	Sekiguchi	
+N:place:39	Yamabuki	
+N:place:40	Suido	
+N:place:41	Hongo	
+N:place:42	Ueno	
+N:place:43	Higashi-Ueno	
+N:place:44	Kitano	
+N:place:45	Matsugaya	
+N:place:46	Ikenohata	
+N:place:47	Yushima	
+N:place:48	Iriya	
+N:place:49	Hanakawado	
+N:place:50	Honjo	
+N:place:51	Kaminarimon	
+N:place:52	Shinjuku	
+N:place:53	Kita-Shinjuku	
+N:place:54	Nishi-Shinjuku	
+N:place:55	Hyakunincho	
+N:place:56	Okubo	
+N:place:57	Chuo	
+N:place:58	Kabukicho	
+N:place:59	Toyama	
+N:place:60	Haramachi	
+N:place:61	Wakamatsucho	
+N:place:62	Ichigaya	
+N:place:63	Yochomachi	
+N:place:64	Yabuki	
+N:place:65	Higashi-Goken	
+N:place:66	Shin-Ogawamachi	
+N:place:67	Bentencho	
+N:place:68	Enokicho	
+N:place:69	Yairicho	
+N:place:70	Kagurazaka	
+N:place:71	Iidabashi	
+N:place:72	Fujimicho	
+N:place:73	Kanda	
+N:place:74	Soto-Kanda	
+N:place:75	Kudan	
+N:place:76	Kudan-Kita	
+N:place:77	Kudan-Minami	
+N:place:78	Taito	
+N:place:79	Higashi-Komagata	
+N:place:80	Misuji	
+N:place:81	Kuramae	
+N:place:82	Kamezawa	
+N:place:83	Honmachi	
+N:place:84	Sendagaya	
+N:place:85	Yoyogi	
+N:place:86	Moto-Yoyogi	
+N:place:87	Tomihisacho	
+N:place:88	Sumiyoshicho	
+N:place:89	Yotsuya	
+N:place:90	Aizumicho	
+N:place:91	Arakicho	
+N:place:92	Daikyocho	
+N:place:93	Samoncho	
+N:place:94	Ichibancho	
+N:place:95	Nibancho	
+N:place:96	Sanbancho	
+N:place:97	Yonbancho	
+N:place:98	Gobancho	
+N:place:99	San'eicho	
+N:place:100	Honshiocho	
+N:place:101	Wakabacho	
+N:place:102	Otemachi	
+N:place:103	Nihonbashi	
+N:place:104	Yanagibashi	
+N:place:105	Yokoami	
+N:place:106	Higashi-Nihonbashi	
+N:place:107	Ryogokubashi	
+N:place:108	Ryogoku	
+N:place:109	Midoricho	
+N:place:110	Chitose	
+N:place:111	Tatekawa	
+N:place:112	Shin-Ohashi	
+N:place:113	Morishita	
+N:place:114	Ginza	
+N:place:115	Hatsudai	
+N:place:116	Meiji Jingu	
+N:place:117	Nishihara	
+N:place:118	Shinanomachi	
+N:place:119	Kasumigaokamachi	
+N:place:120	Akasaka	
+N:place:121	Moto-Akasaka	
+N:place:122	Jingumae	
+N:place:123	Kita-Aoyama	
+N:place:124	Minami-Aoyama	
+N:place:125	Aoyama Cemetery	
+N:place:126	Kojima	
+N:place:127	Kojimachi	
+N:place:128	Wakaba	
+N:place:129	Kioicho	
+N:place:130	Hirakawacho	
+N:place:131	Hayabusacho	
+N:place:132	Nagatacho	
+N:place:133	Minami-Motomachi	
+N:place:134	Akihabara	
+N:place:135	Kokyo Gaien	
+N:place:136	Marunochi	
+N:place:137	Kasumigaseki	
+N:place:138	Hibiya	
+N:place:139	Yurakucho	
+N:place:140	Kabutocho	
+N:place:141	Hakozaki	
+N:place:142	Yaesu	
+N:place:143	Kayabacho	
+N:place:144	Kyobashi	
+N:place:145	Hatchobori	
+N:place:146	Shinkawa	
+N:place:147	Kakigaracho	
+N:place:148	Kiyosumi	
+N:place:149	Shirakawa	
+N:place:150	Miyoshi	
+N:place:151	Fukuzumi	
+N:place:152	Fukagawa	
+N:place:153	Kiba	
+N:place:154	Uehara	
+N:place:155	Tomigaya	
+N:place:156	Jinnan	
+N:place:157	Uchisaiwaicho	
+N:place:158	Toranomon	
+N:place:159	Shinbashi	
+N:place:160	Nishi-Shinbashi	
+N:place:161	Higashi-Shinbashi	
+N:place:162	Tsukiji	
+N:place:163	Atago	
+N:place:164	Shintomicho	
+N:place:165	Akashicho	
+N:place:166	Tsukishima	
+N:place:167	Monzen-Nakacho	
+N:place:168	Fuyuki	
+N:place:169	Etchujima	
+N:place:170	Tomioka	
+N:place:171	Furuishiba	
+N:place:172	Shiohama	
+N:place:173	Komaba	
+N:place:174	Shoto	
+N:place:175	Udagawa	
+N:place:176	Shibuya	
+N:place:177	Dogenzaka	
+N:place:178	Shinsen	
+N:place:179	Sakuragaokacho	
+N:place:180	Ohashi	
+N:place:181	Aobadai	
+N:place:182	Nanpeidaicho	
+N:place:183	Nishi-Azabu	
+N:place:184	Moto-Azabu	
+N:place:185	Azabudai	
+N:place:186	Azabu-Juban	
+N:place:187	Minami-Azabu	
+N:place:188	Higashi	
+N:place:189	Hiroo	
+N:place:190	Roppongi	
+N:place:191	Shiba-Koen	
+N:place:192	Shiba-Daimon	
+N:place:193	Shiba	
+N:place:194	Shibaura	
+N:place:195	Mita	
+N:place:196	Kachidoki	
+N:place:197	Harumi	
+N:place:198	Toyosu	
+N:place:199	Higashiyama	
+N:place:200	Sarugakucho	
+N:place:201	Yutenji	
+N:place:202	Meguro	
+N:place:203	Kami-Meguro	
+N:place:204	Naka-Meguro	
+N:place:205	Shimo-Meguro	
+N:place:206	Ebisu	
+N:place:207	Shirokane	
+N:place:208	Shirokanedai	
+N:place:209	Takanawa	
+N:place:210	Kaigan	
+N:place:211	Shinonome	
+N:place:212	Ariake	
+N:place:213	Kami-Osaki	
+N:place:214	Higashi-Gotanda	
+N:place:215	Konan	
+N:place:216	Kita-Shinagawa	
+N:place:217	Yoyogi Park	
+N:place:218	Shinjuku Ground Zero	
+N:place:219	Kitanomaru Park	
+N:place:220	Hibiya Park	
+N:item-desc:1	A cure-all bandage that works on light wounds.	
+N:item-desc:2	A nutritious field ration.	
+N:item-desc:3	A small first-aid kit holding emergency medicine and medical tools.	
+N:item-desc:4	An antidote.	
+N:item-desc:5	Cures Paralyze.	
+N:item-desc:6	Stimulates the brain's release of adrenaline to restore Vitality.	
+N:item-desc:7	A powerful remedy that banishes drowsiness.	
+N:item-desc:8	Instantly cures Charm, Fear and Panic.	
+N:item-desc:9	A pack of 10 emergency rations.	
+N:item-desc:10	A feel-good herb from Havana.	
+N:item-desc:11	A protein that contains living Magnetite.	
+N:item-desc:12	A cure-all herbal extract that cures Doze, Sleep, Panic, Fear and Stun.	
+N:item-desc:13	A famous sweet from Aomori.	
+N:item-desc:14	Fresh yatsuhashi, a famous sweet from Kyoto.	
+N:item-desc:15	A powerful restorative that cures Dying and Stun.	
+N:item-desc:16	A mysterious water that restores the mind.	
+N:item-desc:17	A hangover cure with oyster extract.	
+N:item-desc:18	Sweet on the tongue. Lifts Mute.	
+N:item-desc:19	Dispels Hallucination.	
+N:item-desc:20	A small first-aid kit holding emergency medicine and medical tools.	
+N:item-desc:21	A chocolate sponge cake.	
+N:item-desc:22	A sponge cake soaked in honey, sweet enough to melt away Bind.	
+N:item-desc:23	A forbidden tonic.	
+N:item-desc:24	A fast-acting restorative made by the secret arts of the Tao.	
+N:item-desc:25	A magic orb that holds a fierce life force.	
+N:item-desc:26	An angel's hair. Using it frees one who is unable to act.	
+N:item-desc:27	A purifying sake that works as a pick-me-up. It is weak, but it dispels Hallucination.	
+N:item-desc:28	A purifying sake that works as a pick-me-up. It holds Fear at bay.	
+N:item-desc:29	A powerful hallucinogen that rattles your brain. It has few upsides.	
+N:item-desc:30	Drink this and even a high priest might break all eight precepts?	
+N:item-desc:31	Dubious meat rubbed with spices and roasted nearly to charcoal. Gives you energy.	
+N:item-desc:32	A legendary fine sake. Breaks Bind.	
+N:item-desc:33	Kushinada-hime's wondrous sake jar, said to brim with sake that never runs out.	
+N:item-desc:34	A stone that seals living Magnetite. It holds a magnetic field; releasing its power brings healing.	
+N:item-desc:35	The drink of the gods, said to grant eternal life.	
+N:item-desc:36	A cup of the gods, said to brim with Soma that never runs out.	
+N:item-desc:37	A capsule of high-grade chemical extinguisher. Thrown into a fire, it bursts and sprays the agent around.	
+N:item-desc:38	A tablet that neutralizes Poison.	
+N:item-desc:39	A stronger Antidote P. It boosts the body's own cleansing power to cure Poison and Paralyze.	
+N:item-desc:40	A strong antidote made by the secret arts of the Tao. Cures Poison two stages, and Paralyze. Made mostly from ox liver.	
+N:item-desc:41	A health drink that cures Doze, Sleep, Panic, Fear and Stun. An excellent pick-me-up.	
+N:item-desc:42	Sprinkled on, it breaks the magic of Stone.	
+N:item-desc:43	Restores the spirit and cures Dying.	
+N:item-desc:44	A magic incense that guides the souls of the dead back to the world of the living. Cures Dying and Dead.	
+N:item-desc:45	A dubious antidote.	
+N:item-desc:46	A dubious cure for Paralyze.	
+N:item-desc:47	A powerful restorative that cures Sleep.	
+N:item-desc:48	A dangerous poison.	
+N:item-desc:49	A powerful hallucinogen. As its name says, it gets you "high".	
+N:item-desc:50	As its name says, a powerful medicine that wipes out every injury, illness and spiritual harm. Cures every ailment but Dead and Ash.	
+N:item-desc:51	A pudding made from something caught in the deep sea. Demon gourmets drool over it.	
+N:item-desc:52	Just chew it to take in oxygen, even underwater.	
+N:item-desc:53	Moves a possessing demon into a doll.	
+N:item-desc:54	Cures Venom.	
+N:item-desc:55	A gelatin with the rich bouquet of hydrogen sulfide. Demon gourmets drool over it.	
+N:item-desc:56	Ginger incense that stirs your sleeping Strength.	
+N:item-desc:57	Patchouli incense that stirs your sleeping Vitality.	
+N:item-desc:58	Lavender incense that awakens your sleeping Intuition.	
+N:item-desc:59	Musk incense that awakens your unused Willpower.	
+N:item-desc:60	Jasmine incense that awakens your sleeping Magic.	
+N:item-desc:61	Rosemary incense that stirs your forgotten Intelligence.	
+N:item-desc:62	Sandalwood incense that draws out an unknown Grace.	
+N:item-desc:63	Lemongrass incense that stirs your sleeping Agility.	
+N:item-desc:64	Tea rose incense that stirs your sleeping Dexterity.	
+N:item-desc:65	Rose incense that awakens your sleeping Charisma.	
+N:item-desc:66	Dewberry incense that raises Luck.	
+N:item-desc:67	A perception drug. For a while it sharpens the five senses of the PC who takes it.	
+N:item-desc:68	A body drug. For a while it makes the PC who takes it quick and tough.	
+N:item-desc:69	A superhuman drug. For a while it makes the PC who takes it superhuman. Afterward, they burn out, literally.	
+N:item-desc:70	A military hand grenade, deadly against people.	
+N:item-desc:71	A man-portable anti-tank missile launcher from before the Great Cataclysm. Made for tanks, so it hits hard.	
+N:item-desc:72	A man-portable multi-warhead surface-to-surface missile launcher, made by the Resistance.	
+N:item-desc:73	A man-portable multi-warhead surface-to-surface missile launcher, made by the Resistance.	
+N:item-desc:74	A sacred straw rope, also used to seal Demon Summoning Points.	
+N:item-desc:75	Pure water blessed in a church. It drives off evil.	
+N:item-desc:76	A bell that rings with a sound evil spirits hate.	
+N:item-desc:77	When used, it unleashes a powerful force that drives off the dead.	
+N:item-desc:78	An orb that seals the soul of a preta.	
+N:item-desc:79	When used, it unleashes a powerful death curse.	
+N:item-desc:80	A famous sweet that whips up a storm of lightning over a wide area. A real nuisance.	
+N:item-desc:81	A talisman that, stuck on a demon, damages its spirit body directly.	
+N:item-desc:82	A Taoist talisman that inflicts Bind.	
+N:item-desc:83	A magic stone that holds the power of fire.	
+N:item-desc:84	A magic stone that holds the power of wind.	
+N:item-desc:85	A magic stone that holds the power of ice.	
+N:item-desc:86	A magic stone that holds the power of lightning.	
+N:item-desc:87	A magic stone that holds a great power of fire.	
+N:item-desc:88	A magic stone that holds a great power of wind.	
+N:item-desc:89	A magic stone that holds a great power of ice.	
+N:item-desc:90	A magic stone that holds a great power of lightning.	
+N:item-desc:91	Distracts a demon.	
+N:item-desc:92	A Taoist talisman that seals the cursing power of lightning.	
+N:item-desc:93	An amulet of Kishimojin.	
+N:item-desc:94	Sprinkling the water on a sakaki branch deals damage.	
+N:item-desc:95	A horn that brings Panic.	
+N:item-desc:96	Deals damage with its blast and flying fragments.	
+N:item-desc:97	Deals damage with napalm and inflicts Burn.	
+N:item-desc:98	Deals damage with liquid nitrogen and inflicts Chill or Frozen.	
+N:item-desc:99	Deals damage with a smoke screen and inflicts Blind.	
+N:item-desc:100	Deals damage with sleeping gas and inflicts Doze or Sleep.	
+N:item-desc:101	Deals damage with poison gas and inflicts Poison.	
+N:item-desc:102	Splashes holy water, dealing holy damage.	
+N:item-desc:103	The magic in the round inflicts Mute.	
+N:item-desc:104	The magic in the round destroys demons of certain races, such as the undead.	
+N:item-desc:105	The magic in the round inflicts Dying.	
+N:item-desc:106	Strange music that even demons dance to.	
+N:item-desc:107	A prepared talisman takes on a person's presence to make a double that fools the enemy.	
+N:item-desc:108	A talisman that calls up a shikigami to do your bidding.	
+N:item-desc:109	Makes demons appear.	
+N:item-desc:110	A magic incense that lifts the spirit into the ideal state for working magic.	
+N:item-desc:111	A magic incense that speeds the flow of ki through the body, bringing superhuman quickness.	
+N:item-desc:112	A dragon's tooth with a spell on it. Sow it in the ground and fine swordsmen spring up.	
+N:item-desc:113	Until the moon changes, cancels Hama barrier damage and alignment dungeon penalties for the party.	
+N:item-desc:114	Guardian Uniforms, one for everyone in the party!	
+N:item-desc:115	-	
+N:item-desc:116	-	
+N:item-desc:117	-	
+N:item-desc:118	A magic incense that cuts its user off from the flow of time.	
+N:item-desc:119	It looks like a heavy gold bar in the shape of a weapon.	
+N:item-desc:120	It looks like a heavy gold bar in the shape of a weapon.	
+N:item-desc:121	-	
+N:item-desc:122	No description yet.	
+N:item-desc:123	Digital Devil Summoner. A demon summoning program.	
+N:item-desc:124	Devil Communication System. A demon conversation program.	
+N:item-desc:125	A demon conversation program. Demons like you more.	
+N:item-desc:126	Auto Navigation System.	
+N:item-desc:127	Auto Navigation System. Shows human life signs.	
+N:item-desc:128	Auto Navigation System. Shows the life signs of nearby demons.	
+N:item-desc:129	Auto Mapping System.	
+N:item-desc:130	Devil Analyze System. Analyzes a demon's condition.	
+N:item-desc:131	Auto Recover System. Not available yet.	
+N:item-desc:132	Devil Analyze System. Tells you a demon's name.	
+N:item-desc:133	Devil Analyze System. Tells you everything about a demon.	
+N:item-desc:134	A virus-killing program.	
+N:item-desc:135	A virus-killing program.	
+N:item-desc:136	A virus-killing program.	
+N:item-desc:137	A virus-killing program.	
+N:item-desc:138	A virus-killing program.	
+N:item-desc:139	Releases the element of fire.	
+N:item-desc:140	Releases the element of lightning.	
+N:item-desc:141	Makes a demon leave.	
+N:item-desc:142	Releases the element of ice.	
+N:item-desc:143	Releases a holy element.	
+N:item-desc:144	Releases an evil element.	
+N:item-desc:145	Charms a demon into doing as it is told.	
+N:item-desc:146	No description yet.	
+N:item-desc:147	No description yet.	
+N:item-desc:148	No description yet.	
+N:item-desc:149	Digital Devil Eraser. A demon deletion program.	
+N:item-desc:150	No description yet.	
+N:item-desc:151	No description yet.	
+N:item-desc:152	No description yet.	
+N:item-desc:153	No description yet.	
+N:item-desc:154	No description yet.	
+N:item-desc:155	No description yet.	
+N:item-desc:156	No description yet.	
+N:item-desc:157	A banded agate. It bears the nature of Saturn, a negative one.	
+N:item-desc:158	Clear quartz. It cleanses its surroundings and calms the mind.	
+N:item-desc:159	A clear, pale blue beryl. It has fine healing power for eye ailments.	
+N:item-desc:160	A kind of orthoclase. A stone of the moon, with a calming, yin nature.	
+N:item-desc:161	Purple quartz. It has a great many uses, but evil taints it easily.	
+N:item-desc:162	A sacred sky-blue stone that counters the evil eye. An amulet since ancient times.	
+N:item-desc:163	Pale rose quartz. It rules over love.	
+N:item-desc:164	A deep blue stone called lazurite. Wear it while you meditate, it is said, and you will meet your higher self.	
+N:item-desc:165	A red almandine garnet. Carrying it is said to keep illness out.	
+N:item-desc:166	A stone that shines in seven colors. It guards against fear and against unseen things.	
+N:item-desc:167	A clear brown stone. It rules over hope.	
+N:item-desc:168	A gleaming white organic gem. It works against leukemia and stomach troubles.	
+N:item-desc:169	A red corundum. It helps purify the blood.	
+N:item-desc:170	A blue corundum. It calms violent passions.	
+N:item-desc:171	A deep green beryl. It sharpens the intellect.	
+N:item-desc:172	The hardest stone. The strongest of charms since ancient times.	
+N:item-desc:173	Tachibana Yuka's right leg, taken back from Ipos.	
+N:item-desc:174	Tachibana Yuka's left leg, taken back from Decarabia.	
+N:item-desc:175	Tachibana Yuka's right arm, taken back from Leraje.	
+N:item-desc:176	Tachibana Yuka's left arm, taken back from Abaddon.	
+N:item-desc:177	Tachibana Yuka's chest, taken back from Lamashtu.	
+N:item-desc:178	Tachibana Yuka's abdomen, taken back from Athirat.	
+N:item-desc:179	Tachibana Yuka's torn-off head, kept by Baal. It has been bathed in the blood of many sacrifices.	
+N:item-desc:180	Tachibana Yuka's heart, taken by the Tyrant Astarte.	
+N:item-desc:181	Not used.	
+N:item-desc:182	Not used.	
+N:item-desc:183	Not used.	
+N:item-desc:184	Not used.	
+N:item-desc:185	The remains of Newton, Emi's dog-type companion animal.	
+N:item-desc:186	A tank for growing living tissue. Carrying it takes at least 25 Vitality.	
+N:item-desc:187	A hexagram crest.	
+N:item-desc:188	A keepsake of Tachibana Yuka, who was torn apart by demons.	
+N:item-desc:189	Dummy.	
+N:item-desc:190	A sigil that seals Marduk: a mark carved into stone.	
+N:item-desc:191	A cheap, poor knife from before the Great Cataclysm. Fine for sharpening pencils.	
+N:item-desc:192	A plain iron pipe about a meter long.	
+N:item-desc:193	A lump of some unknown metal.	
+N:item-desc:194	A club with nails driven backward through its tip.	
+N:item-desc:195	A cursed bamboo blade. It is cursed. In its sheath no one can tell, but the blade is bamboo.	
+N:item-desc:196	An old sword so rusted with blood it won't cut, but filthy enough to inflict Poison.	
+N:item-desc:197	A filthy claw with toxins under it.	
+N:item-desc:198	A hard club carved from oak.	
+N:item-desc:199	A multi-purpose knife with a 15 cm blade, made for survival in the wild.	
+N:item-desc:200	Lead claws worn over the nails. Their lead poison weakens the enemy.	
+N:item-desc:201	A club for hand-to-hand fighting.	
+N:item-desc:202	A fighting knife based on the M9 bayonet from before the Great Cataclysm.	
+N:item-desc:203	A wrench with a stun gun built in, Emi's own special.	
+N:item-desc:204	A rapier the size of a tatami needle, a blade tiny demons (such as Pixie) can wield.	
+N:item-desc:205	A blade a dog can hold in its mouth to attack with.	
+N:item-desc:206	A dull, heavy blade like a butcher's cleaver.	
+N:item-desc:207	A large switchblade.	
+N:item-desc:208	A club tipped with a stun gun that inflicts Shock.	
+N:item-desc:209	A katana that hardly cuts.	
+N:item-desc:210	A heavy, blunt sword of bronze.	
+N:item-desc:211	A beast's sharp claws.	
+N:item-desc:212	A wand for magic rites. Useless as a weapon, but it makes spells stronger.	
+N:item-desc:213	A cursed sword that never stops dripping blood.	
+N:item-desc:214	A double-edged sword that cuts twice without turning.	
+N:item-desc:215	A thorn of a demon-world plant whose strong drug puts a foe to sleep from even a small scratch.	
+N:item-desc:216	A fun syringe full of hallucinogen.	
+N:item-desc:217	A one-handed sword with a 60 cm blade.	
+N:item-desc:218	A drill-shaped horn, worn mostly by beasts and dragons.	
+N:item-desc:219	Worn over the fist. Its short metal claws leave wounds like a wild beast's.	
+N:item-desc:220	A ninja's multi-purpose dagger.	
+N:item-desc:221	A plain military saber.	
+N:item-desc:222	A dangerous syringe full of hallucinogen.	
+N:item-desc:223	A club tipped with a pointed iron hammer.	
+N:item-desc:224	A knife for magic rites. It hardly harms ordinary people, but it is fearsome against unnatural beings.	
+N:item-desc:225	A gleaming blade strapped to the elbow for close combat.	
+N:item-desc:226	A war hammer with a shaft at least 1.2 m long. Its downswing is powerful.	
+N:item-desc:227	An Indian curved sword.	
+N:item-desc:228	An invisible sword that wounds and damages spirit bodies.	
+N:item-desc:229	A dueling sword carried by Roman gladiators.	
+N:item-desc:230	A small fairy's hammer.	
+N:item-desc:231	An Amazonian poison needle. Its strong alkaloid poison inflicts Paralyze.	
+N:item-desc:232	Bladed chain spun fast by an electric motor slices the enemy up. Built for battle, it handles better than a work saw.	
+N:item-desc:233	A soldier's long spear. It can reach enemies a little way off.	
+N:item-desc:234	Sharp talons that tear flesh.	
+N:item-desc:235	A high-tech sword of hardened ceramic. Light, easy to use and keen, but it hits less hard.	
+N:item-desc:236	An evil sword coated with poison.	
+N:item-desc:237	A sharp needle about the size of a tatami needle. Good for striking vital points.	
+N:item-desc:238	An ordinary naginata.	
+N:item-desc:239	Fangs of steel, worn by beasts.	
+N:item-desc:240	A leather battle whip covered with spikes like a bramble stem; it carves countless gashes into whoever it strikes. For women.	
+N:item-desc:241	An outsized morning star. It takes great strength to wield.	
+N:item-desc:242	One of the few weapons spirit demons can wield. Its blade is made of ether.	
+N:item-desc:243	A Japanese sword. A common modern blade, but you can expect a lot from it.	
+N:item-desc:244	An eerie sword with a jagged blade.	
+N:item-desc:245	A cursed blade from Southeast Asia, shaped like a snake.	
+N:item-desc:246	A battle axe with a long shaft and a large head. Its downswing is devastating.	
+N:item-desc:247	Baal Zephon's whip.	
+N:item-desc:248	Worn over the fist. It inflicts Panic on whoever it strikes.	
+N:item-desc:249	A magic rod charged with the power of fire.	
+N:item-desc:250	A ninja's straight sword.	
+N:item-desc:251	Huge, sharply curved fangs that run their target through.	
+N:item-desc:252	A long needle with the power to kill at a stroke.	
+N:item-desc:253	A cursed tool of magic: a dead man's arm used as a staff.	
+N:item-desc:254	A Chinese weapon: blades worn over the fists.	
+N:item-desc:255	A demon-world sword that shakes the mind.	
+N:item-desc:256	Two swords, one in each hand, that run the enemy through in a double attack.	
+N:item-desc:257	A sword with a manipulator, fitted to machines.	
+N:item-desc:258	An invisible sword that wounds and damages spirit bodies.	
+N:item-desc:259	A demon sword that gives off an evil flame, the favorite of the fallen angel Andras.	
+N:item-desc:260	A replica of Ame-no-Murakumo. It looks just like the original but holds no magic at all.	
+N:item-desc:261	A sword made of an astral body. Spirits can wield it.	
+N:item-desc:262	A magic sword made of water.	
+N:item-desc:263	A sword with a powerful manipulator.	
+N:item-desc:264	Worn over the fist. Steel claws curved so far back they look like a spider's legs.	
+N:item-desc:265	An outsized club. An ordinary person can't lift it.	
+N:item-desc:266	Read "masurao", a stalwart man. A huge and very heavy spear.	
+N:item-desc:267	A sword charged with electricity that inflicts Shock.	
+N:item-desc:268	Sharp steel claws worn over the nails.	
+N:item-desc:269	Powerful demon-world claws that fuse with the body when worn.	
+N:item-desc:270	A metal battle whip. Heavier and harder to handle than leather, but far more destructive.	
+N:item-desc:271	A Spiral Horn with three horns. Three times the power, too?	
+N:item-desc:272	A sword whose blade glows red-hot at the flick of a switch, burning through the enemy.	
+N:item-desc:273	A whip with small, sharp thorns that strip the skin away.	
+N:item-desc:274	A magic staff used in demon summoning rites.	
+N:item-desc:275	A nagamaki with crimson decoration.	
+N:item-desc:276	Cuts the enemy with spiritual power. The blade extends, so it can reach enemies far off.	
+N:item-desc:277	A needle you inject while chanting the Heart Sutra: "Go, go to nirvana."	
+N:item-desc:278	A magic sword that leaves the hand, strikes the enemy and comes back.	
+N:item-desc:279	A sacred horn with the power to heal.	
+N:item-desc:280	A magic sword: worn on the hand, it turns the hand into a blade.	
+N:item-desc:281	A spiked leather whip soaked in venom. Its victims slowly weaken from blood loss and poison.	
+N:item-desc:282	What is called an executioner's sword.	
+N:item-desc:283	A silver Western sword whose hilt and blade form a great cross.	
+N:item-desc:284	A magic rod charged with the power of ice.	
+N:item-desc:285	Heavyweight tusks for giant beasts only.	
+N:item-desc:286	A demon-world sword that seems to burn with the fire of grudges.	
+N:item-desc:287	A battle hammer with a small rocket engine.	
+N:item-desc:288	A spear that wails like a ghost every time it swings down.	
+N:item-desc:289	Devastating against demons of certain divine races.	
+N:item-desc:290	A saber of special metal. A Resistance weapon.	
+N:item-desc:291	A horn that holds great magic power.	
+N:item-desc:292	The famous sword favored by Kondo Isami, commander of the Shinsengumi.	
+N:item-desc:293	A demon-world sword with a jet-black blade.	
+N:item-desc:294	A high-tech sword fixed to the arm. It reads its wearer's muscles and moves fast.	
+N:item-desc:295	A magic staff with gorgeous seven-colored decoration. It gives its holder great magic power.	
+N:item-desc:296	A demon sword that brings war: once drawn, it will not go back into its sheath until it has drawn blood.	
+N:item-desc:297	A cursed blade that gives off sleeping magic. It can put whoever it cuts to Sleep.	
+N:item-desc:298	A magic sword that leaves the hand and comes back.	
+N:item-desc:299	A metal battle whip with a simple generator built in. Swung fast, it charges up and can inflict Shock on a hit.	
+N:item-desc:300	A spear blessed by Baal.	
+N:item-desc:301	A battle saber with a blade that vibrates at high speed. It can cut through anything.	
+N:item-desc:302	A straight iron sword for Taoist rites. The Big Dipper is carved on its blade, and it drives off evil.	
+N:item-desc:303	A giant battle axe.	
+N:item-desc:304	A demon-world masterpiece that makes many blossoms of blood bloom at once.	
+N:item-desc:305	Worn over the fist. A directed blast goes off as it hits, doubling the damage.	
+N:item-desc:306	A strong staff for black magic. It boosts its wearer's black magic attacks.	
+N:item-desc:307	An ultra-thin wire, known as cutting thread. It takes great skill to handle.	
+N:item-desc:308	A spear with eight points. Beyond ordinary skill.	
+N:item-desc:309	A battle hammer whose head generates a high-voltage current. It can inflict Shock on a hit.	
+N:item-desc:310	A sword that can hold down and seal the magic of dragons. On a hit it can, rarely, inflict Bind.	
+N:item-desc:311	Worn over the fist. Made with dragon claws, it is said to tear through steel armor with ease.	
+N:item-desc:312	A sword that holds the power of wind.	
+N:item-desc:313	A demon-world sword that will not be sheathed until it drowns the enemy in a sea of blood.	
+N:item-desc:314	Fangs of amazing hardness that can crunch even diamond.	
+N:item-desc:315	A sword that holds the power of ice.	
+N:item-desc:316	A sword that holds the power of lightning.	
+N:item-desc:317	An enormous battle axe. Not something a human carries.	
+N:item-desc:318	A spear-shaped weapon that pierces the enemy with plasma particles. It almost never misses.	
+N:item-desc:319	A sacred sword that wards off evil flames. Famous as the sword of Yamato-Takeru.	
+N:item-desc:320	A magic rod said to have been given to a Babylonian priestess by a goddess. A huge blue crystal is set in its tip. It has strong power to expel evil.	
+N:item-desc:321	A sword that holds the power of fire.	
+N:item-desc:322	A weapon made of gold. Pricey, but not made for real fighting.	
+N:item-desc:323	A masterwork said to cut as well as a Masamune.	
+N:item-desc:324	A cursed blade that loves blood and calls up strife. It drinks the blood of whoever it cuts and turns it into its owner's strength.	
+N:item-desc:325	A weapon of esoteric Buddhism whose attack power changes with its wearer's strength.	
+N:item-desc:326	The keenest of all Japanese swords.	
+N:item-desc:327	A fang of the legendary great serpent that lies at the bottom of the ocean.	
+N:item-desc:328	A cursed blade said to be the most destructive of all.	
+N:item-desc:329	A super-heavy battle axe only giant demons can wield. It wins on impact, not edge!	
+N:item-desc:330	One of the Three Sacred Treasures. Drawn, its blade gathers drops of water in its light until clouds seem to appear.	
+N:item-desc:331	A single-pointed vajra filled with special power.	
+N:item-desc:332	It drinks the blood of whoever it cuts and turns it into its owner's strength. It unleashes strong shock waves and boosts its wearer's force spells.	
+N:item-desc:333	A sword that turns its owner's strength into attack power.	
+N:item-desc:334	The dragon-slaying demon sword of the hero Sigmund.	
+N:item-desc:335	A sacred sword in which the war god Futsunushi dwells.	
+N:item-desc:336	The sacred spear the Irish hero Cu Chulainn received from an ancient goddess.	
+N:item-desc:337	A holy sword blessed by the god Baal.	
+N:item-desc:338	A sword in which the power of Hinokagutsuchi dwells.	
+N:item-desc:339	A super-heavy club with magic power. It takes more than ordinary Vitality to wield.	
+N:item-desc:340	Mahakala's five-pointed vajra, which unleashes an all-devouring flame.	
+N:item-desc:341	The S&W .44 Magnum. Its power is beyond belief.	
+N:item-desc:342	An Israeli auto-magnum.	
+N:item-desc:343	A large handgun made by the Resistance. It fires magnum rounds in quick succession.	
+N:item-desc:344	The assault rifle of the Self-Defense Forces before the Great Cataclysm.	
+N:item-desc:345	It fires fast, but its accuracy is poor.	
+N:item-desc:346	A large rapid-fire machine gun.	
+N:item-desc:347	A short-barreled M16A1 with a collapsible stock, easy to handle.	
+N:item-desc:348	The standard assault rifle of the US military before the Great Cataclysm. Very reliable in the field.	
+N:item-desc:349	A machine gun on the Gatling principle, with an unmatched rate of fire.	
+N:item-desc:350	A junk-built copy of the Tokarev, a Russian military pistol.	
+N:item-desc:351	A Russian Kalashnikov assault rifle. It rarely breaks down, but its accuracy is low.	
+N:item-desc:352	A rugged, simple rifle of pressed parts. Easy to mass-produce, but not very accurate.	
+N:item-desc:353	A high-performance sniper rifle of the British army before the Great Cataclysm.	
+N:item-desc:354	An old assault rifle of the Self-Defense Forces.	
+N:item-desc:355	Its many machined parts make it accurate, but also heavy.	
+N:item-desc:356	A Swiss assault rifle.	
+N:item-desc:357	A machine gun on the Gatling principle, with an unmatched rate of fire.	
+N:item-desc:358	A new Japanese handgun made after the Cataclysm.	
+N:item-desc:359	A reissue of the Walther P38, a classic German pistol.	
+N:item-desc:360	The standard-issue pistol of the US military before the Great Cataclysm.	
+N:item-desc:361	A classic Czech automatic pistol.	
+N:item-desc:362	Israel's best-known submachine gun.	
+N:item-desc:363	A submachine gun of the British army before the Great Cataclysm.	
+N:item-desc:364	It fires fast, but its accuracy is poor.	
+N:item-desc:365	A submachine gun with a cut-down barrel, for self-defense.	
+N:item-desc:366	The standard assault rifle of the Australian army.	
+N:item-desc:367	A laser gun for Newton that fires laser rounds.	
+N:item-desc:368	A cutting-edge laser rifle sold on the open market.	
+N:item-desc:369	A spread-fire laser weapon.	
+N:item-desc:370	An optical weapon that fires a bundle of high-power laser beams. Powerful, but it eats energy.	
+N:item-desc:371	A laser gun for Newton that fires powerful laser rounds.	
+N:item-desc:372	An optical weapon even more destructive than the Brionac. Its energy use is out of the ordinary too.	
+N:item-desc:373	A deadly laser gun that fires powerful rounds of concentrated energy.	
+N:item-desc:374	The strongest laser weapon, a match for Megido. It fires a bundle of beams like blazing fire.	
+N:item-desc:375	A riot gun used widely by US police before the Great Cataclysm.	
+N:item-desc:376	An ordinary pump-action shotgun from before the Great Cataclysm. Few shells, but decent power.	
+N:item-desc:377	A military combat shotgun.	
+N:item-desc:378	A shotgun designed especially for fighting demons.	
+N:item-desc:379	A fairy's small bow.	
+N:item-desc:380	An enchanted bow: light, but with piercing power.	
+N:item-desc:381	A bow that hooks onto a catch and fires with a trigger.	
+N:item-desc:382	A small bow, but drawing it takes Vitality.	
+N:item-desc:383	A great bow with a stiff draw. It takes Vitality to master.	
+N:item-desc:384	A powerful great bow that holds divine might.	
+N:item-desc:385	The mightiest great bow in all Japan, made in heaven and filled with the power of the Amatsukami.	
+N:item-desc:386	9mm Parabellum rounds.	
+N:item-desc:387	Gives a fierce electric shock on a hit, inflicting Shock.	
+N:item-desc:388	Anesthetizes the target on a hit, inflicting Doze.	
+N:item-desc:389	Rounds of pure silver given an anti-demon treatment by a sorcerer.	
+N:item-desc:390	Rounds of hardened ceramic.	
+N:item-desc:391	Effective against thick-hided demons, robots and the like.	
+N:item-desc:392	Inflicts Venom. Expensive.	
+N:item-desc:393	Rounds of adamantite, a special alloy.	
+N:item-desc:394	Known as NATO rounds: NATO's standard cartridge.	
+N:item-desc:395	Rounds of pure silver given an anti-demon treatment by a sorcerer.	
+N:item-desc:396	Rounds of hardened ceramic.	
+N:item-desc:397	Effective against thick-hided demons, robots and the like.	
+N:item-desc:398	Rounds of adamantite, a special alloy.	
+N:item-desc:399	Mercuric sulfide bursts inside the enemy's body, adding damage.	
+N:item-desc:400	The lightweight round adopted by NATO.	
+N:item-desc:401	Anesthetizes the target on a hit, inflicting Doze.	
+N:item-desc:402	Rounds of pure silver given an anti-demon treatment by a sorcerer.	
+N:item-desc:403	Rounds of hardened ceramic.	
+N:item-desc:404	Rounds of adamantite, a special alloy.	
+N:item-desc:405	Mercuric sulfide bursts inside the enemy's body, adding damage.	
+N:item-desc:406	Powerful .44 Magnum rounds.	
+N:item-desc:407	Rounds of pure silver given an anti-demon treatment by a sorcerer.	
+N:item-desc:408	Effective against thick-hided demons, robots and the like.	
+N:item-desc:409	Rounds of adamantite, a special alloy.	
+N:item-desc:410	Mercuric sulfide bursts inside the enemy's body, adding damage.	
+N:item-desc:411	Ordinary shot shells.	
+N:item-desc:412	Inflicts Venom. Expensive.	
+N:item-desc:413	On a hit, the magic sealed in the round is released and inflicts Charm.	
+N:item-desc:414	A special round developed by the Resistance. It creates a tiny black hole inside the enemy's body. If it lands, the enemy dies at a stroke.	
+N:item-desc:415	A special round developed by the Resistance.	
+N:item-desc:416	An ordinary arrow about 50 cm long.	
+N:item-desc:417	A tough, unstoppable arrow with a diamond head.	
+N:item-desc:418	An arrow that bursts into flame when nocked.	
+N:item-desc:419	Deals damage with liquid nitrogen and inflicts Chill or Frozen.	
+N:item-desc:420	Deals damage with a smoke screen and inflicts Blind.	
+N:item-desc:421	Deals damage with sleeping gas and inflicts Doze or Sleep.	
+N:item-desc:422	Deals damage with poison gas and inflicts Poison.	
+N:item-desc:423	Splashes holy water, dealing holy damage.	
+N:item-desc:424	An arrow of lightning used by the thunder gods.	
+N:item-desc:425	The power of the Amatsukami in the arrow inflicts Mute.	
+N:item-desc:426	The cursing power in the arrow inflicts Dying.	
+N:item-desc:427	A cartridge that stores 50 units of energy for beam guns.	
+N:item-desc:428	A cartridge that stores 100 units of energy for beam guns.	
+N:item-desc:429	A cartridge that stores 200 units of energy for beam guns.	
+N:item-desc:430	A cartridge that stores 500 units of energy for beam guns.	
+N:item-desc:431	A sharp needle.	
+N:item-desc:432	A suit of special material that blocks chemical attacks. Weak against physical attacks.	
+N:item-desc:433	A holy robe that wards off evil curses.	
+N:item-desc:434	Full-body tights treated with secret magic. Highly resistant to all magic attacks, but next to useless against physical ones.	
+N:item-desc:435	Costume-like armor of a cartoon tree frog. It lightens the mood around it. For tiny demons.	
+N:item-desc:436	A costume that lets you dress up as Cait Sith or Nekomata.	
+N:item-desc:437	A costume of Raijin, the thunder god. Outstanding against electricity.	
+N:item-desc:438	Armor parts for support robots.	
+N:item-desc:439	Heat-resistant armor with a cooling system: a stronger version of a work fire suit.	
+N:item-desc:440	Costume-like armor of a seal. Prevents Chill.	
+N:item-desc:441	Armor made with plenty of insulators.	
+N:item-desc:442	Coffin-like armor that encloses the whole body, shaped like the torture device called the iron maiden.	
+N:item-desc:443	High-tech armor like a crustacean's shell. Injections of a special drug prevent Sleep.	
+N:item-desc:444	A bewitched cloak that cuts its wearer off from the material world. It nullifies physical attacks.	
+N:item-desc:445	A furisode that holds powerful fire magic.	
+N:item-desc:446	Armor parts for support robots. Its thickness gives high defense but also great weight, cutting the robot's evasion sharply.	
+N:item-desc:447	A Nankai full plate model painted with cinnabar red to resist evil.	
+N:item-desc:448	High-tech magic-resistant armor made by Nankai. Highly heat-resistant.	
+N:item-desc:449	Armor parts for support robots, made of adamantite, a light, hard, tough new material. It protects better than 32mm Composite.	
+N:item-desc:450	Full armor that holds a dragon's hidden power.	
+N:item-desc:451	Beautiful armor coated with sacred cinnabar red.	
+N:item-desc:452	Powered armor developed in secret before the Great Cataclysm. It runs on an ultra-small nuclear reactor. For women.	
+N:item-desc:453	Powerful full armor in which a dragon's power has bloomed.	
+N:item-desc:454	Armor parts for support robots. It softens electric attacks, which are deadly to robots.	
+N:item-desc:455	Powered armor developed in secret before the Great Cataclysm. It runs on an ultra-small nuclear reactor. For men.	
+N:item-desc:456	Armor parts for support robots. Spells are written all over it, and magic treatment strengthens its defense.	
+N:item-desc:457	Wraps itself in bird feathers and guards with a spiritual field.	
+N:item-desc:458	Full armor brought up out of the abyss.	
+N:item-desc:459	The ultimate full-body armor, the pinnacle of cybernetic technology.	
+N:item-desc:460	High-tech armor sealed with holy spells that ward off evil.	
+N:item-desc:461	Full armor granted by a demonic god.	
+N:item-desc:462	Full armor granted by Lord Masakado.	
+N:item-desc:463	Full armor under the protection of an ancient Chinese emperor.	
+N:item-desc:464	Full armor with the power of the god of war.	
+N:item-desc:465	The ultimate gear, holding every Amatsukami's will to victory.	
+N:item-desc:466	Dummy.	
+N:item-desc:467	Dummy.	
+N:item-desc:468	A bare skull.	
+N:item-desc:469	The shoddy tin helmet orcs wear.	
+N:item-desc:470	A protector for the head. Better than nothing.	
+N:item-desc:471	A cursed mask made from the skin of a human face.	
+N:item-desc:472	A protector for the head.	
+N:item-desc:473	A small hat fairies wear.	
+N:item-desc:474	Rabbit ears strengthened with metal plates. For women.	
+N:item-desc:475	A helmet used by the US military before the Great Cataclysm.	
+N:item-desc:476	A spiked beast collar charged with demonic power.	
+N:item-desc:477	A motorcycle helmet. Fragile, but it protects well.	
+N:item-desc:478	A light, tough full-face mask of hardened plastic. It gives you confidence.	
+N:item-desc:479	Horse-head headgear.	
+N:item-desc:480	An eerie rubber mask.	
+N:item-desc:481	A magic helm about the size a child could wear.	
+N:item-desc:482	A helmet with a face guard. It limits your view but surely raises defense. For those who value their face.	
+N:item-desc:483	A huge helm of stone.	
+N:item-desc:484	A headband (?) wrapped in the air of hell. It fires you up.	
+N:item-desc:485	A full-face mask for beasts, shaped like a demon beast.	
+N:item-desc:486	A light, tough helmet made by Rapide.	
+N:item-desc:487	A helmet with horns.	
+N:item-desc:488	A helmet made by Arai, shaped like an eerie skull.	
+N:item-desc:489	An Iron Bunny with stronger defense.	
+N:item-desc:490	Headgear of special alloy.	
+N:item-desc:491	Cat ears. Good for magic defense and evasion.	
+N:item-desc:492	An ornate metal helmet shaped like a crown.	
+N:item-desc:493	The trademark of goblins and trolls: a red pointed cap that holds magic power.	
+N:item-desc:494	A huge helmet for giants.	
+N:item-desc:495	A laughing, eerie mask that wards off magic.	
+N:item-desc:496	A full-face iron mask. Its drawback is a poor view.	
+N:item-desc:497	A full-face mask for beasts, shaped like a gargoyle.	
+N:item-desc:498	A helm for horses, but other demon beasts can wear it too.	
+N:item-desc:499	A mask shaped like the face of Death.	
+N:item-desc:500	The death mask of a baby. It softens the hearts of those who see it.	
+N:item-desc:501	A full-face mask for giants. Its expression is somehow sad.	
+N:item-desc:502	A full-face mask for beasts, shaped like a dragon.	
+N:item-desc:503	Lets you use all kinds of evil-eye special attacks.	
+N:item-desc:504	A helmet with a special device built in that steadies the mind.	
+N:item-desc:505	A helmet for angels. It seems to give off a halo.	
+N:item-desc:506	An ugly mask with the face of a fish-man. A full-face mask for beasts.	
+N:item-desc:507	The helmet of the warriors of Valhalla, the god Odin's realm.	
+N:item-desc:508	Head armor for demon beasts. Its shining mane raises Charisma.	
+N:item-desc:509	The head of the powered armor developed in secret before the Great Cataclysm. Its many sensors raise its wearer's chance of survival.	
+N:item-desc:510	A crown of thorns. It has high magic defense.	
+N:item-desc:511	A graceful helm with a feather crest.	
+N:item-desc:512	The plumed helmet of Hermes, god of wisdom. It gives superb evasion.	
+N:item-desc:513	A bewitched helm that plants deep fear in all who see it.	
+N:item-desc:514	The golden horned helm said to have been worn by the hero Gilgamesh.	
+N:item-desc:515	A somewhat over-ornate crown shaped like the sacred bird Suzaku.	
+N:item-desc:516	The head armor of Dainichi Nyorai.	
+N:item-desc:517	A helm blessed by the god Baal.	
+N:item-desc:518	A helm with the protection of Japan's Amatsukami.	
+N:item-desc:519	Dummy.	
+N:item-desc:520	Dummy.	
+N:item-desc:521	The uniform the Guardians wear, with a Venus talisman on it.	
+N:item-desc:522	A kind of rainwear from before the Great Cataclysm. It is rubber, so it doesn't conduct electricity.	
+N:item-desc:523	A short vest that keeps you warm and dry, fit even for living outdoors. Low defense.	
+N:item-desc:524	A sarashi with some resistance to magic and excellent bulletproofing: truly the ultimate sarashi.	
+N:item-desc:525	A motorcyclist's suit. It keeps out the cold.	
+N:item-desc:526	Camouflage fatigues made bulletproof. A fine piece of work.	
+N:item-desc:527	The small tunic fairies wear.	
+N:item-desc:528	Battle fatigues that also prove you are a Devil Buster.	
+N:item-desc:529	Stiff armor of tanned leather, light and tough.	
+N:item-desc:530	Armor for small humanoid demons.	
+N:item-desc:531	A bulletproof jacket.	
+N:item-desc:532	Devil Buster battle fatigues from an era ago. A vintage item.	
+N:item-desc:533	More bulletproof, and it holds up against blades too.	
+N:item-desc:534	Small armor made for goblins.	
+N:item-desc:535	Bird feathers that raise magic defense.	
+N:item-desc:536	Armor for officers of the Baal Cult.	
+N:item-desc:537	Small armor lovingly crafted by dwarves.	
+N:item-desc:538	Snazzy armor with riveted shoulder pads.	
+N:item-desc:539	A garish happi coat with a karajishi lion on the back. Oddly protective.	
+N:item-desc:540	A cute leotard for little fairies.	
+N:item-desc:541	Chain mail for the modern age, made of ceramic.	
+N:item-desc:542	A dress patterned like swallowtail wings.	
+N:item-desc:543	Lightweight high-cut body armor. By design, best worn by women.	
+N:item-desc:544	A celestial robe with a beautiful moth-wing pattern.	
+N:item-desc:545	Heavy armor covered with spikes.	
+N:item-desc:546	Armor for horses. It protects well, but its weight slows movement.	
+N:item-desc:547	Anti-evil clothing with a bit of a reggae feel and a strong smell.	
+N:item-desc:548	Every beautiful rose has its thorns.	
+N:item-desc:549	Light, tough armor that makes the most of a new material. Heat-resistant.	
+N:item-desc:550	A covering for beasts made of linked bronze scales.	
+N:item-desc:551	A women's suit with a short skirt and a close fit, but in fact bulletproof, heat-proof wear made lavishly of ceramic fiber.	
+N:item-desc:552	Wings dyed with enemy blood, their magic power raised.	
+N:item-desc:553	Heavy armor built for defense.	
+N:item-desc:554	Devil Buster battle fatigues from an era ago. A vintage item.	
+N:item-desc:555	A covering for beasts made of linked steel scales.	
+N:item-desc:556	A burial robe. Its wearer no longer feels Fear.	
+N:item-desc:557	Leather armor for little fairies that draws out magic power by binding its wearer tight.	
+N:item-desc:558	A Japanese cuirass, said to have been worn by a certain master swordsman. Its middle bears a mark as if gouged out.	
+N:item-desc:559	Armor for horses. Tougher and heavier still than Iron Barding.	
+N:item-desc:560	Flashy shoulder armor of leather over steel, studded with rivets.	
+N:item-desc:561	A fairy's dress. It raises Charisma.	
+N:item-desc:562	Bulletproof wear of special alloy.	
+N:item-desc:563	High technology joined to the living body...	
+N:item-desc:564	Women's armor with a sinister look.	
+N:item-desc:565	Demon-world armor decorated with reliefs of many faces.	
+N:item-desc:566	Light, tough, layered shoulder armor of titanium alloy.	
+N:item-desc:567	A celestial robe that grants the fire element. It never freezes.	
+N:item-desc:568	Heavy, tough armor of steel.	
+N:item-desc:569	Great armor for nagas.	
+N:item-desc:570	Armor made of an ether body. Spirit demons can wear it.	
+N:item-desc:571	Heavy shoulder armor studded with spikes and rivets.	
+N:item-desc:572	A priest's robe of ceramic fiber, given magic protection.	
+N:item-desc:573	Magic women's clothing filled with the power of water spirits. Prevents Burn.	
+N:item-desc:574	Magic women's clothing filled with the power of air spirits.	
+N:item-desc:575	The body of the powered armor developed in secret before the Great Cataclysm.	
+N:item-desc:576	High-tech battle armor made by Nankai.	
+N:item-desc:577	The miasma of the demon world fixed in the shape of a robe.	
+N:item-desc:578	Raises an energy barrier around its wearer that neutralizes and reduces damage.	
+N:item-desc:579	Armor filled with demonic power.	
+N:item-desc:580	Feathers guarded by cosmic power.	
+N:item-desc:581	A covering for beasts made of linked silver scales.	
+N:item-desc:582	A goddess's celestial robe.	
+N:item-desc:583	It holds the power of hellfire.	
+N:item-desc:584	Women's armor made of dragon scales.	
+N:item-desc:585	Armor that can never be split.	
+N:item-desc:586	The fleece of a golden ram, said to hold strong healing magic.	
+N:item-desc:587	Gold-plated holy armor for horses.	
+N:item-desc:588	Armor filled with the power of the Kunitsukami.	
+N:item-desc:589	A covering for beasts made of linked gold scales.	
+N:item-desc:590	The garment of shining goddesses.	
+N:item-desc:591	Armor with an artificial intelligence, born of cybernetics and robotics.	
+N:item-desc:592	Magic battle garb made from the pelt of Byakko, the White Tiger.	
+N:item-desc:593	A covering for beasts made of linked scales charged with magic.	
+N:item-desc:594	Armor built from the very best of cybernetics and robotics.	
+N:item-desc:595	Armor filled with the heavenly power of the Danu.	
+N:item-desc:596	A giant's great armor. It has no special magic of its own, but armor this huge is strong enough as it is.	
+N:item-desc:597	The golden armor said to have been worn by the hero Gilgamesh.	
+N:item-desc:598	A cuirass blessed by the god Baal.	
+N:item-desc:599	Armor filled with the heavenly power of the Hebrew gods.	
+N:item-desc:600	Armor filled with the heavenly power of the Aesir.	
+N:item-desc:601	Chain mail with a strong bond to the Earth Mother.	
+N:item-desc:602	Armor of wondrous power, forged from the concentrated power of Japan's heaven.	
+N:item-desc:603	Filthy, smelly gauntlets a demon wore out.	
+N:item-desc:604	Thick synthetic leather gloves.	
+N:item-desc:605	Worn over the fist. It strengthens the fist and adds impact.	
+N:item-desc:606	Gloves small humanoids can use.	
+N:item-desc:607	Synthetic leather gloves issued to Devil Busters.	
+N:item-desc:608	A round iron shield.	
+N:item-desc:609	Woven of ceramic fiber, they far outdo ordinary work gloves.	
+N:item-desc:610	Called foxglove, but these are fairy gloves.	
+N:item-desc:611	A steel shield. Heavy, but it guards firmly.	
+N:item-desc:612	Fireproofed mittens. They reduce damage from fire spells and fire attacks.	
+N:item-desc:613	White gloves holding magic power, with a hexagram talisman.	
+N:item-desc:614	Gloves with cool titanium-alloy spikes.	
+N:item-desc:615	Gauntlets worn by medieval knights. An antique.	
+N:item-desc:616	Gauntlets covered in the scales of some unknown creature.	
+N:item-desc:617	Clawed gloves that raise attack power.	
+N:item-desc:618	Wings with a wind spell, made for evasion.	
+N:item-desc:619	Arm armor shaped like a monkey's arm.	
+N:item-desc:620	Huge leather gloves.	
+N:item-desc:621	Popular gauntlets with high-tech functions and decent performance.	
+N:item-desc:622	Gloves shaped like cat paws.	
+N:item-desc:623	Gloves holding the power of water spirits.	
+N:item-desc:624	Arm armor that boosts the arm's strength and quickness.	
+N:item-desc:625	Beautiful wings that raise Charisma.	
+N:item-desc:626	Arm armor that sends out radio waves(?) that neutralize mental attacks.	
+N:item-desc:627	Arm armor of special alloy.	
+N:item-desc:628	Gauntlets for demons, made in the demon world.	
+N:item-desc:629	High-performance combat gloves that make the most of cybernetics.	
+N:item-desc:630	Huge metal gloves.	
+N:item-desc:631	Bewitched gloves holding the power of chaos.	
+N:item-desc:632	A magic armlet from Norse myth.	
+N:item-desc:633	When worn, they become shining wings.	
+N:item-desc:634	Mysterious gloves that work divine feats.	
+N:item-desc:635	High-performance high-tech gauntlets made by Nankai.	
+N:item-desc:636	High-tech gloves full of all sorts of geeky functions, none of which has anything to do with the game.	
+N:item-desc:637	Luxurious gauntlets forged from the fires of hell.	
+N:item-desc:638	The ultimate wings, which let you dodge at high speed.	
+N:item-desc:639	The arm parts of the powered armor developed in secret before the Great Cataclysm.	
+N:item-desc:640	Gloves holding uncanny magic. Only the inhuman can wear them.	
+N:item-desc:641	Arm armor wrapped in dragon energy. It boosts its wearer's attack power.	
+N:item-desc:642	The gauntlets of Valkyrie, the war goddess who rides the skies.	
+N:item-desc:643	Death's gauntlets. Their wearer can no longer be put in Bind.	
+N:item-desc:644	The burning hand of the fire god Agni, which grants resistance to fire.	
+N:item-desc:645	Gauntlets blessed by the god Baal.	
+N:item-desc:646	The golden gauntlets said to have been worn by the hero Gilgamesh.	
+N:item-desc:647	Gauntlets holding heavenly power from the Amatsukami.	
+N:item-desc:648	Gauntlets modeled on the god Nuada's artificial hand. The god's own power is said to dwell in them.	
+N:item-desc:649	Sandals with a device that squeaks when you step.	
+N:item-desc:650	Leather sandals.	
+N:item-desc:651	Boots made for small fairies and earth spirits, with a little magic defense.	
+N:item-desc:652	Thick synthetic leather boots.	
+N:item-desc:653	A beefed-up version of a building site's rubber boots, insulated against electricity!!	
+N:item-desc:654	Tough synthetic leather boots that hold up anywhere, with an anti-magic talisman logo.	
+N:item-desc:655	Synthetic leather boots issued to Devil Busters.	
+N:item-desc:656	Horseshoes heavy with lead. They protect well and resist magic, but they're heavy.	
+N:item-desc:657	Boots of ether, for spirits.	
+N:item-desc:658	Battle boots reinforced with metal plates.	
+N:item-desc:659	A bird's talons, always stained with blood.	
+N:item-desc:660	Four-legged boots for beasts, holding wild power.	
+N:item-desc:661	Armor for a serpent's tail, modeled on a rattlesnake's. Shaking the tail makes a sound that threatens and cows the enemy.	
+N:item-desc:662	Magic boots that fairies wear.	
+N:item-desc:663	Gear for a tail, guarded by scales.	
+N:item-desc:664	Huge shoes covered in coarse hair.	
+N:item-desc:665	An eagle's talons. They raise attack power.	
+N:item-desc:666	Battle boots with boosters for sudden acceleration.	
+N:item-desc:667	Living boots. They release a stimulant when they sense danger, and feed on their wearer's sweat and waste.	
+N:item-desc:668	Women's shoes with emergency boosters in the heels.	
+N:item-desc:669	Huge iron geta. They do protect.	
+N:item-desc:670	Four-legged boots of strong magic, protected by the four directions.	
+N:item-desc:671	High-tech boots made by TAKAI.	
+N:item-desc:672	Spiked horseshoes of heavy metal. They raise attack power.	
+N:item-desc:673	Armor for a serpent's tail, made of linked steel flakes.	
+N:item-desc:674	Special assassin's boots with a blade that comes out of the toe.	
+N:item-desc:675	Four-legged boots that grant a lion's power.	
+N:item-desc:676	Gaiters with the magic to let you run as if flying.	
+N:item-desc:677	Jet Boots with more power, boasting explosive acceleration.	
+N:item-desc:678	Magic four-legged boots that fit the feet of any beast.	
+N:item-desc:679	High heels with bewitching allure.	
+N:item-desc:680	Armor for a serpent's tail, tipped with a sharp piton.	
+N:item-desc:681	Huge boots made for the late Fiend Boo.	
+N:item-desc:682	They read motor-nerve pulses to move, greatly improving their wearer's agility.	
+N:item-desc:683	Armor with feathers charged with magic that cancels force spells.	
+N:item-desc:684	High-strength boots reinforced with special-alloy plates. Even Ganesha couldn't crush them. Named for Vidar, son of the god Odin, who owned sturdy magic shoes.	
+N:item-desc:685	Beautiful pumps that dodge enemy attacks as if dancing.	
+N:item-desc:686	Sturdy, well-fitting horseshoes that let you run as if racing across the sky.	
+N:item-desc:687	Fine four-legged boots that draw out the power of beasts.	
+N:item-desc:688	Talons of the fire element that give resistance to fire.	
+N:item-desc:689	Boots made of an astral body, for spirits.	
+N:item-desc:690	Heavy boots for demons, made in the demon world.	
+N:item-desc:691	Beautiful sandals that borrow the power of the great shrine-maiden queen.	
+N:item-desc:692	Armor for a tail that strikes as if a single sweep raised a hurricane.	
+N:item-desc:693	The ultimate horseshoes, praised as racing through time itself.	
+N:item-desc:694	Gear for a dragon's tail. It raises attack power but is very heavy.	
+N:item-desc:695	Boots driven with tremendous force by a built-in engine.	
+N:item-desc:696	Large four-legged boots made for dragons.	
+N:item-desc:697	The leg parts of the powered armor developed in secret before the Great Cataclysm.	
+N:item-desc:698	Grants the power of a gryphon's mighty talons.	
+N:item-desc:699	Sandals with the protection of Hermes.	
+N:item-desc:700	Giant boots for stomping.	
+N:item-desc:701	Strong four-legged boots under the protection of the earth.	
+N:item-desc:702	Boots a fiend wore for years, soaked with its demonic air.	
+N:item-desc:703	The golden greaves said to have been worn by the hero Gilgamesh.	
+N:item-desc:704	Leg armor blessed by the god Baal.	
+N:item-desc:705	Divine greaves with the protection of the Amatsukami that let you move like a gale.	
+N:item-desc:706	Leg armor as sturdy as a fortress, but terribly heavy.	
+N:item-desc:707	A protective charm. It guards you from evil illusions.	
+N:item-desc:708	One of the Three Sacred Treasures. It restores HP automatically.	
+N:item-desc:709	One of the Three Sacred Treasures. It guards against illusions, Panic and the like, reflects evil and shows the truth.	
+N:item-desc:710	A cross with beads. With the protection of the Holy Mother and the Lord, you can overcome Fear.	
+N:item-desc:711	Lets you wield magic that wards off evil. It wards off illusions.	
+N:item-desc:712	A charm holding the power of darkness. You can no longer feel happiness.	
+N:item-desc:713	A powerful talisman that lets you avoid Bind.	
+N:item-desc:714	Holds magic that reflects a spell once. It raises Willpower.	
+N:item-desc:715	Sugawara no Michizane's power brings you success in your studies.	
+N:item-desc:716	A silver wristwatch with a little magic power.	
+N:item-desc:717	Holds magic that drives off the wicked.	
+N:item-desc:718	Your father's wristwatch.	
+N:item-desc:719	The ring Hayasaka bought for her.	
+N:item-desc:720	A bracelet shaped like a snake biting its own tail.	
+N:item-desc:721	Holds the magic of quickness.	
+N:item-desc:722	Earrings holding protective magic.	
+N:item-desc:723	A pendant holding the power to drive off evil.	
+N:item-desc:724	Not used.	
+N:item-desc:725	The protection of Hariti.	
+N:item-desc:726	A dragon's jewel of strong magic that restores HP.	
+N:item-desc:727	A team of bit balls that automatically gives attack support from behind.	
+N:item-desc:728	A team of bit balls that shield and protect you.	
+N:item-desc:729	A team of spiritual plasma that raises a magic barrier.	
+N:item-desc:730	An option for robots. It improves the accuracy of gun attacks.	
+N:item-desc:731	Not used.	
+N:item-desc:732	An option for robots: an automatic repair unit. It slowly restores damage taken.	
+N:item-desc:733	A cutter for Newton, fitted to his legs.	
+N:item-desc:734	A katana with a blade about 40 cm long, developed for Devil Busters.	
+N:item-desc:735	A high-tech weapon: the tip of the club heats up electrically.	
+N:item-desc:736	A long-bladed combat knife developed for Devil Busters.	
+N:item-desc:737	An extra-large jackknife.	
+N:item-desc:738	A painful-looking whip with thorns.	
+N:item-desc:739	A whip made from a bicycle chain.	
+N:item-desc:740	Baal's mightiest weapon.	
+N:item-desc:741	Astarte's mightiest spear.	
+N:item-desc:742	A spear of the underworld.	
+N:item-desc:743	Tammuz's shears.	
+N:item-desc:744	A laser gun for Newton.	
+N:skill-desc:0	None	
+N:skill-desc:1	An attack with a sword	
+N:skill-desc:2	A bare-handed attack	
+N:skill-desc:3	A handgun	
+N:skill-desc:4	A machine gun	
+N:skill-desc:5	A pouncing attack	
+N:skill-desc:6	A blow with a blunt weapon	
+N:skill-desc:7	A piercing thrust	
+N:skill-desc:8	A lash with a whip	
+N:skill-desc:9	A blast from a shotgun	
+N:skill-desc:10	A shot from a laser gun	
+N:skill-desc:11	Attack 11	
+N:skill-desc:12	Attack 12	
+N:skill-desc:13	Attack 13	
+N:skill-desc:14	Attack 14	
+N:skill-desc:15	Attack 15	
+N:skill-desc:16	A small fireball{x8197} strikes one enemy	
+N:skill-desc:17	Blazing balls of fire{x8197} sear one enemy	
+N:skill-desc:18	Scorching fireballs{x8197} burn one enemy	
+N:skill-desc:19	A giant pillar of fire{x8197} rises and burns one enemy to nothing	
+N:skill-desc:20	Small fireballs{x8197} attack a group of enemies	
+N:skill-desc:21	Searing orbs of fire{x8197} burst in the midst of a group of enemies	
+N:skill-desc:22	A scorching blast of fire{x8197} damages several enemies	
+N:skill-desc:23	A carpet of fire{x8197} keeps burning the enemy until the battle ends	
+N:skill-desc:24	Forms a bullet of wind{x8197} and focuses the attack on one enemy	
+N:skill-desc:25	Forms a blade of wind{x8197} that cuts one enemy to pieces	
+N:skill-desc:26	A cannonball of wind{x8197}, so to speak: a mighty shock wave strikes one enemy	
+N:skill-desc:27	A wind that pierces all{x8197} damages the enemies on screen	
+N:skill-desc:28	A rending wind{x8197} cuts several enemies to pieces	
+N:skill-desc:29	Dancing swords of wind{x8197} cut several enemies to pieces	
+N:skill-desc:30	A rending storm wind{x8197} falls upon several enemies	
+N:skill-desc:31	A small explosion{x8197} attacks a few enemies	
+N:skill-desc:32	Explosion magic{x8197} damages several enemies	
+N:skill-desc:33	A great explosion{x8197} goes off in the midst of the enemy	
+N:skill-desc:34	A colossal explosion{x8197} mows down every enemy	
+N:skill-desc:35	A small lightning bolt{x8197} strikes one enemy	
+N:skill-desc:36	An electric attack{x8197} on one enemy	
+N:skill-desc:37	A great bolt of lightning{x8197} focused on one enemy	
+N:skill-desc:38	Unthinkable lightning{x8197} concentrated on one enemy	
+N:skill-desc:39	A weak, spreading shock{x8197} strikes several enemies	
+N:skill-desc:40	A spreading shock{x8197} attacks several enemies	
+N:skill-desc:41	Strong lightning strikes{x8197} fall on all the enemies	
+N:skill-desc:42	A weak chill{x8197} rapidly drains the heat from one enemy's body	
+N:skill-desc:43	The power of cold{x8197} strikes one enemy and inflicts Chill	
+N:skill-desc:44	Strong cold power{x8197}, focused on one enemy, inflicts Chill	
+N:skill-desc:45	Ultra-intense cold{x8197}, focused on one enemy, inflicts Frozen in an instant	
+N:skill-desc:46	A spreading chill{x8197} makes an ice attack on several enemies	
+N:skill-desc:47	Cold that wraps the area{x8197} inflicts Chill on several enemies	
+N:skill-desc:48	Fierce cold{x8197} sweeps all the enemies and inflicts Chill	
+N:skill-desc:49	Damages evil beings{x8197} with holy power	
+N:skill-desc:50	Destroys evil beings{x8197} with holy power	
+N:skill-desc:51	Destroys many evil beings{x8197} with strong holy power	
+N:skill-desc:52	Divine power{x8197} brings heaven's punishment down on one enemy	
+N:skill-desc:53	Wider divine power{x8197} brings heaven's punishment down on many enemies	
+N:skill-desc:54	Absolute divine power{x8197} brings heaven's great punishment down on many enemies	
+N:skill-desc:55	All-reaching divine might{x8197} brings heaven's punishment down on every enemy	
+N:skill-desc:56	Cancels holy magic{x8197} with a dark barrier	
+N:skill-desc:57	Makes the target Happy	
+N:skill-desc:58	Magic that inflicts Panic	
+N:skill-desc:59	Inflicts Sleep{x8197} on several enemies	
+N:skill-desc:60	Inflicts Sleep{x8197} on one enemy	
+N:skill-desc:61	Magic that inflicts Charm	
+N:skill-desc:62	Magic that steals MP	
+N:skill-desc:63	Inflicts Mute{x8197}, sealing magic	
+N:skill-desc:64	Inflicts Bind	
+N:skill-desc:65	Inflicts Bind on many	
+N:skill-desc:66	Inflicts Hallucination{x8197} on the enemy	
+N:skill-desc:67	Turns stolen HP into MP	
+N:skill-desc:68	Inflicts Fear and damage	
+N:skill-desc:69	Inflicts Fear and damage{x8197} on many	
+N:skill-desc:70	Curses one enemy to death	
+N:skill-desc:71	A death curse{x8197} on several enemies at once	
+N:skill-desc:72	Inflicts Curse and damage	
+N:skill-desc:73	Inflicts Curse and damage{x8197} on many	
+N:skill-desc:74	Turns one enemy to Stone	
+N:skill-desc:75	Makes a demon leave	
+N:skill-desc:76	Makes demons leave at once	
+N:skill-desc:77	Makes a wind barrier{x8197} that cancels shooting attacks	
+N:skill-desc:78	Cancels electric magic{x8197} on the field	
+N:skill-desc:79	Lowers the enemy's Attack	
+N:skill-desc:80	Lowers the enemy's Hit	
+N:skill-desc:81	Lowers the enemy's Defense	
+N:skill-desc:82	Lowers the enemy's Magic	
+N:skill-desc:83	Raises Attack	
+N:skill-desc:84	Raises Hit	
+N:skill-desc:85	Raises Defense	
+N:skill-desc:86	Raises Magic	
+N:skill-desc:87	Nullifies magic on one{x8197}: a barrier where no magic can be cast and all magic is canceled	
+N:skill-desc:88	Cancels -kaja and -nda{x8197} effects: a barrier break cast on all	
+N:skill-desc:89	Wards off black magic{x8197} and curses: a great barrier cast on all	
+N:skill-desc:90	Cancels every attack{x8197}: a barrier cast on one person	
+N:skill-desc:91	Reflects magic attacks{x8197}: makes a barrier on one person	
+N:skill-desc:92	Reflects physical attacks{x8197}: makes a barrier on one person	
+N:skill-desc:93	Inflicts Blind{x8197}, shutting the target in darkness	
+N:skill-desc:94	Makes the user invisible{x8197}, so attacks rarely hit	
+N:skill-desc:95	Makes an illusory double{x8197} for the enemy to attack	
+N:skill-desc:96	Inflicts Panic{x8197} on many enemies	
+N:skill-desc:97	Dispels all Hallucination	
+N:skill-desc:98	Opens a black hole{x8197} that cancels projectiles and magic	
+N:skill-desc:99	Heals one person a little	
+N:skill-desc:100	Heals one person	
+N:skill-desc:101	Heals one person greatly	
+N:skill-desc:102	Fully heals one person	
+N:skill-desc:103	Healing and curing magic{x8197} that cures mental ailments, Poison, Paralyze and Stun, and restores HP	
+N:skill-desc:104	Heals everyone a little	
+N:skill-desc:105	Heals everyone	
+N:skill-desc:106	Heals everyone greatly	
+N:skill-desc:107	Fully heals everyone	
+N:skill-desc:108	Cures Poison	
+N:skill-desc:109	Cures Paralyze	
+N:skill-desc:110	Saves one turned to Stone	
+N:skill-desc:111	Frees from every Curse	
+N:skill-desc:112	Revives one who is Dying	
+N:skill-desc:113	Pulls one back from death	
+N:skill-desc:114	Curses the enemy to death{x8197} at the cost of the caster's soul	
+N:skill-desc:115	Brings one to their senses	
+N:skill-desc:116	Brings all to their senses	
+N:skill-desc:117	Gives magic power{x8197} to another	
+N:skill-desc:118	Lifts Mute{x8197}, freeing sealed magic	
+N:skill-desc:119	Frees from Bind	
+N:skill-desc:120	Demons stop noticing you	
+N:skill-desc:121	Teleports to the entrance{x8197} of the labyrinth	
+N:skill-desc:122	Teleports to a terminal	
+N:skill-desc:123	Flees the battlefield	
+N:skill-desc:124	Cures seven ailments{x8197}: Frozen, Burn, Shock, Suffocate, Stone, Poison and Paralyze	
+N:skill-desc:125	Summons one demon	
+N:skill-desc:126	An elbow strike	
+N:skill-desc:127	A knee kick	
+N:skill-desc:128	A thrusting attack	
+N:skill-desc:129	A two-hit technique	
+N:skill-desc:130	Knocks away a foe's weapon	
+N:skill-desc:131	A fierce blow{x8197} that could split rock	
+N:skill-desc:132	Slashes again and again{x8197}: a rough move that deals damage many times	
+N:skill-desc:133	Slashes three times{x8197}, a form of swordplay	
+N:skill-desc:134	A great cross-shaped slash{x8197} that deals heavy damage	
+N:skill-desc:135	A deadly sword stroke{x8197} unleashed to deliver the final blow	
+N:skill-desc:136	A song to make all Happy	
+N:skill-desc:137	A crazed song{x8197} that throws everyone into Panic	
+N:skill-desc:138	A song that lulls all{x8197} into peaceful Sleep	
+N:skill-desc:139	An unbearable song{x8197}, exquisitely and endlessly off-key	
+N:skill-desc:140	A bewitching song{x8197} that inflicts Charm on everyone	
+N:skill-desc:141	A barrier of fire{x8197} that cancels ice attacks	
+N:skill-desc:142	Breathes fire	
+N:skill-desc:143	Sets itself ablaze{x8197} and rams the enemy	
+N:skill-desc:144	Breathes fierce fire	
+N:skill-desc:145	Spins the sword{x8197}, dealing damage several times	
+N:skill-desc:146	Swift movement{x8197} makes it possible to strike at range	
+N:skill-desc:147	A graceful sword flurry{x8197}, as if dancing	
+N:skill-desc:148	Uncanny sword moves{x8197} inflict Panic	
+N:skill-desc:149	Cuts up, then back down{x8197}, dealing damage twice	
+N:skill-desc:150	Spins at high speed{x8197}, slashing the enemy again and again, but it wears the user out badly	
+N:skill-desc:151	Deals heavy damage{x8197}, but the user is hurt too	
+N:skill-desc:152	Lulls the enemy to sleep{x8197} with its moves, then cuts in while they nod off	
+N:skill-desc:153	Fills the sword with ki{x8197}, turning wind into a blade that strikes several distant enemies	
+N:skill-desc:154	A fierce downward blow{x8197} with all one's strength	
+N:skill-desc:155	Curses the sword{x8197} to drain HP from the enemy's blood	
+N:skill-desc:156	A sword stroke full of ki{x8197}, like a crouching dragon leaping into the air	
+N:skill-desc:157	A sword stroke full of ki{x8197}, like a soaring dragon diving on the earth	
+N:skill-desc:158	Slams a fire elemental	
+N:skill-desc:159	Slams a thunder elemental	
+N:skill-desc:160	Makes a demon leave	
+N:skill-desc:161	Slams an ice elemental	
+N:skill-desc:162	Slams a holy elemental	
+N:skill-desc:163	Slams a dark elemental	
+N:skill-desc:164	Charms a demon	
+N:skill-desc:165	Erases a demon{x8197} from this world	
+N:skill-desc:166	Drains HP by touch	
+N:skill-desc:167	Attacks and inflicts Panic{x8197} with a cursed glare	
+N:skill-desc:168	Inflicts Charm{x8197} with a cursed glare	
+N:skill-desc:169	Inflicts Fear on all{x8197} by spitting dreadful curses	
+N:skill-desc:170	Words that defile the gods{x8197} damage MP and even throw the mind into Panic	
+N:skill-desc:171	Attacks and inflicts Panic{x8197} with a cursed glare	
+N:skill-desc:172	Eerie laughter{x8197} sends the target on a bad High	
+N:skill-desc:173	Possesses the target{x8197} and controls them	
+N:skill-desc:174	Drains much HP by touch	
+N:skill-desc:175	Inflicts Paralyze{x8197} with a cursed glare	
+N:skill-desc:176	Drains MP{x8197} with an outstretched palm	
+N:skill-desc:177	Drains much HP{x8197} by sucking blood	
+N:skill-desc:178	Steals EXP with a kiss	
+N:skill-desc:179	Steals EXP with a kiss	
+N:skill-desc:180	Inflicts Stone{x8197} with a cursed glare	
+N:skill-desc:181	Steals EXP{x8197} with an eerie smile	
+N:skill-desc:182	Drains much HP from afar	
+N:skill-desc:183	Inflicts Fear{x8197} with a menacing growl	
+N:skill-desc:184	Bites for painful damage	
+N:skill-desc:185	An attack with claws	
+N:skill-desc:186	A reckless body slam	
+N:skill-desc:187	Inflicts Fear on all{x8197} with a dreadful howl	
+N:skill-desc:188	Inflicts Bind on all{x8197} with a dreadful howl	
+N:skill-desc:189	Each one's own deadly move	
+N:skill-desc:190	Throws sand in the eyes{x8197} so the target can't see	
+N:skill-desc:191	Fires a poisoned needle	
+N:skill-desc:192	Fires countless needles	
+N:skill-desc:193	Fires a paralytic needle	
+N:skill-desc:194	An electric discharge	
+N:skill-desc:195	A barrier of water{x8197} that cancels fire attacks	
+N:skill-desc:196	Raises one ally's Defense	
+N:skill-desc:197	Raises two allies' Defense	
+N:skill-desc:198	A wide, sweeping swing{x8197} that hits four enemies	
+N:skill-desc:199	Stands ready to counter{x8197} sword attacks	
+N:skill-desc:200	A reckless, all-out attack	
+N:skill-desc:201	Spins the sword{x8197}, aiming for several hits	
+N:skill-desc:202	Inflicts Panic on all{x8197} with a crazed scream	
+N:skill-desc:203	Goes Berserk at will	
+N:skill-desc:204	A fierce headbutt	
+N:skill-desc:205	Crushes the enemy{x8197} under its huge body	
+N:skill-desc:206	Leaps among the enemy{x8197} and runs wild	
+N:skill-desc:207	A sweeping tail attack	
+N:skill-desc:208	Two hits with sharp talons	
+N:skill-desc:209	Wind from fierce wingbeats	
+N:skill-desc:210	Wind from mighty wingbeats	
+N:skill-desc:211	Rapid cat punches{x8197} with a snap of the wrist	
+N:skill-desc:212	Rolls over{x8197} for a flurry of cat kicks	
+N:skill-desc:213	An all-out karate chop	
+N:skill-desc:214	Strikes with the palm heel	
+N:skill-desc:215	An HP recovery method{x8197} like qigong	
+N:skill-desc:216	A barrage of sumo slaps	
+N:skill-desc:217	A ki strike{x8197} that can hit even distant enemies and sometimes inflicts Stun	
+N:skill-desc:218	Pins the enemy's shadow{x8197} with a wedge, a spell that stops it moving	
+N:skill-desc:219	Slashes the enemy's shadow{x8197} to damage MP	
+N:skill-desc:220	Yin ki hits a distant foe	
+N:skill-desc:221	Yang ki hits a distant foe	
+N:skill-desc:222	Toxic sake breath{x8197} that gets the target drunk	
+N:skill-desc:223	Bites to inflict Poison	
+N:skill-desc:224	Breathes fog{x8197} so the target can't see	
+N:skill-desc:225	Claws to inflict Poison	
+N:skill-desc:226	Bites to inflict Paralyze	
+N:skill-desc:227	Exhales a poisonous breath	
+N:skill-desc:228	Claws to inflict Paralyze	
+N:skill-desc:229	Bites to inflict Stone	
+N:skill-desc:230	Sprays ultra-cold gas	
+N:skill-desc:231	Breath that inflicts Chill	
+N:skill-desc:232	A merry dance{x8197} that makes everyone Happy	
+N:skill-desc:233	A lively dance{x8197} that draws everyone in	
+N:skill-desc:234	Packs ki into a pebble{x8197} and hurls it at the target	
+N:skill-desc:235	An alluring dance{x8197} that inflicts Charm on many	
+N:skill-desc:236	A frenzied dance{x8197} that drives the enemy to death	
+N:skill-desc:237	Wanders around aimlessly	
+N:skill-desc:238	Gives a warning	
+N:skill-desc:239	Escapes in an instant	
+N:skill-desc:240	Withdraws from the battle	
+N:skill-desc:241	Calls an ally	
+N:skill-desc:242	Blows itself up{x8197} to damage the enemy	
+N:skill-desc:243	Splits to multiply	
+N:skill-desc:244	Zombifies its allies{x8197} to fight with an undying legion	
+N:skill-desc:245	Strikes back with a shock{x8197} when attacked	
+N:skill-desc:246	Footprints that carry fear	
+N:skill-desc:247	Throws a concealed grenade	
+N:skill-desc:248	A mental attack{x8197} that damages MP	
+N:skill-desc:249	Shoots thread{x8197} to stop the target moving	
+N:skill-desc:250	Auto-recovers its own HP	
+N:skill-desc:251	Plants a Preta Orb{x8197} in the enemy to drain HP	
+N:skill-desc:252	Falls into Panic by itself	
+N:skill-desc:253	Eerie laughter{x8197} that wounds the mind and drains MP	
+N:skill-desc:254	Nothing in particular	
+N:skill-desc:255	Nothing in particular	
+N:skill-desc:256	Nothing in particular	
+N:skill-desc:257	A tornado	
+N:skill-desc:258	Fast-spinning water{x8197} cuts the enemy	
+N:skill-desc:259	Brings all to their senses	
+N:skill-desc:260	A swift sword stroke{x8197} that traces a crescent moon	
+N:skill-desc:261	A gale of wingbeats{x8197} swirling with flames	
+N:skill-desc:262	A spirit-made magic arrow	
+N:skill-desc:263	A spirit-made magic arrow{x8197} that brings deep Sleep	
+N:skill-desc:264	A spirit-made arrow{x8197} of crimson flame	
+N:skill-desc:265	A spirit-made holy arrow	
+N:skill-desc:266	A spirit-made arrow{x8197} of great power	
+N:skill-desc:267	A magic arrow{x8197} charged with a deadly curse	
+N:skill-desc:268	A magic arrow of Charm	
+N:skill-desc:269	Nothing in particular	
+N:skill-desc:270	Merges to raise HP and MP	
+N:skill-desc:271	Vanishes from sight{x8197}, so attacks miss	
+N:skill-desc:272	Drains HP{x8197} with a strong digestive acid	
+N:skill-desc:273	Lays a zombie curse	
+N:skill-desc:274	Bites with zombie poison	
+N:skill-desc:275	Magic bubbles{x8197} show illusions and steal HP	
+N:skill-desc:276	Sprays poison gas	
+N:skill-desc:277	Raises Evade	
+N:skill-desc:278	Makes a double of itself	
+N:skill-desc:279	A whip that darts{x8197} like a snake	
+N:skill-desc:280	A whip that dances{x8197} like a snake	
+N:skill-desc:281	Bael's tongue attack	
+N:skill-desc:282	Damages MP	
+N:skill-desc:283	A mental attack{x8197} that inflicts Hallucination	
+N:skill-desc:284	Summons the Raptor Mort	
+N:skill-desc:285	A rotting arrow of Venom	
+N:skill-desc:286	Turns healing magic{x8197} into damage	
+N:skill-desc:287	Damages two enemies	
+N:skill-desc:288	Damages all enemies	
+N:skill-desc:289	A fiery bite	
+N:skill-desc:290	Bursts into flame{x8197} to damage every enemy	
+N:skill-desc:291	Inflicts Charm on all men{x8197} with a smile	
+N:skill-desc:292	A sword of flame	
+N:skill-desc:293	A venomous tail strike	
+N:skill-desc:294	A lightning spear strike	
+N:skill-desc:295	A sword that kills{x8197} with one stroke	
+N:skill-desc:296	A deadly spear attack	
+N:skill-desc:297	Lightning from the heavens	
+N:skill-desc:298	The power of Amaterasu	
+N:skill-desc:299	Slashes with giant shears	
+N:skill-desc:300	A white dog's attack	
+N:skill-desc:301	A black dog's attack	
+N:skill-desc:302	A thorned whip	
+N:skill-desc:303	A golden hand{x8197} that turns all it touches to gold	
+N:skill-desc:304	Wind from wings{x8197} laden with unthinkable magic	
+N:skill-desc:305	Raises a sudden storm	
+N:skill-desc:306	Flames that steal HP	
+N:skill-desc:307	Steals MP{x8197} with the Holy King's Sword	
+N:skill-desc:308	Water pressure crushes{x8197} the target and inflicts Suffocate	

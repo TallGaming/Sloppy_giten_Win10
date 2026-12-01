@@ -1,0 +1,23 @@
+id	english	fit	status
+S:ms0100:0:0:0	Is there anything else I can do for you?{n}		draft
+S:ms0100:0:1:0	Welcome. What can I do for you?{n}		draft
+S:ms0100:0:2:0	It's all good stuff. Take your time and look around.{n}		draft
+S:ms0100:0:3:0	You don't seem to have anything we deal in.{n}		draft
+S:ms0100:0:4:0	So which one shall I buy off you?{n}		draft
+S:ms0100:0:5:0	...Um, it looks like you're short on money?{n}		draft
+S:ms0100:0:6:0	So this is what you're buying, correct?{n}		draft
+S:ms0100:0:7:0	You can't carry that many.{n}		draft
+S:ms0100:0:8:0	I really can't go that low.{n}		draft
+S:ms0100:0:9:0	Hmm, at that price... This much at least, I'd say.{n}		draft
+S:ms0100:0:10:0	All right! It's yours.{n}		draft
+S:ms0100:0:11:0	Thank you very much.{n}		draft
+S:ms0100:0:12:0	So this is what I'm taking off your hands, correct?{n}		draft
+S:ms0100:0:13:0	That's far too high.{n}...Couldn't you go a little lower?{n}		draft
+S:ms0100:0:14:0	That's a bit high.{n}...Could you come down to about this?{n}		draft
+S:ms0100:0:15:0	OK. I'll buy it at that price.{n}		draft
+S:ms0100:0:16:0	Thank you very much.{n}		draft
+S:ms0100:0:17:0	Oh... yes, that reminds me.{n}		draft
+S:ms0100:0:18:0	Thanks a bunch! Keep us in mind next time.{n}		draft
+S:ms0100:0:19:0	If you have anything else you don't need, bring it by.{n}		draft
+S:ms0100:0:20:0	Now, now, I can't make a living off window-shoppers.{n}		draft
+S:ms0100:0:21:0	It's nothing much, but please take this.{n}I hope it comes in handy.{n}		draft

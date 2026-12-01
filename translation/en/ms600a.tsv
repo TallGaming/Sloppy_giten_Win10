@@ -1,0 +1,256 @@
+id	english	fit	status
+S:ms600a:0:0:0	You didn't fall for my butt,{n}did ya?{n}		draft
+S:ms600a:0:1:0	Weird guy.{n}		draft
+S:ms600a:0:2:0	Sorry, I don't swing that way.{n}		draft
+S:ms600a:0:3:0	Just so ya know, my technique's no joke.{n}I'll take my sweet time with you, baby{xEB9F}{n}		draft
+S:ms600a:0:4:0	Do it more!{n}		draft
+S:ms600a:0:5:0	Good.{n}		draft
+S:ms600a:1:0:0	I don't even wanna see your face!{n}		draft
+S:ms600a:1:1:0	This guy really ticks me off!{n}		draft
+S:ms600a:1:2:0	Got somethin' to say?{n}		draft
+S:ms600a:1:3:0	Lower! Way lower!{n}		draft
+S:ms600a:1:4:0	All right, fine.{n}		draft
+S:ms600a:1:5:0	There's gonna be blood!{n}		draft
+S:ms600a:1:6:0	Forget the words. Show me the goods!{n}		draft
+S:ms600a:1:7:0	I like you!{n}		draft
+S:ms600a:1:8:0	You look like fun.{n}		draft
+S:ms600a:1:9:0	Don't get cocky!{n}		draft
+S:ms600a:1:10:0	Wh-why you!{n}		draft
+S:ms600a:1:11:0	I'll let ya off with this much for today.{n}		draft
+S:ms600a:1:12:0	Looks like we don't even register with this one!{n}		draft
+S:ms600a:1:13:0	Next time, you're done for!{n}		draft
+S:ms600a:1:14:0	Watch yourself on moonless nights!{n}		draft
+S:ms600a:1:15:0	Hold on.{n}You sayin' I'm too small to see?{n}		draft
+S:ms600a:1:16:0	Unforgivable!{n}		draft
+S:ms600a:1:17:0	Just 'cause you're big... 		draft
+S:ms600a:1:18:0	Don't push your luck!{n}		draft
+S:ms600a:1:19:0	You bastard!{n}		draft
+S:ms600a:1:20:0	Somethin' about you I don't trust.{n}		draft
+S:ms600a:1:21:0	Your eyes are laughin'!{n}		draft
+S:ms600a:1:22:0	Tch. What now?!{n}		draft
+S:ms600a:1:23:0	Hey, you really can't see me?{n}		draft
+S:ms600a:1:24:0	Hey! You! Yeah, you!{n}		draft
+S:ms600a:1:25:0	Now's my chance!{n}		draft
+S:ms600a:2:0:0	You're an eyesore!{n}		draft
+S:ms600a:2:1:0	You a Devil Buster?{n}		draft
+S:ms600a:2:2:0	Let me off, will ya?{n}		draft
+S:ms600a:2:3:0	Here, a present.{n}		draft
+S:ms600a:2:4:0	Don't ask the impossible.{n}		draft
+S:ms600a:2:5:0	Cheer up, huh?{n}		draft
+S:ms600a:2:6:0	Don't tell me... 		draft
+S:ms600a:2:7:0	Glad to hear it.{n}		draft
+S:ms600a:2:8:0	Please! 		draft
+S:ms600a:2:9:0	Just spare my life!{n}		draft
+S:ms600a:3:0:0	You feelin' it?{n}		draft
+S:ms600a:3:1:0	Let's dance!{n}		draft
+S:ms600a:3:2:0	You're no fun.{n}		draft
+S:ms600a:3:3:0	That's the best!{n}		draft
+S:ms600a:3:4:0	I win.{n}		draft
+S:ms600a:3:5:0	I lose.{n}		draft
+S:ms600a:3:6:0	You feelin' sick or somethin'?{n}		draft
+S:ms600a:3:7:0	You went and ruined my good mood.{n}		draft
+S:ms600a:3:8:0	Leave me alone.{n}		draft
+S:ms600a:4:0:0	Heh. Who're you?{n}		draft
+S:ms600a:4:1:0	Want me to join ya?{n}		draft
+S:ms600a:4:2:0	Well then, 		draft
+S:ms600a:4:3:0	So you're after my wallet, huh?{n}		draft
+S:ms600a:4:4:0	Aha!{n}		draft
+S:ms600a:4:5:0	See ya, boy!{n}		draft
+S:ms600a:4:6:0	Tell me what you want.{n}		draft
+S:ms600a:4:7:0	Name's 		draft
+S:ms600a:4:7:28	, seems like.{n}Good to meet ya.{n}		draft
+S:ms600a:4:8:0	Here, take this.{n}		draft
+S:ms600a:4:9:0	Sorry, but 		draft
+S:ms600a:4:10:0	Got nothin' on me right now.{n}		draft
+S:ms600a:4:11:0	In its place...{n}		draft
+S:ms600a:4:12:0	You gonna hand somethin' over?{n}		draft
+S:ms600a:4:13:0	Don't think you and me'd get along.{n}		draft
+S:ms600a:4:14:0	No way.{n}		draft
+S:ms600a:4:15:0	My bad.{n}		draft
+S:ms600a:4:16:0	What do you want?{n}		draft
+S:ms600a:4:17:0	You still want something?{n}		draft
+S:ms600a:4:18:0	Pretty convenient for you, huh.{n}		draft
+S:ms600a:4:19:0	I've had it with you.{n}		draft
+S:ms600a:4:20:0	Fine, whatever.{n}		draft
+S:ms600a:4:21:0	Guess I'll rough you up a little.{n}		draft
+S:ms600a:4:22:0	Naive!{n}		draft
+S:ms600a:4:23:0	What are you doing?!{n}		draft
+S:ms600a:4:24:0	Quit it!{n}		draft
+S:ms600a:4:25:0	Quit messin' around!{n}		draft
+S:ms600a:4:26:0	Nothin' to talk about.{n}		draft
+S:ms600a:4:27:0	Don't tell me you just{n}wanted to talk?{n}		draft
+S:ms600a:4:28:0	Try it if you can.{n}		draft
+S:ms600a:4:29:0	Damn it!{n}		draft
+S:ms600a:4:30:0	All right, I'll do what you say.{n}But no more rough stuff.{n}		draft
+S:ms600a:4:31:0	You'll regret this!{n}		draft
+S:ms600a:4:32:0	Thanks, pal.{n}		draft
+S:ms600a:4:33:0	But 		draft
+S:ms600a:4:34:0	I'll tell ya.{n}		draft
+S:ms600a:4:35:0	Something good... 		draft
+S:ms600a:4:36:0	Lame!{n}		draft
+S:ms600a:4:37:0	Looks like one of my buddies is with you.{n}		draft
+S:ms600a:4:38:0	My buddy looks to be in bad shape.{n}		draft
+S:ms600a:4:39:0	Damn it! My buddy!!{n}		draft
+S:ms600a:4:40:0	I won't forgive this!{n}		draft
+S:ms600a:4:41:0	I'll fix 'em up.{n}		draft
+S:ms600a:4:42:0	Take proper care of 'em.{n}		draft
+S:ms600a:4:43:0	Say hi to my buddy for me.{n}		draft
+S:ms600a:4:44:0	I don't sell out my buddies.{n}		draft
+S:ms600a:4:45:0	Looks like your crew's full.{n}Gonna drop someone?{n}		draft
+S:ms600a:4:46:0	Now that's fun!{n}		draft
+S:ms600a:4:47:0	Guess I'll take your life.{n}		draft
+S:ms600a:4:48:0	I won't forget you.{n}		draft
+S:ms600a:4:49:0	Got no business with you.{n}		draft
+S:ms600a:4:50:6	. Hand it over.{n}		draft
+S:ms600a:4:51:6	 would be very good.{n}		draft
+S:ms600a:4:52:0	Gimme a magic stone.{n}		draft
+S:ms600a:4:53:0	A Gem, I think.{n}		draft
+S:ms600a:4:54:0	No point talkin' to a guy like this.{n}		draft
+S:ms600a:4:55:0	Everybody, let's scram!{n}		draft
+S:ms600a:4:56:0	So you're the punk actin' all big!{n}		draft
+S:ms600a:4:57:0	Don't you ignore me!{n}		draft
+S:ms600a:4:58:0	Can't trust ya.{n}		draft
+S:ms600a:4:59:0	Quit yakkin' with that one all the time.{n}		draft
+S:ms600a:4:60:0	Guess I'm in the way.{n}		draft
+S:ms600a:4:61:0	Show me you mean it!{n}		draft
+S:ms600a:4:62:0	You're all right.{n}		draft
+S:ms600a:4:63:0	Tch. That makes me sick!{n}		draft
+S:ms600a:4:64:0	Forget it!{n}		draft
+S:ms600a:4:65:0	Don't say stuff like that.{n}		draft
+S:ms600a:4:66:0	You don't want me to snap!{n}Want me to show you right now?{n}		draft
+S:ms600a:4:67:0	Here, take it back.{n}		draft
+S:ms600a:4:68:0	Screw it, here goes nothin'!{n}		draft
+S:ms600a:4:69:0	What?!{n}		draft
+S:ms600a:4:70:0	You don't even have it!{n}		draft
+S:ms600a:4:71:0	Not enough MAG?{n}		draft
+S:ms600a:4:72:0	Not enough Macca?{n}		draft
+S:ms600a:4:73:0	Oh well.{n}		draft
+S:ms600a:4:74:0	Enough... 		draft
+S:ms600a:4:75:0	This time... 		draft
+S:ms600a:4:76:0	Not quite enough.{n}		draft
+S:ms600a:4:77:0	One more... 		draft
+S:ms600a:4:78:0	I'm done with cold-hearted jerks!{n}		draft
+S:ms600a:4:79:0	Let me join your crew.{n}		draft
+S:ms600a:4:80:0	Got it.{n}		draft
+S:ms600a:4:81:0	You gonna take me apart?{n}		draft
+S:ms600a:4:82:0	I'll join you!{n}So let's call it quits here.{n}		draft
+S:ms600a:4:83:0	Idiot!{n}		draft
+S:ms600a:4:84:0	At least take this.{n}		draft
+S:ms600a:4:85:0	You don't wanna fight?{n}		draft
+S:ms600a:4:86:0	You want me to sell out my buddies?{n}		draft
+S:ms600a:4:87:0	Take this and cut me some slack!{n}		draft
+S:ms600a:4:88:0	What're you sayin' now?{n}		draft
+S:ms600a:4:89:0	Let's forget everything that happened.{n}		draft
+S:ms600a:4:90:0	I'll hear ya out.{n}		draft
+S:ms600a:4:91:0	You betrayed me!{n}		draft
+S:ms600a:4:92:0	I know you.{n}		draft
+S:ms600a:4:93:0	Hmm, never heard of ya.{n}		draft
+S:ms600a:4:94:0	You got no manners!{n}		draft
+S:ms600a:4:95:0	I'll remember that.{n}		draft
+S:ms600a:4:96:0	So I don't matter, huh.{n}		draft
+S:ms600a:4:97:0	A guy like you?{n}		draft
+S:ms600a:4:98:0	Think you can beat me?{n}		draft
+S:ms600a:4:99:0	I'll let it slide.{n}		draft
+S:ms600a:4:100:0	Hypocrite.{n}		draft
+S:ms600a:4:101:0	Pathetic.{n}		draft
+S:ms600a:4:102:0	This is goin' nowhere.{n}		draft
+S:ms600a:4:103:0	Good luck with that.{n}		draft
+S:ms600a:4:104:0	But 		draft
+S:ms600a:4:105:0	Just like they say... 		draft
+S:ms600a:4:106:0	What a jerk.{n}		draft
+S:ms600a:4:107:0	Amnesia or somethin'?{n}		draft
+S:ms600a:4:108:0	Oho... 		draft
+S:ms600a:4:109:0	Don't make me laugh.{n}		draft
+S:ms600a:4:110:0	Take this!{n}		draft
+S:ms600a:4:111:0	Don't lie to me!{n}		draft
+S:ms600a:4:112:0	For real?{n}		draft
+S:ms600a:4:113:0	I'll trust ya.{n}		draft
+S:ms600a:4:114:0	First, 		draft
+S:ms600a:4:115:0	By the way, 		draft
+S:ms600a:4:116:0	Too bad.{n}		draft
+S:ms600a:4:117:0	So it was you.{n}		draft
+S:ms600a:4:118:0	You're nothin' special!{n}		draft
+S:ms600a:4:119:0	Let me fight with you, huh?{n}		draft
+S:ms600a:4:120:0	You got enough allies?{n}		draft
+S:ms600a:4:121:0	Later.{n}		draft
+S:ms600a:4:122:0	That was fun.{n}		draft
+S:ms600a:4:123:0	Die!{n}		draft
+S:ms600a:4:124:0	Here, a handout.{n}		draft
+S:ms600a:4:125:0	You're you, and that's fine.{n}		draft
+S:ms600a:4:126:0	Put the gun down.{n}		draft
+S:ms600a:4:127:0	C'mon, get closer.{n}		draft
+S:ms600a:4:128:0	I'll come to you.{n}		draft
+S:ms600a:4:129:0	Straight shooter, huh.{n}		draft
+S:ms600a:4:130:0	Hearin' that from the likes of you...{n}		draft
+S:ms600a:4:131:0	Now we can talk for real.{n}		draft
+S:ms600a:4:132:0	So you don't trust me.{n}		draft
+S:ms600a:4:133:0	My buddies won't stand for this.{n}		draft
+S:ms600a:4:134:0	You sure about that?{n}		draft
+S:ms600a:4:135:0	What a guy.{n}		draft
+S:ms600a:4:136:0	Yeah, that's it.{n}		draft
+S:ms600a:4:137:0	You got guts.{n}		draft
+S:ms600a:4:138:0	Figured as much.{n}		draft
+S:ms600a:4:139:0	I might think about it.{n}		draft
+S:ms600a:4:140:0	Ain't got time for that.{n}		draft
+S:ms600a:4:141:0	Not my problem.{n}		draft
+S:ms600a:4:142:0	You wanna use me as fusion material?{n}		draft
+S:ms600a:4:143:0	You in that much trouble?{n}		draft
+S:ms600a:4:144:0	Why should I, for you?{n}		draft
+S:ms600a:4:145:0	Heh heh heh... 		draft
+S:ms600a:4:146:0	Cough up more.{n}		draft
+S:ms600a:4:147:0	Filthy scumbag!{n}		draft
+S:ms600a:4:148:0	Hey, 		draft
+S:ms600a:4:148:12	, that you?{n}How's it goin'?{n}		draft
+S:ms600a:4:149:0	Stay back!{n}		draft
+S:ms600a:4:150:0	I'll let you go.{n}		draft
+S:ms600a:4:151:0	I'll show you what I got!{n}		draft
+S:ms600a:4:152:0	Time for a bloodbath!{n}		draft
+S:ms600a:4:153:0	I feel lousy.{n}		draft
+S:ms600a:4:154:0	I don't take handouts from you.{n}		draft
+S:ms600a:4:155:0	Nice moon.{n}		draft
+S:ms600a:4:156:0	Don't want your pity.{n}		draft
+S:ms600a:4:157:0	Like you'd know how I feel!{n}		draft
+S:ms600a:4:158:0	I ain't listenin'!{n}		draft
+S:ms600a:4:159:0	Earlier, 		draft
+S:ms600a:4:160:0	That junk won't fool me!{n}		draft
+S:ms600a:4:161:0	I'll make you remember!{n}		draft
+S:ms600a:4:162:0	Throwin' my kindness back in my face...{n}		draft
+S:ms600a:5:0:0	You came to me for muscle?{n}		draft
+S:ms600a:5:1:0	You don't want much, do ya?{n}		draft
+S:ms600a:5:2:6	! Hey, it's you!{n}I'm a big fan of yours!{n}		draft
+S:ms600a:5:3:0	You got a good eye.{n}		draft
+S:ms600a:5:4:0	Let's test our strength. If you win, 		draft
+S:ms600a:5:5:0	I'll join you.{n}		draft
+S:ms600a:5:6:0	Try smashin' this.{n}		draft
+S:ms600a:5:7:0	Shake my hand.{n}		draft
+S:ms600a:5:8:6	-sama! What can I do for ya?{n}		draft
+S:ms600a:5:9:0	Odd one, aren't ya.{n}		draft
+S:ms600a:6:0:0	Maybe I'll cheer myself up by carvin' you up.{n}		draft
+S:ms600a:6:1:0	I'll kill you!{n}		draft
+S:ms600a:6:2:0	Wrong guy, huh.{n}		draft
+S:ms600a:6:3:0	Fine, I'll do that.{n}		draft
+S:ms600a:8:0:0	Beatin' you'll make my rep!{n}		draft
+S:ms600a:8:1:0	A joke.{n}		draft
+S:ms600a:8:2:0	No point fightin' a weakling.{n}		draft
+S:ms600a:8:3:0	You look tough.{n}		draft
+S:ms600a:8:4:0	Kekekeke!{n}		draft
+S:ms600a:8:5:0	Can't do a thing, can ya?{n}		draft
+S:ms600a:8:6:0	Sure, sure.{n}		draft
+S:ms600a:8:7:0	Since you gave me a good laugh.{n}		draft
+S:ms600a:8:8:0	You sure are patient.{n}		draft
+S:ms600a:8:9:0	Ooh, scary.{n}		draft
+S:ms600a:8:10:0	Humans oughta just behave.{n}		draft
+S:ms600a:8:11:0	Remember me from now on, will ya?{n}		draft
+S:ms600a:8:12:0	I'm in a good mood today.{n}		draft
+S:ms600a:8:13:0	You're really scared of me, right?{n}		draft
+S:ms600a:11:0:0	Money talks, even in hell.{n}		draft
+S:ms600a:11:1:0	There'd better be somethin' in it for me.{n}		draft
+S:ms600a:11:2:0	Can you make me a stronger demon?{n}		draft
+S:ms600a:11:3:0	Will you fuse me with a cute one?{n}		draft
+S:ms600a:11:4:0	Deal!{n}		draft
+S:ms600a:13:0:0	You sayin' you treat demons{n}the same as you humans?{n}		draft
+S:ms600a:13:1:0	So it's fine to kill us 'cause we're demons?{n}		draft
+S:ms600a:13:2:0	To you humans, demons{n}just shouldn't exist in this world?{n}		draft
+S:ms600a:14:0:0	Why do humans kill each other?{n}		draft
+S:ms600a:14:1:0	What do you think?{n}		draft
+S:ms600a:14:2:0	As long as humans are fine, that's all that matters?{n}		draft

@@ -1,0 +1,368 @@
+id	english	fit	status
+S:ms0004:0:0:0	{alt}There is no one here...{n}		draft
+S:ms0004:0:1:3	{fast}Woman:{/fast} 		draft
+S:ms0004:0:1:25	Hey, did you know?{n}That good-looking doctor at Ichigaya Shelter used to study under{n}the "out-there" professor at Toyama Shelter, they say.{n}		draft
+S:ms0004:0:1:124	{fast}Woman:{/fast} Who'd have thought...{n}		draft
+S:ms0004:0:1:169	Demons have built an underground coliseum at Shinjuku Ground Zero.{n}		draft
+S:ms0004:0:1:224	{fast}Woman:{/fast} Hm? Where's Ground Zero?{n}Oh, come on. You don't even know that?{n}		draft
+S:ms0004:0:1:292	{fast}Woman:{/fast} 		draft
+S:ms0004:0:1:302	Go a little southeast of here and you'll spot the crater right away.{n}That's Ground Zero.{n}		draft
+S:ms0004:0:1:396	They say there's such a thing as a magic box in this world.{n}What's magic about it? Jewels come out of it without end, apparently.{n}		draft
+S:ms0004:0:1:488	{fast}Woman:{/fast} Not all the time, though.{n}Only at the full moon, or something like that...{n}		draft
+S:ms0004:0:1:550	{fast}Woman:{/fast} Oh, that's right.{n}I forgot to say: "without end" still means only one at a time.{n}Come the next full moon, there's another one inside, it seems.{n}		draft
+S:ms0004:0:1:690	Ikebukuro is up north of here.{n}Rubble blocked the way until a little while ago, but it's clear now.{n}		draft
+S:ms0004:0:1:784	{fast}Woman:{/fast} I don't hear good things about it, though.{n}They say the demons in Shanshan City catch humans and do things to them...{n}		draft
+S:ms0004:0:1:886	If you go, you'd better be careful.{n}		draft
+S:ms0004:0:1:927	Come to think of it, nobody's gone missing at the full moon lately.{n}		draft
+S:ms0004:0:1:993	Lately, every full-moon night, one person goes missing. Without fail.{n}Not one of them has ever come back...{n}		draft
+S:ms0004:0:2:3	{fast}Man:{/fast} 		draft
+S:ms0004:0:2:18	It can't be...!{n}The Resistance, beaten... This is insane...!{n}		draft
+S:ms0004:0:2:77	Strange... Why doesn't the Leader go after the demons in Ikebukuro?{n}They say humans around there are being captured and put through hell...{n}		draft
+S:ms0004:0:2:185	{fast}Man:{/fast} I hear the Ikebukuro demon used to be one of Bael's underlings.{n}An underling can't be as strong as Bael was, I'd think...{n}		draft
+S:ms0004:0:2:297	There's a crater a little way southeast of here.{n}I hear the demons have built an underground coliseum in it.{n}		draft
+S:ms0004:0:2:387	{fast}Man:{/fast} If you hear frenzied screaming from the middle of the crater,{n}that's a blood-soaked show going on in the coliseum.{n}		draft
+S:ms0004:0:2:498	Since the demon army hit the Tocho, the Leader's been acting strange.{n}		draft
+S:ms0004:0:2:553	{fast}Man:{/fast} He used to plan one operation after another against the demons,{n}and carry them out too... Lately he does nothing at all.{n}		draft
+S:ms0004:0:2:645	{fast}Man:{/fast} Maybe he's afraid of reprisals after the raid...		draft
+S:ms0004:0:2:695	 No, surely not.{n}		draft
+S:ms0004:0:3:25	{fast}Man:{/fast} 		draft
+S:ms0004:0:3:40	Bael, building a castle at the Tocho...{n}		draft
+S:ms0004:0:3:73	{fast}Man:{/fast} Without Watanabe-san, its Leader, Pentagramma is falling to pieces...{n}Nobody can pull it back together.{n}Tokyo may be done for...{n}		draft
+S:ms0004:0:3:190	Pentagramma's Leader, Watanabe Nobuaki... It seems a demon had{n}taken his place.{n}		draft
+S:ms0004:0:3:252	{fast}Man:{/fast} Well, it's only a rumor, so I can't vouch for it...{n}		draft
+S:ms0004:0:3:338	The other day a guy turned up who said he'd escaped from Ikebukuro.{n}		draft
+S:ms0004:0:3:385	{fast}Man:{/fast} He was... covered in wounds. A wonder he made it this far.{n}He kept raving about being caught by demons and locked up...{n}		draft
+S:ms0004:0:3:501	{fast}Man:{/fast} He died not long after, so I never got the details.{n}		draft
+S:ms0004:0:3:561	The ex-Devil Buster who took down Bael? I hear he was executed{n}on suspicion of spying for the demons.{n}		draft
+S:ms0004:0:3:627	{fast}Man:{/fast} If he'd just kept his nose clean, he'd be a hero.{n}What made him go over to the demons, of all things?{n}		draft
+S:ms0004:0:6:47	{fast}Woman:{/fast} 		draft
+S:ms0004:0:6:62	It's too dangerous to go on living in a place like this!{n}		draft
+S:ms0004:0:6:107	{fast}Woman:{/fast} But even if we ran, we've got nowhere to go...{n}Step outside carelessly and you only die sooner.{n}		draft
+S:ms0004:0:6:199	{fast}Woman:{/fast} If only we could live in Shibuya. How good that would be.{n}		draft
+S:ms0004:0:6:248	{fast}Woman:{/fast} Haah...{n}		draft
+S:ms0004:0:6:269	{fast}Boy:{/fast} Is Jibuya that nice a place?{n}		draft
+S:ms0004:0:6:312	{fast}Woman:{/fast} You can't live there unless you're one of the chosen,{n}the ones the angels protect.{n}		draft
+S:ms0004:0:6:387	{fast}Boy:{/fast} Hmm...{n}		draft
+S:ms0004:0:6:420	That Pentagramma bunch were so full of themselves. Look at them now.{n}		draft
+S:ms0004:0:6:475	{fast}Woman:{/fast} Not that I ever believed them.{n}As if the demons were ever just going to go away.{n}		draft
+S:ms0004:0:6:557	{fast}Boy:{/fast} Yeah! As if!{n}		draft
+S:ms0004:0:6:606	I didn't hear of anyone going missing at the last full moon.{n}		draft
+S:ms0004:0:6:657	{fast}Boy:{/fast} Didn't hear!!{n}		draft
+S:ms0004:0:6:689	Every full-moon night, without fail, somebody goes missing...{n}		draft
+S:ms0004:0:6:744	{fast}Woman:{/fast} It's happened so often that we send out patrols{n}in shifts on full-moon nights now.{n}		draft
+S:ms0004:0:6:829	{fast}Woman:{/fast} We can't count on the Pentagramma bunch, after all...{n}		draft
+S:ms0004:0:6:868	Everyone's on edge on full-moon nights.{n}		draft
+S:ms0004:0:6:901	{fast}Woman:{/fast} Come to think of it, people said they heard{n}a strange howling after it happened.{n}		draft
+S:ms0004:0:6:974	{fast}Boy:{/fast} Howling!!{n}		draft
+S:ms0004:0:7:25	{fast}Half-Demon:{/fast} 		draft
+S:ms0004:0:7:40	So Shinjuku belongs to the demons now...{n}		draft
+S:ms0004:0:7:73	{fast}Half-Demon:{/fast} This place will get dicey too, sooner or later.{n}Ahh, where should I go next...?{n}		draft
+S:ms0004:0:7:153	Nothing for it but to find work in Ginza or Roppongi...{n}		draft
+S:ms0004:0:7:200	For all their big talk, the Pentagramma lot walked{n}right into the demons' trap, didn't they?{n}What a joke!{n}		draft
+S:ms0004:0:7:280	They took the Tocho back, at a terrible cost. Fine.{n}But the Pentagramma lot got so cocky, you'd think they ruled the world.{n}		draft
+S:ms0004:0:7:388	{fast}Half-Demon:{/fast} And then they got ambushed the other day, right?{n}Idiots. Don't make me laugh!{n}		draft
+S:ms0004:0:8:33	{fast}Half-Demon:{/fast} We half-demons are misfits wherever we go.{n}		draft
+S:ms0004:0:8:86	{fast}Half-Demon:{/fast} Shunned by demons, despised by humans...{n}		draft
+S:ms0004:0:8:131	I just want a life like this to be over soon.{n}		draft
+S:ms0004:0:10:25	{fast}Old Woman:{/fast} 		draft
+S:ms0004:0:10:40	I've lived to this age.{n}Whatever happens now, it doesn't frighten me one bit.{n}		draft
+S:ms0004:0:10:106	Now the Pentagramma people know what their strength is worth.{n}		draft
+S:ms0004:0:10:163	{fast}Old Woman:{/fast} Humans can't do a thing about demons. Never could.{n}		draft
+S:ms0004:0:10:228	I'm told no one went missing at the last full moon.{n}		draft
+S:ms0004:0:10:273	{fast}Old Woman:{/fast} Still, it may have been mere chance.{n}I'd hate for it to start up again...{n}		draft
+S:ms0004:0:10:343	Something strange keeps happening around here lately...{n}		draft
+S:ms0004:0:10:392	{fast}Old Woman:{/fast} On the night of every full moon, one person disappears. Always.{n}		draft
+S:ms0004:0:10:463	{fast}Old Woman:{/fast} Living in a place like this, falling prey to demons is nothing{n}unusual. But when it comes like clockwork, one can't help being afraid.{n}		draft
+S:ms0004:0:11:55	{fast}Woman:{/fast} 		draft
+S:ms0004:0:11:76	Have you heard yet? They say a demon took Watanabe-san's place{n}back when that demon army ambushed us.{n}		draft
+S:ms0004:0:11:166	{choice}Nope{choice}Yeah, I heard		draft
+S:ms0004:0:11:204	{fast}Woman:{/fast} I see...{n}		draft
+S:ms0004:0:11:227	{fast}Woman:{/fast} The real Watanabe-san was killed that day...{n}And the demon that killed him took his place afterward.{n}		draft
+S:ms0004:0:11:321	{fast}Woman:{/fast} I always thought it was odd, the way the demons{n}pulled out so quickly during that ambush.{n}		draft
+S:ms0004:0:11:402	The demons Adonis was leading...{n}That was a diversion, meant to keep our eyes on them!!{n}		draft
+S:ms0004:0:11:490	{fast}Woman:{/fast} The sudden change in how Watanabe-san behaved...{n}		draft
+S:ms0004:0:11:531	If only we'd noticed then, it would never have come to this...{n}		draft
+S:ms0004:0:11:579	{fast}Woman:{/fast} It's too late for regrets now... Nothing can undo it.{n}		draft
+S:ms0004:0:11:637	After the demons raided the Tocho, Watanabe-san{n}became a completely different person...{n}		draft
+S:ms0004:0:11:702	{fast}Woman:{/fast} He said the dogs had been useless in the attack, and started{n}killing them... the dogs he'd worked so hard to train...{n}		draft
+S:ms0004:0:11:804	{fast}Woman:{/fast} I couldn't just leave it, so I took this one and left the Tocho...{n}...The last survivor...{n}		draft
+S:ms0004:0:11:892	{fast}Dog:{/fast} ...Whine...{n}		draft
+S:ms0004:0:12:25	{fast}Man:{/fast} 		draft
+S:ms0004:0:12:40	We beat a fake Bael and took back the Tocho, and that alone{n}went to our heads. We were fools...{n}		draft
+S:ms0004:0:12:114	{fast}Man:{/fast} The castle on the Tocho... That's not Bael's castle.{n}It's a castle of human shallowness and folly...{n}		draft
+S:ms0004:0:12:200	Watanabe-san, an impostor...{n}		draft
+S:ms0004:0:12:235	{fast}Man:{/fast} But how were we supposed to notice a thing like that?!{n}		draft
+S:ms0004:0:12:290	What could we have done back then?!{n}		draft
+S:ms0004:0:12:329	{fast}Man:{/fast} Every one of us trusted Watanabe-san to the core.{n}		draft
+S:ms0004:0:12:392	{fast}Man:{/fast} Even when the Leader started acting strange,{n}nobody was in any position to go doubting him...{n}		draft
+S:ms0004:0:12:491	You... You couldn't be 		draft
+S:ms0004:0:12:511	?{n}		draft
+S:ms0004:0:12:534	{choice}Wrong guy!{choice}Yep, that's me!		draft
+S:ms0004:0:12:576	{fast}Man:{/fast} I see... Of course. He was executed.{n}		draft
+S:ms0004:0:12:625	He can't be here.{n}		draft
+S:ms0004:0:12:640	{fast}Man:{/fast} Man, I don't know what's wrong with me lately...{n}		draft
+S:ms0004:0:12:686	{fast}Man:{/fast} 		draft
+S:ms0004:0:12:699	No... That can't be!!{n}The Leader announced officially that you'd been executed...!?{n}		draft
+S:ms0004:0:12:763	{fast}Man:{/fast} ...What on earth is going on?!{n}		draft
+S:ms0004:0:13:25	{fast}Woman:{/fast} I used to be in the Shinjuku Labor Camp,{n}until the Pentagramma lot rescued me.{n}		draft
+S:ms0004:0:13:101	{fast}Woman:{/fast} But... life is harder now.{n}		draft
+S:ms0004:0:13:146	{fast}Woman:{/fast} I mean, there was always food in there, and we girls were{n}kept for "comfort," so it's not as if they made us do the labor...{n}		draft
+S:ms0004:0:13:250	{fast}Woman:{/fast} Here, I have to do everything myself.{n}In the end, my body is all I have to trade on...{n}So much for justice.{n}		draft
+S:ms0004:0:14:47	{fast}Man:{/fast} 		draft
+S:ms0004:0:14:62	Bael's gone and built himself another castle...{n}		draft
+S:ms0004:0:14:99	{fast}Little Girl:{/fast} We can't live in a place like this in peace anymore!!{n}		draft
+S:ms0004:0:14:152	{fast}Man:{/fast} But where would we go?{n}Head for another town and we'd only be attacked by demons!{n}We don't have the strength to stand up to them now...{n}		draft
+S:ms0004:0:14:285	{fast}Little Girl:{/fast} ...{n}		draft
+S:ms0004:0:14:312	Pentagramma was never more than a pack of riffraff...{n}Without someone to lead them, they all go their own way.{n}		draft
+S:ms0004:0:14:388	I did expect a little more of them.{n}		draft
+S:ms0004:0:14:417	{fast}Little Girl:{/fast} I never thought they were anything special.{n}I mean, those people were all talk in the end.{n}		draft
+S:ms0004:0:14:509	I hear it didn't happen at the last full moon.{n}		draft
+S:ms0004:0:14:554	{fast}Little Girl:{/fast} But I can't believe the Pentagramma lot did anything about it.{n}		draft
+S:ms0004:0:14:611	{fast}Man:{/fast} No. I can't see that bunch having done anything at all.{n}		draft
+S:ms0004:0:14:671	The Pentagramma bunch living here aren't like the ones at the front.{n}All talk and no use to anyone. It's a real nuisance.{n}		draft
+S:ms0004:0:14:759	{fast}Little Girl:{/fast} You mean that thing, right? How every full-moon night,{n}somebody always goes missing...{n}		draft
+S:ms0004:0:14:838	{fast}Man:{/fast} That too, of course...{n}They know it happens on full-moon nights, and still{n}they can't find whoever is doing it.{n}		draft
+S:ms0004:0:14:953	{fast}Man:{/fast} Well, whatever else, they can't be relied on. That much is sure.{n}		draft
+S:ms0004:0:15:52	{fast}Little Girl:{/fast} Everyone's saying a demon castle went up at the Tocho.{n}		draft
+S:ms0004:0:15:107	But I'm not scared one bit.{n}		draft
+S:ms0004:0:15:138	{fast}Little Girl:{/fast} I had a dream.{n}A demon came, with a scary face but ever so kind, and saved the children.{n}		draft
+S:ms0004:0:15:232	{fast}Little Girl:{/fast} My dreams of the future come true a lot, you know!{n}		draft
+S:ms0004:0:15:279	{fast}Old Woman:{/fast} Oh my, this child...{n}{fast}Little Girl:{/fast} They do so!{n}		draft
+S:ms0004:0:15:347	{fast}Old Woman:{/fast} They say the Tocho has fallen into demon hands again.{n}		draft
+S:ms0004:0:15:398	{fast}Old Woman:{/fast} We old folk can die any day and it won't matter.{n}But when I think of these little ones, my heart aches for them.{n}		draft
+S:ms0004:0:15:486	{fast}Little Girl:{/fast} Grandma, there you go again...{n}You're bothering a stranger!{n}		draft
+S:ms0004:0:15:556	{fast}Old Woman:{/fast} Oh, am I?{n}		draft
+S:ms0004:0:15:595	{fast}Little Girl:{/fast} Nothing happened at the last full moon!{n}		draft
+S:ms0004:0:15:644	...Kind of boring, really...{n}		draft
+S:ms0004:0:15:675	{fast}Old Woman:{/fast} What a thing to say...!{n}I'm only glad it wasn't you who was taken...{n}		draft
+S:ms0004:0:15:738	{fast}Little Girl:{/fast} Hey, did you know?{n}		draft
+S:ms0004:0:15:767	Here, every full-moon night, one person goes missing. Always.{n}		draft
+S:ms0004:0:15:832	{fast}Little Girl:{/fast} It has to be a demon, so the grown-ups patrol in shifts.{n}But the enemy's no slouch either, and they haven't caught it yet.{n}		draft
+S:ms0004:0:15:950	{fast}Little Girl:{/fast} But only on full-moon nights... that's kind of cool!{n}		draft
+S:ms0004:0:15:1011	{fast}Old Woman:{/fast} Now, now, what a thing for a child to say!{n}		draft
+S:ms0004:0:15:1048	Do forgive her. She's a little tomboy, as you can see...{n}		draft
+S:ms0004:0:16:25	{fast}Half-Demon:{/fast} 		draft
+S:ms0004:0:16:40	So it was true that Bael's alive, looks like.{n}		draft
+S:ms0004:0:16:81	Well, the likes of Pentagramma were never going to bring down Bael!{n}		draft
+S:ms0004:0:16:134	That Pentagramma bunch are the biggest fools going!{n}		draft
+S:ms0004:0:16:171	{fast}Half-Demon:{/fast} All that swagger, and once their Leader's gone{n}they can't do a thing. Useless lumps, the lot of them!{n}		draft
+S:ms0004:0:16:263	{fast}Half-Demon:{/fast} I could laugh myself sick!!{n}		draft
+S:ms0004:0:16:313	In Ikebukuro there's a high-rise called Shanshan City,{n}left from before the Great Cataclysm.{n}		draft
+S:ms0004:0:16:382	{fast}Half-Demon:{/fast} Mind you, I hear it's a nest of demons now...{n}		draft
+S:ms0004:0:16:438	What is it with those Pentagramma guys?!{n}		draft
+S:ms0004:0:16:471	{fast}Half-Demon:{/fast} Anything goes wrong, they pin it all on us half-demons.{n}...Geez, who do they think they are?!{n}		draft
+S:ms0004:0:17:25	{fast}Man:{/fast} 		draft
+S:ms0004:0:17:40	Ahh... It's all over...{n}We're all going to be killed...{n}		draft
+S:ms0004:0:17:92	Shinjuku's gotten too dangerous. I seriously want to move,{n}but it's not that simple.{n}		draft
+S:ms0004:0:17:167	Every month, on the night of the full moon, a human goes missing.{n}We patrol in shifts, but we get outwitted every time...{n}		draft
+S:ms0004:0:17:259	{fast}Man:{/fast} Well, that's what living in a place like this means.{n}You have to look out for yourself...{n}		draft
+S:ms0004:0:17:328	Nothing happened at the last full moon.{n}Not even a howl. It was a perfectly quiet night.{n}		draft
+S:ms0004:0:17:410	{fast}Man:{/fast} But is it really over now, I wonder...{n}		draft
+S:ms0004:0:18:25	{fast}Man:{/fast} The feud here between the Pentagramma bunch and the half-demons{n}gets worse by the day.{n}		draft
+S:ms0004:0:18:105	{fast}Man:{/fast} I'm not taking sides, but it's no way to live... Honestly...{n}		draft
+S:ms0004:0:19:25	{fast}Man:{/fast} 		draft
+S:ms0004:0:19:40	So the rumor that Bael's alive was true...{n}		draft
+S:ms0004:0:19:83	The Leader, an impostor...{n}		draft
+S:ms0004:0:19:109	So you're a Devil Buster too...{n}		draft
+S:ms0004:0:19:128	We don't trust Devil Busters!{n}For a start, I don't like people who use demons.{n}		draft
+S:ms0004:0:20:25	{fast}Mysterious Man:{/fast} 		draft
+S:ms0004:0:20:42	It's only a rumor, mind...{n}		draft
+S:ms0004:0:20:63	{fast}Mysterious Man:{/fast} They say Bael means to bring some immensely powerful demon{n}back into this world.{n}		draft
+S:ms0004:0:20:142	{fast}Mysterious Man:{/fast} If that's true, it's no laughing matter.{n}		draft
+S:ms0004:0:20:195	With a demon in the Leader's place, even the mightiest{n}outfit turns out brittle.{n}		draft
+S:ms0004:0:20:273	{fast}Mysterious Man:{/fast} Hit from the inside like that, it never stood a chance.{n}		draft
+S:ms0004:0:20:345	Is Bael really dead, I wonder?{n}		draft
+S:ms0004:0:20:376	I can't bring myself to believe it.{n}		draft
+S:ms0004:0:20:407	{fast}Mysterious Man:{/fast} For one thing, look how quiet the demons are after{n}a blow like that. It isn't natural!{n}		draft
+S:ms0004:0:20:484	{fast}Mysterious Man:{/fast} I'm certain of it. Bael is alive.{n}		draft
+S:ms0004:0:21:33	{fast}Man:{/fast} ...A Devil Buster, huh.{n}		draft
+S:ms0004:0:21:58	I've got nothing whatsoever to say to the likes of you!{n}		draft
+S:ms0004:0:21:97	{fast}Man:{/fast} Get lost!!{n}		draft
+S:ms0004:0:22:55	{fast}Woman:{/fast} 		draft
+S:ms0004:0:22:70	We've been utterly defeated...{n}		draft
+S:ms0004:0:22:93	{fast}Woman:{/fast} We truly believed we could beat the demons. What fools we were...{n}		draft
+S:ms0004:0:22:179	You... You're a Devil Buster, aren't you?{n}		draft
+S:ms0004:0:22:210	{choice}No, I'm not!{choice}That's right!		draft
+S:ms0004:0:22:247	{fast}Woman:{/fast} Then you'd better not go around dressed like that.{n}		draft
+S:ms0004:0:22:292	{fast}Woman:{/fast} Ever since that business of being betrayed by Devil Busters,{n}the Pentagramma people have hated them.{n}		draft
+S:ms0004:0:22:364	{fast}Woman:{/fast} That's right. It won't end well for you.{n}		draft
+S:ms0004:0:22:418	{fast}Woman:{/fast} ...Please leave!{n}		draft
+S:ms0004:0:22:453	{fast}Woman:{/fast} That's right. It won't end well for you.{n}		draft
+S:ms0004:0:23:33	{fast}Half-Demon:{/fast} I hear there are people who go to some place called{n}the Hall of Shadows and fuse with demons by choice...{n}		draft
+S:ms0004:0:23:112	{fast}Half-Demon:{/fast} We were born this way. To be born normal{n}and then go and do that... I can't fathom them.{n}		draft
+S:ms0004:0:23:224	{fast}Half-Demon:{/fast} I've had enough of being despised and shut out...{n}		draft
+S:ms0004:0:24:33	{fast}Man:{/fast} I've got no business with any Devil Buster.{n}		draft
+S:ms0004:0:24:76	{fast}Man:{/fast} If you don't want to get hurt, get out of my sight, now!!{n}		draft
+S:ms0004:0:25:33	{fast}Woman:{/fast} ...Hey!{n}		draft
+S:ms0004:0:25:58	Who do you think you are? Don't just walk in here!!{n}		draft
+S:ms0004:0:25:111	 was thrown out.{n}		draft
+S:ms0004:0:26:33	{fast}Half-Demon:{/fast} 		draft
+S:ms0004:0:26:48	Huh? Who are you?{n}		draft
+S:ms0004:0:26:75	{fast}Half-Demon:{/fast} You want a chat, go find some bored old lady{n}or one of those Pentagramma dimwits!{n}		draft
+S:ms0004:0:26:159	{fast}Half-Demon:{/fast} I've got no time for it.{n}		draft
+S:ms0004:0:26:198	There's this weird business going on: every full-moon night,{n}one person goes missing, without fail...{n}		draft
+S:ms0004:0:26:274	{fast}Half-Demon:{/fast} Seems some of the residents suspect us.{n}They think we do it because we're thirsty for blood.{n}		draft
+S:ms0004:0:26:360	{fast}Half-Demon:{/fast} ...Man, I can't stand it!{n}Who'd do a thing like that? Give me a break!!{n}		draft
+S:ms0004:0:26:437	It didn't happen last time...{n}and still there are idiots who suspect I was the one doing it!{n}		draft
+S:ms0004:0:26:517	{fast}Half-Demon:{/fast} Geez...! They never let up!{n}		draft
+S:ms0004:0:27:25	{fast}Half-Demon:{/fast} 		draft
+S:ms0004:0:27:40	If there really is a Bael's castle at the Tocho like they say,{n}the demons may attack here too before long...{n}		draft
+S:ms0004:0:27:122	{fast}Half-Demon:{/fast} I can't stay in a place like this forever...{n}Maybe I'll go to Ginza.{n}		draft
+S:ms0004:0:27:195	I can't stand Pentagramma!!{n}		draft
+S:ms0004:0:27:220	So, not that I'm siding with the demons, but seeing them{n}get beaten like this felt wonderful.{n}		draft
+S:ms0004:0:27:313	There seem to be demons of some kind in Ikebukuro.{n}You never hear of anybody living there.{n}		draft
+S:ms0004:0:27:383	{fast}Half-Demon:{/fast} People hardly ever go near it, either.{n}Rumor has it the demons nesting in Shanshan City{n}catch humans and butcher them...		draft
+S:ms0004:0:27:524	 Could it be true?{n}		draft
+S:ms0004:0:27:540	They say the labor camp food was laced with some kind of drug.{n}		draft
+S:ms0004:0:27:603	{fast}Half-Demon:{/fast} I wonder if it's the same in Yoyogi?{n}		draft
+S:ms0004:0:28:33	{fast}Woman:{/fast} Um... Do you want something with me?{n}		draft
+S:ms0004:0:28:72	{alt}The woman is looking at 		draft
+S:ms0004:0:28:94	 with frightened eyes.{n}		draft
+S:ms0004:0:28:109	{/alt}> What will you do?{n}		draft
+S:ms0004:0:28:130	{choice}Want to get some tea?{choice}Nothing...		draft
+S:ms0004:0:28:168	{fast}Woman:{/fast} Um... You're making me uncomfortable.{n}Please leave... If you don't... I'll call for help.{n}		draft
+S:ms0004:0:28:242	{alt}The look in her eyes says she means it.{n}		draft
+S:ms0004:0:28:269	 had no choice but to leave the room.{n}		draft
+S:ms0004:0:30:39	{fast}Man:{/fast} Walking around in that sickening getup...{n}		draft
+S:ms0004:0:30:82	{fast}Man:{/fast} You... What are you?{n}		draft
+S:ms0004:0:30:121	{choice}A human!{choice}A cute little bunny		draft
+S:ms0004:0:30:165	{fast}Man:{/fast} Huh? Don't mess with me!{n}Get out, now! Or I'll kill you!!{n}		draft
+S:ms0004:0:30:242	{fast}Man:{/fast} You don't learn, do you...!!{n}		draft
+S:ms0004:0:30:283	{alt}He seems to mean it.{n}The party withdrew before things turned ugly.{n}		draft
+S:ms0004:0:32:47	{fast}Boy:{/fast} Mister, have you seen our Daddy and Mommy?{n}		draft
+S:ms0004:0:32:98	{fast}Little Girl:{/fast} They've been gone for so long...{n}Daddy went out on patrol and never came back...{n}		draft
+S:ms0004:0:32:182	{fast}Boy:{/fast} And Mommy went away while we were asleep...{n}		draft
+S:ms0004:0:32:229	{fast}Little Girl:{/fast} The man from across the way comes by to see us, but... but...{n}		draft
+S:ms0004:0:34:69	{fast}Man:{/fast} 		draft
+S:ms0004:0:34:84	...So in the end, humans are only human...		draft
+S:ms0004:0:34:114	 Dammit!{n}		draft
+S:ms0004:0:34:129	{fast}Boy:{/fast} ...Daddy... What's going to happen to us?{n}		draft
+S:ms0004:0:34:176	{fast}Man:{/fast} ...{n}		draft
+S:ms0004:0:34:197	{fast}Little Girl:{/fast} Daddy...{n}		draft
+S:ms0004:0:34:222	{fast}Man:{/fast} In the end, I could do nothing for these children...{n}		draft
+S:ms0004:0:34:281	{fast}Man:{/fast} Rather than leave them to suffer in a world like this,{n}it might be kinder to end it for them with my own hands...{n}		draft
+S:ms0004:0:34:395	Wiping out the demons was a pipe dream.{n}		draft
+S:ms0004:0:34:436	{fast}Man:{/fast} In the end, we of Pentagramma were only made to dance.{n}In the palm of the demons' hand...{n}		draft
+S:ms0004:0:34:503	My wife went missing one night.{n}		draft
+S:ms0004:0:34:538	...The night of a full moon.{n}		draft
+S:ms0004:0:34:561	{fast}Man:{/fast} It has to be a demon's doing!!{n}And yet I can do nothing. I don't have a single lead...!!{n}		draft
+S:ms0004:0:34:639	{fast}Boy:{/fast} Daddy...{n}		draft
+S:ms0004:0:34:664	{fast}Man:{/fast} A member of Pentagramma? In name only.{n}In the end, I can't even protect my own family...{n}		draft
+S:ms0004:0:35:25	{fast}Woman:{/fast} 		draft
+S:ms0004:0:35:40	They let us take the Tocho on purpose, struck when our guard{n}was down, and put one of their own in the Leader's place.{n}		draft
+S:ms0004:0:35:130	{fast}Woman:{/fast} Destroy us completely from within. So much more efficient{n}than fighting us head-on.{n}		draft
+S:ms0004:0:35:209	{fast}Woman:{/fast} And we of Pentagramma walked right into the demons' scheme.{n}		draft
+S:ms0004:0:35:276	{fast}Woman:{/fast} What a joke we are...{n}		draft
+S:ms0004:0:35:317	A demon in the Leader's place...{n}		draft
+S:ms0004:0:35:352	{fast}Woman:{/fast} That's the end of Pentagramma, in all but name.{n}No one else could ever lead that many people.{n}		draft
+S:ms0004:0:35:435	Yes, the demons ambushed the Tocho, but we weren't routed.{n}We fought back and we held it.{n}		draft
+S:ms0004:0:35:527	{fast}Woman:{/fast} And yet...!{n}		draft
+S:ms0004:0:35:552	{fast}Woman:{/fast} The half-demons forget who freed them from the labor camp{n}and sneer at us of Pentagramma without a second thought.{n}Unforgivable!{n}		draft
+S:ms0004:0:37:25	{fast}Old Woman:{/fast} 		draft
+S:ms0004:0:37:40	...{n}		draft
+S:ms0004:0:37:53	{alt}The old woman sits with her eyes closed, perfectly still,{n}as if she has come to understand something...{n}		draft
+S:ms0004:0:37:107	My daughter went missing on the night of a full moon...{n}		draft
+S:ms0004:0:37:146	She still has not come back.{n}		draft
+S:ms0004:0:37:171	{fast}Old Woman:{/fast} No...		draft
+S:ms0004:0:37:189	 I know she isn't coming back.{n}		draft
+S:ms0004:0:37:220	{fast}Old Woman:{/fast} It's just... knowing doesn't make it any easier to give up.{n}		draft
+S:ms0004:0:38:38	{fast}Half-Demon:{/fast} 		draft
+S:ms0004:0:38:53	The last full moon passed without anything happening...{n}But my friend still hasn't come back...{n}		draft
+S:ms0004:0:38:122	My roommate vanished on a full-moon night and hasn't come back.{n}		draft
+S:ms0004:0:38:185	{fast}Half-Demon:{/fast} I'm terrified that I'll be the next one taken...{n}		draft
+S:ms0004:0:39:25	{fast}Man:{/fast} 		draft
+S:ms0004:0:39:40	...It's over... All of it...{n}		draft
+S:ms0004:0:39:71	{alt}The man keeps muttering as if in a fever...{n}		draft
+S:ms0004:0:39:110	There's been some mistake... We... Aaah!!!{n}		draft
+S:ms0004:0:39:151	{alt}The man has not noticed 		draft
+S:ms0004:0:39:163	 come in, and goes on mumbling.{n}{/alt}> What will you do?{n}		draft
+S:ms0004:0:39:233	{choice}Speak to him{choice}Leave the room		draft
+S:ms0004:0:39:281	 spoke to the man.{n}		draft
+S:ms0004:0:39:304	{fast}Man:{/fast} ...Don't talk to me right now!!{n}		draft
+S:ms0004:0:39:351	{fast}Man:{/fast} In fact, just get out!!!{n}		draft
+S:ms0004:0:39:410	 was driven out of the room.{n}		draft
+S:ms0004:0:39:450	 quietly left the room.{n}		draft
+S:ms0004:0:39:476	We've got to do something about the Yoyogi Labor Camp!{n}		draft
+S:ms0004:0:39:513	Well, the operation's sure to succeed, so I'm not worried!!{n}		draft
+S:ms0004:0:40:33	{fast}Man:{/fast} 		draft
+S:ms0004:0:40:48	Even Pentagramma wasn't up to it...!!{n}		draft
+S:ms0004:0:40:75	Are we humans supposed to live in fear,{n}ruled by demons for all eternity?!!{n}		draft
+S:ms0004:0:40:160	My girlfriend... on the night of the full moon... she vanished, and...{n}		draft
+S:ms0004:0:40:201	{fast}Man:{/fast} ...Dammit!!{n}Those demons! Treating humans like cattle and pigs...!!{n}		draft
+S:ms0004:0:40:265	{fast}Man:{/fast} What did Akina ever do...? What was it all for...{n}		draft
+S:ms0004:0:41:33	{fast}Woman:{/fast} 		draft
+S:ms0004:0:41:48	I can't go on... living in fear of demons like this forever!!{n}		draft
+S:ms0004:0:41:95	{fast}Woman:{/fast} Why was I born into a world like this...		draft
+S:ms0004:0:41:135	 I can't take any more...!!{n}		draft
+S:ms0004:0:41:164	Ikebukuro... If going to Ikebukuro made life easier, fine, but...{n}		draft
+S:ms0004:0:41:211	{fast}Woman:{/fast} Wherever I go, I'll have to live in fear of demons anyway.{n}So never mind...{n}		draft
+S:ms0004:0:41:298	Word is that in Ikebukuro humans get caught and put through hell.{n}		draft
+S:ms0004:0:41:367	{fast}Woman:{/fast} There's no point going anywhere anymore.{n}We'll never get away from them...{n}		draft
+S:ms0004:0:41:445	The last full moon was quiet, but that doesn't mean it's over...{n}		draft
+S:ms0004:0:41:507	Full-moon nights frighten me...{n}"I might be next..." That's what everyone thinks, and they're terrified.{n}		draft
+S:ms0004:0:42:25	{fast}Half-Demon:{/fast} 		draft
+S:ms0004:0:42:40	Castle or no castle at the Tocho, it's all the same to us...{n}Getting by is all that matters!{n}		draft
+S:ms0004:0:42:128	{fast}Half-Demon:{/fast} You think so too, don't you?{n}		draft
+S:ms0004:0:42:181	{choice}I do{choice}I don't		draft
+S:ms0004:0:42:215	{fast}Half-Demon:{/fast} Right?{n}What's everybody acting so tough for? How stupid!{n}		draft
+S:ms0004:0:42:280	{fast}Half-Demon:{/fast} Oh? So you're another one who thinks he can save the world?{n}		draft
+S:ms0004:0:42:349	{fast}Half-Demon:{/fast} Ugh, give me a break! How stupid!{n}		draft
+S:ms0004:0:42:400	I hear the Tocho's fallen into demon hands again.{n}		draft
+S:ms0004:0:42:439	{fast}Half-Demon:{/fast} Serves them right, I say.{n}I was sick to death of the Pentagramma bunch{n}and their brainless overconfidence.{n}		draft
+S:ms0004:0:42:543	I hear the demons ambushed the Tocho!{n}		draft
+S:ms0004:0:42:578	{fast}Half-Demon:{/fast} And the Pentagramma guys go around bragging that{n}they held out because they're just that good.{n}		draft
+S:ms0004:0:42:680	{fast}Half-Demon:{/fast} That's nothing to brag about. Right?{n}		draft
+S:ms0004:0:43:25	{fast}Man:{/fast} 		draft
+S:ms0004:0:43:40	So humans can never beat demons, is that it...? Dammit!!{n}		draft
+S:ms0004:0:43:91	A demon in Watanabe-san's place? It's a vicious lie, plain and simple.{n}		draft
+S:ms0004:0:43:156	{fast}Man:{/fast} And it's the half-demons spreading it, you can bet!{n}They're traitors with demon blood in their veins, that's what they are!!{n}		draft
+S:ms0004:0:43:244	{fast}Man:{/fast} Dammit!! One day I'll drive them out!!{n}		draft
+S:ms0004:0:43:306	We beat Bael, and still the demons keep coming.{n}		draft
+S:ms0004:0:43:353	{fast}Man:{/fast} Right now, up in Ikebukuro, they say demons are catching{n}humans and doing who knows what to them...{n}		draft
+S:ms0004:0:43:426	{fast}Man:{/fast} Why doesn't the Leader plan an operation against them?{n}		draft
+S:ms0004:0:43:470	We'll take this land back from the demons!{n}We beat Bael. There's nothing we can't do!!{n}		draft
+S:ms0004:0:44:25	{fast}Mysterious Man:{/fast} 		draft
+S:ms0004:0:44:42	I heard this from a shady friend the other day.{n}Word is, in Yaesu a demon lives with some children and protects them.{n}		draft
+S:ms0004:0:44:136	{fast}Mysterious Man:{/fast} Sounds fishy, but maybe there are demons like that too.{n}		draft
+S:ms0004:0:44:217	A friend who works as a medium told me this the other day.{n}Seems there's a gate at Gokokuji that leads to the land of Yomi.{n}		draft
+S:ms0004:0:44:321	{fast}Mysterious Man:{/fast} ...Not that I believe it myself.{n}		draft
+S:ms0004:0:44:381	I got this from a pretty shady source...{n}They say Ikebukuro has a demon who was practically the right hand{n}of Bael, the one just defeated...{n}		draft
+S:ms0004:0:44:471	{fast}Mysterious Man:{/fast} The name was Aba... what was it...{n}		draft
+S:ms0004:0:44:516	{fast}Mysterious Man:{/fast} Anyway, it's Aba-something.{n}		draft
+S:ms0004:0:44:568	There are some odd brothers living in the Odakyu Hulk.{n}		draft
+S:ms0004:0:44:619	{fast}Mysterious Man:{/fast} The building's deserted. How anyone can live{n}somewhere that dangerous beats me.{n}		draft
+S:ms0004:0:44:702	{fast}Mysterious Man:{/fast} I expect they have their reasons, and not respectable ones.{n}		draft
+S:ms0004:0:46:33	{fast}Man:{/fast} Day in, day out, living in fear of demons. I'm sick of it.{n}Ahh, if only I could go to Shibuya...{n}		draft
+S:ms0004:0:46:125	{fast}Man:{/fast} Shibuya is guarded by angels. It's the only safe place in Tokyo.{n}But... only the chosen are allowed to live there.{n}		draft
+S:ms0004:0:46:225	{fast}Man:{/fast} So Ebisu is turning into a slum, they say, full of people who{n}came dreaming of Shibuya, couldn't get in, and got stuck.{n}		draft
+S:ms0004:0:46:337	{fast}Man:{/fast} ...Maybe I'll go too.{n}		draft
+S:ms0004:0:46:372	They say there aren't many demons there, thanks to Shibuya.{n}		draft
+S:ms0004:0:47:25	{fast}Woman:{/fast} 		draft
+S:ms0004:0:47:40	It's over... Heh heh heh heh... It's all over...{n}		draft
+S:ms0004:0:47:89	{alt}The woman stares into empty space, muttering...{n}		draft
+S:ms0004:0:47:138	So the Resistance has been wiped out, I hear...{n}		draft
+S:ms0004:0:47:169	{fast}Woman:{/fast} Heh heh... We aren't safe here anymore... It's the end, I'm sure!!{n}That's right... the end... Ahahahaha!{n}		draft
+S:ms0004:0:47:264	Life here is awful!{n}		draft
+S:ms0004:0:47:293	I was far better off in the labor camp!!{n}		draft
+S:ms0004:0:49:25	{fast}Boy:{/fast} Daddy, who's this man?{n}		draft
+S:ms0004:0:49:88	{fast}Man:{/fast} What? Who are you?{n}		draft
+S:ms0004:0:49:117	Sorry, but I'll have to ask you to leave!!{n}		draft
+S:ms0004:0:49:160	 was thrown out.{n}		draft
+S:ms0004:0:50:33	{fast}Man:{/fast} 		draft
+S:ms0004:0:50:48	Waaaaaahhh!!!!!{n}		draft
+S:ms0004:0:50:79	Tokyo... Tokyo is finished!!{n}		draft
+S:ms0004:0:50:122	{alt}The man seems to be out of his mind.{n}Best to let sleeping dogs lie... 		draft
+S:ms0004:0:50:167	 left the room.{n}		draft
+S:ms0004:0:50:197	If only the Leader would plan a raid on that Ikebukuro demon soon...{n}Then some ex-underling of Bael's would be a piece of cake...{n}		draft
+S:ms0004:0:50:296	A Saver program is a vaccine program:{n}it works against one particular virus.{n}		draft
+S:ms0004:0:50:364	{fast}Man:{/fast} A program wrecked by a virus has to be installed all over again.{n}You ought to keep a Saver loaded, if you ask me.{n}		draft
+S:ms0004:0:51:25	{fast}Man:{/fast} 		draft
+S:ms0004:0:51:40	The demons played it well...{n}		draft
+S:ms0004:0:51:67	I never imagined human wits could lose out to demons.{n}		draft
+S:ms0004:0:51:110	{fast}Man:{/fast} "The proud do not endure"... They got that right.{n}		draft
+S:ms0004:0:51:167	A demon in the Leader's place...{n}		draft
+S:ms0004:0:51:198	We missed something we should never have missed.{n}		draft
+S:ms0004:0:51:237	{fast}Man:{/fast} Pentagramma... is finished...!!{n}		draft
+S:ms0004:0:51:277	I used to think the Leader was too soft, but since the demons{n}ambushed us he's turned strict.{n}He really is something, that man.{n}		draft
+S:ms0004:0:52:0	{alt}An unseen force bars the way. There is no getting in!{n}		draft
+S:ms0004:0:53:0	{alt}An unseen force bars the way. There is no getting in!{n}		draft

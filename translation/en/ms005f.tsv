@@ -1,0 +1,429 @@
+id	english	fit	status
+S:ms005f:0:0:8	{fast}Sonoda:{/fast} If we go that way, we won't be able to save Rui!{n}		draft
+S:ms005f:0:0:65	{alt}Going this way would mean Rui could not be saved...{n}		draft
+S:ms005f:0:0:124	{choice}My own life comes first{choice}I have to save Rui		draft
+S:ms005f:0:0:178	Above all, nothing starts without staying alive.{n}		draft
+S:ms005f:0:0:231	 thought so, and considered pressing on as things stood.{n}		draft
+S:ms005f:0:0:268	But would Sonoda ever allow that...?{n}Knowing him, escape without saving her,{n}and he would only come back here for her later.{n}		draft
+S:ms005f:0:0:367	Rather than have him take such a risk, better to save her together now.{n}		draft
+S:ms005f:0:0:422	 reasoned so, and decided to rescue Rui.{n}		draft
+S:ms005f:0:0:462	A girl like that cannot be left behind here.{n}		draft
+S:ms005f:0:0:509	 set off to rescue Rui...{n}		draft
+S:ms005f:0:1:8	{fast}Sonoda:{/fast} 		draft
+S:ms005f:0:1:21	Which way do you think you're going? 		draft
+S:ms005f:0:1:53	.{n}That way's the labor area!{n}		draft
+S:ms005f:0:1:88	Not this way... this way's the labor area...{n}		draft
+S:ms005f:0:1:135	{alt}Ahead is the labor area.{n}		draft
+S:ms005f:0:1:164	Walking into the labor area would be the height of folly.{n}		draft
+S:ms005f:0:1:211	 decided to go back.{n}		draft
+S:ms005f:0:2:57	{fast}Man:{/fast} What are you doing here?{n}		draft
+S:ms005f:0:2:86	{fast}Man:{/fast} I see...{n}		draft
+S:ms005f:0:2:109	So you've had the rite of Initiation too...{n}		draft
+S:ms005f:0:2:154	{fast}Man:{/fast} Well, that's fine too.{n}Everyone wants to live... even by selling their soul to the demons...{n}		draft
+S:ms005f:0:3:52	{fast}Man:{/fast} ...Hee hee... Hail Bael-sama... hail...{n}...Ha ha ha ha... hee hee hee... hail... hail...{n}		draft
+S:ms005f:0:5:72	 was shoved and thrown into one of the cells.{n}		draft
+S:ms005f:0:5:123	{fast}Baal Soldier:{/fast} Stay in there and keep quiet!{n}		draft
+S:ms005f:0:5:164	{fast}Baal Soldier:{/fast} And don't get any stupid ideas about escaping.{n}Not that I think anyone could escape from here.{n}		draft
+S:ms005f:0:5:274	{alt}With those words, the Baal Soldier left...{n}		draft
+S:ms005f:0:5:332	{fast}Baal Soldier:{/fast} Keep quiet in there!!{n}		draft
+S:ms005f:0:5:383	 was flung into the cell.{n}		draft
+S:ms005f:0:5:427	{fast}Baal Soldier:{/fast} Keep quiet in there!!{n}		draft
+S:ms005f:0:5:478	 was flung into the cell.{n}		draft
+S:ms005f:0:5:514	{/alt}> What will you do?{n}		draft
+S:ms005f:0:5:535	{choice}Think of Sonoda{choice}Think of Rui{choice}Think of Yamase{choice}Sleep		draft
+S:ms005f:0:5:611	{alt}Was Sonoda all right...?{n}Surely, by now... An ill-omened thought crossed the mind.{n}But for now, 		draft
+S:ms005f:0:5:679	 could only pray that Sonoda was safe...{n}		draft
+S:ms005f:0:5:729	Rui... a strange girl.{n}It seems she does not labor like 		draft
+S:ms005f:0:5:770	 and the others...{n}		draft
+S:ms005f:0:5:809	Could Baal Zephon have taken a liking to her?{n}		draft
+S:ms005f:0:5:857	Who on earth is she...?{n}		draft
+S:ms005f:0:5:901	Yamase... who cosied up to the demons and tried to sell everyone out...{n}		draft
+S:ms005f:0:5:958	 relives that day once more...{n}		draft
+S:ms005f:0:5:993	Anger wells up again at Yamase, who called it wisdom for survival.{n}		draft
+S:ms005f:0:5:1065	 thought of Yamase, but only unpleasant things came to mind,{n}and soon stopped thinking of him...{n}		draft
+S:ms005f:0:5:1166	 lay the weary body down on the cold floor and fell asleep...{n}		draft
+S:ms005f:0:5:1299	{alt}It seems to be a dream...{n}		draft
+S:ms005f:0:5:1374	{alt}Bael appeared in the dream...{n}		draft
+S:ms005f:0:5:1405	{fast}Bael:{/fast} ...Obey me... Worship me...{n}		draft
+S:ms005f:0:5:1444	{fast}Bael:{/fast} ...My servant... There is nothing to fear...{n}...Obey me... Worship me...{n}		draft
+S:ms005f:0:5:1518	{fast}Bael:{/fast} Do so, and you shall gain power and find a new path...{n}		draft
+S:ms005f:0:5:1610	{alt}The third morning. As before, a Baal Soldier's shout was the wake-up call.{n}		draft
+S:ms005f:0:5:1673	{fast}Baal Soldier:{/fast} Time to work!! Out of the cell, now!{n}		draft
+S:ms005f:0:5:1738	 came out of the cell.{n}		draft
+S:ms005f:0:5:1831	 tried to sleep, but tossed and turned in the stifling air{n}and could not drop off.{n}		draft
+S:ms005f:0:5:1907	As consciousness began to fade at last, a voice came from somewhere...{n}		draft
+S:ms005f:0:5:1966	{fast}Voice:{/fast} 		draft
+S:ms005f:0:5:1978	{delay-on}...Obey me... Worship me...{n}		draft
+S:ms005f:0:5:2009	...Obey me... Worship me...{n}		draft
+S:ms005f:0:5:2038	...Obey me... Worship me...{n}		draft
+S:ms005f:0:5:2073	{delay-on}{alt}Terrified by that voice, 		draft
+S:ms005f:0:5:2101	 leapt up.{n}		draft
+S:ms005f:0:5:2120	A look around found nothing strange...{n}		draft
+S:ms005f:0:5:2171	:{/fast} ...A dream...?{n}		draft
+S:ms005f:0:5:2198	 went back to sleep...{n}		draft
+S:ms005f:0:5:2252	{alt}The second morning. A Baal Soldier's shout was the wake-up call.{n}		draft
+S:ms005f:0:5:2299	{fast}Baal Soldier:{/fast} How long are you going to sleep?! It's time to work!!{n}Out of the cell, now!!{n}		draft
+S:ms005f:0:5:2383	 was marched off to the labor area.{n}		draft
+S:ms005f:0:5:2477	 was thrown onto the cold floor of the cell.{n}Where the whip had struck, a sharp pain burned...{n}		draft
+S:ms005f:0:5:2556	{fast}Baal Soldier:{/fast} This is what happens to those who won't praise Bael-sama!{n}Remember that!!{n}		draft
+S:ms005f:0:5:2622	{alt}With those words, the Baal Soldier stormed out.{n}		draft
+S:ms005f:0:5:2678	The cool floor soothed the burning body...{n}		draft
+S:ms005f:0:5:2735	, gasping with pain, tried somehow to sit up.{n}		draft
+S:ms005f:0:5:2793	At that moment, 		draft
+S:ms005f:0:5:2803	a figure approached from the back...		draft
+S:ms005f:0:5:2831	 It was Rui.{n}		draft
+S:ms005f:0:5:2881	{fast}Rui:{/fast} Quiet...		draft
+S:ms005f:0:5:2903	 There's nothing to worry about.{n}		draft
+S:ms005f:0:5:2932	{alt}With that, Rui quietly offered the food she had hidden to 		draft
+S:ms005f:0:5:2974	.{n}		draft
+S:ms005f:0:5:2997	{/alt}> What will you do?{n}		draft
+S:ms005f:0:5:3022	{choice}Why are you here?{choice}Thank you{choice}Stare at her		draft
+S:ms005f:0:5:3078	{fast}Rui:{/fast} That... has nothing to do with it, does it?{n}		draft
+S:ms005f:0:5:3125	{choice}But it's strange{choice}But...{choice}Stare at her		draft
+S:ms005f:0:5:3183	{fast}Rui:{/fast} Trust me...		draft
+S:ms005f:0:5:3207	 Or... can't you trust someone like me?{n}		draft
+S:ms005f:0:5:3256	{choice}I can't!{choice}All right...		draft
+S:ms005f:0:5:3298	{fast}Rui:{/fast} That's...		draft
+S:ms005f:0:5:3316	 only natural, I suppose. It can't be helped...{n}		draft
+S:ms005f:0:5:3382	{fast}Rui:{/fast} Thank you...{n}		draft
+S:ms005f:0:5:3401	{alt}With that, Rui smiled faintly.{n}		draft
+S:ms005f:0:5:3447	 gazed steadily into Rui's eyes.{n}		draft
+S:ms005f:0:5:3549	{fast}Rui:{/fast} That food isn't what the slaves eat, so it's safe to eat.{n}		draft
+S:ms005f:0:5:3620	If you don't eat, you'll break down in no time...{n}		draft
+S:ms005f:0:5:3653	{fast}Rui:{/fast} It'll be bad if a Baal Soldier comes, so I'll go now.{n}		draft
+S:ms005f:0:5:3702	{fast}Rui:{/fast} Well then...{n}		draft
+S:ms005f:0:5:3725	{alt}With that, Rui stole away on silent feet, just as she had come.{n}		draft
+S:ms005f:0:5:3802	 ate the food Rui had left.{n}Somehow, strength seems to well up...{n}		draft
+S:ms005f:0:5:3901	{fast}Baal Soldier:{/fast} Won't learn, will you! Think hard about your position!!{n}{alt}With those words, the Baal Soldier stormed out.{n}		draft
+S:ms005f:0:5:4018	How long will this go on...{n}		draft
+S:ms005f:0:5:4045	Will there ever be a way out of here alive?{n}		draft
+S:ms005f:0:5:4090	Worse than the pain running through the body,{n}for 		draft
+S:ms005f:0:5:4118	, was the dark cloud of dread.{n}		draft
+S:ms005f:0:5:4164	{alt}Just then, Rui slipped in quietly...{n}		draft
+S:ms005f:0:5:4223	{fast}Rui:{/fast} Here, this...{n}		draft
+S:ms005f:0:5:4248	{alt}Rui set down the food and made to leave at once.{n}		draft
+S:ms005f:0:5:4299	{/alt}> What will you do?{n}		draft
+S:ms005f:0:5:4324	{choice}Stop her{choice}Watch her go in silence		draft
+S:ms005f:0:5:4366	{alt}As Rui turned to go, 		draft
+S:ms005f:0:5:4398	 caught her firmly by the arm.{n}		draft
+S:ms005f:0:5:4445	{fast}Rui:{/fast} Ah...!{n}		draft
+S:ms005f:0:5:4466	{alt}With a cry of surprise, Rui looked wonderingly into 		draft
+S:ms005f:0:5:4514	's face.{n}		draft
+S:ms005f:0:5:4537	{/alt}> What will you do?{n}		draft
+S:ms005f:0:5:4562	{choice}Why are you helping me?{choice}Stay a little longer		draft
+S:ms005f:0:5:4624	 asked Rui that.{n}		draft
+S:ms005f:0:5:4649	{fast}Rui:{/fast} ...I don't know.{n}		draft
+S:ms005f:0:5:4676	{fast}Rui:{/fast} But... somehow I can't leave you be.{n}Honestly, even I think I'm a fool... Yes, a fool...{n}		draft
+S:ms005f:0:5:4778	{choice}That's not true{choice}I'm grateful{choice}You're all I have to lean on now		draft
+S:ms005f:0:5:4844	{fast}Rui:{/fast} I hope you're right...		draft
+S:ms005f:0:5:4872	 I have to go now... See you...{n}		draft
+S:ms005f:0:5:4913	{alt}With that, Rui stole away on silent feet, just as she had come.{n}		draft
+S:ms005f:0:5:4985	{fast}Rui:{/fast} I have to go now... See you...{n}		draft
+S:ms005f:0:5:5034	{alt}With that, Rui stole away on silent feet, just as she had come.{n}		draft
+S:ms005f:0:5:5106	{fast}Rui:{/fast} Should you be saying that?{n}		draft
+S:ms005f:0:5:5145	Don't you already... have someone precious?{n}		draft
+S:ms005f:0:5:5190	{fast}Rui:{/fast} I saw it.		draft
+S:ms005f:0:5:5212	 The locket you had... It's your sweetheart's, isn't it?{n}		draft
+S:ms005f:0:5:5263	{fast}Rui:{/fast} Ah...!{n}		draft
+S:ms005f:0:5:5284	{fast}Rui:{/fast} I have to go now... See you...{n}		draft
+S:ms005f:0:5:5365	{alt}With that, Rui stole away on silent feet, just as she had come.{n}		draft
+S:ms005f:0:5:5437	{fast}Rui:{/fast} Do you...		draft
+S:ms005f:0:5:5459	 like me?{n}		draft
+S:ms005f:0:5:5484	{choice}Maybe I do{choice}I'm grateful to you{choice}You're all I have to lean on now		draft
+S:ms005f:0:5:5556	{fast}Rui:{/fast} Hee hee...		draft
+S:ms005f:0:5:5576	 That may be an illusion, you know.{n}		draft
+S:ms005f:0:5:5607	{fast}Rui:{/fast} Stuck in a place like this, you're just lonely for company...{n}		draft
+S:ms005f:0:5:5676	{choice}It's not like that...{choice}I'm grateful to you{choice}You're all I have to lean on now		draft
+S:ms005f:0:5:5746	{fast}Rui:{/fast} That's...		draft
+S:ms005f:0:5:5764	 good to hear...{n}		draft
+S:ms005f:0:5:5783	{fast}Rui:{/fast} Ah...!{n}		draft
+S:ms005f:0:5:5804	{fast}Rui:{/fast} I have to go now... See you...{n}		draft
+S:ms005f:0:5:5853	{alt}With that, Rui stole away on silent feet, just as she had come.{n}		draft
+S:ms005f:0:5:5957	{alt}Rui stole away on silent feet, just as she had come.{n}		draft
+S:ms005f:0:5:6035	{fast}Baal Soldier:{/fast} Won't learn, will you! Think hard about your position!!{n}		draft
+S:ms005f:0:5:6102	{alt}With those words, the Baal Soldier stormed out.{n}		draft
+S:ms005f:0:5:6158	How long will this go on...{n}		draft
+S:ms005f:0:5:6185	Will there ever be a way out of here alive?{n}		draft
+S:ms005f:0:5:6230	Worse than the pain running through the body,{n}for 		draft
+S:ms005f:0:5:6258	, was the dark cloud of dread.{n}		draft
+S:ms005f:0:5:6304	{alt}Just then, Rui slipped in quietly...{n}		draft
+S:ms005f:0:5:6363	{fast}Rui:{/fast} Here, this...{n}		draft
+S:ms005f:0:5:6388	{alt}Rui set down the food and said in a low voice:{n}		draft
+S:ms005f:0:5:6431	{fast}Rui:{/fast} The Baal Soldiers have started keeping an eye on me.{n}		draft
+S:ms005f:0:5:6474	I may not be able to come any more.{n}		draft
+S:ms005f:0:5:6519	{fast}Rui:{/fast} The rest is down to your luck...{n}		draft
+S:ms005f:0:5:6558	{alt}With that, Rui stole away on silent feet, just as she had come.{n}		draft
+S:ms005f:0:5:6628	{alt}...Yamase came in again...{n}		draft
+S:ms005f:0:5:6677	{fast}Yamase:{/fast} Do as you're told, or you'll get hurt in the end...{n}Besides, after that Shinjuku business, you're in a bad spot already.{n}		draft
+S:ms005f:0:5:6799	{fast}Yamase:{/fast} And that defiant attitude of yours...		draft
+S:ms005f:0:5:6839	{n}Baal Zephon-sama's getting pretty riled up.{n}		draft
+S:ms005f:0:5:6880	{fast}Yamase:{/fast} If it's only harder work, fine, but at worst...{n}		draft
+S:ms005f:0:5:6927	they might execute you to set an example.{n}		draft
+S:ms005f:0:5:6972	{fast}Yamase:{/fast} Quit being stubborn; it's for your own good...{n}		draft
+S:ms005f:0:5:7037	{choice}Say what you like{choice}I'll never give in		draft
+S:ms005f:0:5:7085	{alt}Let him say what he likes...{n}Nothing from the one who tried to sell everyone out was worth hearing.{n}		draft
+S:ms005f:0:5:7151	{fast}Yamase:{/fast} Ah, is that so.{n}		draft
+S:ms005f:0:5:7180	{fast}Yamase:{/fast} ...You always did have a stubborn streak, to put it badly.{n}		draft
+S:ms005f:0:5:7245	{fast}Yamase:{/fast} ...So long. Don't suppose we'll meet again.{n}		draft
+S:ms005f:0:5:7292	{alt}Yamase went out...{n}		draft
+S:ms005f:0:5:7318	{fast}Yamase:{/fast} Oh-ho. Feisty, aren't we.{n}		draft
+S:ms005f:0:5:7355	{fast}Yamase:{/fast} We'll see if you stay that feisty when they execute you.{n}Well, do your best.{n}		draft
+S:ms005f:0:5:7435	{fast}Yamase:{/fast} ...See ya.{n}		draft
+S:ms005f:0:5:7470	{alt}On waking in the morning, though the hour for labor has passed,{n}no Baal Soldier's shout comes.{n}		draft
+S:ms005f:0:5:7556	{alt}Then, amid the puzzlement, a single Baal Soldier comes in.{n}		draft
+S:ms005f:0:5:7629	{fast}Baal Soldier:{/fast} 		draft
+S:ms005f:0:5:7649	.{n}For your exemplary work, you are graciously to receive{n}the rite of Initiation.{n}		draft
+S:ms005f:0:5:7740	{fast}Baal Soldier:{/fast} Follow me.{n}		draft
+S:ms005f:0:5:7789	 followed the Baal Soldier.{n}		draft
+S:ms005f:0:5:7866	{alt}Someone is calling in a low voice...{n}		draft
+S:ms005f:0:5:7897	{fast}Voice:{/fast} 		draft
+S:ms005f:0:5:7919	!{n}		draft
+S:ms005f:0:5:7928	{alt}The eyes opened on Sonoda.{n}		draft
+S:ms005f:0:5:7993	{choice}Why are you here?{choice}Is this... a dream?		draft
+S:ms005f:0:5:8039	{fast}Sonoda:{/fast} Shh! Don't raise your voice!{n}		draft
+S:ms005f:0:5:8080	{fast}Sonoda:{/fast} I used a bit of old-world wire I found while they had us working.{n}It took some doing, but I can get the locks open.{n}		draft
+S:ms005f:0:5:8180	{fast}Sonoda:{/fast} Let's save Rui too and break out of here, 		draft
+S:ms005f:0:5:8218	!{n}		draft
+S:ms005f:0:5:8241	{choice}Why Rui too?{choice}Let's do it!		draft
+S:ms005f:0:5:8283	{fast}Sonoda:{/fast} ...She knew I'd been refusing to shout "Hail Bael-sama!",{n}and she came to my cell in secret every day to bring me food.{n}So...{n}		draft
+S:ms005f:0:5:8404	{fast}Sonoda:{/fast} She doesn't seem to be a slave at all.{n}It looks like Baal Zephon has taken a liking to her.{n}		draft
+S:ms005f:0:5:8492	{fast}Sonoda:{/fast} There must be some reason; she's being forced into it, I'm sure.{n}		draft
+S:ms005f:0:5:8555	{fast}Sonoda:{/fast} I can't leave a girl like that behind in this place.{n}		draft
+S:ms005f:0:5:8622	{fast}Sonoda:{/fast} So let's save Rui together!{n}		draft
+S:ms005f:0:6:506	{alt}Little by little, consciousness returned...{n}This seems to be a cell.{n}		draft
+S:ms005f:0:6:580	 sat up.{n}		draft
+S:ms005f:0:6:603	But every piece of equipment was gone.{n}Taken, it seems, while consciousness was lost...{n}		draft
+S:ms005f:0:6:677	And Sonoda is not here. Have they been separated...{n}		draft
+S:ms005f:0:6:735	{/alt}> What will you do?{n}		draft
+S:ms005f:0:6:756	{choice}Think of Sonoda{choice}Take stock{choice}Try to escape{choice}Go wild		draft
+S:ms005f:0:6:838	{alt}Was Sonoda all right...{n}		draft
+S:ms005f:0:6:859	Surely they haven't killed him already?{n}The ill-omened thought flashes through the mind.{n}		draft
+S:ms005f:0:6:931	But if one prisoner is kept locked up like this,{n}they would hardly have executed Sonoda alone.{n}		draft
+S:ms005f:0:6:1005	 chose to believe that.{n}		draft
+S:ms005f:0:6:1041	 can only pray that Sonoda is safe...{n}		draft
+S:ms005f:0:6:1099	 looked around the cell...{n}		draft
+S:ms005f:0:6:1124	Bars are fitted across the entrance. Beyond them is a door to the corridor.{n}		draft
+S:ms005f:0:6:1204	It seems to be locked twice over, by bars and door...{n}		draft
+S:ms005f:0:6:1254	There is not even a window in the cell.{n}Any escape would have to be through the door.{n}		draft
+S:ms005f:0:6:1333	 tried to escape.{n}		draft
+S:ms005f:0:6:1356	Yet in this windowless cell, escape would mean forcing the bars{n}and then forcing the door to the corridor as well.{n}		draft
+S:ms005f:0:6:1458	And with nothing known of this place's layout, escape may be impossible...{n}		draft
+S:ms005f:0:6:1514	{alt}There are no tools to force the door with.{n}And strength alone will do nothing.{n}		draft
+S:ms005f:0:6:1582	For now there is no means of escape...{n}		draft
+S:ms005f:0:6:1636	 shouted, rattled the bars and raised all kinds of hell!!{n}		draft
+S:ms005f:0:6:1697	{fast}Voice:{/fast} Shut up!! Keep quiet in there!!{n}		draft
+S:ms005f:0:6:1755	 went wild once more, as hard as possible!!{n}		draft
+S:ms005f:0:6:1791	But there was no response; it only wasted strength...{n}		draft
+S:ms005f:0:6:1851	{alt}There was a sign of someone outside the cell.{n}		draft
+S:ms005f:0:6:1882	The door opened slowly, and a man came into the cell.{n}		draft
+S:ms005f:0:6:1937	It was none other than Yamase!{n}		draft
+S:ms005f:0:6:1980	{fast}Yamase:{/fast} Long time no see... 		draft
+S:ms005f:0:6:2012	.{n}		draft
+S:ms005f:0:6:2035	{choice}Why are you here?{choice}Glare at him		draft
+S:ms005f:0:6:2081	{fast}Yamase:{/fast} Yeah. I'd got in good with Dantalian-sama, see, but Yoyogi was short{n}of hands, so here I am.{n}		draft
+S:ms005f:0:6:2179	{fast}Yamase:{/fast} Turns out it's a good thing, with how Shinjuku went.{n}Lucky me, eh.{n}		draft
+S:ms005f:0:6:2261	{fast}Yamase:{/fast} If you'd played it smart back then,{n}you wouldn't be stuck in here.{n}		draft
+S:ms005f:0:6:2350	{choice}Come to laugh at me?{choice}Glare at him		draft
+S:ms005f:0:6:2396	{fast}Yamase:{/fast} Come on, don't make that face.{n}		draft
+S:ms005f:0:6:2424	{fast}Yamase:{/fast} Huh? 		draft
+S:ms005f:0:6:2440	You think I'm that heartless?{n}		draft
+S:ms005f:0:6:2491	{choice}I do{choice}I don't, but...		draft
+S:ms005f:0:6:2529	{fast}Yamase:{/fast} I just used my head a bit to stay alive, that's all.{n}		draft
+S:ms005f:0:6:2588	{fast}Yamase:{/fast} Hey, don't look so scary.{n}By way of an apology, at least... here!{n}		draft
+S:ms005f:0:6:2652	{alt}Yamase held something out...{n}		draft
+S:ms005f:0:6:2685	It was the Arm Terminal that had been taken!{n}		draft
+S:ms005f:0:6:2726	{fast}Yamase:{/fast} I can't give back weapons or anything dangerous.{n}But having that much can't hurt, can it.{n}		draft
+S:ms005f:0:6:2808	{fast}Yamase:{/fast} Thing is, the Mapper's program data had gone screwy.{n}So right now there's no Mapper in it.{n}		draft
+S:ms005f:0:6:2900	{fast}Yamase:{/fast} ...Oh, right. Forgot to mention, that terminal...{n}		draft
+S:ms005f:0:6:2955	I tweaked it a little for you. See ya!{n}		draft
+S:ms005f:0:6:3002	{alt}With that, Yamase left the cell without further ado.{n}		draft
+S:ms005f:0:6:3045	In his place, two Baal Soldiers came in.{n}		draft
+S:ms005f:0:6:3132	{fast}Baal Soldier:{/fast} New arrival!{n}You'll now be presented to Baal Zephon-sama, master of this camp! Come!!{n}		draft
+S:ms005f:0:6:3222	{alt}With that, the Baal Soldiers seized 		draft
+S:ms005f:0:6:3252	 by both arms and dragged{n}the prisoner off to Baal Zephon...{n}		draft
+S:ms005f:0:7:52	{fast}Man:{/fast} Is someone there?{n}		draft
+S:ms005f:0:7:87	{fast}Man:{/fast} ...I can't see.{n}		draft
+S:ms005f:0:7:120	I dug up an unexploded shell while working.{n}		draft
+S:ms005f:0:7:159	{fast}Man:{/fast} I might as well have died.{n}That would've been easier...{n}		draft
+S:ms005f:0:8:55	{fast}Man:{/fast} 		draft
+S:ms005f:0:8:70	Who is that Yamase guy, anyway?{n}		draft
+S:ms005f:0:8:99	Honestly... he's cosied right up to the demons and living the good life!{n}		draft
+S:ms005f:0:8:146	{fast}Man:{/fast} It pays to know how to work the angles.{n}I envy him.{n}		draft
+S:ms005f:0:8:209	You're escaping, aren't you?!{n}		draft
+S:ms005f:0:8:234	T-take me with you!!{n}		draft
+S:ms005f:0:8:267	{fast}Man:{/fast} One more won't make any difference, right?{n}Please, I'm begging you! Take me with you!!{n}		draft
+S:ms005f:0:8:342	{alt}The man, it seemed, could not use one leg.{n}The useless leg had turned the color of earth and wasted to the bone.{n}		draft
+S:ms005f:0:8:428	{fast}Sonoda:{/fast} ...Sorry, but I can't do that.{n}		draft
+S:ms005f:0:8:465	{fast}Man:{/fast} ...No... That's cruel...{n}		draft
+S:ms005f:0:8:503	{/alt}> What will you do?{n}		draft
+S:ms005f:0:8:524	{choice}Help{choice}Do nothing		draft
+S:ms005f:0:8:572	 reached for the bars to help the man.{n}		draft
+S:ms005f:0:8:613	Just then, the man's leg caught the eye.{n}		draft
+S:ms005f:0:8:644	The man, it seemed, could not use one leg.{n}The useless leg had turned the color of earth and wasted to the bone.{n}		draft
+S:ms005f:0:8:728	Help him, and he would only slow everyone down.{n}		draft
+S:ms005f:0:8:769	{fast}Man:{/fast} ...Wh-what are you looking at...?{n}		draft
+S:ms005f:0:8:804	!! This leg's f-fine!{n}Leaving me behind, that's so cruel...{n}		draft
+S:ms005f:0:8:870	 told the man it was impossible to take him along.{n}		draft
+S:ms005f:0:8:924	{alt}As a hand reached for the bars to help him, Sonoda whispered.{n}		draft
+S:ms005f:0:8:983	{fast}Sonoda:{/fast} No good... 		draft
+S:ms005f:0:8:1005	, take a good look at his leg.{n}{alt}Looking at the man's legs as Sonoda said, 		draft
+S:ms005f:0:8:1064	 understood at once{n}what he meant.{n}		draft
+S:ms005f:0:8:1116	The man, it seemed, could not use one leg.{n}The useless leg had turned the color of earth and wasted to the bone.{n}		draft
+S:ms005f:0:8:1200	{fast}Man:{/fast} Wh... what are you talking about?{n}		draft
+S:ms005f:0:8:1235	{fast}Man:{/fast} You're not going to leave me behind, are you?!{n}That would be so cruel...{n}		draft
+S:ms005f:0:8:1295	{fast}Sonoda:{/fast} I'm sorry, but we can't take you with us.{n}Your leg is injured... we couldn't protect you.{n}		draft
+S:ms005f:0:8:1385	{fast}Man:{/fast} M-my leg's nothing!!{n}Please!! Get me out of here!! I'm begging you!!!{n}		draft
+S:ms005f:0:8:1470	{alt}Sonoda left the cell in silence...{n}		draft
+S:ms005f:0:8:1513	 left the cell...{n}		draft
+S:ms005f:0:8:1535	{alt}Sonoda silently urged 		draft
+S:ms005f:0:8:1547	 on.{n}		draft
+S:ms005f:0:8:1574	 and the others left the cell, leaving the man behind.{n}		draft
+S:ms005f:0:8:1616	{alt}The man's leg seems to be injured; he could probably not even move it.{n}		draft
+S:ms005f:0:8:1675	Escaping with someone like that would be impossible...{n}		draft
+S:ms005f:0:8:1714	{fast}Man:{/fast} ...Please! Get me out!!{n}		draft
+S:ms005f:0:8:1765	 left the cell with the man's anguished cries behind.{n}		draft
+S:ms005f:0:8:1801	{fast}Man:{/fast} Please!! Get me out of here!! I'm begging you!!!{n}		draft
+S:ms005f:0:8:1858	{fast}Sonoda:{/fast} The right choice... 		draft
+S:ms005f:0:8:1886	.{n}		draft
+S:ms005f:0:8:1893	His leg is badly injured... he probably can't move it at all.{n}		draft
+S:ms005f:0:8:1942	{fast}Sonoda:{/fast} There's no way we could escape with someone like that.{n}It's hard, but there's nothing we can do for him now...{n}		draft
+S:ms005f:0:8:2020	{fast}Sonoda:{/fast} Let's go... 		draft
+S:ms005f:0:8:2042	!{n}{alt}		draft
+S:ms005f:0:8:2053	 and the others left the cell, leaving the man behind.{n}		draft
+S:ms005f:0:8:2085	{fast}Man:{/fast} Y-you're going to help me after all!!{n}		draft
+S:ms005f:0:8:2147	{fast}Sonoda:{/fast} ...That can't be done...{n}		draft
+S:ms005f:0:8:2186	{fast}Sonoda:{/fast} We haven't the strength to protect you...{n}		draft
+S:ms005f:0:8:2227	{alt}Sonoda quietly left the cell...{n}		draft
+S:ms005f:0:8:2283	{choice}Help him after all{choice}Do nothing		draft
+S:ms005f:0:8:2331	 decided to help the man after all.{n}		draft
+S:ms005f:0:8:2370	But that leg could never keep up.{n}Even if he were helped, he would be nothing but a burden.{n}		draft
+S:ms005f:0:8:2482	, hard as the choice was, left the man behind and left the cell.{n}		draft
+S:ms005f:0:8:2524	{alt}Struggle as he might, this man could never keep up.{n}Those who could escape might end up unable to.{n}		draft
+S:ms005f:0:8:2626	 abandoned the man and left the cell.{n}		draft
+S:ms005f:0:8:2654	{fast}Sonoda:{/fast} 		draft
+S:ms005f:0:8:2668	!{n}I know how you feel, but we can't take him with us.{n}		draft
+S:ms005f:0:8:2726	{fast}Sonoda:{/fast} Let's go!!{n}		draft
+S:ms005f:0:8:2751	{fast}Man:{/fast} Wait!! Have you no mercy at all?!!!{n}		draft
+S:ms005f:0:8:2808	{alt}With the man's anguished cry{n}behind, 		draft
+S:ms005f:0:8:2848	 was pulled out of the cell by Sonoda.{n}		draft
+S:ms005f:0:9:52	{fast}Woman:{/fast} 		draft
+S:ms005f:0:9:67	...Tee hee... heh heh heh... ah ha ha...{n}		draft
+S:ms005f:0:9:106	{alt}The woman has lost her mind completely...{n}		draft
+S:ms005f:0:9:136	Daddy, welcome hooome!{n}		draft
+S:ms005f:0:9:167	{fast}Woman:{/fast} Where have you been all this time?{n}Kyoko's been so lonely...{n}		draft
+S:ms005f:0:9:237	{alt}The woman's eyes seemed to rest on 		draft
+S:ms005f:0:9:253	 and the others, but in truth{n}passed through 		draft
+S:ms005f:0:9:283	 and the others{n}to gaze far into the distance.{n}		draft
+S:ms005f:0:9:319	{fast}Woman:{/fast} You know, I had a scary dream.{n}There were lots of demons, and they did horrible things to Kyoko.{n}		draft
+S:ms005f:0:9:401	{fast}Woman:{/fast} It was really scary... Tee hee hee...{n}		draft
+S:ms005f:0:9:459	{fast}Sonoda:{/fast} ............{n}		draft
+S:ms005f:0:9:500	{fast}Sonoda:{/fast} Let's go, 		draft
+S:ms005f:0:9:529	{alt}The woman had lost her mind completely...{n}		draft
+S:ms005f:0:9:558	With mixed feelings, 		draft
+S:ms005f:0:9:590	 and the others left the cell.{n}		draft
+S:ms005f:0:10:52	{fast}Woman:{/fast} Oh... Bael-sama... Bael-sama... I will obey you...{n}		draft
+S:ms005f:0:10:99	My soul is yours... Bael-sama... Ahh......!!{n}		draft
+S:ms005f:0:11:52	{fast}Woman:{/fast} You won't fool me...{n}		draft
+S:ms005f:0:11:83	You look human, but you're really a demon!!{n}		draft
+S:ms005f:0:11:126	{fast}Woman:{/fast} Trying to trick me won't work!!{n}		draft
+S:ms005f:0:11:177	{fast}Woman:{/fast} In a former life, I was the Queen of Atlantis...{n}		draft
+S:ms005f:0:11:228	{fast}Woman:{/fast} The demons found out, and that's why they caught me.{n}		draft
+S:ms005f:0:11:281	{fast}Woman:{/fast} But... this is no use.{n}Soon 500 UFOs will come to rescue me!!{n}		draft
+S:ms005f:0:11:365	{fast}Woman:{/fast} Oh ho ho ho ho!!!{n}		draft
+S:ms005f:0:12:30	{fast}Mysterious Man:{/fast} 		draft
+S:ms005f:0:12:52	Once, humankind polluted this Earth and then destroyed it.{n}		draft
+S:ms005f:0:12:95	For the glory of the moment, knowing it was suicide, they went on polluting{n}and developing weapons...{n}		draft
+S:ms005f:0:12:191	{fast}Mysterious Man:{/fast} With the coming of the demons,{n}humankind at last learned its own powerlessness.{n}		draft
+S:ms005f:0:12:256	{fast}Mysterious Man:{/fast} Do you see what I'm getting at?{n}		draft
+S:ms005f:0:12:315	{choice}Of course!{choice}Not at all		draft
+S:ms005f:0:12:355	{fast}Mysterious Man:{/fast} Thanks to the demons, humankind saw its grave mistake.{n}		draft
+S:ms005f:0:12:408	And the new age lies in living side by side with demons.{n}		draft
+S:ms005f:0:12:456	{fast}Mysterious Man:{/fast} The demons made humankind see its grave mistake, you see.{n}		draft
+S:ms005f:0:12:511	Stripped of clothing and weapons, it went back to where it started.{n}		draft
+S:ms005f:0:12:566	{fast}Mysterious Man:{/fast} The new age lies in living side by side with demons.{n}		draft
+S:ms005f:0:12:613	{fast}Mysterious Man:{/fast} Bael-sama is a magnificent lord.{n}I mean to work for Bael-sama of my own free will.{n}		draft
+S:ms005f:0:12:699	{fast}Mysterious Man:{/fast} For the future of humankind...{n}		draft
+S:ms005f:0:12:748	What?!{n}So you're a runaway!!{n}		draft
+S:ms005f:0:12:790	{fast}Mysterious Man:{/fast} Fool, betraying Bael-sama!{n}I won't let you get away with it!!{n}		draft
+S:ms005f:0:12:870	{alt}The man moved fast and set off the emergency alarm.{n}		draft
+S:ms005f:0:12:943	{fast}Mysterious Man:{/fast} Heh heh heh heh heh heh... Idiot!{n}		draft
+S:ms005f:0:12:1009	{fast}Baal Soldier:{/fast} What's going on?! Hm, you!!{n}		draft
+S:ms005f:0:12:1099	Y-you again!{n}		draft
+S:ms005f:0:12:1116	Wh... what a stubborn pest!!{n}		draft
+S:ms005f:0:12:1147	{fast}Mysterious Man:{/fast} What are the Baal Soldiers doing!{n}Letting someone like this wander around all this time!!{n}		draft
+S:ms005f:0:12:1227	{alt}The man moved fast and set off the emergency alarm.{n}		draft
+S:ms005f:0:12:1300	{fast}Mysterious Man:{/fast} ...This time I'll make you pay!!{n}		draft
+S:ms005f:0:13:13	{alt}There is no one here...{n}		draft
+S:ms005f:0:13:61	{fast}Yamase:{/fast} Hey. 		draft
+S:ms005f:0:13:81	.{n}		draft
+S:ms005f:0:13:90	{fast}Yamase:{/fast} So you've finally learned how to get by in the world, eh.{n}I'm glad. Yep, yep.{n}		draft
+S:ms005f:0:13:165	{fast}Yamase:{/fast} Well, let's get along from now on!{n}		draft
+S:ms005f:0:14:18	{alt}There is no one here...{n}{/alt}		draft
+S:ms005f:0:14:50	{fast}Sonoda:{/fast} 		draft
+S:ms005f:0:14:69	. This is no time to go back!{n}		draft
+S:ms005f:0:14:97	There's no point coming back to a place like this.{n}I have to hurry...{n}		draft
+S:ms005f:0:14:142	{alt}There is no point coming back to a place like this now.{n}		draft
+S:ms005f:0:14:181	Hunted as a runaway either way.{n}There is no place here anymore...{n}		draft
+S:ms005f:0:14:284	{fast}Rui:{/fast} Here, this is your new room.{n}It's nothing like that cramped, cold cell, is it?{n}		draft
+S:ms005f:0:14:372	 was looking around the new room{n}when Rui suddenly slipped an arm around the waist.{n}		draft
+S:ms005f:0:14:430	Rui, smiling mischievously at the fluster, kissed 		draft
+S:ms005f:0:14:490	 on the lips.{n}		draft
+S:ms005f:0:14:514	{fast}Rui:{/fast} Hmm...		draft
+S:ms005f:0:14:534	 You're more toned than you look, then.{n}		draft
+S:ms005f:0:14:571	Not bad... pretty cool, actually.{n}		draft
+S:ms005f:0:14:600	{fast}Rui:{/fast} And such lovely eyes...{n}No wonder Adonis took a liking to you... Hee hee.{n}		draft
+S:ms005f:0:14:686	{alt}Rui's full bosom presses against 		draft
+S:ms005f:0:14:708	's arm...		draft
+S:ms005f:0:14:726	{n}Her breath all but brushes the cheek.{n}		draft
+S:ms005f:0:14:771	{/alt}> What will you do?{n}		draft
+S:ms005f:0:14:792	{choice}Try to pull away{choice}Hold her{choice}Stay still		draft
+S:ms005f:0:14:850	{fast}Rui:{/fast} Ah-ah, no, keep still...		draft
+S:ms005f:0:14:888	 You're not a girl, after all... tee hee.{n}		draft
+S:ms005f:0:14:928	{fast}Rui:{/fast} Oh my...		draft
+S:ms005f:0:14:946	 Bolder than I thought... I like you more and more.{n}		draft
+S:ms005f:0:14:1026	{fast}Rui:{/fast} Oh my...		draft
+S:ms005f:0:14:1044	 Tee hee... what a funny one you are...{n}		draft
+S:ms005f:0:14:1075	{fast}Rui:{/fast} Say... do you think I'm pretty?{n}		draft
+S:ms005f:0:14:1128	{choice}Of course!{choice}So-so, I guess{choice}No		draft
+S:ms005f:0:14:1184	{fast}Rui:{/fast} ......Prettier than your sweetheart?{n}		draft
+S:ms005f:0:14:1235	{choice}Of course!{choice}Well...{choice}There's no comparing		draft
+S:ms005f:0:14:1289	{fast}Rui:{/fast} That won't do...		draft
+S:ms005f:0:14:1309	 Be that fickle and girls won't like you.{n}		draft
+S:ms005f:0:14:1346	{fast}Rui:{/fast} I had a look at the locket you carried.{n}Your sweetheart must have been a lovely person...{n}		draft
+S:ms005f:0:14:1438	{fast}Rui:{/fast} Don't make that face...{n}		draft
+S:ms005f:0:14:1465	{alt}With that, Rui kissed 		draft
+S:ms005f:0:14:1489	 on the lips.{n}		draft
+S:ms005f:0:14:1512	{fast}Rui:{/fast} Tee hee... See you!{n}		draft
+S:ms005f:0:14:1580	{fast}Rui:{/fast} You don't hold back...{n}		draft
+S:ms005f:0:14:1607	But a cold shoulder only makes a woman more determined...{n}		draft
+S:ms005f:0:14:1668	{alt}With that, Rui kissed 		draft
+S:ms005f:0:14:1692	 on the lips.{n}		draft
+S:ms005f:0:14:1715	{fast}Rui:{/fast} Tee hee... See you!{n}		draft
+S:ms005f:0:14:1784	{alt}Rui left the room without further ado...{n}		draft
+S:ms005f:0:14:1828	{alt}{/alt}> What will you do?{n}		draft
+S:ms005f:0:14:1851	{choice}Sleep{choice}Go out		draft
+S:ms005f:0:14:1889	 slipped into bed and closed both eyes.{n}Tiredness, no doubt. Sleep soon crept in...{n}		draft
+S:ms005f:0:14:2009	{alt}Someone is shaking the sleeper...{n}		draft
+S:ms005f:0:14:2036	The eyes opened: of all people, Sonoda was shaking 		draft
+S:ms005f:0:14:2062	.{n}		draft
+S:ms005f:0:14:2105	{fast}Sonoda:{/fast} I've been looking for you, 		draft
+S:ms005f:0:14:2127	.{n}Let's save Rui too and get out of here, 		draft
+S:ms005f:0:14:2162	!{n}		draft
+S:ms005f:0:14:2171	{fast}Sonoda:{/fast} ...She knew I'd been refusing to shout "Hail Bael-sama!",{n}and she came to my cell in secret every day to bring me food.{n}So...{n}		draft
+S:ms005f:0:14:2292	{fast}Sonoda:{/fast} She doesn't seem to be a slave at all.{n}It looks like Baal Zephon has taken a liking to her.{n}		draft
+S:ms005f:0:14:2380	{fast}Sonoda:{/fast} There must be some reason; she's being forced into it, I'm sure.{n}		draft
+S:ms005f:0:14:2443	{fast}Sonoda:{/fast} I can't leave a girl like that behind in this place.{n}		draft
+S:ms005f:0:14:2510	{fast}Sonoda:{/fast} So let's save Rui together and get out of here!{n}		draft
+S:ms005f:0:14:2571	 meant to say "All right," but different words came out.{n}		draft
+S:ms005f:0:14:2644	:{/fast} No.{n}		draft
+S:ms005f:0:14:2663	{fast}Sonoda:{/fast} 		draft
+S:ms005f:0:14:2677	?{n}		draft
+S:ms005f:0:14:2694	:{/fast} I'm staying here. And for Bael-sama's sake...{n}		draft
+S:ms005f:0:14:2735	{fast}Sonoda:{/fast} 		draft
+S:ms005f:0:14:2749	! What's wrong with you?! You're not yourself!{n}		draft
+S:ms005f:0:14:2794	:{/fast} Shut up! I'll call the soldiers!!{n}		draft
+S:ms005f:0:14:2837	{fast}Sonoda:{/fast} !!!... No choice, then!{n}		draft
+S:ms005f:0:14:2872	{alt}With a swift move, Sonoda drove a punch{n}into 		draft
+S:ms005f:0:14:2912	's solar plexus!{n}		draft
+S:ms005f:0:14:2951	:{/fast} ...Guh...!!{n}		draft
+S:ms005f:0:14:2988	 lost consciousness...{n}		draft

@@ -1,0 +1,556 @@
+id	english	fit	status
+S:ms0067:0:0:22	{fast}Priestess:{/fast} In your condition, it is dangerous to go outside.{n}And outside, there is the danger the Baal Soldiers will attack again...{n}		draft
+S:ms0067:0:0:130	{fast}Priestess:{/fast} Please, do go back......{n}		draft
+S:ms0067:0:1:0	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:1:15	...Eek! P-please! Let me go!{n}		draft
+S:ms0067:0:1:59	We priestesses have a mission: to teach people a mother's love.{n}For that, we do not begrudge even these bodies of ours.{n}		draft
+S:ms0067:0:2:0	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:2:21	-sama.{n}The Baal Soldiers are still prowling about outside.{n}		draft
+S:ms0067:0:2:67	{fast}Priestess:{/fast} You had better not go outside, I think......{n}		draft
+S:ms0067:0:2:116	Aah...... please... don't kill me...!{n}		draft
+S:ms0067:0:2:158	Oh my! 		draft
+S:ms0067:0:2:172	-sama!!{n}Quickly, take him to our order's spring......{n}		draft
+S:ms0067:0:2:237	-sama. Whenever you are tired, do come.{n}We will be glad to welcome you.{n}		draft
+S:ms0067:0:3:0	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:3:15	Hiii......{n}		draft
+S:ms0067:0:3:28	{alt}With that, the priestess could only tremble at the lips...{n}		draft
+S:ms0067:0:3:76	Many Baal Soldiers come to this temple, too.{n}		draft
+S:ms0067:0:3:121	{fast}Priestess:{/fast} But inside this temple, we will not let them{n}lay a finger on 		draft
+S:ms0067:0:3:155	-sama!{n}		draft
+S:ms0067:0:4:0	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:4:15	Ah... I... I'm sorry! Please, forgive me!{n}		draft
+S:ms0067:0:4:58	{alt}...She seemed terrified out of her wits, and confused...{n}		draft
+S:ms0067:0:4:96	The goddess's love is a mother's love.{n}A mother's love is poured out equally on everyone.{n}		draft
+S:ms0067:0:5:0	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:5:27	-sama. Are your wounds better now?{n}		draft
+S:ms0067:0:5:68	{choice}I'm fine{choice}Not quite yet...		draft
+S:ms0067:0:5:106	Oh! I am so glad!{n}But you should rest quietly in this temple for a while.{n}		draft
+S:ms0067:0:5:185	Oh! Hurry back to your room and rest.{n}We priestesses are worried about you, too.{n}		draft
+S:ms0067:0:5:258	Do take care of yourself...{n}		draft
+S:ms0067:0:5:295	...{n}		draft
+S:ms0067:0:5:308	{alt}The priestess froze, her eyes still full of fear...{n}		draft
+S:ms0067:0:5:364	-sama!! Whatever has happened to you......{n}Oh! Quickly, please take him to the healing spring...!{n}		draft
+S:ms0067:0:5:451	-sama. Do your best!{n}If anything happens, come back here...{n}		draft
+S:ms0067:0:5:505	{fast}Priestess:{/fast} We will soothe away the weariness of your long journey......{n}		draft
+S:ms0067:0:6:0	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:6:15	To think someone could defeat that Athirat......{n}		draft
+S:ms0067:0:6:51	In this room is the head of Mother Venus, Shizuna-sama.{n}		draft
+S:ms0067:0:7:34	{fast}Noble Lady:{/fast} I see you both...{n}		draft
+S:ms0067:0:7:69	are fully healed of your wounds. I am relieved.{n}		draft
+S:ms0067:0:7:116	{fast}Sanshiro:{/fast} Forgive me; after you have saved us this is very forward,{n}but there is something I would like to ask.{n}		draft
+S:ms0067:0:7:199	{fast}Noble Lady:{/fast} What might that be?{n}		draft
+S:ms0067:0:7:232	{fast}Sanshiro:{/fast} Why did you help us?{n}		draft
+S:ms0067:0:7:271	Who are you?{n}		draft
+S:ms0067:0:7:290	{fast}Noble Lady:{/fast} ...It is only natural that you should be suspicious.{n}		draft
+S:ms0067:0:7:345	{alt}So saying, the woman straightened herself with a light rustle of silk,{n}and went on in the same calm tone.{n}		draft
+S:ms0067:0:7:445	{fast}Noble Lady:{/fast} You may already have heard it from the priestesses, but......{n}		draft
+S:ms0067:0:7:522	{fast}Noble Lady:{/fast} About myself... 		draft
+S:ms0067:0:7:552	and about this place......{n}I must explain these things to you, must I not?{n}		draft
+S:ms0067:0:7:618	{fast}Noble Lady:{/fast} My name is Tsunoo Shizuna.{n}		draft
+S:ms0067:0:7:667	{fast}Shizuna:{/fast} I...{n}		draft
+S:ms0067:0:7:688	and my son, Tsunoo Kazusa......{n}		draft
+S:ms0067:0:7:727	{fast}Shizuna:{/fast} both believe the goddess Ishtar-sama to be the most exalted god{n}in this world, and to spread her will widely among its people,{n}we have given ourselves body and soul, and so we live.{n}		draft
+S:ms0067:0:7:859	{fast}Shizuna:{/fast} Here, at "Mother Venus," which I lead, we place at the heart{n}of our teaching Ishtar-sama's motherly love...{n}a love given freely, refusing no one......{n}		draft
+S:ms0067:0:7:971	{fast}Shizuna:{/fast} We take only women as believers, and with our own bodies we offer{n}Ishtar-sama's teaching of love to all who seek salvation......{n}		draft
+S:ms0067:0:7:1087	{fast}Shizuna:{/fast} Meanwhile... "Hammer of Ishtar," which Kazusa leads......{n}		draft
+S:ms0067:0:7:1144	{fast}Shizuna:{/fast} believes in Ishtar-sama's power as a great god......{n}		draft
+S:ms0067:0:7:1201	and awaits her resurrection in this world; and in readiness for it,{n}it makes many preparations based on the ancient myths.{n}		draft
+S:ms0067:0:7:1309	{fast}Shizuna:{/fast} And Kazusa holds the position called Holy King.{n}		draft
+S:ms0067:0:7:1366	The Holy King is indispensable to Ishtar-sama's resurrection...{n}		draft
+S:ms0067:0:7:1419	{fast}Shizuna:{/fast} It is the highest rank in both{n}"Mother Venus" and "Hammer of Ishtar"......{n}		draft
+S:ms0067:0:7:1494	{fast}Shizuna:{/fast} Our teachings may differ, but......{n}		draft
+S:ms0067:0:7:1525	in plain terms, we of the Ishtar Cult are an organization{n}centered on Kazusa, the Holy King.{n}		draft
+S:ms0067:0:7:1599	{fast}Sanshiro:{/fast} I understand, more or less, who you are.{n}		draft
+S:ms0067:0:7:1650	Then why did you help us?{n}		draft
+S:ms0067:0:7:1681	{fast}Sanshiro:{/fast} You seem to take in Baal believers here as well, but......{n}		draft
+S:ms0067:0:7:1758	{fast}Shizuna:{/fast} We take in all who seek salvation, without distinction,{n}be they Baal believers or demons.{n}		draft
+S:ms0067:0:7:1870	{fast}Shizuna:{/fast} Why the Baal believers attacked you......{n}that I cannot say, but we are{n}neither their enemies nor their allies.{n}		draft
+S:ms0067:0:7:2007	{fast}Sanshiro:{/fast} Then did you save us out of charity, too?{n}		draft
+S:ms0067:0:7:2050	{fast}Shizuna:{/fast} That is... 		draft
+S:ms0067:0:7:2070	not the reason.{n}		draft
+S:ms0067:0:7:2083	Or not the only one.{n}		draft
+S:ms0067:0:7:2106	{fast}Sanshiro:{/fast} Then...!{n}		draft
+S:ms0067:0:7:2129	{fast}Shizuna:{/fast} To explain it, I must ask you to meet Kazusa.{n}		draft
+S:ms0067:0:7:2204	{fast}Sanshiro:{/fast} 		draft
+S:ms0067:0:7:2218	...what'll you do?{n}		draft
+S:ms0067:0:7:2237	I'll leave it to your judgment.{n}		draft
+S:ms0067:0:7:2268	{alt}Sanshiro said it softly, so that only 		draft
+S:ms0067:0:7:2288	 could hear.{n}		draft
+S:ms0067:0:7:2315	{/alt}> What will you do?{n}		draft
+S:ms0067:0:7:2342	{choice}Meet Kazusa{choice}Refuse to meet him		draft
+S:ms0067:0:7:2396	 refused to meet Kazusa.{n}		draft
+S:ms0067:0:7:2429	{fast}Shizuna:{/fast} There is no need at all to be wary.{n}Truth be told, it was Kazusa's own will that you be saved.{n}		draft
+S:ms0067:0:7:2529	{fast}Shizuna:{/fast} And we are your allies.{n}		draft
+S:ms0067:0:7:2574	{fast}Shizuna:{/fast} Why we saved your lives, and why we say we are your allies......{n}		draft
+S:ms0067:0:7:2647	{fast}Shizuna:{/fast} Do you not wish to know?{n}		draft
+S:ms0067:0:7:2698	{fast}Shizuna:{/fast} Please, meet Kazusa.{n}Then your doubts will surely clear...{n}		draft
+S:ms0067:0:7:2784	{fast}Shizuna:{/fast} 		draft
+S:ms0067:0:7:2800	-sama......{n}The mission laid upon you, and the one who was your lover,{n}		draft
+S:ms0067:0:7:2851	-sama: every mystery about them will be solved.{n}		draft
+S:ms0067:0:7:2898	> What will you do?{n}		draft
+S:ms0067:0:7:2923	{choice}Meet Kazusa{choice}Refuse flatly!		draft
+S:ms0067:0:7:2975	 still refused to meet Kazusa.{n}		draft
+S:ms0067:0:7:3012	Even Shizuna, calmly smiling all along, now looked strained.{n}		draft
+S:ms0067:0:7:3089	Sensing it, perhaps, Sanshiro spoke up.{n}		draft
+S:ms0067:0:7:3122	{fast}Sanshiro:{/fast} Why is it that you cannot tell us unless we meet him?{n}		draft
+S:ms0067:0:7:3169	{fast}Shizuna:{/fast} Kazusa may be my son, but he holds this order's highest rank;{n}he is the one who unites it.{n}		draft
+S:ms0067:0:7:3255	{fast}Shizuna:{/fast} What would be told to you touches on grave secrets{n}that concern our whole order......{n}		draft
+S:ms0067:0:7:3341	{fast}Shizuna:{/fast} I cannot tell you any more of it from my own lips.{n}		draft
+S:ms0067:0:7:3400	{fast}Sanshiro:{/fast} 		draft
+S:ms0067:0:7:3414	, refusing to meet him isn't likely to turn out well.{n}		draft
+S:ms0067:0:7:3471	{fast}Sanshiro:{/fast} If only to see what they're after and how they'll play it,{n}we'd better just go along and meet this Kazusa.{n}		draft
+S:ms0067:0:7:3561	> What will you do?{n}		draft
+S:ms0067:0:7:3586	{choice}Meet Kazusa{choice}Refuse flatly!		draft
+S:ms0067:0:7:3630	{alt}Ignoring Sanshiro's advice, 		draft
+S:ms0067:0:7:3658	 still tried to refuse the meeting.{n}		draft
+S:ms0067:0:7:3703	But Sanshiro, sensing it, cut those words short.{n}		draft
+S:ms0067:0:7:3742	{fast}Sanshiro:{/fast} Understood!{n}		draft
+S:ms0067:0:7:3765	We have no wish to make enemies without reason, either.{n}		draft
+S:ms0067:0:7:3806	{fast}Sanshiro:{/fast} We will meet this person called Kazusa.{n}		draft
+S:ms0067:0:7:3853	{fast}Shizuna:{/fast} I am grateful for your understanding.{n}		draft
+S:ms0067:0:7:3900	{fast}Shizuna:{/fast} Then let me show you the way at once......{n}		draft
+S:ms0067:0:7:3968	{alt}The room was filled with the soft scent of flowers.{n}		draft
+S:ms0067:0:7:4011	In the center stood a beautiful woman, wearing a gentle smile.{n}		draft
+S:ms0067:0:7:4072	The woman smiled at the sight of 		draft
+S:ms0067:0:7:4082	 and spoke in a calm voice.{n}		draft
+S:ms0067:0:7:4133	{fast}Noble Lady:{/fast} 		draft
+S:ms0067:0:7:4155	-sama......, are you not? 		draft
+S:ms0067:0:7:4171	How are you feeling?{n}		draft
+S:ms0067:0:7:4220	{choice}Still not well{choice}So-so		draft
+S:ms0067:0:7:4260	{fast}Noble Lady:{/fast} I see...{n}		draft
+S:ms0067:0:7:4293	{fast}Noble Lady:{/fast} After such... a terrible ordeal, you must not push yourself;{n}take your time, and recover...{n}		draft
+S:ms0067:0:7:4393	{alt}So saying, the woman straightened herself with a light rustle of silk,{n}and went on in the same calm tone.{n}		draft
+S:ms0067:0:7:4493	{fast}Noble Lady:{/fast} We are your allies......{n}		draft
+S:ms0067:0:7:4534	{fast}Noble Lady:{/fast} You yourself... do not seem to have noticed yet,{n}but a great mission has been laid upon you, and you are now fulfilling it.{n}		draft
+S:ms0067:0:7:4658	{fast}Noble Lady:{/fast} We will spare no effort to aid and guide you{n}in carrying out the mission laid upon you...{n}		draft
+S:ms0067:0:7:4758	{fast}Noble Lady:{/fast} We shall leave the details for after you have met your friend.{n}		draft
+S:ms0067:0:7:4845	{fast}Noble Lady:{/fast} There is no need to hurry, after all......{n}		draft
+S:ms0067:0:7:4896	{fast}Noble Lady:{/fast} Your friend's room is in front of the stairs on 3F.{n}He was badly hurt, as you were, so his wounds have been treated{n}and he should be resting.{n}		draft
+S:ms0067:0:7:5036	{fast}Noble Lady:{/fast} Your friend's room is in front of the stairs on 3F.{n}		draft
+S:ms0067:0:7:5097	{fast}Noble Lady:{/fast} Seeing you would surely put him at ease...{n}Why not go and see him soon?{n}		draft
+S:ms0067:0:7:5185	{fast}Noble Lady:{/fast} As for the rest of what we spoke of......{n}let us leave it for after you have met your friend.{n}		draft
+S:ms0067:0:7:5277	{fast}Noble Lady:{/fast} There is no need to hurry, after all......{n}		draft
+S:ms0067:0:7:5364	{fast}Shizuna:{/fast} I hear you have splendidly defeated Lamashtu.......{n}		draft
+S:ms0067:0:7:5421	{fast}Shizuna:{/fast} Only a little of Ishtar-sama's body now remains to be found.......{n}		draft
+S:ms0067:0:7:5476	{fast}Shizuna:{/fast} When everything is gathered......{n}		draft
+S:ms0067:0:7:5503	and Ishtar-sama is resurrected in this world......{n}		draft
+S:ms0067:0:7:5548	{fast}Shizuna:{/fast} just as the ancient myths foretell,{n}		draft
+S:ms0067:0:7:5593	my beloved Kazusa will meet the same fate as the hunter......{n}		draft
+S:ms0067:0:7:5640	{fast}Shizuna:{/fast} Do you remember when I first met you?{n}		draft
+S:ms0067:0:7:5703	It was I who used the Baal Soldiers to have you attacked.{n}		draft
+S:ms0067:0:7:5752	{fast}Shizuna:{/fast} At that time...... 		draft
+S:ms0067:0:7:5774	if Kazusa had not learned of you,{n}I would never have saved you.{n}		draft
+S:ms0067:0:7:5840	{fast}Shizuna:{/fast} But...... I wavered to the very end.{n}		draft
+S:ms0067:0:7:5885	{fast}Shizuna:{/fast} Whether, as a mere human mother, to choose my child,{n}or, as the founder of "Mother Venus," to choose Ishtar-sama......!!{n}		draft
+S:ms0067:0:7:5987	{fast}Shizuna:{/fast} Kazusa......{n}		draft
+S:ms0067:0:7:6012	I cannot let Kazusa die......{n}		draft
+S:ms0067:0:7:6047	{fast}Shizuna:{/fast} I must ask you to die here.{n}		draft
+S:ms0067:0:7:6090	{fast}Shizuna:{/fast} Athirat-sama... Athirat-sama!!{n}Please, put an end to this one's life!!!{n}		draft
+S:ms0067:0:7:6230	{fast}Athirat:{/fast} What baffling creatures humans are.{n}		draft
+S:ms0067:0:7:6275	{fast}Athirat:{/fast} One moment they live in devotion, offering body and soul to a god;{n}the next, caught by some trifle called love,{n}they cast aside their own convictions with ease.{n}		draft
+S:ms0067:0:7:6403	{fast}Athirat:{/fast} But stranger still is what you do.{n}		draft
+S:ms0067:0:7:6458	{fast}Athirat:{/fast} For the sake of one mere human woman, you defy us demons{n}and fight on, throwing away your life: that is a thing{n}we demons cannot understand at all......{n}		draft
+S:ms0067:0:7:6572	{fast}Athirat:{/fast} And yet, the strength of that feeling... I do not underestimate it.{n}		draft
+S:ms0067:0:7:6637	{fast}Athirat:{/fast} It was by underestimating it that the others, fools that they were,{n}fell to you.{n}		draft
+S:ms0067:0:7:6722	{fast}Athirat:{/fast} Your luck ends here......{n}Now come quietly, and be my meal!!{n}		draft
+S:ms0067:0:7:6908	{fast}Athirat:{/fast} ......A good fight it was......{n}		draft
+S:ms0067:0:7:6947	{fast}Athirat:{/fast} ......Had I... devoured you... what splendid power...{n}......I would... have gained...... ...... if only......{n}		draft
+S:ms0067:0:7:7116	{alt}Athirat fell, and from her body, 		draft
+S:ms0067:0:7:7150	's abdomen came away.{n}		draft
+S:ms0067:0:7:7219	{fast}Shizuna:{/fast} Th... that cannot be...... Athirat-sama... fell......!!{n}		draft
+S:ms0067:0:7:7266	{alt}Stunned that Athirat had been defeated, Shizuna stood frozen where she was.{n}		draft
+S:ms0067:0:7:7357	{alt}At that moment, 		draft
+S:ms0067:0:7:7368	{/alt}> What will you do?{n}		draft
+S:ms0067:0:7:7395	{choice}Kill her, no matter what!!{choice}Leave		draft
+S:ms0067:0:7:7437	{alt}Whatever her reasons, a woman who had laid a trap and gone as far as{n}attempted murder could not be forgiven.{n}		draft
+S:ms0067:0:7:7527	 fixed Shizuna with murderous eyes,{n}tightening the grip on the weapon.{n}		draft
+S:ms0067:0:7:7592	{fast}Shizuna:{/fast} Hi... hiiii...!!{n}S... someone!! Is no one there!!{n}		draft
+S:ms0067:0:7:7664	{fast}Shizuna:{/fast} ......Ahh......{n}		draft
+S:ms0067:0:7:7705	{alt}Overcome with terror, Shizuna fainted and collapsed where she stood.{n}		draft
+S:ms0067:0:7:7758	At that, the priestesses came running in.{n}		draft
+S:ms0067:0:7:7863	{fast}Priestess:{/fast} Eeeeeek!! Sh... Shizuna-samaaa!!{n}		draft
+S:ms0067:0:7:7922	{fast}Priestess:{/fast} Shizuna-sama!! Shizuna-sama!!{n}		draft
+S:ms0067:0:7:7963	{fast}Priestess:{/fast} Y... you!!{n}L... leave this place at once!!{n}		draft
+S:ms0067:0:7:8027	{fast}Priestess:{/fast} The soldiers of the Hammer and the Baal Soldiers{n}will be here any moment!!{n}Then, however strong you are, you will be at a disadvantage!!{n}		draft
+S:ms0067:0:7:8141	{alt}One of the priestesses, pale and trembling, still managed to say it firmly.{n}		draft
+S:ms0067:0:7:8206	{/alt}> What will you do?{n}		draft
+S:ms0067:0:7:8233	{choice}Kill her, no matter what!!{choice}Leave		draft
+S:ms0067:0:7:8283	 glared at the priestesses.{n}		draft
+S:ms0067:0:7:8312	The priestesses, sensing perhaps 		draft
+S:ms0067:0:7:8326	's murderous intent,{n}all went white and fell silent.{n}		draft
+S:ms0067:0:7:8385	Shizuna still lay on the floor, unconscious......{n}		draft
+S:ms0067:0:7:8440	{/alt}> Will you really kill Shizuna?{n}		draft
+S:ms0067:0:7:8485	{choice}Kill her, no matter what!!{choice}Leave		draft
+S:ms0067:0:7:8533	{alt}Ignoring the priestesses, who watched 		draft
+S:ms0067:0:7:8553	 with bated breath, 		draft
+S:ms0067:0:7:8583	 went up to the fallen Shizuna.{n}		draft
+S:ms0067:0:7:8652	{fast}Shizuna:{/fast} ...Uh... uhh......{n}		draft
+S:ms0067:0:7:8703	{alt}At a hand laid on her, Shizuna came to and staggered to her feet.{n}		draft
+S:ms0067:0:7:8780	{fast}Shizuna:{/fast} Ah... no... spare... spare my life... at least......{n}		draft
+S:ms0067:0:7:8827	 silently aimed the gun at Shizuna's forehead.{n}And then the finger on the trigger tightened.{n}		draft
+S:ms0067:0:7:8915	{fast}Kazusa:{/fast} Stooop!!{n}		draft
+S:ms0067:0:7:8948	{fast}Shizuna:{/fast} Kazusa......!{n}		draft
+S:ms0067:0:7:8994	's shot went just wide of Shizuna{n}and did no more than punch a hole in the wall behind her.{n}		draft
+S:ms0067:0:7:9057	Kazusa had grabbed hold from behind.{n}		draft
+S:ms0067:0:7:9116	{fast}Kazusa:{/fast} With Athirat defeated, Mother has lost her demon's backing;{n}she's got no power left at all.{n}		draft
+S:ms0067:0:7:9204	{fast}Kazusa:{/fast} And Mother has no reason to attack you anymore.{n}		draft
+S:ms0067:0:7:9269	{fast}Kazusa:{/fast} The hunter of legend wasn't me......{n}It was 		draft
+S:ms0067:0:7:9312	-kun... yes, you......!!{n}		draft
+S:ms0067:0:7:9339	{fast}Shizuna:{/fast} Wh... what are you saying!!{n}		draft
+S:ms0067:0:7:9374	{fast}Kazusa:{/fast} Ever since I met 		draft
+S:ms0067:0:7:9396	-kun,{n}I saw visions of Ishtar-sama almost every night...{n}		draft
+S:ms0067:0:7:9461	{fast}Kazusa:{/fast} At first they were hazy, but little by little her form grew clear,{n}and in time I came to understand what she was trying to tell me.{n}		draft
+S:ms0067:0:7:9577	{fast}Shizuna:{/fast} Why... why did you not tell me...!!{n}		draft
+S:ms0067:0:7:9616	{fast}Kazusa:{/fast} By then I was too afraid to say it.{n}		draft
+S:ms0067:0:7:9663	{fast}Kazusa:{/fast} I never dreamed you were planning something like this, Mother,{n}		draft
+S:ms0067:0:7:9718	and I was afraid of losing my position, everything!!{n}		draft
+S:ms0067:0:7:9771	{fast}Shizuna:{/fast} Kazusa......{n}		draft
+S:ms0067:0:7:9796	{fast}Kazusa:{/fast} So please... forgive Mother!!{n}		draft
+S:ms0067:0:7:9847	{fast}Kazusa:{/fast} I beg you!!{n}		draft
+S:ms0067:0:7:9878	> What will you do?{n}		draft
+S:ms0067:0:7:9903	{choice}Kill them both!!{choice}Leave		draft
+S:ms0067:0:7:9959	 still could not find it in the heart to forgive Shizuna.{n}First the gun turned on Kazusa, who stood in the way......{n}		draft
+S:ms0067:0:7:10054	's finger had not yet pulled the trigger.{n}		draft
+S:ms0067:0:7:10097	's body was shot through with a burning pain......{n}The one shot had been 		draft
+S:ms0067:0:7:10144	 instead.{n}		draft
+S:ms0067:0:7:10204	Consciousness fading, 		draft
+S:ms0067:0:7:10236	 somehow managed to look back.{n}There stood 		draft
+S:ms0067:0:7:10269	's mother, gripping a gun, rooted to the spot......{n}		draft
+S:ms0067:0:7:10320	{fast}Kiriko:{/fast} Ah...... ah...... uh......{n}		draft
+S:ms0067:0:7:10431	{fast}Priestesses:{/fast} Eeeeek!!{n}		draft
+S:ms0067:0:7:10550	{fast}Baal Soldier:{/fast} Killed by a madwoman, huh......{n}		draft
+S:ms0067:0:7:10595	, what a pitiful wretch...... Heh heh heh heh......{n}		draft
+S:ms0067:0:7:10628	{fast}Baal Soldier:{/fast} Now then, we're done here!!{n}Drag that sorry corpse away!{n}		draft
+S:ms0067:0:7:10730	's heart had already let go of all thought of killing.{n}		draft
+S:ms0067:0:7:10774	 decided not to kill Shizuna.{n}		draft
+S:ms0067:0:7:10809	Then, at the very moment of leaving the frightened priestesses,{n}		draft
+S:ms0067:0:7:10848	Kazusa burst into the room.{n}		draft
+S:ms0067:0:7:10967	{fast}Kazusa:{/fast} Mother...... Mother!!{n}		draft
+S:ms0067:0:7:11004	{alt}Kazusa ran to Shizuna where she lay on the floor.{n}		draft
+S:ms0067:0:7:11045	{fast}Shizuna:{/fast} ......Uh... uhh......{n}		draft
+S:ms0067:0:7:11074	{fast}Kazusa:{/fast} Mother... oh, thank goodness.{n}		draft
+S:ms0067:0:7:11113	{alt}Seeing that Shizuna had only fainted, Kazusa left her{n}in the priestesses' care and turned to 		draft
+S:ms0067:0:7:11194	the party		draft
+S:ms0067:0:7:11198	.{n}		draft
+S:ms0067:0:7:11221	{fast}Kazusa:{/fast} With Athirat defeated, Mother has lost her demon's backing;{n}she's got no power left at all.{n}		draft
+S:ms0067:0:7:11309	{fast}Kazusa:{/fast} And Mother has no reason to attack you, 		draft
+S:ms0067:0:7:11356	... none at all.{n}		draft
+S:ms0067:0:7:11385	{fast}Kazusa:{/fast} The hunter of legend wasn't me......{n}It was 		draft
+S:ms0067:0:7:11428	-kun		draft
+S:ms0067:0:7:11435	... yes, you		draft
+S:ms0067:0:7:11439	......!!{n}		draft
+S:ms0067:0:7:11460	{fast}Kazusa:{/fast} Ever since I met you, 		draft
+S:ms0067:0:7:11487	...{n}night after night, I saw visions of Ishtar-sama......{n}		draft
+S:ms0067:0:7:11553	{fast}Kazusa:{/fast} At first they were hazy, but little by little her form grew clear,{n}and in time I came to understand what she was trying to tell me.{n}		draft
+S:ms0067:0:7:11669	{fast}Kazusa:{/fast} But by then I was too afraid to say it.{n}		draft
+S:ms0067:0:7:11722	{fast}Kazusa:{/fast} I never dreamed Mother was planning something like this,{n}and I was afraid of losing my position, everything......{n}		draft
+S:ms0067:0:7:11822	{fast}Kazusa:{/fast} So please... I ask you to forgive Mother.{n}		draft
+S:ms0067:0:7:11906	{fast}Newton:{/fast} ......Whine......{n}		draft
+S:ms0067:0:7:11939	{alt}Hearing that much, Newton went to Kazusa's side, pressed against him,{n}and whined as if to comfort him.{n}		draft
+S:ms0067:0:7:12017	{fast}Kazusa:{/fast} ......You're...... a strange dog......{n}It's as if you understand everything I feel.{n}		draft
+S:ms0067:0:7:12101	{alt}Then Newton licked Kazusa's cheek and quietly left the room.{n}		draft
+S:ms0067:0:7:12161	{fast}Rui:{/fast} ............{n}		draft
+S:ms0067:0:7:12184	{alt}Rui watched Kazusa in silence, but at last turned away{n}and quietly left the room.{n}		draft
+S:ms0067:0:7:12268	's heart held no more thought of killing.{n}		draft
+S:ms0067:0:7:12302	Gazing silently at Kazusa, 		draft
+S:ms0067:0:7:12330	 quietly left the room.{n}		draft
+S:ms0067:0:7:12357	{fast}Kazusa:{/fast} Thank you......{n}		draft
+S:ms0067:0:7:12417	{fast}Kazusa:{/fast} 		draft
+S:ms0067:0:7:12435	My mother and I have not changed in our faith in Ishtar-sama.{n}		draft
+S:ms0067:0:7:12498	{fast}Kazusa:{/fast} From now on, I mean to work toward a pure order that truly worships{n}Ishtar-sama, not a doctrine centered on the Holy King.{n}		draft
+S:ms0067:0:7:12606	{fast}Kazusa:{/fast} Of course... it will take time, I think, but......{n}		draft
+S:ms0067:0:7:12678	{fast}Kazusa:{/fast} And until then, it is best to keep 		draft
+S:ms0067:0:7:12712	-san away from here.{n}		draft
+S:ms0067:0:7:12751	{fast}Kazusa:{/fast} Now that I am no longer the Holy King, I have no power at all.{n}		draft
+S:ms0067:0:7:12810	{fast}Kazusa:{/fast} Believers who cannot leave the old teachings behind may well{n}harm 		draft
+S:ms0067:0:7:12858	-san, and I no longer have the power{n}to stop them......{n}		draft
+S:ms0067:0:7:12935	{fast}Kazusa:{/fast} And until then, I think it best that you stay away from here.{n}		draft
+S:ms0067:0:7:13008	{fast}Kazusa:{/fast} Now that I am no longer the Holy King, I have no power at all.{n}		draft
+S:ms0067:0:7:13067	{fast}Kazusa:{/fast} Believers who cannot leave the old teachings behind may well{n}harm you, and I no longer have the power to stop them......{n}		draft
+S:ms0067:0:7:13207	Whether Ishtar-sama is resurrected or not,{n}all of it rests on the will of 		draft
+S:ms0067:0:7:13256	-san......{n}		draft
+S:ms0067:0:7:13287	{fast}Kazusa:{/fast} 		draft
+S:ms0067:0:7:13305	-san will choose rightly; I pray for it with all my heart......{n}And may Ishtar-sama's protection be with all of you as well...{n}		draft
+S:ms0067:0:7:13418	Whether Ishtar-sama is resurrected or not is entirely your will.{n}I pray with all my heart that you will make the right choice......{n}		draft
+S:ms0067:0:7:13556	{fast}Shizuna:{/fast} If anything is not to your liking, do not hesitate:{n}give the priestesses any order you wish......{n}		draft
+S:ms0067:0:8:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:8:37	In this temple, we give the goddess's motherly love{n}to men who seek women......{n}		draft
+S:ms0067:0:8:102	Eek......!{n}Please...... don't kill me...!{n}		draft
+S:ms0067:0:8:139	Today, again, men come to this temple seeking us.{n}Desire is a thing without end, isn't it...{n}		draft
+S:ms0067:0:9:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:9:43	-sama. Don't push yourself; please relax in your room.{n}		draft
+S:ms0067:0:9:92	{fast}Priestess:{/fast} We will come to your room.{n}		draft
+S:ms0067:0:9:152	{alt}The priestess could only stare back with frightened eyes......{n}		draft
+S:ms0067:0:9:196	Oh my! 		draft
+S:ms0067:0:9:210	-sama...... you have pushed yourself too hard......{n}Quickly, take him to the spring.{n}		draft
+S:ms0067:0:9:283	-sama. Do stop by this temple now and then.{n}We will be glad to welcome you.{n}		draft
+S:ms0067:0:10:52	{fast}Man:{/fast} 		draft
+S:ms0067:0:10:67	Hey, buddy, you're the one they carried in a while ago.{n}		draft
+S:ms0067:0:10:108	{fast}Man:{/fast} Got done in by the Baal Soldiers, huh?{n}You do something to make 'em hold a grudge?{n}		draft
+S:ms0067:0:10:174	Even the Baal Soldiers are helpless before the priestesses' charms.{n}		draft
+S:ms0067:0:10:225	{fast}Man:{/fast} You said it.{n}They never lay a hand on the priestesses, either.{n}		draft
+S:ms0067:0:11:30	{fast}Priestess:{/fast} I'm sorry... this room is being renovated...{n}		draft
+S:ms0067:0:12:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:12:37	2F and 3F are the floors for teaching men a mother's love.{n}		draft
+S:ms0067:0:12:90	Eek......! Y-you!{n}No! Get out!!{n}		draft
+S:ms0067:0:12:142	{alt}The priestess drove them out of the room by force...{n}		draft
+S:ms0067:0:12:202	Oh, dear! You can't come in now.{n}		draft
+S:ms0067:0:12:243	{fast}Man:{/fast} Don't get in the way!{n}		draft
+S:ms0067:0:13:30	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:13:45	Oh, I'm so busy!{n}		draft
+S:ms0067:0:13:68	{fast}Priestess:{/fast} Honestly, the customers keep coming one after another;{n}there's hardly time to rest!{n}		draft
+S:ms0067:0:13:158	A priestess pours a mother's love on anyone at all.{n}		draft
+S:ms0067:0:13:205	{fast}Half-Demon:{/fast} Ohhh~. Miss Priestesss~. Mooore~.{n}		draft
+S:ms0067:0:14:30	{fast}Man:{/fast} 		draft
+S:ms0067:0:14:45	......I-I'm... actually, it's my first time.{n}My heart's pounding like crazy.......{n}		draft
+S:ms0067:0:14:126	Ah! W-wait a moment, please!!{n}I haven't made up my mind yet.......{n}		draft
+S:ms0067:0:14:180	{fast}Priestess:{/fast} Ufufu...... it's all right. I'll wait for you......{n}		draft
+S:ms0067:0:15:47	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:15:69	Are both your wounds better now?{n}		draft
+S:ms0067:0:15:96	{fast}Priestess:{/fast} When you were lying there torn to rags, I was really startled.{n}		draft
+S:ms0067:0:15:162	Oh? Where is your companion?{n}		draft
+S:ms0067:0:15:191	{fast}Priestess:{/fast} Surely still in the room.{n}I'm sure he's worried about you.{n}		draft
+S:ms0067:0:15:247	{fast}Priestess:{/fast} You should go to him.{n}		draft
+S:ms0067:0:15:292	Ah...! It's you......!{n}		draft
+S:ms0067:0:15:319	Hiiiiieee!{n}		draft
+S:ms0067:0:15:340	{alt}The priestesses could only shake with fear......{n}		draft
+S:ms0067:0:15:372	Ah...... I'll do anything...... so......{n}		draft
+S:ms0067:0:15:409	{choice}Attack{choice}Leave		draft
+S:ms0067:0:15:453	 attacked the priestess!{n}		draft
+S:ms0067:0:15:472	{fast}Priestess:{/fast} ...Ah...!{n}		draft
+S:ms0067:0:15:526	 left the stunned priestesses and went out of the room.{n}		draft
+S:ms0067:0:15:572	 left the frightened priestesses and went out of the room.{n}		draft
+S:ms0067:0:15:617	-sama...... you have really pushed yourself too far...{n}He had better be taken to the temple's spring.{n}		draft
+S:ms0067:0:15:703	Oh my, do you want to have some fun with us?{n}		draft
+S:ms0067:0:15:742	{choice}Absolutely!{choice}No, not really...		draft
+S:ms0067:0:15:787	{fast}Priestess:{/fast} So obliging, dear.......{n}		draft
+S:ms0067:0:15:843	{fast}Priestess:{/fast} ......Whew...... you're quite something yourself, dear......{n}		draft
+S:ms0067:0:15:890	{fast}Priestess:{/fast} That was fun.......{n}Come again sometime.{n}		draft
+S:ms0067:0:15:939	{fast}Priestess:{/fast} Oh, really. What a shame.{n}		draft
+S:ms0067:0:15:976	{fast}Priestess:{/fast} If you change your mind, come again.{n}I'll keep you company anytime.{n}		draft
+S:ms0067:0:15:1039	Ufufu. That was fun.{n}		draft
+S:ms0067:0:15:1066	{fast}Priestess:{/fast} Come again sometime.{n}		draft
+S:ms0067:0:16:27	{fast}Priestess:{/fast} I'm sorry. I have a customer now.{n}I can't keep you company.{n}		draft
+S:ms0067:0:16:101	Y-you are......{n}		draft
+S:ms0067:0:16:122	{alt}With that, the priestess froze, her face full of fear...{n}		draft
+S:ms0067:0:16:184	{fast}Man:{/fast} Even a cyborg like me... you'll love me...?{n}		draft
+S:ms0067:0:16:239	{fast}Priestess:{/fast} Yes. Of course.{n}The goddess's motherly love is equal for all......{n}		draft
+S:ms0067:0:17:49	{fast}Baal Soldier:{/fast} Ah...... priestess......{n}Why are you so very lovely......{n}		draft
+S:ms0067:0:17:109	{fast}Priestess:{/fast} It is all the work of a mother's love.......{n}		draft
+S:ms0067:0:17:150	Ah! Please forgive me...!!{n}		draft
+S:ms0067:0:17:181	{alt}The priestess was terrified out of her wits.......{n}		draft
+S:ms0067:0:17:205	Baal Soldiers are men too, you know.{n}Before us, they're no more than children...{n}		draft
+S:ms0067:0:18:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:18:37	Baal Soldiers come to this temple, too.{n}		draft
+S:ms0067:0:18:74	{fast}Priestess:{/fast} But inside the temple, even they behave themselves.{n}		draft
+S:ms0067:0:18:129	I-I haven't done anything!!{n}		draft
+S:ms0067:0:18:153	Sometimes the Baal Soldiers escort us when we go outside.{n}		draft
+S:ms0067:0:18:210	{fast}Priestess:{/fast} They're strong, so it's a great help.{n}		draft
+S:ms0067:0:20:30	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:20:51	Have you met Shizuna-sama yet?{n}		draft
+S:ms0067:0:20:112	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:20:122	Shizuna-sama's beauty is wonderful!{n}Even among us priestesses, she's the one we all admire!{n}		draft
+S:ms0067:0:21:49	{fast}Priestess:{/fast} Ah! You are......!{n}		draft
+S:ms0067:0:21:82	{fast}Man:{/fast} Huh? I don't know who you are, but don't interrupt{n}a guy when he's having fun!{n}		draft
+S:ms0067:0:21:166	{fast}Man:{/fast} Huh? What do you want?{n}Don't get in the way!{n}		draft
+S:ms0067:0:21:222	{alt}The party was thrown out of the room...{n}		draft
+S:ms0067:0:22:25	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:22:45	Whatever 		draft
+S:ms0067:0:22:55	-sama does, whoever you are,{n}it doesn't matter to me.{n}Because... a mother's love is equal for all......{n}		draft
+S:ms0067:0:22:125	I don't mind who you are...{n}		draft
+S:ms0067:0:22:164	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:22:177	Ufufu...... let's meet again......{n}		draft
+S:ms0067:0:22:215	Hey. Want to have some fun with me?{n}		draft
+S:ms0067:0:22:250	{choice}Just a little{choice}I'll pass		draft
+S:ms0067:0:22:293	{fast}Priestess:{/fast} Ufufu. So obliging.......{n}		draft
+S:ms0067:0:22:349	{fast}Priestess:{/fast} ...That was good! Come again!{n}		draft
+S:ms0067:0:22:385	{fast}Priestess:{/fast} What a shame. But if you change your mind, come by.{n}I'll give you love...{n}		draft
+S:ms0067:0:22:456	I have a customer now.{n}So, another time!{n}		draft
+S:ms0067:0:23:30	{fast}Man:{/fast} Roppongi's great for living it up in style, but this place is cheap,{n}and the priestesses are all beauties. It's pretty good.{n}		draft
+S:ms0067:0:23:144	{fast}Man:{/fast} ......Even so, my priestess sure is late...{n}		draft
+S:ms0067:0:24:57	{fast}Man:{/fast} Haah.......{n}		draft
+S:ms0067:0:24:82	{alt}Beside the quietly smiling priestess, the man looked as if in a daze.......{n}		draft
+S:ms0067:0:25:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:25:37	So you have come to already.{n}When you were lying collapsed by the entrance{n}to the underground mall, I was so surprised.{n}		draft
+S:ms0067:0:25:115	To defeat a demon like that......{n}...Are you really human......?{n}		draft
+S:ms0067:0:25:164	I hear the Baal Soldiers are quite rough.{n}Do be careful, too.......{n}		draft
+S:ms0067:0:25:230	{fast}Priestess:{/fast} Inside this temple, they behave, but......{n}		draft
+S:ms0067:0:26:15	{alt}......Consciousness returned, in a neat little room.{n}		draft
+S:ms0067:0:26:66	On sitting up in bed, a woman could be seen just coming into the room.{n}		draft
+S:ms0067:0:26:157	{fast}Woman:{/fast} Thank goodness! You're awake!{n}		draft
+S:ms0067:0:26:196	{alt}The scantily clad woman sat down on the bed{n}and began to examine 		draft
+S:ms0067:0:26:246	's body......{n}		draft
+S:ms0067:0:26:273	{fast}Woman:{/fast} Your wounds look fine now, too......{n}		draft
+S:ms0067:0:26:308	{alt}As she spoke, the woman ran her hands over 		draft
+S:ms0067:0:26:336	's body,{n}deftly trying to remove the clothes.{n}		draft
+S:ms0067:0:26:393	{choice}Resist{choice}Give in{choice}Where am I?		draft
+S:ms0067:0:26:455	 resisted being undressed.{n}		draft
+S:ms0067:0:26:484	{fast}Woman:{/fast} It's all right... you don't have to be shy......{n}This is the temple of Mother Venus, after all.{n}		draft
+S:ms0067:0:26:548	{fast}Woman:{/fast} You can just leave yourself in my hands...{n}		draft
+S:ms0067:0:26:601	{alt}Even as she spoke, the woman kept trying to undress 		draft
+S:ms0067:0:26:631	......{n}		draft
+S:ms0067:0:26:666	{choice}Give in{choice}Keep resisting		draft
+S:ms0067:0:26:716	 gave in to the woman......{n}		draft
+S:ms0067:0:26:745	The clothes came off; the woman began to caress{n}the bare body of 		draft
+S:ms0067:0:26:773	......{n}		draft
+S:ms0067:0:26:827	{fast}Woman:{/fast} Heh heh. Out cold a moment ago, and so lively now that you're awake.{n}		draft
+S:ms0067:0:26:892	{fast}Woman:{/fast} You were lying near the entrance to the Ginza Underground Mall.{n}There were lots of dead Baal Soldiers all around, too.{n}		draft
+S:ms0067:0:26:988	{fast}Woman:{/fast} We found you; at first we thought you were dead, but{n}you were only unconscious, so we carried you here.{n}		draft
+S:ms0067:0:26:1086	{fast}Woman:{/fast} There was one more person lying there who wasn't a Baal Soldier,{n}but he was only unconscious too, so we carried him into this temple.{n}		draft
+S:ms0067:0:26:1184	{fast}Woman:{/fast} He's probably come to by now, hasn't he?{n}		draft
+S:ms0067:0:26:1237	{choice}Listen{choice}Leave		draft
+S:ms0067:0:26:1271	{fast}Woman:{/fast} It was hard work, you know. Carrying you, just us women.{n}You had weapons and all. It took a whole crowd of us.{n}		draft
+S:ms0067:0:26:1347	{fast}Woman:{/fast} The other one is your friend, isn't he?{n}He should have been taken to another room on this floor.{n}		draft
+S:ms0067:0:26:1417	{alt}The sooner Sanshiro could be seen safe and sound, the better.{n}		draft
+S:ms0067:0:26:1460	 thought as much, dressed quickly and left the room.{n}		draft
+S:ms0067:0:26:1503	{fast}Woman:{/fast} What an impatient one......{n}		draft
+S:ms0067:0:26:1541	 got dressed and left the room......{n}		draft
+S:ms0067:0:26:1573	 kept on resisting.{n}		draft
+S:ms0067:0:26:1596	{fast}Woman:{/fast} Oh my... what a shame.{n}		draft
+S:ms0067:0:26:1639	{choice}Why am I here?{choice}Where is Sanshiro?		draft
+S:ms0067:0:26:1695	 asked the priestess, "Why am I here?"{n}		draft
+S:ms0067:0:26:1753	 asked the priestess where Sanshiro was.{n}		draft
+S:ms0067:0:26:1796	{fast}Woman:{/fast} Sanshiro...?{n}The one who was lying there with you, maybe?{n}		draft
+S:ms0067:0:26:1844	{fast}Woman:{/fast} You two were lying near the entrance to the Ginza Underground Mall.{n}There were lots of dead Baal Soldiers all around, too.{n}		draft
+S:ms0067:0:26:1944	{fast}Woman:{/fast} Among them, you and one other weren't Baal Soldiers,{n}and since he was only unconscious too, we carried him into this temple.{n}		draft
+S:ms0067:0:26:2059	 gave in to the woman......{n}		draft
+S:ms0067:0:26:2088	The clothes came off; the woman began to caress{n}the bare body of 		draft
+S:ms0067:0:26:2116	......{n}		draft
+S:ms0067:0:26:2172	{fast}Woman:{/fast} Heh heh. Out cold a moment ago, and so lively now that you're awake.{n}		draft
+S:ms0067:0:26:2237	{alt}The woman smiled seductively.{n}		draft
+S:ms0067:0:26:2282	{choice}Where am I?{choice}Why am I here?		draft
+S:ms0067:0:26:2330	{fast}Woman:{/fast} ...Who cares where we are......{n}		draft
+S:ms0067:0:26:2367	{fast}Woman:{/fast} I suppose this is no time for that.{n}This is inside the temple of Mother Venus.{n}		draft
+S:ms0067:0:26:2435	{fast}Woman:{/fast} And I'm a priestess here.{n}		draft
+S:ms0067:0:26:2480	{choice}Why am I here?{choice}Where is Sanshiro?		draft
+S:ms0067:0:26:2536	 asked the scantily clad woman where on earth this was.{n}		draft
+S:ms0067:0:26:2583	{fast}Woman:{/fast} This is the temple of Mother Venus.{n}You don't have to be shy. Just leave yourself in my hands...{n}		draft
+S:ms0067:0:26:2700	{fast}Priestess:{/fast} Oh? You came back.{n}Do you want to feel even better?{n}		draft
+S:ms0067:0:26:2802	{fast}Priestess:{/fast} ......So obliging.{n}I like the obliging ones......{n}		draft
+S:ms0067:0:26:2850	{fast}Priestess:{/fast} ...I'll do something really special for you...{n}		draft
+S:ms0067:0:26:2912	{alt}..................{n}		draft
+S:ms0067:0:26:2933	{fast}Priestess:{/fast} Still so full of energy. Ah, youth.{n}If you want to feel good again, come back.{n}		draft
+S:ms0067:0:26:3004	{fast}Priestess:{/fast} Oh, really. Well then, come back if you want to feel good again.{n}		draft
+S:ms0067:0:27:27	{fast}Priestess:{/fast} This is the temple of Mother Venus.{n}		draft
+S:ms0067:0:27:66	{fast}Priestess:{/fast} You were found collapsed near the underground mall entrance{n}and brought here.{n}		draft
+S:ms0067:0:27:186	{fast}Priestess:{/fast} Oh my, you mustn't just walk in.{n}		draft
+S:ms0067:0:27:233	{fast}Man:{/fast} Don't be such a killjoy.{n}		draft
+S:ms0067:0:27:270	{alt}The party was thrown out of the room...{n}		draft
+S:ms0067:0:28:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:28:44	You're both well again. I'm glad.{n}		draft
+S:ms0067:0:28:78	The one who was brought in with you was badly hurt too.{n}		draft
+S:ms0067:0:28:137	{fast}Priestess:{/fast} He's in a different room from yours; why not go and see him?{n}		draft
+S:ms0067:0:28:202	{fast}Priestess:{/fast} I'm sure he's come to by now.{n}		draft
+S:ms0067:0:28:258	Ah! You......!{n}		draft
+S:ms0067:0:28:281	I don't know anything!!{n}		draft
+S:ms0067:0:28:310	{fast}Priestess:{/fast} The very idea of killing you!!{n}		draft
+S:ms0067:0:28:362	Oh no. Don't just barge in!{n}		draft
+S:ms0067:0:28:399	{fast}Man:{/fast} And just when it was getting good! Tch!{n}		draft
+S:ms0067:0:29:30	{alt}The priestess was cowering in a corner of the room......{n}		draft
+S:ms0067:0:29:67	{/alt}> What will you do?{n}		draft
+S:ms0067:0:29:88	{choice}Talk{choice}Attack{choice}Leave		draft
+S:ms0067:0:29:146	 spoke to her...{n}		draft
+S:ms0067:0:29:163	{fast}Priestess:{/fast} ...I-I don't know anything! It's true!{n}		draft
+S:ms0067:0:29:212	{alt}It seemed she really knew nothing.{n}		draft
+S:ms0067:0:29:257	, thinking it pointless to ask further, left the room.{n}		draft
+S:ms0067:0:29:299	{fast}Priestess:{/fast} Eeek!!{n}		draft
+S:ms0067:0:29:357	 did *** to the priestess and left the room.{n}		draft
+S:ms0067:0:29:401	 left the room in silence...{n}		draft
+S:ms0067:0:29:423	{fast}Priestess:{/fast} Shizuna-sama, head of Mother Venus, is beautiful beyond compare.{n}		draft
+S:ms0067:0:29:484	{fast}Priestess:{/fast} Her son, Kazusa-sama, is a beautiful youth, too.{n}		draft
+S:ms0067:0:29:537	{fast}Priestess:{/fast} Ah... mother and son, both so beautiful.{n}I can only envy them......{n}		draft
+S:ms0067:0:30:57	{fast}Man:{/fast} What? You want to join in too?{n}		draft
+S:ms0067:0:30:104	{fast}Priestess:{/fast} But no. Go somewhere else, okay?{n}		draft
+S:ms0067:0:31:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:31:37	The head of Mother Venus, Shizuna-sama, is on 4F.{n}		draft
+S:ms0067:0:31:88	...{n}		draft
+S:ms0067:0:31:101	{alt}The priestess was frightened; whatever was said to her,{n}she only stared at 		draft
+S:ms0067:0:31:141	, shaking her head now and then......{n}		draft
+S:ms0067:0:31:178	They say Ishtar-sama will be resurrected; is it true, I wonder?{n}		draft
+S:ms0067:0:33:56	{alt}On entering the room, there was Sanshiro, struggling desperately{n}to keep a priestess from taking his clothes.{n}		draft
+S:ms0067:0:33:134	{fast}Priestess:{/fast} ...Don't be shy, come now...... take off your clothes...{n}		draft
+S:ms0067:0:33:191	{fast}Sanshiro:{/fast} N-no, thank you!!{n}		draft
+S:ms0067:0:33:224	{fast}Sanshiro:{/fast} Ah!! 		draft
+S:ms0067:0:33:248	-kun!! You're all right!!{n}		draft
+S:ms0067:0:33:277	{fast}Priestess:{/fast} Oh, you are...... awake already, I see.{n}Then I shall excuse myself.{n}		draft
+S:ms0067:0:33:357	{fast}Priestess:{/fast} If you would like to receive a mother's love, just say so.{n}I'm always in one of the rooms...... Until then.{n}		draft
+S:ms0067:0:33:461	{alt}The priestess left......{n}		draft
+S:ms0067:0:33:484	{fast}Sanshiro:{/fast} ...Whew... what an ordeal.{n}		draft
+S:ms0067:0:33:525	{fast}Sanshiro:{/fast} Attacked out of nowhere by Baal Soldiers, knocked out,{n}and when I come to, I'm here, right?{n}		draft
+S:ms0067:0:33:592	{fast}Sanshiro:{/fast} And on top of that, that business just now.......{n}		draft
+S:ms0067:0:33:635	{fast}Sanshiro:{/fast} Well, anyway, 		draft
+S:ms0067:0:33:663	-kun, I'm glad you're alive!{n}		draft
+S:ms0067:0:33:692	{fast}Sanshiro:{/fast} ...From the look of that woman just now,{n}this must be the temple of Mother Venus. Right?{n}		draft
+S:ms0067:0:33:776	{choice}That's right{choice}No		draft
+S:ms0067:0:33:812	{fast}Sanshiro:{/fast} Don't lie.{n}		draft
+S:ms0067:0:33:841	{fast}Sanshiro:{/fast} Tokyo may be big, but the only ones who dress like that{n}and do things like that are the priestesses of Venus.{n}		draft
+S:ms0067:0:33:931	{fast}Sanshiro:{/fast} Anyway, they did save us, that's for sure.{n}Let's go thank their leader!{n}		draft
+S:ms0067:0:34:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:34:37	Are your injuries better now?{n}		draft
+S:ms0067:0:34:66	{choice}Yes{choice}Not quite yet...		draft
+S:ms0067:0:34:102	{fast}Priestess:{/fast} Don't overdo it. They were terrible injuries.{n}Take it easy here for a while. Okay?{n}		draft
+S:ms0067:0:34:188	...You...... defeated a demon like that...{n}Are you really human......?{n}		draft
+S:ms0067:0:34:265	-sama...... whatever has become of you......{n}Quickly, to the healing spring on 1F......{n}		draft
+S:ms0067:0:34:313	Did you come to see me?{n}		draft
+S:ms0067:0:34:346	{choice}Yes{choice}Not really		draft
+S:ms0067:0:34:376	{fast}Priestess:{/fast} I'm so happy. To thank you......{n}		draft
+S:ms0067:0:34:411	{alt}The priestess did *** to 		draft
+S:ms0067:0:34:425	's ***!{n}		draft
+S:ms0067:0:34:490	{delay-on}{fast}Priestess:{/fast} Ufufu. You're so lively.{n}Come again sometime.{n}		draft
+S:ms0067:0:34:551	{fast}Priestess:{/fast} Oh, really. How boring.{n}		draft
+S:ms0067:0:34:587	You came again.{n}		draft
+S:ms0067:0:34:606	{fast}Priestess:{/fast} But I have a customer now.{n}I'll keep you company another time. Bye now.{n}		draft
+S:ms0067:0:35:52	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:35:67	Ufufu...... the fun's only just beginning......{n}		draft
+S:ms0067:0:35:100	{fast}Man:{/fast} ...Pant, pant...... I'm out of stamina......{n}		draft
+S:ms0067:0:35:142	{fast}Priestess:{/fast} ...Honestly... no stamina... how pathetic...{n}		draft
+S:ms0067:0:35:195	{fast}Man:{/fast} ...I'b so sowwy~......{n}		draft
+S:ms0067:0:36:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:36:37	Shizuna-sama is in the next room.{n}		draft
+S:ms0067:0:36:64	{fast}Priestess:{/fast} Shizuna-sama was very worried about you all, too.{n}		draft
+S:ms0067:0:36:133	Eek...!{n}Impossible... a human defeating that demon...{n}		draft
+S:ms0067:0:36:176	Please do your best, so that Ishtar-sama may be resurrected!{n}		draft
+S:ms0067:0:37:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:37:37	Ah... to think Athirat was defeated...{n}		draft
+S:ms0067:0:37:70	I can't believe it......!{n}		draft
+S:ms0067:0:37:92	Shizuna-sama is a kind person.{n}		draft
+S:ms0067:0:37:123	{fast}Priestess:{/fast} Though their orders differ, she pours deep love{n}on her son, Kazusa-sama, too...{n}		draft
+S:ms0067:0:39:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:39:37	Oh? You're the one they carried in a while ago.{n}They say you were done in by the Baal Soldiers.{n}		draft
+S:ms0067:0:39:109	{fast}Priestess:{/fast} Did you do something to make them hate you?{n}Be careful. The Baal Soldiers don't let go.{n}		draft
+S:ms0067:0:39:203	I-I didn't know anything...!{n}It was Shizuna-sama's idea, that was...!{n}		draft
+S:ms0067:0:39:258	If you want a priestess's company, go to the floor below.{n}		draft
+S:ms0067:0:39:311	{fast}Priestess:{/fast} If they're free, they'll keep you company.{n}		draft
+S:ms0067:0:40:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:40:37	Whew...... I'm tired today......{n}		draft
+S:ms0067:0:40:64	I wasn't thinking of killing you!{n}		draft
+S:ms0067:0:40:103	{fast}Priestess:{/fast} I wanted Ishtar-sama to be resurrected, but...{n}That demon......!{n}		draft
+S:ms0067:0:40:164	I'm sorry.{n}I want to be alone right now.......{n}		draft
+S:ms0067:0:41:74	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:41:89	Oh, you look all better now.{n}		draft
+S:ms0067:0:41:124	{fast}Priestess:{/fast} That's thanks to our nursing, too!{n}		draft
+S:ms0067:0:41:165	{fast}Priestess:{/fast} Hee hee hee......{n}		draft
+S:ms0067:0:41:199	Oh my......! 		draft
+S:ms0067:0:41:215	-sama......!{n}Quickly, take 		draft
+S:ms0067:0:41:232	-sama to the healing spring...!{n}		draft
+S:ms0067:0:41:271	We'll do something nice for you!{n}		draft
+S:ms0067:0:41:306	{choice}Just a little{choice}I'll pass		draft
+S:ms0067:0:41:349	{fast}Priestess:{/fast} Well then, our very special......{n}		draft
+S:ms0067:0:41:419	 was ***ed by the priestesses, three at once!{n}		draft
+S:ms0067:0:41:458	{fast}Priestess:{/fast} Well? Wasn't that the best?{n}		draft
+S:ms0067:0:41:497	{fast}Priestess:{/fast} Come again sometime.{n}		draft
+S:ms0067:0:41:531	{fast}Priestess:{/fast} You don't have to be shy......{n}		draft
+S:ms0067:0:41:568	{fast}Priestess:{/fast} If you want to feel good, come anytime.{n}		draft
+S:ms0067:0:41:620	{fast}Priestess:{/fast} You want to feel good again?{n}		draft
+S:ms0067:0:41:657	{fast}Priestess:{/fast} But no. Another time!{n}		draft
+S:ms0067:0:41:696	{fast}Priestess:{/fast} Overdo it and you'll go soft in the head!{n}		draft
+S:ms0067:0:42:27	I didn't know anything!{n}That they were using a demon to try to kill you...!{n}		draft
+S:ms0067:0:42:110	{fast}Man:{/fast} Hm? Who are you?{n}		draft
+S:ms0067:0:42:145	{fast}Priestess:{/fast} Oh! You caught us at a bad moment.{n}		draft
+S:ms0067:0:42:198	{fast}Priestess:{/fast} Don't tell anyone I'm giving this gentleman special treatment!{n}		draft
+S:ms0067:0:42:248	{fast}Priestess:{/fast} I'm weak for older gentlemen...{n}		draft
+S:ms0067:0:42:287	{fast}Man:{/fast} Well, it's what they call mature charm.{n}Young punks don't have it...!{n}		draft
+S:ms0067:0:43:22	{fast}Priestess:{/fast} 		draft
+S:ms0067:0:43:37	Shizuna-sama was very worried.{n}You should go and pay your respects.{n}		draft
+S:ms0067:0:43:95	I-I don't know! I don't know anything!{n}		draft
+S:ms0067:0:43:131	Shizuna-sama is truly a kind person.{n}		draft

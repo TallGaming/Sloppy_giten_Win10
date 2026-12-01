@@ -1,0 +1,39 @@
+id	english	fit	status
+S:ms003c:0:14:18	 Choose the service you wish to use.{n}		draft
+S:ms003c:0:14:65	{choice}Transfer between terminals{choice}AMS data distribution{choice}Manage personal data{choice}Exit		draft
+S:ms003c:0:15:2	{alt}> Choose the service you wish to use.{n}		draft
+S:ms003c:0:15:51	{choice}Transfer between terminals{choice}AMS data distribution{choice}Manage personal data{choice}Exit		draft
+S:ms003c:0:16:5	{alt}> Specify the destination.{n}		draft
+S:ms003c:0:17:2	{alt}> We look forward to serving you again.{n}		draft
+S:ms003c:0:18:78	{alt}> No destination data exists.{n}		draft
+S:ms003c:0:20:40	Dest.		draft
+S:ms003c:0:20:149	Hatsudai		draft
+S:ms003c:0:20:168	Shinjuku		draft
+S:ms003c:0:20:187	Shiba		draft
+S:ms003c:0:20:204	Ikebukuro		draft
+S:ms003c:0:20:223	Ikebukuro		draft
+S:ms003c:0:20:242	Ginza		draft
+S:ms003c:0:20:261	Akihabara		draft
+S:ms003c:0:20:282	Shinagawa		draft
+S:ms003c:0:20:301	Kanda		draft
+S:ms003c:0:20:320	Ebisu		draft
+S:ms003c:0:20:341	Roppongi		draft
+S:ms003c:0:20:362	Ariake		draft
+S:ms003c:0:20:381	Ochanomizu		draft
+S:ms003c:0:20:404	Ichigaya		draft
+S:ms003c:0:21:2	> Executing transfer.{n}		draft
+S:ms003c:0:22:12	> Transfer completed normally.{n}		draft
+S:ms003c:0:22:39	> We look forward to serving you again.{n}		draft
+S:ms003c:0:37:16	{choice}Save data{choice}Load data{choice}End the game{choice}Back to the menu		draft
+S:ms003c:0:38:2	> The current game will be saved.{n} Choose a file to save to.{n}		draft
+S:ms003c:0:38:208	> This will overwrite the data. Is that all right?{n}		draft
+S:ms003c:0:38:305	{alt}> Save complete{n}		draft
+S:ms003c:0:38:329	{alt}> Report: the data could not be saved{n} There is not enough free space{n}		draft
+S:ms003c:0:39:40	 Player name      LEVEL Save point		draft
+S:ms003c:0:39:132	 ---------------- ----- ------------------		draft
+S:ms003c:0:40:2	> The data will be loaded.{n} Choose a file to load.{n}		draft
+S:ms003c:0:40:167	> This will load the data. Is that all right?{n}		draft
+S:ms003c:0:40:260	> Report: the data could not be loaded{n} The save data is damaged{n}		draft
+S:ms003c:0:41:40	 Player name      LEVEL Save point		draft
+S:ms003c:0:41:132	 ---------------- ----- ------------------		draft
+S:ms003c:0:42:2	> This will end the game. Is that all right?{n}		draft

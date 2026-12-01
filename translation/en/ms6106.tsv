@@ -1,0 +1,252 @@
+id	english	fit	status
+S:ms6106:0:0:45	 was cowed by{n}that fierce presence!{n}		draft
+S:ms6106:0:1:0	It seems you have no wish to fight.{n}		draft
+S:ms6106:0:2:0	We must all help one another in times of need.{n}		draft
+S:ms6106:0:3:0	If you have no business with me, please do not stop me.{n}		draft
+S:ms6106:0:4:0	It seems our ways of thinking are far too different.{n}		draft
+S:ms6106:0:5:0	So you mean to wring the Cult's donations out of me.{n}		draft
+S:ms6106:0:6:0	I will give you this. Now go.{n}		draft
+S:ms6106:1:1:35	{choice}Tell the truth{choice}Gloss it over		draft
+S:ms6106:1:1:129	 spoke with great conviction!{n}		draft
+S:ms6106:1:1:153	But 		draft
+S:ms6106:1:1:161	 seems to have{n}no intention of leaving{n}		draft
+S:ms6106:1:1:217	:{/fast} No. I shall walk beside this person.{n}		draft
+S:ms6106:1:3:0	How many lives must you take before you are satisfied!{n}		draft
+S:ms6106:1:4:0	A being such as you{n}is by rights unforgivable.{n}		draft
+S:ms6106:1:5:0	I shall pray that one day{n}you will understand.{n}		draft
+S:ms6106:1:6:0	Oh! Ishtar-sama!!{n}		draft
+S:ms6106:1:7:0	No		draft
+S:ms6106:1:7:8	{delay-on}....{delay-off} something is wrong!{n}		draft
+S:ms6106:1:8:0	What in the world have you{n}done to Ishtar-sama?{n}		draft
+S:ms6106:1:9:0	What have you done!{n}We must save the Goddess!!{n}		draft
+S:ms6106:1:10:0	Glory to the Goddess restored!{n}		draft
+S:ms6106:1:11:0	I see!{n}		draft
+S:ms6106:1:12:0	From now on, we believers{n}shall protect Ishtar-sama.{n}		draft
+S:ms6106:1:13:0	Now, this way, please.{n}		draft
+S:ms6106:1:14:0	I shall cut out the root of this evil!{n}		draft
+S:ms6106:1:15:0	That man will stand in your way, my lady.{n}		draft
+S:ms6106:1:16:0	Until the day Ishtar-sama is safely reborn,{n}let us both do our best.{n}		draft
+S:ms6106:1:17:0	May peace fill the world.{n}		draft
+S:ms6106:1:18:0	That man is dangerous!{n}		draft
+S:ms6106:1:18:17	Be they demons or heathens,{n}he reaps their lives with the greatest of ease.{n}He is a fearsome being!{n}		draft
+S:ms6106:1:19:0	Stop this pointless slaughter.{n}		draft
+S:ms6106:1:20:0	Do you insist on fighting, no matter what?{n}		draft
+S:ms6106:1:21:0	Heathen, blind to your own errors!{n}		draft
+S:ms6106:1:22:0	You who would take Ishtar-sama for yourself...{n}		draft
+S:ms6106:1:23:0	You menace!{n}		draft
+S:ms6106:2:3:0	That will be the death of you.{n}		draft
+S:ms6106:2:4:0	I see.{n}		draft
+S:ms6106:2:5:0	I will not be deceived by the likes of you!{n}		draft
+S:ms6106:2:6:0	Insolent wretch!{n}		draft
+S:ms6106:2:7:0	That look of yours...{n}		draft
+S:ms6106:2:8:0	What are you doing in a place like this?{n}		draft
+S:ms6106:2:9:0	Do you enjoy fighting?{n}		draft
+S:ms6106:2:10:0	Why do you fight?{n}		draft
+S:ms6106:2:11:0	How carefree you are.{n}		draft
+S:ms6106:2:12:0	You seem to be in trouble.{n}		draft
+S:ms6106:2:13:0	Allow me to help you.{n}		draft
+S:ms6106:2:14:0	How reassuring.{n}		draft
+S:ms6106:2:15:0	Is there anything I can do for you?{n}		draft
+S:ms6106:2:16:6	, I am afraid, is beyond me.{n}		draft
+S:ms6106:2:17:0	Without the power of demons,{n}you can do nothing at all, can you!{n}		draft
+S:ms6106:2:18:0	You may play the hero,{n}but you are only human after all.{n}		draft
+S:ms6106:2:19:0	I have no intention of accepting you!{n}		draft
+S:ms6106:2:20:0	Please do not forget that!{n}		draft
+S:ms6106:2:21:0	As a donation to our Cult,{n}		draft
+S:ms6106:2:22:0	There are times when fighting is necessary.{n}		draft
+S:ms6106:2:23:0	Hm hm hm!{n}		draft
+S:ms6106:2:24:0	Please, spare my life at least!{n}		draft
+S:ms6106:2:25:0	I beg of you!{n}		draft
+S:ms6106:4:0:0	Who are you?{n}		draft
+S:ms6106:4:1:0	You wish me to become your companion?{n}		draft
+S:ms6106:4:2:0	Then 		draft
+S:ms6106:4:3:0	Is there something you wish for?{n}		draft
+S:ms6106:4:4:0	I see.{n}		draft
+S:ms6106:4:5:0	Then, farewell.{n}		draft
+S:ms6106:4:6:0	What is it you wish for?{n}		draft
+S:ms6106:4:7:0	I am 		draft
+S:ms6106:4:7:12	 		draft
+S:ms6106:4:7:20	.{n}I look forward to working with you from now on.{n}		draft
+S:ms6106:4:8:0	Please accept this.{n}		draft
+S:ms6106:4:9:0	I am sorry, but 		draft
+S:ms6106:4:10:0	I have nothing with me just now.{n}		draft
+S:ms6106:4:11:0	In its place...{n}		draft
+S:ms6106:4:12:0	Would you make a donation?{n}		draft
+S:ms6106:4:13:0	I do not think{n}we would get along.{n}		draft
+S:ms6106:4:14:0	I must decline.{n}		draft
+S:ms6106:4:15:0	I am very sorry.{n}		draft
+S:ms6106:4:16:0	What business do you have with me?{n}		draft
+S:ms6106:4:17:0	Is there something else you want?{n}		draft
+S:ms6106:4:18:0	What a selfish person you are!{n}		draft
+S:ms6106:4:19:0	I have had enough of this.{n}		draft
+S:ms6106:4:20:0	Well, very well.{n}		draft
+S:ms6106:4:21:0	I shall straighten out that crooked heart of yours!{n}		draft
+S:ms6106:4:22:0	How naive.{n}		draft
+S:ms6106:4:23:0	What are you doing?!{n}		draft
+S:ms6106:4:24:0	Stop it!{n}		draft
+S:ms6106:4:25:0	Do not mock me!{n}		draft
+S:ms6106:4:26:0	I have nothing to discuss with you!{n}		draft
+S:ms6106:4:27:0	You only wished to exchange words with me?{n}		draft
+S:ms6106:4:28:0	Try it, if you can!{n}		draft
+S:ms6106:4:29:0	Ugh....!!{n}		draft
+S:ms6106:4:30:0	I will do as you wish,{n}so please, spare me this time.{n}		draft
+S:ms6106:4:31:0	Remember this!{n}		draft
+S:ms6106:4:32:0	Thank you very much.{n}		draft
+S:ms6106:4:33:0	However, 		draft
+S:ms6106:4:34:0	I shall tell you.{n}		draft
+S:ms6106:4:35:0	Something good... 		draft
+S:ms6106:4:36:0	That is not very amusing.{n}		draft
+S:ms6106:4:37:0	It seems one of my fellow believers is with you.{n}		draft
+S:ms6106:4:38:0	My fellow believer seems to be unwell.{n}		draft
+S:ms6106:4:39:0	My fellow believer!!!{n}		draft
+S:ms6106:4:40:0	I cannot let this pass!!{n}		draft
+S:ms6106:4:41:0	I shall heal my fellow believer.{n}		draft
+S:ms6106:4:42:0	Please, give them proper care.{n}		draft
+S:ms6106:4:43:0	Please give my regards to my fellow believer.{n}		draft
+S:ms6106:4:44:0	I cannot betray my fellow believers.{n}		draft
+S:ms6106:4:45:0	Your party seems to be full...{n}Will someone trade places with me?{n}		draft
+S:ms6106:4:46:0	How interesting!{n}		draft
+S:ms6106:4:47:0	I shall take your life!{n}		draft
+S:ms6106:4:48:0	I will not forget you.{n}		draft
+S:ms6106:4:49:0	I have no business with the likes of you.{n}		draft
+S:ms6106:4:50:6	: would you donate that much?{n}		draft
+S:ms6106:4:51:6	: would you share that much?{n}		draft
+S:ms6106:4:52:0	Might I have a magic stone?{n}		draft
+S:ms6106:4:53:0	If you do not mind, might I have a Gem?{n}		draft
+S:ms6106:4:54:0	Talking with such a person yields nothing.{n}		draft
+S:ms6106:4:55:0	Everyone, we are leaving!{n}		draft
+S:ms6106:4:56:0	So it is you! The one doing all these terrible things!{n}		draft
+S:ms6106:4:57:0	Please do not ignore me!{n}		draft
+S:ms6106:4:58:0	I cannot trust you.{n}		draft
+S:ms6106:4:59:0	For some time now you have talked only with 		draft
+S:ms6106:4:59:10	.{n}What am I supposed to do?{n}		draft
+S:ms6106:4:60:0	Are you saying I am in the way?{n}		draft
+S:ms6106:4:61:0	Show me your sincerity.{n}		draft
+S:ms6106:4:62:0	You are a good person.{n}		draft
+S:ms6106:4:63:0	This is most unpleasant!{n}		draft
+S:ms6106:4:64:0	Enough!{n}		draft
+S:ms6106:4:65:0	Please do not say such things.{n}		draft
+S:ms6106:4:66:0	If you wish, I can call{n}my fellow believers here and now!{n}		draft
+S:ms6106:4:67:0	I return this to you.{n}		draft
+S:ms6106:4:68:0	Now that it has come to this, it cannot be helped!{n}		draft
+S:ms6106:4:69:0	What did you say?!{n}		draft
+S:ms6106:4:70:0	But you do not have it!{n}		draft
+S:ms6106:4:71:0	You say you lack the MAG?{n}		draft
+S:ms6106:4:72:0	You say you lack the Macca?{n}		draft
+S:ms6106:4:73:0	It cannot be helped.{n}		draft
+S:ms6106:4:74:0	Enough... 		draft
+S:ms6106:4:75:0	This time... 		draft
+S:ms6106:4:76:0	This is hard to say, but{n}as a donation, this falls a little short.{n}		draft
+S:ms6106:4:77:0	One more... 		draft
+S:ms6106:4:78:0	I cannot keep company with one who has no compassion.{n}		draft
+S:ms6106:4:79:0	Please let me fight alongside you.{n}		draft
+S:ms6106:4:80:0	I understand.{n}		draft
+S:ms6106:4:81:0	Do you intend to kill me?{n}		draft
+S:ms6106:4:82:0	I will become your companion,{n}so please, spare me.{n}		draft
+S:ms6106:4:83:0	Fool!{n}		draft
+S:ms6106:4:84:0	At least take this.{n}		draft
+S:ms6106:4:85:0	You say you have no will to fight?{n}		draft
+S:ms6106:4:86:0	You would have me betray my fellow believers?{n}		draft
+S:ms6106:4:87:0	Please accept this,{n}and spare me, I beg you.{n}		draft
+S:ms6106:4:88:0	What are you saying, at this late stage?{n}		draft
+S:ms6106:4:89:0	Let us forget what is past.{n}		draft
+S:ms6106:4:90:0	I will hear you out.{n}		draft
+S:ms6106:4:91:0	You betrayed me!{n}		draft
+S:ms6106:4:92:0	I know of you.{n}		draft
+S:ms6106:4:93:0	Hmm, I am afraid I do not know of you.{n}		draft
+S:ms6106:4:94:0	How rude you are!{n}		draft
+S:ms6106:4:95:0	I shall remember that.{n}		draft
+S:ms6106:4:96:0	So you are saying I do not matter?{n}		draft
+S:ms6106:4:97:0	Someone like you?{n}		draft
+S:ms6106:4:98:0	Can you defeat me?{n}		draft
+S:ms6106:4:99:0	I shall forgive you.{n}		draft
+S:ms6106:4:100:0	Hypocrite!{n}		draft
+S:ms6106:4:101:0	How pitiful....{n}		draft
+S:ms6106:4:102:0	This is hopeless.{n}		draft
+S:ms6106:4:103:0	Well, do your best.{n}		draft
+S:ms6106:4:104:0	But 		draft
+S:ms6106:4:105:0	Just as the rumors say... 		draft
+S:ms6106:4:106:0	How cruel you are.{n}		draft
+S:ms6106:4:107:0	Have you lost your memory?{n}		draft
+S:ms6106:4:108:0	I see.{n}		draft
+S:ms6106:4:109:0	You make me laugh.{n}		draft
+S:ms6106:4:110:0	Then take this!{n}		draft
+S:ms6106:4:111:0	Do not speak falsehoods!{n}		draft
+S:ms6106:4:112:0	Is that true?{n}		draft
+S:ms6106:4:113:0	I shall trust you.{n}		draft
+S:ms6106:4:114:0	First, 		draft
+S:ms6106:4:115:0	By the way, 		draft
+S:ms6106:4:116:0	How unfortunate.{n}		draft
+S:ms6106:4:117:0	So it was you...{n}		draft
+S:ms6106:4:118:0	You are nothing special, are you.{n}		draft
+S:ms6106:4:119:0	Will you not take me with you?{n}		draft
+S:ms6106:4:120:0	Do you have enough companions?{n}		draft
+S:ms6106:4:121:0	Let us meet again!{n}		draft
+S:ms6106:4:122:0	That was enjoyable.{n}		draft
+S:ms6106:4:123:0	Prepare yourself!{n}		draft
+S:ms6106:4:124:0	I shall give you alms.{n}		draft
+S:ms6106:4:125:0	You are who you are, and that is good.{n}		draft
+S:ms6106:4:126:0	Would you please put down your weapon?{n}		draft
+S:ms6106:4:127:0	Why not come a little closer?{n}		draft
+S:ms6106:4:128:0	I shall come to you.{n}		draft
+S:ms6106:4:129:0	How honest you are.{n}		draft
+S:ms6106:4:130:0	To be told this by you...{n}		draft
+S:ms6106:4:131:0	Now we can talk calmly.{n}		draft
+S:ms6106:4:132:0	Are you saying you cannot trust me?{n}		draft
+S:ms6106:4:133:0	My fellow believers will not stand for this.{n}		draft
+S:ms6106:4:134:0	Is that what you want?{n}		draft
+S:ms6106:4:135:0	What a person you are!{n}		draft
+S:ms6106:4:136:0	Yes, that is fine.{n}		draft
+S:ms6106:4:137:0	You have quite a steady nerve.{n}		draft
+S:ms6106:4:138:0	I thought it would be something like that.{n}		draft
+S:ms6106:4:139:0	I might consider it.{n}		draft
+S:ms6106:4:140:0	I have no time for that.{n}		draft
+S:ms6106:4:141:0	That is none of your concern.{n}		draft
+S:ms6106:4:142:0	Surely you do not intend{n}to use me in a demon fusion?{n}		draft
+S:ms6106:4:143:0	Are you truly in such need?{n}		draft
+S:ms6106:4:144:0	Why should I, for the likes of you...{n}		draft
+S:ms6106:4:145:0	Hm hm hm...{n}		draft
+S:ms6106:4:146:0	Could you give a little more?{n}		draft
+S:ms6106:4:147:0	Heartless murderer!{n}		draft
+S:ms6106:4:148:0	Why, you are 		draft
+S:ms6106:4:148:14	!{n}How have you been since?{n}		draft
+S:ms6106:4:149:0	Please do not come near me!{n}		draft
+S:ms6106:4:150:0	I shall let you go.{n}		draft
+S:ms6106:4:151:0	I shall show you true power!{n}		draft
+S:ms6106:4:152:0	What good timing, meeting you here....{n}		draft
+S:ms6106:4:152:33	I must ask you to disappear after all!!{n}		draft
+S:ms6106:4:153:0	Please leave me be.{n}I am feeling very unwell.{n}		draft
+S:ms6106:4:154:0	I do not need your help!{n}		draft
+S:ms6106:4:155:0	What a lovely moonlit night.{n}		draft
+S:ms6106:4:156:0	I want no sympathy from you.{n}		draft
+S:ms6106:4:157:0	I have no intention{n}of listening to anything you say.{n}		draft
+S:ms6106:4:158:0	Earlier, 		draft
+S:ms6106:4:159:0	I will not be fooled by something like that.{n}		draft
+S:ms6106:8:0:0	I am most grateful.{n}		draft
+S:ms6106:8:1:0	How divine...{n}		draft
+S:ms6106:8:2:0	Just between us...{n}		draft
+S:ms6106:8:3:0	It seems you are our enemy.{n}		draft
+S:ms6106:8:4:0	It seems you are one of us.{n}		draft
+S:ms6106:8:5:0	O valiant hero who protects our Goddess!{n}		draft
+S:ms6106:8:6:0	Please, use this!{n}		draft
+S:ms6106:8:7:0	You dare take the name of the chosen hero...{n}		draft
+S:ms6106:8:8:0	Will you not give your name?{n}		draft
+S:ms6106:8:9:0	It cannot be helped. That is fine too.{n}		draft
+S:ms6106:8:10:0	How brave of you.{n}		draft
+S:ms6106:8:11:0	Someone like you, who knows nothing,{n}should simply keep quiet.{n}		draft
+S:ms6106:10:0:0	I misjudged you.{n}		draft
+S:ms6106:11:1:0	How dare you, a mere Devil Buster!{n}		draft
+S:ms6106:13:0:0	Do you believe some sacrifice is unavoidable{n}if you are to follow the path you believe in?{n}		draft
+S:ms6106:13:1:0	So as long as you are all right, nothing else matters?{n}		draft
+S:ms6106:13:2:0	There is one thing I would like to ask you.{n}		draft
+S:ms6106:13:3:0	To think there are still people like you among humans!{n}		draft
+S:ms6106:13:4:0	Are you, by any chance, 		draft
+S:ms6106:13:4:20	?{n}		draft
+S:ms6106:13:5:0	So I was right.{n}		draft
+S:ms6106:13:6:0	Even demon fusion?{n}		draft
+S:ms6106:13:7:0	Is that because you seek power?{n}		draft
+S:ms6106:13:8:0	What is it?{n}		draft
+S:ms6106:13:9:0	However bold you act, what can you do alone?{n}		draft
+S:ms6106:14:0:0	Do you fear death?{n}		draft
+S:ms6106:14:1:0	Then would you also fear{n}sacrificing yourself for the one you love?{n}		draft
+S:ms6106:14:2:0	Why are you not afraid?{n}		draft

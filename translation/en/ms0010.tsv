@@ -1,0 +1,248 @@
+id	english	fit	status
+S:ms0010:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms0010:0:1:35	{fast}Demon:{/fast} My name is Marduk.{n}I have set a barrier over Yaesu and watch over the children who live here.{n}		draft
+S:ms0010:0:1:121	{fast}Demon:{/fast} I bid you welcome...{n}		draft
+S:ms0010:0:1:154	{alt}So saying, Marduk raised a hand.{n}A warm light poured from it and enfolded the party...{n}		draft
+S:ms0010:0:1:262	When the light faded, the party's wounds were completely healed...{n}		draft
+S:ms0010:0:1:313	{fast}Marduk:{/fast} 		draft
+S:ms0010:0:1:337	-kun... I welcome your coming with all my heart.{n}		draft
+S:ms0010:0:1:372	{alt}With that, the demon fixed a quiet gaze on 		draft
+S:ms0010:0:1:396	.{n}		draft
+S:ms0010:0:1:423	's next move seemed to be what the demon was waiting for.{n}		draft
+S:ms0010:0:1:460	> What will you do?{n}		draft
+S:ms0010:0:1:485	{choice}Stay on guard{choice}Relax		draft
+S:ms0010:0:1:519	Only a fool would simply take a demon at its word.{n}		draft
+S:ms0010:0:1:564	 stayed braced, ready to fight at any moment.{n}		draft
+S:ms0010:0:1:610	 believed the demon's words and let the tension drain away.{n}The will in the demon's eyes did not look like that of one telling lies.{n}		draft
+S:ms0010:0:1:707	{fast}Marduk:{/fast} You cannot believe the word of a demon... That cannot be helped.{n}		draft
+S:ms0010:0:1:776	{fast}Marduk:{/fast} But...{n}		draft
+S:ms0010:0:1:802	{fast}Marduk:{/fast} You would believe the word of a demon?{n}Ha ha ha ha... You have not changed, 		draft
+S:ms0010:0:1:885	!{n}		draft
+S:ms0010:0:1:894	{fast}Marduk:{/fast} But be at ease... Your judgment is sound.{n}		draft
+S:ms0010:0:1:958	{fast}Marduk:{/fast} I swear it on my soul.{n}I have not the slightest wish to fight you.{n}		draft
+S:ms0010:0:1:1030	{fast}Marduk:{/fast} No... to be exact: so long as one means the children no harm,{n}I have no wish to quarrel with human or demon.{n}		draft
+S:ms0010:0:1:1148	{fast}Marduk:{/fast} I mean to entrust the future to the children.{n}The right choice of a future, which humankind must make...{n}That they may live toward it, I guard them, and I teach them.{n}		draft
+S:ms0010:0:1:1307	{fast}Marduk:{/fast} And I am forever searching{n}for a future in which humans and demons truly live side by side!!{n}		draft
+S:ms0010:0:1:1403	{fast}Marduk:{/fast} Still, 		draft
+S:ms0010:0:1:1429	...{n}How strong you have grown since I saw you last... I am relieved.{n}		draft
+S:ms0010:0:1:1489	's name had been spoken like an old friend's.{n}Marduk narrowed his eyes, as if looking far into the past, and fell silent.{n}		draft
+S:ms0010:0:1:1575	> What will you do?{n}		draft
+S:ms0010:0:1:1600	{choice}Ask what he means{choice}Stay silent		draft
+S:ms0010:0:1:1642	Why Marduk should speak as though to an old acquaintance,{n}		draft
+S:ms0010:0:1:1709	 could not understand at all.{n}		draft
+S:ms0010:0:1:1738	 asked Marduk.{n}		draft
+S:ms0010:0:1:1769	{fast}Marduk:{/fast} Do you not see why I say such things?{n}No, you would not...{n}		draft
+S:ms0010:0:1:1845	{fast}Marduk:{/fast} I have changed far too much...{n}		draft
+S:ms0010:0:1:1892	I lived as a human, and I died...{n}And so I woke again as a demon, restored to this world and this age.{n}		draft
+S:ms0010:0:1:1976	{fast}Marduk:{/fast} Never again will I let innocent people die.{n}I have sworn to let no one rob the children of their future.{n}		draft
+S:ms0010:0:1:2092	{fast}Marduk:{/fast} I could not protect the shelter. I could not protect you, or Chita.{n}For that, I have not forgiven myself even now...{n}		draft
+S:ms0010:0:1:2178	{alt}The demon standing there...{n}The true self of this strange being...{n}was, beyond all doubt, Nishino himself!!{n}		draft
+S:ms0010:0:1:2261	, struck speechless with shock, could only stare at Marduk.{n}		draft
+S:ms0010:0:1:2320	{fast}Marduk:{/fast} I, who was Nishino,		draft
+S:ms0010:0:1:2355	{n}was left in a deathlike state by the gas when the shelter fell.{n}		draft
+S:ms0010:0:1:2393	{n}was struck down by a demon after parting from Hayasaka and the others,{n}and left in a deathlike state.{n}		draft
+S:ms0010:0:1:2436	My soul flew to the otherworld of Mesopotamia...{n}There, for the first time, I met my own true form: Marduk.{n}		draft
+S:ms0010:0:1:2528	{fast}Marduk:{/fast} Marduk received me, told me, Nishino, the secret of Bael,{n}and led me back to the earthly world.{n}		draft
+S:ms0010:0:1:2628	{fast}Marduk:{/fast} Saying that it was not yet my time to die...{n}		draft
+S:ms0010:0:1:2677	{fast}Marduk:{/fast} I revived, and took up life again as Nishino.{n}Marduk, as my guardian and my guide,{n}taught me what I must live to do.{n}		draft
+S:ms0010:0:1:2816	{fast}Marduk:{/fast} At that time I still had no idea at all{n}that I was a soul fragment of Marduk.{n}		draft
+S:ms0010:0:1:2908	{fast}Marduk:{/fast} I only blamed myself for failing to protect the shelter,{n}strove to answer Marduk's hopes... and wandered Tokyo without aim.{n}		draft
+S:ms0010:0:1:3018	{fast}Marduk:{/fast} Then I met Soma Sanshiro, and we came to travel together...{n}and in the battle with Astarte at Gokokuji, my life as Nishino ended.{n}		draft
+S:ms0010:0:1:3140	{fast}Marduk:{/fast} The greater a soul fragment's experience,{n}the more power is gained when it is made one with its source again.{n}		draft
+S:ms0010:0:1:3237	{fast}Marduk:{/fast} But I, the fragment, became a bare spirit once more{n}far sooner than Marduk had foreseen: with little experience,{n}and before I had even awakened.{n}		draft
+S:ms0010:0:1:3367	{fast}Marduk:{/fast} Left no choice, Marduk fused with my spirit, the spirit of Nishino,{n}and returned me to the earthly world.{n}		draft
+S:ms0010:0:1:3456	{fast}Marduk:{/fast} Nishino's body revived, but it was no longer Nishino Yoshio.{n}It had become what you see before you now... Marduk himself.{n}		draft
+S:ms0010:0:1:3576	{fast}Marduk:{/fast} Yet though the form had changed, the heart of Nishino remained.{n}With Marduk's memories, Marduk's power, and Marduk's form,{n}my heart was still that of Nishino Yoshio.{n}		draft
+S:ms0010:0:1:3735	{fast}Marduk:{/fast} Revived thus as Marduk, I heard the grief of Yaesu's children,{n}came down to this place, and resolved to be their guardian...{n}		draft
+S:ms0010:0:1:3869	{alt}When all had been told, Marduk drew a deep breath,{n}		draft
+S:ms0010:0:1:3942	's face held in a gaze brimming with strength and gentleness.{n}		draft
+S:ms0010:0:1:3965	Yet in those same eyes lay a sorrow beyond measure,{n}		draft
+S:ms0010:0:1:4024	 did not fail to see it.{n}		draft
+S:ms0010:0:1:4043	Silence filled the room...{n}		draft
+S:ms0010:0:1:4072	A reunion with Nishino, undreamed of...{n}Something that was not quite joy, shock or fear{n}swirled in 		draft
+S:ms0010:0:1:4145	's heart.{n}		draft
+S:ms0010:0:1:4172	And with it came the sense that Nishino understood it all, unspoken...{n}that no words were needed. It filled 		draft
+S:ms0010:0:1:4251	's heart to overflowing.{n}		draft
+S:ms0010:0:1:4296	Just then!{n}		draft
+S:ms0010:0:1:4311	Breaking the stillness, a man suddenly appeared.{n}		draft
+S:ms0010:0:1:4356	Seeing Marduk's calm face harden, 		draft
+S:ms0010:0:1:4412	,{n}uneasy at this uninvited guest, began to turn around.{n}		draft
+S:ms0010:0:1:4482	At that moment, a familiar voice called 		draft
+S:ms0010:0:1:4508	's name.{n}		draft
+S:ms0010:0:1:4525	It was Yamase's voice.{n}		draft
+S:ms0010:0:1:4548	{fast}Yamase:{/fast} Well, well, is that 		draft
+S:ms0010:0:1:4584	-kun over there?{n}What a coincidence! Never thought I'd run into you in a place like this!{n}		draft
+S:ms0010:0:1:4662	{fast}Yamase:{/fast} Maaan, what a mess!{n}This area's just crawling with demons, y'know?{n}Barely made it here with my life. Phew, saved, I'm saved!!{n}		draft
+S:ms0010:0:1:4769	{fast}Yamase:{/fast} Still, a safe place hidden away in a spot like this?{n}I'm flat-out amaaazed!!{n}		draft
+S:ms0010:0:1:4882	{fast}Marduk:{/fast} ...Spare me that barefaced act!{n}To save your own skin you sank to being the demons' minion,{n}and clawed your way up to their officer class. I know it all.{n}		draft
+S:ms0010:0:1:5029	{fast}Marduk:{/fast} ...What are you plotting?!{n}		draft
+S:ms0010:0:1:5102	{fast}Yamase:{/fast} 		draft
+S:ms0010:0:1:5116	-kun, you should've picked your friends better!{n}Might've lived a liiittle longer that way.{n}...Too late now, though.{n}		draft
+S:ms0010:0:1:5209	{alt}With that, Yamase smirked and raised his Arm Terminal.{n}		draft
+S:ms0010:0:1:5272	{fast}Yamase:{/fast} Marduk-san, a demon playing the good guy: that was your mistake.{n}The higher-ups say you're a pain they just can't put up with.{n}Their words, y'know.{n}		draft
+S:ms0010:0:1:5415	{fast}Yamase:{/fast} Thing is, I hear you've put up one tough anti-demon barrier, right?{n}		draft
+S:ms0010:0:1:5468	{fast}Yamase:{/fast} The higher-ups can't lay a finger on you through that,{n}so yours truly came all the way out here!!{n}		draft
+S:ms0010:0:1:5562	{fast}Yamase:{/fast} A human can stroll right through this barrier, see.{n}And once I'm inside, it's a cinch.{n}All I've gotta do is summon, easy as you please!!{n}		draft
+S:ms0010:0:1:5714	{fast}Marduk:{/fast} You... Once more, my beloved family... my beloved children...{n}you would tear from my hands... and drive to their deaths...!!!{n}		draft
+S:ms0010:0:1:5838	{fast}Yamase:{/fast} Huh? What're you talking ab... A... aaah!!{n}		draft
+S:ms0010:0:1:5932	{fast}Marduk:{/fast} Yamase... Do you remember now... Yamase...{n}		draft
+S:ms0010:0:1:5975	The people driven to their deaths by your foolish, cruel deed!!{n}		draft
+S:ms0010:0:1:6042	{fast}Yamase:{/fast} C-Captain Nishino... I-impossible!!{n}		draft
+S:ms0010:0:1:6099	{fast}Marduk:{/fast} That the shelter could not be held is my responsibility...{n}But the one who led the evacuees into hell, Yamase, was beyond doubt you!!{n}		draft
+S:ms0010:0:1:6239	{fast}Yamase:{/fast} S-so what?!{n}Whatever I did back then, they'd have died in the end anyway!!{n}		draft
+S:ms0010:0:1:6321	{fast}Yamase:{/fast} S-sooner or a little later:{n}that's all the difference it ever made!!{n}		draft
+S:ms0010:0:1:6401	{fast}Yamase:{/fast} And besides, Captain... you're finished too!!{n}		draft
+S:ms0010:0:1:6452	{alt}With that, Yamase set to working his Arm Terminal with trembling hands.{n}		draft
+S:ms0010:0:1:6521	But his shaken fingers would not obey him, and his face drained white.{n}		draft
+S:ms0010:0:1:6586	{fast}Marduk:{/fast} You must answer for what you did...{n}		draft
+S:ms0010:0:1:6637	{fast}Yamase:{/fast} G-got it, summoning complete!!{n}H-hurry up and come ouuut!!{n}		draft
+S:ms0010:0:1:6789	{fast}Marduk:{/fast} ...Die...{n}		draft
+S:ms0010:0:1:6822	{alt}Marduk nocked a single arrow and loosed it at Yamase!!{n}		draft
+S:ms0010:0:1:6883	{fast}Yamase:{/fast} Gh... Guh!!{n}		draft
+S:ms0010:0:1:6938	{fast}Yamase:{/fast} ...If I had my pick... Tokyo, before the Cataclysm...{n}...the 1... 9... 80s... I'd have been born then...{n}...That'd have been... nice... Ha... haha...{n}		draft
+S:ms0010:0:1:7045	{fast}Yamase:{/fast} ...Captain... I'll be waiting... in hell... ahead of you...{n}		draft
+S:ms0010:0:1:7110	{alt}As Yamase fell, a peculiar chill began to gather all around...{n}The sign that a demon is appearing.{n}		draft
+S:ms0010:0:1:7194	Lightning flashed, and there a demon stood.{n}It was... Lamashtu.{n}		draft
+S:ms0010:0:1:7351	{fast}Lamashtu:{/fast} Well, well... You are the one who plagues my darling Adonis...{n}And your name, as I recall, is 		draft
+S:ms0010:0:1:7434	, is it not?{n}		draft
+S:ms0010:0:1:7451	{fast}Lamashtu:{/fast} Heh heh heh... How convenient!{n}I shall tidy you away neatly, together with that coward!!{n}		draft
+S:ms0010:0:1:7541	{fast}Marduk:{/fast} Wait!!{n}It is I you have come for. Face me first...{n}		draft
+S:ms0010:0:1:7611	{fast}Lamashtu:{/fast} Oh ho ho ho, Marduk! ...How far you have fallen.{n}Led astray by a mere soul fragment, wasting yourself{n}on such foolish deeds and trifling feelings. How pitiful!!{n}		draft
+S:ms0010:0:1:7792	{fast}Lamashtu:{/fast} As you wish... I shall dispose of you first!!{n}		draft
+S:ms0010:0:1:7877	{fast}Marduk:{/fast} 		draft
+S:ms0010:0:1:7901	. I must settle this with her!{n}She and I must fight.{n}Let me fight her in place of one of the allies you have with you!{n}		draft
+S:ms0010:0:1:7994	> Swap with whom?{n}		draft
+S:ms0010:0:1:8026	{fast}Marduk:{/fast} I ask you, 		draft
+S:ms0010:0:1:8056	.{n}This is not a matter for you alone!{n}		draft
+S:ms0010:0:1:8090	{fast}Marduk:{/fast} Let me fight beside you!{n}		draft
+S:ms0010:0:1:8317	{fast}Marduk:{/fast} Wh... what is... this tablet... Could it... be... Aaaaagh!!{n}		draft
+S:ms0010:0:1:8527	{fast}Lamashtu:{/fast} This tablet is the fruit of Mesopotamia's wisdom...{n}the tablet of the Lapis Sigil...{n}		draft
+S:ms0010:0:1:8606	{fast}Lamashtu:{/fast} Marduk... This tablet carved with your name:{n}had your old wisdom and spirit remained,{n}you would have seen through it at once...!!{n}		draft
+S:ms0010:0:1:8730	{fast}Lamashtu:{/fast} You lost the proud soul of Mesopotamia{n}and bound yourself to worthless humans. Rue your own folly.{n}		draft
+S:ms0010:0:1:8840	{fast}Lamashtu:{/fast} And...{n}		draft
+S:ms0010:0:1:8871	{fast}Lamashtu:{/fast} For all eternity... you shall be sealed in this stone...{n}		draft
+S:ms0010:0:1:8924	and in eternal darkness, cast out even from the cycle of rebirth,{n}bewail the life you led!!{n}		draft
+S:ms0010:0:1:8991	{fast}Lamashtu:{/fast} Oh ho ho ho ho!!{n}		draft
+S:ms0010:0:1:9038	{fast}Lamashtu:{/fast} Oh? ...Some nasty lower creatures still remain, I see...{n}What you did to my darling Adonis... I shall never forgive...{n}		draft
+S:ms0010:0:1:9144	{fast}Lamashtu:{/fast} These two will be quite enough for the likes of you...		draft
+S:ms0010:0:1:9206	 Go!{n}		draft
+S:ms0010:0:1:9221	{alt}At Lamashtu's word, the two dogs waiting behind her sprang to the attack!{n}		draft
+S:ms0010:0:1:9286	{fast}Lamashtu:{/fast} Oh ho ho ho... Be torn apart by their fangs,{n}and lie exposed as wretched corpses!!{n}		draft
+S:ms0010:0:1:9471	{fast}Lamashtu:{/fast} Wh-why, you...!{n}Then I myself shall be your opponent... Prepare yourselves!!!{n}		draft
+S:ms0010:0:1:9615	{fast}Lamashtu:{/fast} ............Adoni... s...{n}		draft
+S:ms0010:0:1:9721	{alt}From Lamashtu's body, 		draft
+S:ms0010:0:1:9751	's "chest" came away.{n}		draft
+S:ms0010:0:1:9788	 obtained 		draft
+S:ms0010:0:1:9796	's "chest".{n}		draft
+S:ms0010:0:1:9878	{alt}Stillness returned once more.{n}Only the stone tablet was left behind...{n}		draft
+S:ms0010:0:1:9942	Something like cuneiform is carved into the tablet's surface.{n}		draft
+S:ms0010:0:1:10003	Obtained the Lapis Sigil tablet.{n}		draft
+S:ms0010:0:1:10074	{fast}Little Girl:{/fast} ...I'm scaaared... Waaah... Waaah...{n}		draft
+S:ms0010:0:1:10123	{fast}Eita:{/fast} Dummy... I told you a hundred times not to go there!!{n}		draft
+S:ms0010:0:1:10204	{fast}Eita:{/fast} Go on, back to the big kids!{n}Keep not listening and Marduk-sama will scold you!!{n}		draft
+S:ms0010:0:1:10308	{fast}Little Girl:{/fast} ...Sniff... sniff...{n}		draft
+S:ms0010:0:1:10371	{fast}Eita:{/fast} Hey, you can answer me, can't you?{n}		draft
+S:ms0010:0:1:10414	{fast}Eita:{/fast} Marduk-sama... Marduk-sama isn't dead, is he?{n}		draft
+S:ms0010:0:1:10479	{fast}Eita:{/fast} I... was watching. All of it.{n}		draft
+S:ms0010:0:1:10516	{fast}Eita:{/fast} Marduk-sama was sealed in that tablet, right?{n}Then there's got to be a way to bring him back, isn't there?{n}		draft
+S:ms0010:0:1:10612	{fast}Eita:{/fast} It might... take time, sure.{n}		draft
+S:ms0010:0:1:10667	{choice}Say nothing{choice}Nod		draft
+S:ms0010:0:1:10707	{fast}Eita:{/fast} ...Sorry.{n}I knew you couldn't possibly know that. I asked anyway.{n}		draft
+S:ms0010:0:1:10775	{fast}Eita:{/fast} We got this far without anybody's help.{n}Even without Marduk-sama... we can make it just fine.{n}		draft
+S:ms0010:0:1:10887	{fast}Eita:{/fast} No...{n}If we can't make it, that means there's no future for humans.{n}		draft
+S:ms0010:0:1:10957	{fast}Eita:{/fast} And that can't be right. Humans do have a future, I know it.{n}		draft
+S:ms0010:0:1:11010	{fast}Eita:{/fast} So we'll keep on living, on and on, until Marduk-sama comes back.{n}We'll live, you'll see!!{n}		draft
+S:ms0010:0:1:11112	{choice}Smile{choice}Nod		draft
+S:ms0010:0:1:11150	{fast}Eita:{/fast} The tablet... You're taking it, aren't you?{n}		draft
+S:ms0010:0:1:11185	{fast}Eita:{/fast} If it's you, you can take it.{n}		draft
+S:ms0010:0:1:11222	{fast}Eita:{/fast} I just get the feeling that you could bring Marduk-sama back.{n}		draft
+S:ms0010:0:1:11293	{fast}Eita:{/fast} I don't trust anybody but my own, but I'll trust you.{n}		draft
+S:ms0010:0:1:11348	{fast}Eita:{/fast} ...Well, I'm going back to the others.{n}If you find anything out, let me know if you can.{n}		draft
+S:ms0010:0:2:66	{fast}Little Girl:{/fast} 		draft
+S:ms0010:0:2:83	Eita said Marduk-sama went off to defeat a wicked demon.{n}		draft
+S:ms0010:0:2:144	{fast}Little Girl:{/fast} It sounds like something serious, and he said nobody knows{n}when he'll be able to come back, so I'm a little worried.{n}		draft
+S:ms0010:0:2:238	{fast}Little Girl:{/fast} But Marduk-sama is strong, so he'll surely come home safe.{n}		draft
+S:ms0010:0:2:307	{fast}Little Girl:{/fast} We believe in him!{n}		draft
+S:ms0010:0:2:337	Marduk-sama is like a father to us orphans.{n}		draft
+S:ms0010:0:3:22	{fast}Small Girl:{/fast} 		draft
+S:ms0010:0:3:45	Yesterday I caught a rat thiiis big.{n}Eita-niicha said I did great!{n}		draft
+S:ms0010:0:3:128	Eita-niicha didn't have any name before Marduk-sama came.{n}		draft
+S:ms0010:0:3:191	{fast}Small Girl:{/fast} But Marduk-sama gave him one.{n}		draft
+S:ms0010:0:3:252	{fast}Small Girl:{/fast} It's a cool name, huh!{n}		draft
+S:ms0010:0:4:22	{fast}Boy:{/fast} 		draft
+S:ms0010:0:4:37	Eita's been acting kind of different from usual.{n}		draft
+S:ms0010:0:4:80	{fast}Boy:{/fast} ...Huh? Did he seem down, you mean?{n}		draft
+S:ms0010:0:4:121	{fast}Boy:{/fast} The opposite.{n}He seems way more grown-up than before. Kinder, if that makes sense?{n}		draft
+S:ms0010:0:4:209	{fast}Boy:{/fast} And he's all fired up, too.{n}Says he'll protect us while Marduk-sama's away!{n}		draft
+S:ms0010:0:4:299	{fast}Boy:{/fast} I really can't hold a candle to him.{n}		draft
+S:ms0010:0:4:345	Eita's the leader here.{n}He's younger than me, but he's the quickest thinker of all,{n}and, sad to say, I'm just no match for him.{n}		draft
+S:ms0010:0:5:22	{fast}Boy:{/fast} 		draft
+S:ms0010:0:5:37	With Marduk-sama gone, demons will start showing up here again, huh.{n}		draft
+S:ms0010:0:5:102	{fast}Boy:{/fast} Eh, no big deal.{n}Nobody'd better underestimate us!{n}		draft
+S:ms0010:0:5:164	{fast}Boy:{/fast} We're not strong like you, but we've got brains.{n}And we won't let what Marduk-sama taught us go to waste!{n}		draft
+S:ms0010:0:5:275	Demons got Eita's parents when he was barely old enough to know.{n}From then until he came here, he survived all on his own,{n}worn down like an old rag.{n}		draft
+S:ms0010:0:5:402	{fast}Boy:{/fast} Well, everybody here has a story like that,{n}but even among us, he's the real hard case.{n}		draft
+S:ms0010:0:6:22	{fast}Little Girl:{/fast} 		draft
+S:ms0010:0:6:39	We still have plenty of the food Marduk-sama gathered.{n}		draft
+S:ms0010:0:6:102	{fast}Little Girl:{/fast} And there's the field he taught us to start,{n}so we'll manage just fine for a while.{n}		draft
+S:ms0010:0:6:187	Marduk-sama taught us, and we're making a thing called a field.{n}		draft
+S:ms0010:0:6:236	{fast}Little Girl:{/fast} It's the strangest thing.{n}In the purified soil, in the sunlight, things just grow and grow.{n}		draft
+S:ms0010:0:6:318	{fast}Little Girl:{/fast} Long, long ago, he says, all people grew their food like this,{n}lived side by side with nature, and were at peace...{n}		draft
+S:ms0010:0:7:22	{fast}Small Boy:{/fast} 		draft
+S:ms0010:0:7:45	When I grow up, I'm gonna be{n}a big strong person just like Marduk-sama!!{n}		draft
+S:ms0010:0:7:126	I don't like Eita-niichan, 'cause he gets mad right away!!{n}		draft
+S:ms0010:0:8:22	{fast}Boy:{/fast} 		draft
+S:ms0010:0:8:37	Marduk-sama taught us all kinds of things.{n}		draft
+S:ms0010:0:8:88	{fast}Boy:{/fast} While he's away, our goal is to put what he taught us into practice{n}and do things right.{n}		draft
+S:ms0010:0:8:168	I had a dream.{n}In it, demons lived happily in the forests and by the lakes,{n}and people lived right alongside them, and still got along fine.{n}		draft
+S:ms0010:0:8:285	{fast}Boy:{/fast} I really, truly wished the world could be like that.{n}Heh heh... That's kind of embarrassing to say.{n}		draft
+S:ms0010:0:9:22	{fast}Little Girl:{/fast} 		draft
+S:ms0010:0:9:39	It is scary while Marduk-sama is away,{n}but we have to stay strong and do our best!!{n}		draft
+S:ms0010:0:9:116	Marduk-sama is a very kind person.{n}Just because they're demons doesn't mean every last one is bad.{n}		draft
+S:ms0010:0:10:22	{fast}Small Boy:{/fast} Eita is nice, you know!{n}He's loud when he's mad, but Eita is cool!!{n}		draft
+S:ms0010:0:11:22	{fast}Small Girl:{/fast} 		draft
+S:ms0010:0:11:45	Marduk-sama... I hope he comes back soon.{n}		draft
+S:ms0010:0:11:85	Who are you, Onii-chan?{n}If you do anything funny, Eita-niicha will get you!{n}		draft
+S:ms0010:0:12:22	{fast}Boy:{/fast} 		draft
+S:ms0010:0:12:37	Eita's changed somehow.{n}Sometimes he looks like the older one, and it feels weird.{n}		draft
+S:ms0010:0:12:128	Eita is Marduk-sama's number one favorite.{n}Makes a guy a little jealous.{n}		draft
+S:ms0010:0:13:22	{fast}Boy:{/fast} I just can't think of Marduk-sama as a demon.{n}To us, there's nobody who could ever take his place.{n}		draft
+S:ms0010:0:14:22	{fast}Eita:{/fast} 		draft
+S:ms0010:0:14:37	Don't tell the others about Marduk-sama, okay?{n}I don't want them worrying more than they have to...{n}		draft
+S:ms0010:0:14:117	{fast}Eita:{/fast} You don't need to worry about us.{n}If we couldn't do a thing without Marduk-sama or somebody guarding us,{n}everything he taught us would be wasted.{n}		draft
+S:ms0010:0:14:258	{fast}Eita:{/fast} I don't want to let Marduk-sama down.{n}		draft
+S:ms0010:0:14:373	That guy there is 		draft
+S:ms0010:0:14:395	, right?{n}I've heard about him from Marduk-sama.{n}		draft
+S:ms0010:0:14:443	{fast}Eita:{/fast} Seems Marduk-sama has something to say to him.{n}You should go see Marduk-sama.{n}		draft
+S:ms0010:0:14:542	I've heard about you from Marduk-sama.{n}You're 		draft
+S:ms0010:0:14:583	, right?{n}		draft
+S:ms0010:0:14:600	{fast}Eita:{/fast} Marduk-sama sees everything.{n}He said he wants a word with you, so you should go see him.{n}		draft
+S:ms0010:0:14:746	Have you been to see Marduk-sama yet?{n}		draft
+S:ms0010:0:14:787	I'd go soon if I were you.{n}		draft
+S:ms0010:0:14:818	{fast}Eita:{/fast} It sounded really important.{n}		draft
+S:ms0010:0:14:856	What? Is there something on my face?{n}		draft
+S:ms0010:0:14:895	{fast}Eita:{/fast} Marduk-sama looks at me with that same kind of face sometimes, too.{n}		draft
+S:ms0010:0:14:974	{fast}Eita:{/fast} What's that all about, anyway?{n}		draft
+S:ms0010:0:15:22	{fast}Small Girl:{/fast} 		draft
+S:ms0010:0:15:45	I'm gonna be super good while Marduk-sama's away!{n}'Cause I'm a good girl!!{n}		draft
+S:ms0010:0:15:112	Marduk-sama is really, really big!{n}		draft
+S:ms0010:0:16:22	{fast}Small Boy:{/fast} Marduk-sama's different, but I still don't like demons!{n}		draft
+S:ms0010:0:16:99	{fast}Small Boy:{/fast} I just don't...{n}		draft
+S:ms0010:0:17:22	{fast}Little Girl:{/fast} 		draft
+S:ms0010:0:17:39	We... can manage just fine, even without Marduk-sama.{n}		draft
+S:ms0010:0:17:96	{fast}Little Girl:{/fast} And when Marduk-sama comes back someday, we'll surprise him!{n}		draft
+S:ms0010:0:17:221	Is that person called 		draft
+S:ms0010:0:17:235	?{n}		draft
+S:ms0010:0:17:250	{fast}Little Girl:{/fast} Marduk-sama says he has{n}something to tell 		draft
+S:ms0010:0:17:290	-san.{n}		draft
+S:ms0010:0:17:312	Are you 		draft
+S:ms0010:0:17:322	?{n}Then you should go and see Marduk-sama.{n}He knew you were coming.{n}		draft
+S:ms0010:0:17:411	{fast}Little Girl:{/fast} Hm? How did I know it was you?{n}		draft
+S:ms0010:0:17:448	{fast}Little Girl:{/fast} That machine on your arm. We were told that anyone{n}wearing one who gives the name 		draft
+S:ms0010:0:17:506	{n}may be let inside.{n}		draft
+S:ms0010:0:18:22	{fast}Boy:{/fast} Marduk-sama teaches us all the things we need to learn{n}to go on living in this world.{n}Everything, from how to fight to our studies.{n}		draft
+S:ms0010:0:18:159	{fast}Boy:{/fast} We're not like before, when we lived no better than animals.{n}		draft
+S:ms0010:0:19:22	{fast}Boy:{/fast} ...I don't like talking to strangers.{n}		draft
+S:ms0010:0:19:71	{fast}Boy:{/fast} Get lost, now!!{n}		draft
+S:ms0010:0:20:22	{fast}Boy:{/fast} ............{n}		draft
+S:ms0010:0:20:47	{alt}The boy seems unable to speak...{n}		draft

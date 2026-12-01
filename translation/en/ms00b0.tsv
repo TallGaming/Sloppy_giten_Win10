@@ -1,0 +1,36 @@
+id	english	fit	status
+S:ms00b0:0:3:34	Bartender		draft
+S:ms00b0:0:3:55	Resistance		draft
+S:ms00b0:0:3:70	Prostitute		draft
+S:ms00b0:0:3:87	Half-Demon		draft
+S:ms00b0:0:3:104	Young Man		draft
+S:ms00b0:0:3:123	Man		draft
+S:ms00b0:0:3:140	Woman		draft
+S:ms00b0:0:4:2	{fast}Bartender:{/fast} 		draft
+S:ms00b0:0:4:21	Hey, welcome...{n}		draft
+S:ms00b0:0:4:48	{fast}Bartender:{/fast} The demon of Shanshan City... word is someone took it down.{n}		draft
+S:ms00b0:0:4:113	Not that much has changed.{n}		draft
+S:ms00b0:0:4:139	Hey, welcome...{n}		draft
+S:ms00b0:0:4:166	{fast}Bartender:{/fast} Say, friend...{n}		draft
+S:ms00b0:0:4:195	You'd do well to stay away from Shanshan City.{n}		draft
+S:ms00b0:0:4:248	{fast}Bartender:{/fast} They say it's a prison run by the demons.{n}It seems to be crawling with demon guards, too.{n}		draft
+S:ms00b0:0:5:2	{fast}Resistance:{/fast} 		draft
+S:ms00b0:0:5:15	Abaddon of Shanshan City, they say he got taken down!{n}		draft
+S:ms00b0:0:5:68	{fast}Resistance:{/fast} There's some weird talk about a hero or whatever,{n}but it's bound to be some fight between demons.{n}		draft
+S:ms00b0:0:5:162	{fast}Resistance:{/fast} Heh... like Abaddon could be beaten that easy.{n}By some human nobody's ever heard of!!{n}		draft
+S:ms00b0:0:5:247	...What?{n}		draft
+S:ms00b0:0:5:262	Got a problem with the Resistance having a drink?!		draft
+S:ms00b0:0:5:292	 Get lost!!{n}		draft
+S:ms00b0:0:6:2	{fast}Prostitute:{/fast} 		draft
+S:ms00b0:0:6:17	What is it? I don't do freebies, on principle.{n}Besides, not with a kid like you.{n}		draft
+S:ms00b0:0:6:89	{fast}Prostitute:{/fast} Ah, maybe I'll go to Roppongi.{n}		draft
+S:ms00b0:0:6:134	{fast}Prostitute:{/fast} Demons run it, they say, but there's a big pleasure quarter,{n}so I bet I'd earn way more than around here...{n}		draft
+S:ms00b0:0:6:229	Hey... don't they have Hypno Punch here?!{n}Ugh, how lame!!{n}		draft
+S:ms00b0:0:7:2	{fast}Half-Demon:{/fast} In Ichigaya there's this amazing doctor.{n}If you want cyber surgery, that's the place.{n}If you've got the money, that is.{n}		draft
+S:ms00b0:0:8:2	{fast}Young Man:{/fast} In Kanda there's an academic research city.{n}A den of mutants who sold their souls to science.{n}		draft
+S:ms00b0:0:8:94	{fast}Young Man:{/fast} I went hoping to learn the techniques of cyber surgery,{n}but no, no... they wouldn't even give me the time of day.{n}		draft
+S:ms00b0:0:8:194	{fast}Young Man:{/fast} Haah...{n}Isn't there any work that pays?{n}		draft
+S:ms00b0:0:9:2	{fast}Laborer-Type Man:{/fast} .............{n}		draft
+S:ms00b0:0:10:2	{fast}Woman:{/fast} There was a shelter in Ochanomizu too, wasn't there?{n}		draft
+S:ms00b0:0:10:51	Oh, I'm looking for my relatives.{n}		draft
+S:ms00b0:0:10:86	{fast}Woman:{/fast} In Hatsudai there was no one by that name.{n}And Harajuku won't connect at all... it's driving me crazy.{n}		draft

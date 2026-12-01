@@ -1,0 +1,23 @@
+id	english	fit	status
+S:id00a2:0:0:0	> What will you do?{n}		draft
+S:id00a2:0:0:31	{choice}Gem{choice}Life Stone{choice}MAG{choice}Money{choice}Something else		draft
+S:id00a2:0:0:107	{choice}Wave a cat teaser{choice}Give catnip{choice}Stroke its throat{choice}Stop{choice}Something else		draft
+S:id00a2:0:0:214	{choice}Gem{choice}Life Stone{choice}MAG{choice}Money{choice}Something else		draft
+S:id00a2:0:0:290	{choice}Wave a cat teaser{choice}Give catnip{choice}Stop{choice}Something else		draft
+S:id00a2:0:0:384	 is delighted{n}		draft
+S:id00a2:0:0:423	 is wide open!{n}> Attack?{n}		draft
+S:id00a2:0:0:476	 is very excited{n}		draft
+S:id00a2:0:0:495	> Keep going?{n}		draft
+S:id00a2:0:0:521	Suddenly 		draft
+S:id00a2:0:0:533	 attacked!{n}		draft
+S:id00a2:0:0:553	 is swishing its tail{n}		draft
+S:id00a2:0:0:578	> Keep going?{n}		draft
+S:id00a2:0:0:660	 is swishing its tail{n}		draft
+S:id00a2:0:0:706	You don't have a cat teaser!{n}		draft
+S:id00a2:0:0:762	 is utterly smitten!{n}		draft
+S:id00a2:0:0:826	You don't have any catnip!{n}		draft
+S:id00a2:0:0:886	 is purring{n}		draft
+S:id00a2:0:0:921	{choice}Keep going{choice}Stop there		draft
+S:id00a2:0:0:1030	 has fallen asleep{n}		draft
+S:id00a2:15:0:0	Mmm, simply irresistible!{n}		draft
+S:id00a2:15:1:0	Th-that's...!{n}Ahhh, my body moves on its own!{n}		draft

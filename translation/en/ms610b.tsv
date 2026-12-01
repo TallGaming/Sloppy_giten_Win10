@@ -1,0 +1,185 @@
+id	english	fit	status
+S:ms610b:0:0:18	> Out of talking range.{n} Get closer to the one you want to talk to.{n}		draft
+S:ms610b:2:0:16	{alt}It doesn't seem very hostile.{n}{/alt}		draft
+S:ms610b:2:0:57	> What will you do?{n}		draft
+S:ms610b:2:0:76	{choice}Lay it to rest{choice}Ask what it wants{choice}Leave it		draft
+S:ms610b:2:0:132	{delay-on}.....{n}		draft
+S:ms610b:2:0:169	{alt}But nothing happened!{n}{/alt}		draft
+S:ms610b:2:0:239	 seems to have forgotten it called out to you...{n}		draft
+S:ms610b:2:0:300	{choice}Sure{choice}No way		draft
+S:ms610b:2:2:26	{choice}Sure{choice}No way		draft
+S:ms610b:2:2:62	{delay-on}.....{n}		draft
+S:ms610b:2:2:99	{alt}But nothing happened!{n}{/alt}		draft
+S:ms610b:2:2:158	 ran away!{n}		draft
+S:ms610b:2:2:194	 tried to flee, but couldn't!{n}{/alt}		draft
+S:ms610b:2:3:0	Pleeease... 		draft
+S:ms610b:3:0:214	{choice}Soothe it{choice}Run		draft
+S:ms610b:3:0:272	{delay-on}.....{n}{delay-off}		draft
+S:ms610b:3:0:300	 passed on in peace{n}		draft
+S:ms610b:3:0:318	But nothing happened{n}		draft
+S:ms610b:3:1:21	Can't escape!{n}		draft
+S:ms610b:3:2:45	{choice}Attack{choice}Run		draft
+S:ms610b:3:3:23	 moved swiftly!{n}		draft
+S:ms610b:3:4:0	The moon's waves feel so good.{n}		draft
+S:ms610b:3:5:0	Just..... leave me alone.{n}		draft
+S:ms610b:3:6:0	Hyaahahahaha!{n}A dark night! My time has come!{n}		draft
+S:ms610b:4:0:0	Okay then, 		draft
+S:ms610b:4:1:0	Take this.{n}		draft
+S:ms610b:4:2:0	What are you doing!{n}		draft
+S:ms610b:4:3:0	Thank you...{n}		draft
+S:ms610b:4:4:0	What! 		draft
+S:ms610b:4:5:0	I won't forgive youuu!{n}		draft
+S:ms610b:4:6:0	Fooool! 		draft
+S:ms610b:4:7:0	Die!{n}		draft
+S:ms610b:4:8:0	Come heeere.{n}		draft
+S:ms610b:4:9:0	Heh, heh, heh...{n}		draft
+S:ms610b:9:5:0	...{n}		draft
+S:ms610b:9:6:0	...{n}		draft
+S:ms610b:14:0:0	Then 		draft
+S:ms610b:14:1:0	I'm right 		draft
+S:ms610b:15:1:25	...{n}		draft
+S:ms610b:15:2:13	 grinned!{n}		draft
+S:ms610b:15:2:42	{choice}Stop{choice}Keep going		draft
+S:ms610b:15:7:23	{n}suddenly{n}closed in!{n}		draft
+S:ms610b:15:10:22	{choice}No{choice}My body{choice}An iron fist{choice}Food		draft
+S:ms610b:15:14:25	 held out some food!{n}		draft
+S:ms610b:15:15:6	 had some Shelter-made{n}		draft
+S:ms610b:15:16:3	!{n}		draft
+S:ms610b:15:17:3	!{n}		draft
+S:ms610b:15:18:3	!{n}		draft
+S:ms610b:15:19:3	!{n}		draft
+S:ms610b:15:20:3	!{n}		draft
+S:ms610b:15:21:3	!{n}		draft
+S:ms610b:15:22:6	 had nothing, but{n}pretended to hand over food{n}and suddenly punched it!{n}		draft
+S:ms610b:15:23:24	{choice}Look{choice}Ignore		draft
+S:ms610b:15:23:63	 is trying to approach you{n}		draft
+S:ms610b:15:23:96	{choice}Wait!{choice}Watch it		draft
+S:ms610b:15:25:45	's presence vanished!{n}		draft
+S:ms610b:15:25:74	{choice}Leave{choice}Look around		draft
+S:ms610b:15:25:141	's presence vanished!{n}		draft
+S:ms610b:15:27:0	Nothing happened!{n}		draft
+S:ms610b:15:28:0	It was behind you!{n}		draft
+S:ms610b:15:29:6	 was gone, and{n}something lay where it had been{n}		draft
+S:ms610b:15:30:14	...{n}		draft
+S:ms610b:15:34:6	...{n}		draft
+S:ms610b:15:36:22	Suddenly{n}		draft
+S:ms610b:15:36:35	 fell upon you!{n}		draft
+S:ms610b:15:36:73	{choice}Struggle{choice}Don't resist		draft
+S:ms610b:15:37:40	{choice}Struggle{choice}Don't resist		draft
+S:ms610b:15:38:35	{choice}Struggle{choice}Don't resist		draft
+S:ms610b:15:47:61	!!!{n}		draft
+S:ms610b:15:47:80	{n}closed in at tremendous speed!!!{n}		draft
+S:ms610b:15:47:128	...but{n}it went right on past...{n}		draft
+S:ms610b:15:48:6	 is about to attack!{n}		draft
+S:ms610b:15:48:35	{choice}Strike first{choice}Don't resist		draft
+S:ms610b:15:49:14	No good!{n}Too late!{n}		draft
+S:ms610b:15:51:38	 walked right past{n}		draft
+S:ms610b:15:52:0	Just when you thought so,{n}		draft
+S:ms610b:15:53:0	It was behind you!{n}		draft
+S:ms610b:15:54:0	It attacked{n}from behind!{n}		draft
+S:ms610b:15:55:6	...but{n}it went right on past...{n}		draft
+S:ms610b:15:55:48	 was gone, and{n}something{n}lay where it had been{n}		draft
+S:ms610b:15:56:12	It attacked{n}from{n}behind!{n}		draft
+S:ms610b:15:58:14	 fell over{n}		draft
+S:ms610b:15:58:54	{choice}Get up{choice}Ask for a hand up		draft
+S:ms610b:15:59:27	 was right in front of you!{n}		draft
+S:ms610b:15:61:39	.....{n}Your hand{n}went numb!{n}		draft
+S:ms610b:15:72:14	 thought about{n}something difficult!{n}		draft
+S:ms610b:15:72:53	 thought about{n}something difficult!{n}		draft
+S:ms610b:15:73:17	 thought back{n}over his life so far!{n}		draft
+S:ms610b:15:73:58	 thought back{n}over his life so far!{n}		draft
+S:ms610b:15:75:6	 couldn't think of anything{n}		draft
+S:ms610b:15:77:0	Suddenly{n}		draft
+S:ms610b:15:77:13	{n}slipped into your mind!{n}		draft
+S:ms610b:15:77:47	...{n}		draft
+S:ms610b:15:77:60	 managed		draft
+S:ms610b:15:77:67	 to hold out!{n}		draft
+S:ms610b:15:77:98	 has possessed you!{n}		draft
+S:ms610b:15:81:2	...{n}		draft
+S:ms610b:15:81:23	Nothing happened!{n}		draft
+S:ms610b:15:88:6	{n}has passed on{n}in peace!{n}		draft
+S:ms610b:15:89:0	What are you doing?{n}		draft
+S:ms610b:15:90:0	Curse youuu!{n}		draft
+S:ms610b:15:91:0	You won't come, eh!{n}		draft
+S:ms610b:15:92:0	Then I'll come 		draft
+S:ms610b:15:93:0	to you!{n}		draft
+S:ms610b:15:94:0	Hyahahaha! 		draft
+S:ms610b:15:95:0	Become one of uuus!{n}		draft
+S:ms610b:15:96:0	Stay right there...		draft
+S:ms610b:15:97:0	Sleep forever!{n}		draft
+S:ms610b:15:98:0	You're plotting something!{n}		draft
+S:ms610b:15:99:0	Let me rest in peeeace{n}		draft
+S:ms610b:15:100:0	Ahh... it's shining!{n}		draft
+S:ms610b:15:101:0	So warm... 		draft
+S:ms610b:15:102:0	You were mocking meeee!{n}		draft
+S:ms610b:15:103:0	Let us vanish together!{n}		draft
+S:ms610b:15:104:0	It's you 		draft
+S:ms610b:15:105:0	I resent!{n}		draft
+S:ms610b:15:106:0	Don't think about anything...{n}		draft
+S:ms610b:15:107:0	Close your eyes!{n}		draft
+S:ms610b:15:108:0	Gh-uuuuuh!{n}		draft
+S:ms610b:15:109:0	I told you not to think!{n}		draft
+S:ms610b:15:110:0	Tch! 		draft
+S:ms610b:15:111:0	Thank you kindly 		draft
+S:ms610b:15:112:0	I resent youuu...{n}		draft
+S:ms610b:15:113:0	Your life... 		draft
+S:ms610b:15:114:0	Give it to meee!{n}		draft
+S:ms610b:15:115:0	Ooooooooooh!{n}		draft
+S:ms610b:15:116:0	Well saaaid!{n}		draft
+S:ms610b:15:117:0	Whaaat?{n}		draft
+S:ms610b:15:118:0	Anzu Raisins		draft
+S:ms610b:15:119:0	Barong Marrons		draft
+S:ms610b:15:120:0	Knocker Cola		draft
+S:ms610b:15:121:0	Omoikane Bread		draft
+S:ms610b:15:122:0	Audrey Honey		draft
+S:ms610b:15:123:0	Shiva Liver		draft
+S:ms610b:15:124:0	Ugh! 		draft
+S:ms610b:15:125:0	S-so goood{n}		draft
+S:ms610b:15:126:0	Satisfied... 		draft
+S:ms610b:15:127:0	Disgusting!{n}		draft
+S:ms610b:15:128:0	Thank you...{n}		draft
+S:ms610b:15:129:0	This is just a small token of thanks.{n}		draft
+S:ms610b:15:130:0	Like I'd eat human food!{n}		draft
+S:ms610b:15:131:0	What's thaaat?{n}		draft
+S:ms610b:15:132:0	It's the gate to Hell!{n}		draft
+S:ms610b:15:133:0	I am here!{n}		draft
+S:ms610b:15:134:0	How dull you are!{n}		draft
+S:ms610b:15:135:0	What's wrooong?{n}		draft
+S:ms610b:15:136:0	Are you afraid of us?{n}		draft
+S:ms610b:15:137:0	Don't knock it till you've tried it.{n}		draft
+S:ms610b:15:138:0	All we want is...{n}		draft
+S:ms610b:15:139:0	Warmth... give us warmth...{n}		draft
+S:ms610b:15:140:0	Hurry, 		draft
+S:ms610b:15:141:0	You... 		draft
+S:ms610b:15:142:0	Not bad...{n}		draft
+S:ms610b:15:143:0	How bitter...{n}		draft
+S:ms610b:15:144:0	Now? 		draft
+S:ms610b:15:145:0	It's too laaate!{n}		draft
+S:ms610b:15:146:0	A-aha-aha... 		draft
+S:ms610b:15:147:0	So waaarm...{n}		draft
+S:ms610b:15:148:0	More... 		draft
+S:ms610b:15:149:0	I want moooore!{n}		draft
+S:ms610b:15:150:0	Slu-slu-slurrrp...{n}		draft
+S:ms610b:15:151:0	Moooore! 		draft
+S:ms610b:15:152:0	At laaast... 		draft
+S:ms610b:15:153:0	Liiight!{n}		draft
+S:ms610b:15:154:0	I'll take your body!{n}		draft
+S:ms610b:15:155:0	You've got nerve.{n}		draft
+S:ms610b:15:156:0	This is true terror!{n}		draft
+S:ms610b:15:157:0	Huh?! 		draft
+S:ms610b:15:158:0	Hyahahahaha 		draft
+S:ms610b:15:159:0	here!{n}		draft
+S:ms610b:15:160:0	Heyyy...{n}		draft
+S:ms610b:15:161:0	Huh? 		draft
+S:ms610b:15:162:0	Got some 		draft
+S:ms610b:15:163:0	If two of the angles are 60 degrees,{n}then it is an equilateral triangle!{n}		draft
+S:ms610b:15:163:50	If six interior angles are each 60 degrees,{n}then it is a regular hexagon!{n}		draft
+S:ms610b:15:164:0	One times one is one, one times two is two,{n}one times three is three...{n}		draft
+S:ms610b:15:164:52	Five times one is five, five times two is ten,{n}five times three is fifteen...{n}		draft
+S:ms610b:15:165:0	Back then, whatever I did 		draft
+S:ms610b:15:166:0	was a smash hit. I strutted{n}down the street like I owned it...{n}		draft
+S:ms610b:15:167:0	went wrong.{n}I kept losing things, and my nerves{n}were in shreds...{n}		draft
+S:ms610b:15:168:0	That girl I saw in town the other day.{n}		draft
+S:ms610b:15:169:0	She was really something, huh. Ha ha.{n}Seemed like she'd let me do just about anything...{n}Heh heh.{n}		draft
+S:ms610b:15:170:0	She was pretty cute.{n}But she looked a little hard to handle...{n}		draft
+S:ms610b:15:171:0	business with me?{n}		draft

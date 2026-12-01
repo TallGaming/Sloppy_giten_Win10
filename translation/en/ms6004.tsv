@@ -1,0 +1,182 @@
+id	english	fit	status
+S:ms6004:0:2:28	{choice}All right{choice}No		draft
+S:ms6004:0:4:95	...Being drawn in???{n}		draft
+S:ms6004:0:5:20	 is shedding tears{n}		draft
+S:ms6004:0:7:82	 tried to back away, but couldn't!{n}		draft
+S:ms6004:0:10:6	 tried to seduce you!{n}		draft
+S:ms6004:0:10:26	{delay-on}...{delay-off}???		draft
+S:ms6004:0:10:44	 was Charmed!{n}		draft
+S:ms6004:0:10:87	...Smooch!{n}		draft
+S:ms6004:0:10:118	Emi is glaring...{n}		draft
+S:ms6004:0:10:146	Emi's Megaton Punch 		draft
+S:ms6004:0:10:166	connects!!{n}		draft
+S:ms6004:0:10:219	Rui is glaring...{n}		draft
+S:ms6004:0:10:247	Rui's iron fist 		draft
+S:ms6004:0:11:4	{delay-on}...{delay-off}Please stand by{delay-on}...{n}{delay-off}		draft
+S:ms6004:0:16:6	 seems frightened{n}		draft
+S:ms6004:0:16:33	{choice}Warning shots{choice}Approach{choice}Wait and see{choice}Attack		draft
+S:ms6004:0:17:6	No gun equipped!{n}		draft
+S:ms6004:0:17:139	 is shedding tears{n}		draft
+S:ms6004:0:17:164	{choice}Threaten{choice}Apologize{choice}Leave it be		draft
+S:ms6004:0:17:296	{delay-on}...{delay-off}Fake tears!{n}		draft
+S:ms6004:0:17:329	{choice}Get angry{choice}Leave it be		draft
+S:ms6004:0:17:370	 is crying...{n}		draft
+S:ms6004:0:17:399	{choice}Threaten{choice}Apologize		draft
+S:ms6004:0:20:8	 stopped crying{n}		draft
+S:ms6004:0:20:37	 is glaring...{n}		draft
+S:ms6004:0:23:93	{choice}It's true{choice}It's a lie		draft
+S:ms6004:0:27:6	 cracked knuckles menacingly!{n}		draft
+S:ms6004:0:28:6	 is shedding tears{n}		draft
+S:ms6004:0:28:31	{choice}Threaten{choice}Apologize{choice}Leave it be		draft
+S:ms6004:0:28:153	 is still crying{n}		draft
+S:ms6004:0:29:121	 tried to back away, but couldn't!{n}		draft
+S:ms6004:0:29:192	 burst into tears!{n}		draft
+S:ms6004:0:29:229	{choice}An ally{choice}You{choice}Your life		draft
+S:ms6004:0:31:13	Emi 		draft
+S:ms6004:0:31:17	is glaring...{n}		draft
+S:ms6004:0:31:48	Rui moved to console her. 		draft
+S:ms6004:0:31:81	{delay-on}......{delay-off}Please stand by{delay-on}......{n}{delay-off}		draft
+S:ms6004:1:1:26	{choice}Wait a moment{choice}Goodbye		draft
+S:ms6004:1:1:83	{choice}Apologize{choice}Not really		draft
+S:ms6004:1:1:170	{choice}Gladly{choice}If I must{choice}Not for the likes of you		draft
+S:ms6004:1:1:289	{choice}Soothe{choice}Leave it be		draft
+S:ms6004:1:1:352	 is deeply moved{n}Wide open!{n}> Attack?{n}{/alt}		draft
+S:ms6004:1:1:562	{choice}Soothe{choice}Ignore		draft
+S:ms6004:1:1:697	{choice}That's right{choice}Not really		draft
+S:ms6004:1:1:891	{choice}Soothe{choice}Ignore		draft
+S:ms6004:2:0:20	{choice}Hunting demons{choice}Taking a walk		draft
+S:ms6004:2:0:85	{choice}Sort of{choice}Can't be helped		draft
+S:ms6004:2:0:147	{choice}Hmm...{choice}Maybe so		draft
+S:ms6004:2:0:220	{choice}I like you{choice}Hmm...		draft
+S:ms6004:2:0:301	{choice}Of course{choice}Not right now		draft
+S:ms6004:2:0:397	{choice}Item{choice}MAG{choice}Macca		draft
+S:ms6004:2:0:611	{choice}Sorry!{choice}It's the truth		draft
+S:ms6004:2:0:734	{choice}For now...{choice}I guess		draft
+S:ms6004:2:0:847	{choice}No way!{choice}Fine, I guess		draft
+S:ms6004:2:0:940	{choice}Lavish gifts{choice}Something naughty		draft
+S:ms6004:2:1:14	{choice}Whisper sweet nothings{choice}Stop here{choice}Push her down!{choice}Tease the naughty spots!{choice}Touch her all over!		draft
+S:ms6004:2:1:180	{choice}Yeah!{choice}Not yet		draft
+S:ms6004:2:2:14	{choice}Push her down!{choice}Take her by force!		draft
+S:ms6004:2:2:96	{choice}It's too late now!{choice}Sorry!		draft
+S:ms6004:2:2:164	{choice}Join me{choice}Give me something{choice}Then use your mouth		draft
+S:ms6004:2:2:254	{delay-on}........{n}{delay-off}		draft
+S:ms6004:2:2:287	{choice}All right{choice}Never, ever		draft
+S:ms6004:2:2:335	{delay-on}.....{delay-off}		draft
+S:ms6004:2:2:405	{choice}I refuse!{choice}All right		draft
+S:ms6004:2:2:479	 ***ed{n}		draft
+S:ms6004:2:2:488	's ***!{n}		draft
+S:ms6004:2:2:522	{choice}Not yet{choice}I guess		draft
+S:ms6004:2:2:629	{choice}I'll do that{choice}Not yet		draft
+S:ms6004:2:3:28	{choice}Push her down, quick!{choice}A soft touch on the body		draft
+S:ms6004:2:4:28	{choice}Of course{choice}Don't be ridiculous!		draft
+S:ms6004:2:6:20	{choice}That'd be bad{choice}Of course		draft
+S:ms6004:2:7:20	{choice}I guess so{choice}Leave me alone		draft
+S:ms6004:2:8:14	{choice}Hold her gently{choice}Push her down, just like that!{choice}Kiss her		draft
+S:ms6004:2:10:14	{choice}Do what?{choice}I refuse!		draft
+S:ms6004:2:10:88	{choice}Do something naughty{choice}Haven't a clue		draft
+S:ms6004:2:11:27	{delay-on}.....{n}{delay-off}		draft
+S:ms6004:2:13:8	 and{n}		draft
+S:ms6004:2:13:17	 had ***!{n}		draft
+S:ms6004:2:13:30	..........{n}		draft
+S:ms6004:2:13:107	No strength left!{n}> What will you do?{n}		draft
+S:ms6004:2:13:143	{choice}Run!{choice}Apologize		draft
+S:ms6004:2:13:192	Can't escape!{n}		draft
+S:ms6004:2:14:45	 lets fly with an iron fist!!{n}		draft
+S:ms6004:2:14:223	{choice}Get angry{choice}Apologize{choice}Back off		draft
+S:ms6004:2:15:112	 tried to seduce you!{n}		draft
+S:ms6004:2:15:136	 endured it!{n}		draft
+S:ms6004:2:15:161	{choice}Warning shots{choice}Let it go{choice}Attack		draft
+S:ms6004:2:15:217	 has no gun equipped!{n}		draft
+S:ms6004:2:15:291	Smooch!{n}		draft
+S:ms6004:2:15:306	 is Happy{n}		draft
+S:ms6004:2:15:339	{fast}Emi:{/fast} Stop drooling!!{n}		draft
+S:ms6004:2:15:374	Emi's Megaton Punch 		draft
+S:ms6004:2:15:404	{fast}Rui:{/fast} Stop drooling!!{n}		draft
+S:ms6004:2:15:439	Rui's iron fist 		draft
+S:ms6004:2:15:455	connects!!{n}		draft
+S:ms6004:3:0:24	 closed in!{n}		draft
+S:ms6004:3:0:47	Emi is glaring...{n}		draft
+S:ms6004:3:0:75	Emi's Megaton Punch 		draft
+S:ms6004:3:0:95	connects!!{n}		draft
+S:ms6004:3:0:133	Rui is glaring...{n}		draft
+S:ms6004:3:0:161	Rui's iron fist 		draft
+S:ms6004:3:2:6	Smooch!{n}		draft
+S:ms6004:3:3:6	{delay-on}...{delay-off}Please stand by		draft
+S:ms6004:3:4:17	{choice}Are you OK?{choice}Wait and see		draft
+S:ms6004:3:4:192	{choice}That's right{choice}That's not it...		draft
+S:ms6004:3:5:118	{choice}No{choice}Fine, all right		draft
+S:ms6004:5:0:78	 is about to leave{n}		draft
+S:ms6004:5:0:105	{choice}Call out{choice}Leave it be		draft
+S:ms6004:5:0:208	Smooch!{n}		draft
+S:ms6004:5:0:377	{choice}Hunting demons{choice}Looking for allies{choice}Begging{choice}Nothing...		draft
+S:ms6004:5:1:99	 is wide open!{n}> Attack?{n}		draft
+S:ms6004:5:5:6	Smooch!{n}		draft
+S:ms6004:5:7:14	Emi is glaring{n}...{n}		draft
+S:ms6004:5:7:43	Emi's Megaton Punch connects!!{n}		draft
+S:ms6004:5:7:99	Rui is glaring...{n}		draft
+S:ms6004:5:7:127	Rui's iron fist connects!!{n}		draft
+S:ms6004:5:8:4	{delay-on}.....{delay-off}Please stand by{delay-on}.....{n}{delay-off}		draft
+S:ms6004:5:9:16	 danced!{n}		draft
+S:ms6004:5:10:5	> Keep going?{n}		draft
+S:ms6004:5:10:40	 danced!{n}		draft
+S:ms6004:6:0:28	{choice}I'm begging you{choice}Back off{choice}Attack		draft
+S:ms6004:6:0:104	{choice}Join me{choice}Give me something{choice}Scram		draft
+S:ms6004:6:0:180	{choice}I'm begging you{choice}Give up		draft
+S:ms6004:6:0:366	{choice}I'm begging you{choice}Back off		draft
+S:ms6004:6:0:458	{choice}Give gifts{choice}Apologize{choice}Back off{choice}Ignore		draft
+S:ms6004:6:1:6	 is glaring at you...{n}		draft
+S:ms6004:6:1:41	{choice}Get angry{choice}Give gifts{choice}Try for a laugh{choice}Glare{choice}Attack		draft
+S:ms6004:6:1:151	{delay-on}..........{n}{delay-off}		draft
+S:ms6004:6:1:200	 went and 		draft
+S:ms6004:6:1:207	told a witty joke!{n}		draft
+S:ms6004:6:1:273	pulled a painfully corny gag!{n}		draft
+S:ms6004:6:1:350	The staring contest goes on...{n}		draft
+S:ms6004:6:1:387	{choice}Keep at it{choice}Look away		draft
+S:ms6004:7:0:229	{choice}Item{choice}Money{choice}MAG{choice}You		draft
+S:ms6004:7:1:57	{delay-on}.....{delay-off}Please stand by{delay-on}.....{n}{delay-off}		draft
+S:ms6004:7:4:10	> What will you do?{n}		draft
+S:ms6004:7:4:29	{choice}Dance{choice}Give me something{choice}Something naughty{choice}Die		draft
+S:ms6004:7:4:98	 took the floor and		draft
+S:ms6004:7:4:106	 danced beautifully...{n}		draft
+S:ms6004:7:4:147	 is Happy{n}		draft
+S:ms6004:7:4:183	 danced bewitchingly...{n}		draft
+S:ms6004:7:4:237	 was Charmed!{n}		draft
+S:ms6004:7:4:311	{choice}Item{choice}Money{choice}MAG{choice}Life Stone{choice}Jewel		draft
+S:ms6004:7:5:32	{delay-on}.....{delay-off}Please stand by{delay-on}.....{n}{delay-off}		draft
+S:ms6004:7:5:96	{delay-on}.....{n}{delay-off}		draft
+S:ms6004:7:5:112	{delay-on}.....{delay-off}Please stand by{delay-on}.....{n}{delay-off}		draft
+S:ms6004:8:3:30	 was Charmed!{n}		draft
+S:ms6004:8:4:67	 is looking at you with pleading eyes{n}		draft
+S:ms6004:8:4:102	{choice}No{choice}Fine		draft
+S:ms6004:10:0:11	 is shedding tears{n}		draft
+S:ms6004:10:0:28	> What will you do?{n}		draft
+S:ms6004:10:0:47	{choice}Approach{choice}Wait and see{choice}Leave		draft
+S:ms6004:10:0:136	 is still crying{n}		draft
+S:ms6004:10:0:155	> What will you do?{n}		draft
+S:ms6004:10:0:174	{choice}Approach{choice}Wait and see{choice}Leave		draft
+S:ms6004:10:1:64	 grinned!{n}		draft
+S:ms6004:10:2:0	...Fake tears!{n}		draft
+S:ms6004:10:3:2	...		draft
+S:ms6004:11:0:11	 is hesitating{n}		draft
+S:ms6004:11:0:36	{choice}Things you like{choice}Fusion with a cute demon{choice}Shut up and follow me{choice}No perks		draft
+S:ms6004:11:0:161	 is hesitating{n}		draft
+S:ms6004:11:0:186	{choice}Push harder{choice}Wait		draft
+S:ms6004:11:0:253	...		draft
+S:ms6004:11:0:347	 seems to have taken offense{n}		draft
+S:ms6004:11:0:374	> What will you do?{n}		draft
+S:ms6004:11:0:393	{choice}Give gifts{choice}Sweet-talk		draft
+S:ms6004:13:0:54	{choice}Very well{choice}I refuse!		draft
+S:ms6004:13:0:201	...		draft
+S:ms6004:13:0:224	{choice}Of course{choice}That's a lie!		draft
+S:ms6004:13:0:287	{choice}Yes{choice}Well...		draft
+S:ms6004:13:0:389	{choice}If they harm people{choice}Depends on the demon		draft
+S:ms6004:13:0:502	{choice}That's right{choice}No!		draft
+S:ms6004:13:0:551	{choice}That's right{choice}It can't be helped{choice}No!		draft
+S:ms6004:13:0:609	 took offense{n}> What will you do?{n}		draft
+S:ms6004:13:0:646	{choice}Leave it be{choice}Persuade		draft
+S:ms6004:13:0:763	{choice}For the world{choice}For my lover		draft
+S:ms6004:13:0:924	{choice}Indeed{choice}Absolutely not		draft
+S:ms6004:13:0:989	 took offense{n}> What will you do?{n}		draft
+S:ms6004:13:0:1026	{choice}Leave it be{choice}Soothe{choice}Get angry		draft
+S:ms6004:14:0:17	{choice}They harm people{choice}It's my hobby!		draft
+S:ms6004:14:0:78	{choice}People aren't cattle{choice}That's a tough one...		draft

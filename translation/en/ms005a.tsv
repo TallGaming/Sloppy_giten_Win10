@@ -1,0 +1,519 @@
+id	english	fit	status
+S:ms005a:0:0:0	{alt}There is no one here...{n}		draft
+S:ms005a:0:1:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:1:15	Devil Busters do know more about demons than we do, after all.{n}		draft
+S:ms005a:0:1:74	{fast}Young Man:{/fast} Guess that's how good you are, even short on real combat.{n}		draft
+S:ms005a:0:1:135	{fast}Young Man:{/fast} ...Stings a little.{n}		draft
+S:ms005a:0:1:176	Damn that Bael in the Tocho!{n}		draft
+S:ms005a:0:1:193	Holing up in there, the nerve of him!{n}		draft
+S:ms005a:0:1:232	{fast}Young Man:{/fast} A mere demon, using his head like that...{n}Nobody saw it coming, dammit!!{n}		draft
+S:ms005a:0:1:314	So Hatsudai Shelter got hit by demons too, huh?{n}		draft
+S:ms005a:0:1:347	{fast}Young Man:{/fast} What a shame!{n}		draft
+S:ms005a:0:1:378	{fast}Young Man:{/fast} After aaall that: tucked away where only you were safe,{n}not caring what went on outside, hiding for ages and ages!{n}		draft
+S:ms005a:0:1:510	{fast}Young Man:{/fast} Ahh, what a reeeal shame!!{n}		draft
+S:ms005a:0:2:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:2:21	Hey, is it true you took down Bael!?{n}		draft
+S:ms005a:0:2:62	{choice}That's right!{choice}Wrong person		draft
+S:ms005a:0:2:98	{fast}Young Man:{/fast} ...I just... can't believe it.{n}		draft
+S:ms005a:0:2:137	{fast}Young Man:{/fast} So that's what a Devil Buster can really do?{n}		draft
+S:ms005a:0:2:181	{fast}Young Man:{/fast} ...Being modest, are we?{n}		draft
+S:ms005a:0:2:214	{fast}Young Man:{/fast} You elites really are a different breed from us!{n}		draft
+S:ms005a:0:2:268	To think you, of all people, took down that Bael...{n}		draft
+S:ms005a:0:2:305	{fast}Young Man:{/fast} You're something else. You've gone up in my eyes!{n}Still, it feels like the prize got snatched from under our noses.{n}		draft
+S:ms005a:0:2:402	Not bad at all, Mr. Devil Buster!{n}		draft
+S:ms005a:0:2:435	{fast}Young Man:{/fast} So does good breeding decide how a mission turns out, too?{n}		draft
+S:ms005a:0:2:511	Get hit with some weird spell in a fight? Pull out and regroup.{n}That is, if the demons let you go.{n}		draft
+S:ms005a:0:2:615	{fast}Young Man:{/fast} You know that much already, you say?{n}Well, do excuse me, O great Devil Buster!{n}		draft
+S:ms005a:0:3:0	{fast}Dog:{/fast} ............{n}		draft
+S:ms005a:0:3:36	{fast}Sonoda:{/fast} The dogs kept here are so well trained that they never{n}bark at all, except when they face a demon.{n}		draft
+S:ms005a:0:3:126	And they don't fawn on just anyone, either.{n}		draft
+S:ms005a:0:3:159	{fast}Sonoda:{/fast} Here, with none of a shelter's modern equipment,{n}the senses these dogs were born with are a great help.{n}		draft
+S:ms005a:0:3:256	{alt}The dog stands there with a resolute air...{n}		draft
+S:ms005a:0:5:0	{fast}Veteran:{/fast} 		draft
+S:ms005a:0:5:15	Well, I'll be damned.{n}		draft
+S:ms005a:0:5:32	A greenhorn like you, taking down Bael.{n}		draft
+S:ms005a:0:5:81	I figured you'd lose your nerve and start bawling,{n}but you pulled the mission off after all.{n}		draft
+S:ms005a:0:5:163	{fast}Veteran:{/fast} I had you wrong, Mr. Devil Buster!{n}		draft
+S:ms005a:0:5:199	Looks so cool, that Devil Buster uniform of yours!{n}		draft
+S:ms005a:0:5:236	Heh heh heh... Makes a man downright envious!!{n}		draft
+S:ms005a:0:7:5	{fast}Man:{/fast} Spy! You're not getting past here!{n}		draft
+S:ms005a:0:7:50	{alt}No defense offered here would get a hearing from them.{n}		draft
+S:ms005a:0:7:97	 and the others had no choice but to walk away.{n}		draft
+S:ms005a:0:7:166	{alt}Word of Bael's defeat seems to have arrived already:{n}the forward base is astir...{n}		draft
+S:ms005a:0:7:242	The party was taken first to the treatment room.{n}		draft
+S:ms005a:0:7:332	{fast}Sonoda:{/fast} 		draft
+S:ms005a:0:7:345	Hey. 		draft
+S:ms005a:0:7:357	. Where are you going?{n}Let's hurry on to the Leader.{n}		draft
+S:ms005a:0:7:404	Hey, 		draft
+S:ms005a:0:7:416	. What's the point of going outside now?{n}Let's take it easy, for today at least.{n}		draft
+S:ms005a:0:7:512	{alt}The party arrived at what was said to be the Resistance's forward base...{n}		draft
+S:ms005a:0:7:555	But Sonoda and Kamikawa, who had served as guides this far,{n}lie felled by the demons' attacks...{n}		draft
+S:ms005a:0:7:625	While the party stood at a loss, members of the Resistance came up.{n}		draft
+S:ms005a:0:7:672	{fast}Resistance:{/fast} !? You!! What on earth is this?{n}		draft
+S:ms005a:0:7:711	{fast}Resistance:{/fast} This is bad... They need treating at once, or else!{n}Carry them to the treatment room!! Talk later. You, help us!{n}		draft
+S:ms005a:0:7:809	{fast}Resistance:{/fast} But you will take the aura reading!{n}		draft
+S:ms005a:0:7:856	{alt}The party helped the Resistance members carry both to the treatment room.{n}		draft
+S:ms005a:0:7:960	{alt}The party arrived at what was said to be the Resistance's forward base...{n}		draft
+S:ms005a:0:7:1003	But Sonoda and Kamikawa, who had served as guides this far,{n}are no longer able to act...{n}		draft
+S:ms005a:0:7:1083	{fast}Kamikawa:{/fast} W-we finally made it to the base...{n}		draft
+S:ms005a:0:7:1120	{fast}Kamikawa:{/fast} But we have to get everyone treated, quickly...{n}		draft
+S:ms005a:0:7:1161	{alt}Kamikawa called over some Resistance members and had everyone{n}carried to the treatment room.{n}		draft
+S:ms005a:0:7:1219	{fast}Kamikawa:{/fast} We made it at last... This is the Resistance's forward base.{n}		draft
+S:ms005a:0:7:1272	{fast}Kamikawa:{/fast} But the details can wait.		draft
+S:ms005a:0:7:1311	{n}We have to get everyone healed, quickly...{n}		draft
+S:ms005a:0:7:1335	{n}We have to get Sonoda-san healed, quickly...{n}		draft
+S:ms005a:0:7:1497	{fast}Sonoda:{/fast} We've made it to the base, but...{n}If they aren't healed soon, it'll be bad...{n}		draft
+S:ms005a:0:7:1563	{alt}Muttering this, Sonoda hurried first to the treatment room.{n}		draft
+S:ms005a:0:7:1649	{fast}Sonoda:{/fast} Got to get everyone healed, fast...{n}		draft
+S:ms005a:0:7:1686	{alt}Sonoda called over some Resistance members and had everyone{n}carried to the treatment room.{n}		draft
+S:ms005a:0:7:1751	{fast}Sonoda:{/fast} We have to get everyone healed...{n}		draft
+S:ms005a:0:7:1850	{fast}Kamikawa:{/fast} This is Pentagramma's forward base.{n}It's a shelter built in a sewage treatment plant from before the Cataclysm.{n}		draft
+S:ms005a:0:7:1922	{fast}Sonoda:{/fast} With the liberation of Shinjuku coming, the place is bustling.{n}Our Leader, Watanabe Nobuaki-san, is here as well.{n}I'll take you to him.{n}		draft
+S:ms005a:0:7:2025	{fast}Sonoda:{/fast} ...But before that, you have to take an aura reading.{n}		draft
+S:ms005a:0:7:2086	{alt}At the unfamiliar term, 		draft
+S:ms005a:0:7:2112	 looked puzzled.{n}		draft
+S:ms005a:0:7:2139	{fast}Kamikawa:{/fast} We keep demons out by measuring the aura the body gives off.{n}If a demon has possessed you, the aura level comes out abnormal, you see.{n}		draft
+S:ms005a:0:7:2269	{fast}Sonoda:{/fast} It does the body no harm.{n}Besides, it just looks like an ordinary room. Nothing to worry about.{n}		draft
+S:ms005a:0:7:2379	{fast}Resistance:{/fast} What are you doing!? Stop dawdling!{n}		draft
+S:ms005a:0:7:2473	{fast}Resistance:{/fast} Hurry!!{n}		draft
+S:ms005a:0:7:2517	{alt}The labor camp freed, 		draft
+S:ms005a:0:7:2543	 and the others return,{n}and the people of Pentagramma come out to meet them...{n}		draft
+S:ms005a:0:7:2574	{fast}Woman:{/fast} First, please go and be treated in the treatment room!{n}		draft
+S:ms005a:0:7:2635	 and the others were taken to the treatment room.{n}		draft
+S:ms005a:0:7:2708	{fast}Sonoda:{/fast} 		draft
+S:ms005a:0:7:2722	Going outside on your own is dangerous.{n}		draft
+S:ms005a:0:7:2753	Besides, right now, just for being Devil Busters from a shelter,{n}we aren't trusted by the Pentagramma crowd.{n}		draft
+S:ms005a:0:7:2823	{fast}Sonoda:{/fast} One careless move will only turn them against us.{n}		draft
+S:ms005a:0:7:2872	{fast}Sonoda:{/fast} ...Let's go back.{n}		draft
+S:ms005a:0:7:2900	I told you going outside was dangerous, didn't I?{n}		draft
+S:ms005a:0:7:2933	One careless move will only turn them against us.{n}		draft
+S:ms005a:0:7:2974	{fast}Sonoda:{/fast} ...Let's go back.{n}		draft
+S:ms005a:0:7:3039	{alt}Hurry! The trailer will be here any moment!{n}		draft
+S:ms005a:0:8:144	{alt}At the assembly point, the outgoing units were already gathered, waiting.{n}		draft
+S:ms005a:0:8:195	{fast}Resistance:{/fast} Good, that's everyone!{n}Jeeps are waiting outside. Split up among them, all of you!{n}		draft
+S:ms005a:0:8:273	{fast}Everyone:{/fast} Roger!!{n}		draft
+S:ms005a:0:8:519	{fast}Resistance:{/fast} The trailer is already waiting outside.{n}		draft
+S:ms005a:0:8:564	 and Kamikawa, put these on and get in the back.{n}Then hide yourselves among the load.{n}		draft
+S:ms005a:0:8:632	 and Kamikawa put on the work clothes they were handed{n}and headed for the trailer.{n}		draft
+S:ms005a:0:9:3	{fast}Sonoda:{/fast} Scout unit, reporting back!{n}		draft
+S:ms005a:0:9:40	{fast}Man:{/fast} And who are they?{n}		draft
+S:ms005a:0:9:80	{fast}Sonoda:{/fast} It seems Hatsudai Shelter was wiped out by demons, like Harajuku...{n}		draft
+S:ms005a:0:9:137	{fast}Sonoda:{/fast} They got out of that shelter. They are its only survivors.{n}		draft
+S:ms005a:0:9:193	{fast}Sonoda:{/fast} He is a survivor of Hatsudai Shelter as well.{n}		draft
+S:ms005a:0:9:237	{fast}Man:{/fast} Mooore runaways, huh.{n}Devil Busters, no good without their machines... will they be any use?{n}		draft
+S:ms005a:0:9:315	{fast}Kamikawa:{/fast} I don't think that's any way to put it!{n}		draft
+S:ms005a:0:9:360	{fast}Kamikawa:{/fast} It's true that we have little combat experience, unlike you...{n}but we know far more about demons than you do!!{n}		draft
+S:ms005a:0:9:464	{fast}Man:{/fast} Hmph... Fine.{n}The Leader seems to rate you for that much, anyway.{n}		draft
+S:ms005a:0:9:526	{fast}Man:{/fast} Go on, get inside!{n}		draft
+S:ms005a:0:10:10	{fast}Sonoda:{/fast} This is the spot where the aura reading is taken.{n}Stay just as you are for a while, and don't move.{n}		draft
+S:ms005a:0:10:88	{fast}Electronic Voice:{/fast} Please wait where you are for a moment...{n}		draft
+S:ms005a:0:10:139	{alt}A faint mechanical sound can be heard.{n}Not moving from the spot, the party waited in silence...{n}		draft
+S:ms005a:0:10:210	The mechanical sound stopped...{n}		draft
+S:ms005a:0:10:246	{fast}Electronic Voice:{/fast} Aura level below the set limit. Nothing abnormal.{n}Please go through.{n}		draft
+S:ms005a:0:10:326	{fast}Sonoda:{/fast} Nothing abnormal. ...That's a relief.{n}		draft
+S:ms005a:0:10:363	{fast}Kamikawa:{/fast} That wall on the way in was a hologram... a 3D image, that is.{n}		draft
+S:ms005a:0:10:432	{fast}Kamikawa:{/fast} Nobody thinks right off of walking through a wall, right?{n}		draft
+S:ms005a:0:10:493	{fast}Kamikawa:{/fast} And all the dogs you see around here are against demons too.{n}Dogs react sharply, it seems, to a person a demon has possessed.{n}		draft
+S:ms005a:0:10:601	{fast}Sonoda:{/fast} Now, time for you to meet Watanabe-san.{n}Unlike the rest, Watanabe-san is understanding toward DBs.{n}		draft
+S:ms005a:0:10:689	{fast}Sonoda:{/fast} He really is a very clever man.{n}		draft
+S:ms005a:0:10:730	{fast}Kamikawa:{/fast} That's right, he's a really good person. Nothing to worry about!{n}		draft
+S:ms005a:0:10:832	{fast}Electronic Voice:{/fast} Please wait where you are for a moment...{n}		draft
+S:ms005a:0:10:909	{fast}Electronic Voice:{/fast} Aura level normal... Nothing abnormal...{n}		draft
+S:ms005a:0:10:968	{fast}Electronic Voice:{/fast} Please go through{n}		draft
+S:ms005a:0:11:40	{fast}Doctor:{/fast} Well, I'll say this... you people are really something!{n}Taking down that Bael, of all things.{n}		draft
+S:ms005a:0:11:110	{fast}Doctor:{/fast} When you first showed up, I wondered if you'd be any use at all!{n}		draft
+S:ms005a:0:11:181	{fast}Doctor:{/fast} Now Tokyo might get a little peace for once.{n}Go on, go report to the Leader!{n}		draft
+S:ms005a:0:11:284	{fast}Doctor:{/fast} Honestly... what's a scout unit doing being this reckless?{n}You got away with it this time, but still...{n}		draft
+S:ms005a:0:11:362	{fast}Sonoda:{/fast} 		draft
+S:ms005a:0:11:391	Sorry... for the worry we caused you.{n}		draft
+S:ms005a:0:11:424	{fast}Kamikawa:{/fast} Are you all right?{n}		draft
+S:ms005a:0:11:450	{fast}Sonoda:{/fast} You all right? You took quite a beating back there...{n}		draft
+S:ms005a:0:11:503	{fast}Sonoda:{/fast} 		draft
+S:ms005a:0:11:517	-kun. This is the home base of our Pentagramma.{n}		draft
+S:ms005a:0:11:548	{fast}Kamikawa:{/fast} It's a shelter built in an old facility from before the Cataclysm,{n}a sewage treatment plant.{n}		draft
+S:ms005a:0:11:603	{fast}Sonoda:{/fast} With the liberation of Shinjuku coming, the place is bustling.{n}Our Leader, Watanabe Nobuaki-san, is here as well.{n}I'll take you to him.{n}		draft
+S:ms005a:0:11:706	{fast}Sonoda:{/fast} ...But before that, you have to take an aura reading.{n}		draft
+S:ms005a:0:11:767	{alt}At the unfamiliar term, 		draft
+S:ms005a:0:11:793	 looked puzzled.{n}		draft
+S:ms005a:0:11:820	{fast}Kamikawa:{/fast} We keep demons out by measuring the aura the body gives off.{n}If a demon has possessed you, the aura level comes out abnormal, you see.{n}		draft
+S:ms005a:0:11:950	{fast}Sonoda:{/fast} Normally you'd take it at the gate, on entering the base...{n}It was an emergency, so no help for it. You'll take a simple version here.{n}		draft
+S:ms005a:0:11:1068	{fast}Sonoda:{/fast} It does the body no harm. Nothing to worry about.{n}		draft
+S:ms005a:0:11:1121	{alt}As Sonoda said this, the doctor took up a device something like{n}a microphone and began to examine each of the party...{n}		draft
+S:ms005a:0:11:1214	{fast}Doctor:{/fast} Aura levels normal. No problem.{n}		draft
+S:ms005a:0:11:1257	{fast}Sonoda:{/fast} Good. All clear.{n}		draft
+S:ms005a:0:11:1286	{fast}Sonoda:{/fast} All right, let's go and see the Leader.{n}		draft
+S:ms005a:0:11:1359	{alt}Carried into the treatment room for care: 		draft
+S:ms005a:0:11:1401	 and the others.{n}		draft
+S:ms005a:0:11:1412	As the treatment was ending, Watanabe appeared.{n}		draft
+S:ms005a:0:11:1479	{fast}Watanabe:{/fast} Well done, all of you.{n}I expect this operation has left every one of you exhausted.{n}		draft
+S:ms005a:0:11:1551	{fast}Watanabe:{/fast} Now take your time and recover.{n}		draft
+S:ms005a:0:11:1594	{fast}Watanabe:{/fast} ...is what I would like to say, but the operation{n}to liberate the Tocho in Shinjuku is in serious difficulty.{n}		draft
+S:ms005a:0:11:1669	{fast}Watanabe:{/fast} If there is still no progress, I may have to ask you{n}to join it too, as reinforcements.{n}		draft
+S:ms005a:0:11:1763	{fast}Watanabe:{/fast} So I want you to stand by in your rooms, ready to move out.{n}		draft
+S:ms005a:0:11:1832	{fast}Hayasaka:{/fast} We heard that Bael is holed up in the Tocho. Is that true?{n}		draft
+S:ms005a:0:11:1895	{fast}Watanabe:{/fast} There is no mistake about it.{n}		draft
+S:ms005a:0:11:1928	Bael is holed up on the top floor with his subordinate Adonis,{n}desperately resisting our attacks.{n}		draft
+S:ms005a:0:11:2006	{fast}Hayasaka:{/fast} Bael... the one who commanded the demons{n}that wiped out our shelter...{n}		draft
+S:ms005a:0:11:2076	{fast}Emi:{/fast} ...If anything, we'd like to volunteer ourselves!{n}		draft
+S:ms005a:0:11:2129	{fast}Watanabe:{/fast} I see...{n}		draft
+S:ms005a:0:11:2154	{fast}Watanabe:{/fast} I am sorry to ask it of you, but I am counting on you.{n}		draft
+S:ms005a:0:11:2195	{fast}Hayasaka:{/fast} Roger!{n}		draft
+S:ms005a:0:11:2220	{fast}Hayasaka:{/fast} Right, that's our injuries taken care of too.{n}Well then, 		draft
+S:ms005a:0:11:2271	, I'll be back in my room.{n}		draft
+S:ms005a:0:11:2298	{fast}Emi:{/fast} I'm going back to my room too. I've got a lot to think over.{n}See you later, 		draft
+S:ms005a:0:11:2359	-kun.{n}		draft
+S:ms005a:0:11:2385	{fast}Sonoda:{/fast} Let's get going too, 		draft
+S:ms005a:0:11:2415	.{n}		draft
+S:ms005a:0:11:2429	{fast}Doctor:{/fast} Need treatment?{n}		draft
+S:ms005a:0:11:2475	{fast}Doctor:{/fast} What's this? Not one of you needs treating.{n}Come when you do.{n}		draft
+S:ms005a:0:11:2542	{fast}Doctor:{/fast} There. You're all right now.{n}		draft
+S:ms005a:0:11:2575	{fast}Doctor:{/fast} Don't go being too reckless!{n}		draft
+S:ms005a:0:11:2609	{fast}Doctor:{/fast} Don't push yourself too hard!{n}		draft
+S:ms005a:0:12:5	{fast}Woman:{/fast} The men are all deflated, with their glory snatched away.{n}		draft
+S:ms005a:0:12:68	Taking down Bael... you're tougher than you look, aren't you.{n}		draft
+S:ms005a:0:12:119	I... like strong men.{n}		draft
+S:ms005a:0:12:152	{fast}Woman:{/fast} I hear the attack on the Tocho is going badly.{n}		draft
+S:ms005a:0:12:197	A strategic retreat, a siege... I never dreamed demons would do such things.{n}		draft
+S:ms005a:0:12:250	{fast}Woman:{/fast} Demons are smarter than I thought.{n}		draft
+S:ms005a:0:12:306	{fast}Woman:{/fast} Even if you do get to join the operation, if you think that{n}		draft
+S:ms005a:0:12:381	proves we trust you, you're badly mistaken.{n}		draft
+S:ms005a:0:12:400	{fast}Woman:{/fast} An operation needs its sacrificial pawns too.{n}You send in the people nobody will miss whenever they die, as pawns!{n}		draft
+S:ms005a:0:12:496	{fast}Sonoda:{/fast} We know that perfectly well.{n}		draft
+S:ms005a:0:12:531	{fast}Sonoda:{/fast} I understand why you hate shelter people like us,{n}but Watanabe-san doesn't think the way you do.{n}		draft
+S:ms005a:0:12:629	{fast}Sonoda:{/fast} If you trust your Leader, I'd say you might think harder{n}about what he really intends.{n}		draft
+S:ms005a:0:12:703	{fast}Woman:{/fast} ...Hmph. The elite do have a way with words.{n}		draft
+S:ms005a:0:12:760	{fast}Woman:{/fast} Well then...{n}		draft
+S:ms005a:0:12:786	{fast}Woman:{/fast} Let's see this ability of yours. If you have any!{n}		draft
+S:ms005a:0:12:837	{fast}Woman:{/fast} Show us you're the real thing and we'll accept you,{n}and you won't hear another word.{n}		draft
+S:ms005a:0:13:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:13:15	Taking Bael down just like that... you people are unbelievable.		draft
+S:ms005a:0:13:71	{n}Hats off to you.{n}		draft
+S:ms005a:0:13:94	Just as I figured, the Tocho is giving them trouble.{n}		draft
+S:ms005a:0:13:131	That's what comes of lumping them all together and taking them lightly.{n}		draft
+S:ms005a:0:13:180	{fast}Young Man:{/fast} What a headache...{n}		draft
+S:ms005a:0:13:218	People here know demons just well enough to see the small fry,{n}decide that's all a demon is, and take them lightly.{n}		draft
+S:ms005a:0:13:320	{fast}Young Man:{/fast} However much the Leader drums it into them, it won't sink in{n}until a high-level demon shows up right in front of them.{n}		draft
+S:ms005a:0:13:422	{fast}Young Man:{/fast} ...Honestly. All the combat experience in the world,{n}and without knowledge you just die like a dog for nothing!{n}		draft
+S:ms005a:0:13:513	At this rate... the labor camp is one thing,{n}but taking the Tocho is going to be trouble.{n}		draft
+S:ms005a:0:13:572	{fast}Young Man:{/fast} Bael himself is in the Tocho, after all.{n}Its defenses won't be anything ordinary.{n}		draft
+S:ms005a:0:13:644	{fast}Young Man:{/fast} ...Gives me the shivers.{n}		draft
+S:ms005a:0:14:0	{fast}Woman:{/fast} 		draft
+S:ms005a:0:14:15	A greenhorn like you took down that Bael? I can hardly believe it.{n}		draft
+S:ms005a:0:14:84	{fast}Woman:{/fast} So combat experience alone just isn't enough, is it...{n}		draft
+S:ms005a:0:14:141	We free the labor camp in Shinjuku, and do they learn?{n}Now they're building one in Yoyogi, I hear!{n}		draft
+S:ms005a:0:14:221	{fast}Woman:{/fast} Honestly, those demons don't make it easy, do they.{n}		draft
+S:ms005a:0:14:273	My, a cute little boy, and new here!{n}		draft
+S:ms005a:0:14:306	An ex-Devil Buster, I hear, but this isn't some quaint old world{n}where a title like that will get you by.{n}		draft
+S:ms005a:0:14:382	{fast}Woman:{/fast} Well, do your very best, so you don't end up in tears!{n}		draft
+S:ms005a:0:15:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:15:15	I heard! You took down Bael, they say!!{n}		draft
+S:ms005a:0:15:50	{fast}Young Man:{/fast} I had shelter types down as soft weaklings, all brains{n}and nothing else, but I was wrong.{n}		draft
+S:ms005a:0:15:140	{fast}Young Man:{/fast} You people, at least, are the real thing!{n}The Leader's eye for people was right after all!{n}		draft
+S:ms005a:0:15:222	You people aren't half bad either! You've gone up in my eyes!{n}		draft
+S:ms005a:0:15:273	{fast}Young Man:{/fast} Standing up to Dantalian without flinching...{n}not many could do that!{n}		draft
+S:ms005a:0:15:347	You poor things!{n}		draft
+S:ms005a:0:15:366	The shelter you were holed up in got wiped out, huh?{n}		draft
+S:ms005a:0:15:397	{fast}Young Man:{/fast} And after all that effort to save just yourselves,{n}		draft
+S:ms005a:0:15:440	scurrying around underground for sooo long!{n}		draft
+S:ms005a:0:15:489	{fast}Young Man:{/fast} Demons sure are nasty creatures, aren't they, little boy!{n}		draft
+S:ms005a:0:16:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:16:15	Taking down Bael... you people are something.{n}Some mighty goddess of luck must be watching over you.{n}		draft
+S:ms005a:0:16:97	{fast}Young Man:{/fast} I'd like a share of that luck myself.{n}Maybe I'll go looking for a Lapis Lazuli...{n}		draft
+S:ms005a:0:16:177	So Devil Busters really aren't just ordinary shelter people.{n}		draft
+S:ms005a:0:16:228	{fast}Young Man:{/fast} Keep it up from here on, too.{n}		draft
+S:ms005a:0:16:268	My old man and my mother feared the demons, went hungry,{n}and lived every day cowering like rats.{n}		draft
+S:ms005a:0:16:358	{fast}Young Man:{/fast} And then the demons got them, and they died like rats.{n}		draft
+S:ms005a:0:16:417	{fast}Young Man:{/fast} Not that you lucky ones who ran into the shelters{n}could even imagine a life like that...{n}		draft
+S:ms005a:0:17:0	{fast}Woman:{/fast} 		draft
+S:ms005a:0:17:15	Look at you, a regular hero now.{n}		draft
+S:ms005a:0:17:50	I mean, you went and took down Bael!{n}		draft
+S:ms005a:0:17:89	{fast}Woman:{/fast} It gives me chills...!!{n}		draft
+S:ms005a:0:17:132	Having this much trouble freeing the Tocho... what a letdown.{n}		draft
+S:ms005a:0:17:177	{fast}Woman:{/fast} I mean, they're just holed up in there, right?{n}		draft
+S:ms005a:0:17:220	Push, push, and get it over with in no time!{n}		draft
+S:ms005a:0:17:266	I bet you were quite the ladies' man back in the shelter.{n}		draft
+S:ms005a:0:17:305	Mr. Devil Buster...{n}		draft
+S:ms005a:0:17:320	{fast}Woman:{/fast} But here, you know, a man has to be strong{n}before he gets to hold a woman... Heh heh heh...{n}		draft
+S:ms005a:0:18:0	{fast}Man:{/fast} 		draft
+S:ms005a:0:18:15	Yo, I hear you took Bael's head and made yourself a hero!{n}		draft
+S:ms005a:0:18:56	I figured Devil Buster was only a name, but you deliver when it counts!!{n}		draft
+S:ms005a:0:18:119	{fast}Man:{/fast} You've gone up in my eyes... cutie!{n}		draft
+S:ms005a:0:18:170	I hear the camp liberation was a big success.{n}		draft
+S:ms005a:0:18:209	{fast}Man:{/fast} I was going to have my fun with your corpse and then sell it,{n}but you're tougher than you look...{n}I like you better all the time, little boy!!{n}		draft
+S:ms005a:0:18:316	Well, well... that's a pretty face you've got.{n}		draft
+S:ms005a:0:18:355	Ex-Devil Busters, they say... and quite a set of lookers!!{n}		draft
+S:ms005a:0:18:404	{fast}Man:{/fast} If you get lonely, come and see me, little boy!{n}I'll take real good care of you! Heh heh heh heh!!{n}		draft
+S:ms005a:0:19:0	{fast}Woman:{/fast} 		draft
+S:ms005a:0:19:15	So you took down Bael... You've gone up in my eyes...{n}...No, that doesn't begin to cover it. I look up to you!{n}		draft
+S:ms005a:0:19:97	I hear you can make demons do whatever you want.{n}		draft
+S:ms005a:0:19:140	Working computers and all that... it's really something.{n}		draft
+S:ms005a:0:19:183	Much cooler than some muscle-bound idiot!{n}		draft
+S:ms005a:0:19:223	You've got quite a cute face, so watch yourself!{n}		draft
+S:ms005a:0:19:272	{fast}Woman:{/fast} There are plenty here who don't care if it's a man or a woman,{n}so long as the skin is smooth and the face is pretty.{n}		draft
+S:ms005a:0:20:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:20:15	The wounded from the Tocho operation are all{n}resting up in the residential area in Shinjuku...{n}		draft
+S:ms005a:0:20:78	{fast}Young Man:{/fast} And people like you, who made a name in the operation,{n}go on to the new forward base, the Tocho in Shinjuku...{n}		draft
+S:ms005a:0:20:174	{fast}Young Man:{/fast} Ahh, a lot of people died, sure, but...{n}		draft
+S:ms005a:0:20:219	I still wish I'd been in on the operation!!{n}		draft
+S:ms005a:0:20:260	{fast}Young Man:{/fast} I'm so jealous! Dammit!!{n}		draft
+S:ms005a:0:20:307	The slaves they took in from the labor camp...{n}		draft
+S:ms005a:0:20:336	Every last one of them had gone soft in the head, I hear!{n}		draft
+S:ms005a:0:20:389	{fast}Young Man:{/fast} It must have been that hard on them, poor things... Dammit!{n}Those rotten demons, I'll never forgive them!{n}		draft
+S:ms005a:0:20:476	Sooo, the new guy's paying his respects?{n}		draft
+S:ms005a:0:20:507	You elites sure are diligent about that stuff... Tch!{n}		draft
+S:ms005a:0:21:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:21:15	So you took down Bael. Everybody's talking about it!{n}		draft
+S:ms005a:0:21:48	But me, I can't accept you.{n}Fighting with demons at your side is no way for a human to act!!{n}		draft
+S:ms005a:0:21:136	I hear you make demons your allies and use them to fight.{n}		draft
+S:ms005a:0:21:185	{fast}Young Man:{/fast} Borrowing demons' strength just to scrape by as a fighter...{n}Aren't you ashamed of yourself!? I can't believe it!!{n}		draft
+S:ms005a:0:21:294	Devil Busters or whatever, you lot got taken in by us.{n}So be grateful!!{n}		draft
+S:ms005a:0:22:0	{fast}Man:{/fast} 		draft
+S:ms005a:0:22:15	Commanding demons to defeat demons... hm.{n}		draft
+S:ms005a:0:22:44	I'd be lying if I said it didn't trouble me, but it does work.{n}		draft
+S:ms005a:0:22:99	It was that power, after all, that brought down even Bael.{n}		draft
+S:ms005a:0:22:152	{fast}Man:{/fast} From now on, perhaps we too must think of using demons,{n}and not only of hating them.{n}		draft
+S:ms005a:0:22:248	I'm worried about the Tocho...{n}		draft
+S:ms005a:0:22:271	Once it turns into a siege, the fighting drags on and gets ugly.{n}		draft
+S:ms005a:0:22:330	And the more impatient we grow, the worse our position gets.{n}		draft
+S:ms005a:0:22:383	{fast}Man:{/fast} What's to be done, I wonder...{n}		draft
+S:ms005a:0:22:413	The demons never gave the shelters a glance before.{n}That they've started attacking them bothers me a little.{n}		draft
+S:ms005a:0:22:477	{fast}Man:{/fast} For labor, the surface should give them all they need...		draft
+S:ms005a:0:22:519	{n}Hm. I don't understand it.{n}		draft
+S:ms005a:0:23:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:23:15	You, taking down Bael? That's a swindle, is what it is.{n}		draft
+S:ms005a:0:23:52	...Honestly, I can't believe it!!{n}		draft
+S:ms005a:0:23:89	Hey, how do you go about negotiating with a demon?{n}Just keep bowing and scraping to it?{n}		draft
+S:ms005a:0:23:155	{fast}Young Man:{/fast} Tch! Then who can tell who's using who, you or the demons!{n}		draft
+S:ms005a:0:23:229	The face of a pampered boy raised snug in a shelter?{n}I don't even want to look at it.{n}		draft
+S:ms005a:0:23:290	It puts me off my food!!{n}		draft
+S:ms005a:0:24:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:24:15	You took down Bael? That's amazing!{n}		draft
+S:ms005a:0:24:48	{fast}Young Man:{/fast} Nobody here can look down on you now.{n}Well done!{n}		draft
+S:ms005a:0:24:118	I hear the operation was a great success.{n}		draft
+S:ms005a:0:24:147	{fast}Young Man:{/fast} People seem to be starting to accept you, in their way.{n}Keep at it, and don't let them get you down.{n}		draft
+S:ms005a:0:24:227	Want to get along here? Then bear with whatever they say to you.{n}		draft
+S:ms005a:0:24:286	{fast}Young Man:{/fast} Everyone here can't stand shelter people.{n}And a Devil Buster? That's beyond the pale.{n}		draft
+S:ms005a:0:25:0	{fast}Man:{/fast} 		draft
+S:ms005a:0:25:15	Bael may be beaten, but that doesn't mean it's over.{n}		draft
+S:ms005a:0:25:56	{fast}Man:{/fast} They say a new labor camp has gone up in Yoyogi, for one.{n}Our fight has only just begun.{n}		draft
+S:ms005a:0:25:152	Don't get carried away over one successful operation.{n}		draft
+S:ms005a:0:25:203	{fast}Man:{/fast} The Tocho is still giving us plenty of trouble.{n}We can't afford to let our guard down.{n}		draft
+S:ms005a:0:25:268	I've got no reason to talk to you... Get lost!{n}		draft
+S:ms005a:0:26:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:26:15	Is it true you took down Bael, the big boss?!{n}		draft
+S:ms005a:0:26:56	{choice}How about that!{choice}...		draft
+S:ms005a:0:26:92	{fast}Young Man:{/fast} That's amaaazing! I seriously look up to you!!{n}		draft
+S:ms005a:0:26:145	{fast}Young Man:{/fast} So that means you get to go to the Tocho. I'm jealous!{n}I want to earn some glory somehow and say goodbye to this damp hole too!!{n}		draft
+S:ms005a:0:26:256	{fast}Young Man:{/fast} Oh, is that right? So it wasn't you.{n}		draft
+S:ms005a:0:26:301	{fast}Young Man:{/fast} That's weird. That's what I heard, though...{n}		draft
+S:ms005a:0:26:362	Bael's the big boss with all the demons under his thumb, right?{n}		draft
+S:ms005a:0:26:399	He's in the Tocho, they say. Against the boss, no wonder it's hard going.{n}		draft
+S:ms005a:0:26:469	Huh? What, are you new here?{n}		draft
+S:ms005a:0:26:502	I'm in the middle of eating. Leave me alone!{n}		draft
+S:ms005a:0:27:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:27:15	A hero, in just a few days!{n}		draft
+S:ms005a:0:27:54	You're one hell of a guy!!{n}		draft
+S:ms005a:0:27:83	I heard about the Shinjuku liberation operation!{n}You people have real guts!{n}		draft
+S:ms005a:0:27:143	You've gone up in my eyes!{n}		draft
+S:ms005a:0:27:161	A little way south is the Tocho, where that Bael is holed up.{n}Taking that place will be no ordinary job.{n}		draft
+S:ms005a:0:27:251	{fast}Young Man:{/fast} We'll have to be ready to lose a few people...{n}		draft
+S:ms005a:0:28:0	{fast}Woman:{/fast} 		draft
+S:ms005a:0:28:15	You're going to the Tocho from tomorrow, of course?{n}...I want to go too.{n}		draft
+S:ms005a:0:28:83	The operation to free the labor camp was a great success.{n}		draft
+S:ms005a:0:28:124	{fast}Woman:{/fast} Only...{n}		draft
+S:ms005a:0:28:145	{fast}Woman:{/fast} I was in the unit sent to rescue our captured comrades, but...{n}we got them out, all right, and every one of them had lost their mind...{n}They must have been through something terrible... It was awful to see.{n}		draft
+S:ms005a:0:28:284	{fast}Woman:{/fast} So the operation succeeded, yes... but something about it{n}still sits badly with me.{n}		draft
+S:ms005a:0:28:362	I have my doubts whether Devil Busters are any real use.{n}		draft
+S:ms005a:0:28:403	{fast}Woman:{/fast} Just don't go slowing us down, that's all I ask.{n}		draft
+S:ms005a:0:28:452	If it comes to that, I'll kill you without mercy. Remember it.{n}		draft
+S:ms005a:0:29:0	{fast}Man:{/fast} 		draft
+S:ms005a:0:29:15	You people... actually taking down that Bael...!{n}		draft
+S:ms005a:0:29:58	{fast}Man:{/fast} I used to wonder if Devil Busters were any real use...{n}I'll have to think again!{n}		draft
+S:ms005a:0:29:142	The operation came off safely.{n}So you were of some use. That's a relief.{n}		draft
+S:ms005a:0:29:191	{fast}Man:{/fast} He took you in over everyone's objections. If you'd turned out{n}useless, the Leader would have lost people's trust.{n}		draft
+S:ms005a:0:29:279	{fast}Man:{/fast} Honestly... what a relief.{n}		draft
+S:ms005a:0:29:317	Devil Busters, huh... A grand name,{n}but how much use are you in a real fight, I wonder.{n}		draft
+S:ms005a:0:29:378	{fast}Man:{/fast} Do your best, and don't let the Leader down.{n}		draft
+S:ms005a:0:30:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:30:15	Yo! You've gone and become a real hero!{n}		draft
+S:ms005a:0:30:56	{fast}Young Man:{/fast} You really pulled it off, damn it!{n}Share a little of that luck with me, Mr. Hero!{n}		draft
+S:ms005a:0:30:144	The camp came off fine, but the Tocho is in a bad way, I hear.{n}		draft
+S:ms005a:0:30:209	{fast}Young Man:{/fast} Strong or not, they're only demons. Isn't there some smart way,{n}		draft
+S:ms005a:0:30:284	for crying out loud.{n}		draft
+S:ms005a:0:30:300	So you people are billed as ex-Devil Busters, huh!{n}		draft
+S:ms005a:0:30:337	{fast}Young Man:{/fast} But there aren't any demons inside a shelter, right?{n}So how were you "busting" them? The demons, I mean!{n}		draft
+S:ms005a:0:30:419	{fast}Young Man:{/fast} Devil Busters who've hardly fought a demon...{n}what an absolute joke! Ha ha ha!!{n}		draft
+S:ms005a:0:31:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:31:15	Yo! Quite the hero now!{n}		draft
+S:ms005a:0:31:46	How does it feel? Being set up on a pedestal as a hero!{n}		draft
+S:ms005a:0:31:103	We go and free them, and the slaves from the labor camp{n}have all lost their minds. What a mess.{n}		draft
+S:ms005a:0:31:181	{fast}Young Man:{/fast} A lot of them are completely devoted to Bael, too.{n}I hear some killed themselves, even after being rescued.{n}		draft
+S:ms005a:0:31:283	{fast}Young Man:{/fast} It's more than a man can stand!{n}		draft
+S:ms005a:0:31:317	Hey!{n}		draft
+S:ms005a:0:31:328	Mr. Devil Buster is making his dashing entrance!{n}		draft
+S:ms005a:0:31:365	{fast}Young Man:{/fast} So cool! Give me your autograph!! Heh heh heh!!{n}		draft
+S:ms005a:0:32:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:32:15	Taking down Bael... you really did it!{n}		draft
+S:ms005a:0:32:46	You're a miracle boy, that's what you are!!{n}		draft
+S:ms005a:0:32:95	I hear a lot of our people were killed at the Tocho.{n}		draft
+S:ms005a:0:32:138	{fast}Young Man:{/fast} With Bael there, the defenses are tight, sure enough.{n}At this rate, things are going to get really bad...{n}		draft
+S:ms005a:0:32:223	The Tocho in Shinjuku is the demons' base. And not only that:{n}Bael himself has been there lately, they say.{n}		draft
+S:ms005a:0:32:303	{fast}Young Man:{/fast} If we're going to take the Tocho, now's our chance!{n}Take down Bael, their chief, and even the demons{n}won't be able to hold together.{n}		draft
+S:ms005a:0:33:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:33:15	Taking down Bael in a spot like that... I can't believe it!{n}		draft
+S:ms005a:0:33:62	{fast}Young Man:{/fast} Sure it wasn't a fake?{n}		draft
+S:ms005a:0:33:104	Ruby and Sapphire, Emerald and Diamond.{n}These four jewels have been prized since before the Cataclysm.{n}		draft
+S:ms005a:0:33:190	{fast}Young Man:{/fast} They're rare, sure, but word is they also hold{n}stronger power than other jewels.{n}		draft
+S:ms005a:0:34:0	{fast}Woman:{/fast} 		draft
+S:ms005a:0:34:15	You took down Bael! You're a hero!!{n}		draft
+S:ms005a:0:34:58	{fast}Woman:{/fast} You're really amazing! I think I'm becoming a fan!!{n}		draft
+S:ms005a:0:34:123	They say the Tocho is going badly, but there's no need to worry.{n}		draft
+S:ms005a:0:34:168	{fast}Woman:{/fast} A bunch of demons holing up won't do them any good.{n}		draft
+S:ms005a:0:34:221	We're the better side, after all!{n}		draft
+S:ms005a:0:34:251	Oh, it's the new little boy.{n}		draft
+S:ms005a:0:34:278	You just ooze that never-had-a-hard-day look. How cuuute!{n}		draft
+S:ms005a:0:35:0	{fast}Man:{/fast} 		draft
+S:ms005a:0:35:15	Taking down Bael... you've shown us up!!{n}		draft
+S:ms005a:0:35:46	{fast}Man:{/fast} Devil Busters turn out to be quite something after all!{n}		draft
+S:ms005a:0:35:109	You held up pretty well. You've gone up in my eyes!{n}		draft
+S:ms005a:0:35:149	Devil Buster or not, the iron rule is to guard your own life yourself.{n}		draft
+S:ms005a:0:35:208	{fast}Man:{/fast} "Somebody will save me"... Now you're here,{n}drop every soft notion like that.{n}		draft
+S:ms005a:0:36:0	{fast}Woman:{/fast} 		draft
+S:ms005a:0:36:15	Taking down Bael... that's just too amazing!!{n}		draft
+S:ms005a:0:36:50	{fast}Woman:{/fast} Where on earth are you hiding that kind of power?!{n}		draft
+S:ms005a:0:36:107	I hear there were a lot of casualties at the Tocho.{n}		draft
+S:ms005a:0:36:150	Can we really take it, I wonder...{n}		draft
+S:ms005a:0:36:178	This is only Pentagramma's forward base.{n}The people you see here aren't all of us.{n}		draft
+S:ms005a:0:36:231	{fast}Woman:{/fast} Pentagramma has spread far and wide, with Shinjuku at its center.{n}		draft
+S:ms005a:0:37:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:37:15	It must feel wonderful, being a hero.{n}		draft
+S:ms005a:0:37:56	I'd like some of that for myself.{n}		draft
+S:ms005a:0:37:87	The labor camp went well, but at the Tocho they've bogged down,{n}I hear, just short of the end.{n}		draft
+S:ms005a:0:37:169	{fast}Young Man:{/fast} The demons don't give up easily either.{n}		draft
+S:ms005a:0:37:215	If people pick on you, you're better off ignoring them.{n}		draft
+S:ms005a:0:37:256	Rising to it and losing your temper gets you nowhere.{n}		draft
+S:ms005a:0:38:0	{fast}Man:{/fast} 		draft
+S:ms005a:0:38:15	It gave us trouble, but in the end it was settled easily enough.{n}		draft
+S:ms005a:0:38:66	{fast}Man:{/fast} And the demons have been quiet ever since...{n}Somehow, it's eerie.{n}		draft
+S:ms005a:0:38:140	Word is the comrades rescued from the camp are all but broken.{n}		draft
+S:ms005a:0:38:181	Those damned demons, the things they do!!{n}		draft
+S:ms005a:0:38:219	You people picked quite a time to join us.{n}		draft
+S:ms005a:0:38:260	Soon the operations to free the Shinjuku labor camp and the Tocho go ahead.{n}Being new doesn't get you out of them.{n}		draft
+S:ms005a:0:38:342	{fast}Man:{/fast} Well, do your best, short of getting killed!{n}		draft
+S:ms005a:0:39:0	{fast}Mysterious Man:{/fast} 		draft
+S:ms005a:0:39:17	With Bael gone, what's left is the officer class...{n}		draft
+S:ms005a:0:39:60	{fast}Mysterious Man:{/fast} Wiping out the demons may not be such a dream after all!{n}		draft
+S:ms005a:0:39:117	The people rescued at the labor camp...{n}		draft
+S:ms005a:0:39:146	Somehow I don't think it's simply that their minds broke.{n}		draft
+S:ms005a:0:39:197	{fast}Mysterious Man:{/fast} Huh? Oh, just talking to myself! Never mind me.{n}		draft
+S:ms005a:0:39:267	What? Is my outfit really that weird?{n}		draft
+S:ms005a:0:39:314	{choice}Really weird!!{choice}It's normal		draft
+S:ms005a:0:39:358	{fast}Mysterious Man:{/fast} You thiiink?{n}		draft
+S:ms005a:0:39:385	I'll have you know this is proper work wear: a protective suit!{n}		draft
+S:ms005a:0:39:429	{fast}Mysterious Man:{/fast} Right?!{n}		draft
+S:ms005a:0:39:454	I'm in charge of bombs and gases. Good to know you!{n}		draft
+S:ms005a:0:39:502	Demons differ, but against ones with a physical body,{n}nerve gas and poison gas do often work.{n}		draft
+S:ms005a:0:39:582	{fast}Mysterious Man:{/fast} The catch is, they don't always work.{n}		draft
+S:ms005a:0:39:639	Demons really are a pain to deal with.{n}		draft
+S:ms005a:0:40:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:40:15	You're 		draft
+S:ms005a:0:40:27	, right?{n}		draft
+S:ms005a:0:40:44	{fast}Young Man:{/fast} You're something else, taking down Bael like that!{n}		draft
+S:ms005a:0:40:91	With this, we've as good as won!! Ha ha ha ha!!{n}		draft
+S:ms005a:0:40:154	Once we of Pentagramma get going, demons are nothing at all!{n}		draft
+S:ms005a:0:40:203	{fast}Young Man:{/fast} Hard going or not, the Tocho is about to fall.{n}		draft
+S:ms005a:0:40:254	In the end, demons can't beat humans, that's all!{n}		draft
+S:ms005a:0:40:292	I don't treat you any differently for being a Devil Buster.{n}		draft
+S:ms005a:0:40:321	For better or for worse!{n}		draft
+S:ms005a:0:41:0	{fast}Young Man:{/fast} Until now, humans have done nothing but lose to the demons.{n}		draft
+S:ms005a:0:41:49	{fast}Young Man:{/fast} But from now on it's different.{n}		draft
+S:ms005a:0:41:80	Seeing that a few alone could not stand against them, humans built{n}one organization like this, and grew strong enough to fight back.{n}		draft
+S:ms005a:0:41:172	{fast}Young Man:{/fast} Given time, we can sweep the demons{n}off the face of this earth for certain!{n}		draft
+S:ms005a:0:42:0	{fast}Woman:{/fast} Pentagramma is invincible!{n}		draft
+S:ms005a:0:42:27	Of course we take casualties in every operation, but we've always won.{n}		draft
+S:ms005a:0:42:84	{fast}Woman:{/fast} We will wipe the demons off the face of this earth, no matter what!{n}		draft
+S:ms005a:0:43:0	{fast}Mysterious Man:{/fast} Aaaaaargh!!{n}		draft
+S:ms005a:0:43:37	{fast}Mysterious Man:{/fast} Sorry, but could you not talk to me?{n}		draft
+S:ms005a:0:43:76	I'm working out the chemical formula for a new nerve gas here!!{n}		draft
+S:ms005a:0:44:0	{fast}Young Man:{/fast} People with nowhere to go and no way to live{n}are the ones who gather in Pentagramma.{n}		draft
+S:ms005a:0:44:74	{fast}Young Man:{/fast} They may look carefree, but for every person here{n}there is one more miserable life in miniature.{n}		draft
+S:ms005a:0:44:156	{fast}Young Man:{/fast} Of course, everyone came here to put an end to that.{n}		draft
+S:ms005a:0:45:0	{fast}Woman:{/fast} 		draft
+S:ms005a:0:45:15	Now that you've taken down Bael, you'll be going to the Tocho, right?{n}		draft
+S:ms005a:0:45:62	{fast}Woman:{/fast} Ahh, I'd be lying if I said I wasn't jealous.{n}But I'll win some glory of my own! I won't be beaten!{n}		draft
+S:ms005a:0:45:176	I'm thinking of volunteering for the Tocho reinforcements.{n}		draft
+S:ms005a:0:45:221	I can't just stand by while our comrades are being cut down.{n}		draft
+S:ms005a:0:45:268	{fast}Woman:{/fast} And I have ambitions of my own, too!{n}		draft
+S:ms005a:0:45:316	Hmm, so that's how Devil Busters dress.{n}		draft
+S:ms005a:0:45:355	{fast}Woman:{/fast} I ran into a zombie dressed just like that the other day.{n}		draft
+S:ms005a:0:45:400	Ah... sorry, was that the wrong thing to say?{n}		draft
+S:ms005a:0:45:441	Forget I said that, okay?!{n}		draft
+S:ms005a:0:46:0	{fast}Man:{/fast} Demons don't scare me one bit...{n}		draft
+S:ms005a:0:46:43	If anything scares me, it's my own self... Heh heh heh heh...{n}		draft
+S:ms005a:0:47:0	{fast}Young Man:{/fast} 		draft
+S:ms005a:0:47:15	A lot of our comrades died...{n}		draft
+S:ms005a:0:47:49	{fast}Young Man:{/fast} But Bael's been taken down too. The victory is ours!{n}		draft
+S:ms005a:0:47:102	We beat the demons!!{n}		draft
+S:ms005a:0:47:135	I hear the rescued people were taken in{n}at the residential area in Shinjuku.{n}		draft
+S:ms005a:0:47:182	It's set up in what's left of a department store from before the Cataclysm.{n}		draft
+S:ms005a:0:47:231	It's a nicer place to live than here.{n}		draft
+S:ms005a:0:47:263	What the Leader says does make sense.{n}		draft
+S:ms005a:0:47:296	{fast}Young Man:{/fast} Unlike us, Devil Busters have real knowledge of demons.{n}		draft
+S:ms005a:0:47:353	{fast}Young Man:{/fast} But I can't help it. It goes against the grain.{n}		draft
+S:ms005a:0:47:398	{fast}Young Man:{/fast} I mean, it's a bit rich, isn't it? While the shelters stood,{n}they never gave a glance to whatever became of the world outside.{n}		draft
+S:ms005a:0:47:488	Being told all of a sudden that they're comrades isn't easy to swallow...{n}		draft
+S:ms005a:0:48:0	{fast}Young Man:{/fast} So Devil Busters make allies of demons,{n}and fight by commanding those demons, is that right?{n}		draft
+S:ms005a:0:48:64	{fast}Young Man:{/fast} These demon allies of yours... they really are safe, right?{n}		draft
+S:ms005a:0:48:111	Let one get loose and it'll be no joke!!{n}		draft
+S:ms005a:0:49:22	{fast}Man:{/fast} This is the food store.{n}		draft
+S:ms005a:0:49:51	If there's something you need, take it!{n}		draft
+S:ms005a:0:49:84	{fast}Man:{/fast} But... there's a limit on rations for the month.{n}		draft
+S:ms005a:0:49:135	So think well before you carry anything off.{n}		draft
+S:ms005a:0:49:168	{fast}Man:{/fast} Want your rations issued?{n}		draft
+S:ms005a:0:49:255	{fast}Man:{/fast} You've already had your issue for the month.{n}You'll just have to wait till next month.{n}		draft
+S:ms005a:0:49:340	{fast}Man:{/fast} What's this? Your pack's already full.{n}Don't go getting greedy.{n}		draft
+S:ms005a:0:49:417	{fast}Man:{/fast} Here you go. Don't go wasting it!{n}		draft
+S:ms005a:0:49:467	{fast}Man:{/fast} Come back when you need more!{n}		draft
+S:ms005a:0:50:4	{alt}A pleasant drowsiness steals over 		draft
+S:ms005a:0:50:28	...{n}		draft
+S:ms005a:0:50:53	 was soon breathing softly in sleep.{n}		draft
+S:ms005a:0:51:0	{fast}Old Man:{/fast} Hey, new blood! This is about what you can handle.{n}Which'll it be?{n}		draft
+S:ms005a:0:51:80	{choice}Mossberg M500{choice}Type 64 Rifle		draft
+S:ms005a:0:51:190	{fast}Man:{/fast} Uh... say, show me how much SS Standard you've got on you?{n}		draft
+S:ms005a:0:51:272	{fast}Man:{/fast} 		draft
+S:ms005a:0:51:290	Hmm... that's cutting it a bit thin...{n}Ditch something else and make room for ammo, eh? All right?{n}		draft
+S:ms005a:0:51:383	That much should do, I'd say... Yeah, that's fine.{n}		draft
+S:ms005a:0:51:501	{fast}Man:{/fast} Uh... say, show me how much 7.62mm Standard you've got on you?{n}		draft
+S:ms005a:0:51:589	{fast}Man:{/fast} 		draft
+S:ms005a:0:51:607	Hmm... that's cutting it a bit thin...{n}Ditch something else and make room for ammo, eh? All right?{n}		draft
+S:ms005a:0:51:700	That much should do, I'd say... Yeah, that's fine.{n}		draft
+S:ms005a:0:51:793	 equipped.{n}		draft
+S:ms005a:0:51:810	{fast}Old Man:{/fast} Here! Take these along too!{n}		draft
+S:ms005a:0:51:876	{alt}Fritz Helm and Saber received as well.{n}		draft
+S:ms005a:0:51:946	{fast}Man:{/fast} All right, I'll issue enough for your whole unit!{n}		draft
+S:ms005a:0:51:1079	{fast}Man:{/fast} Let me have a look at how much SS Standard you've got, eh?{n}		draft
+S:ms005a:0:51:1157	{fast}Man:{/fast} 		draft
+S:ms005a:0:51:1175	Hmm... that's cutting it a bit thin...{n}Ditch something else and make room for ammo, eh? All right?{n}		draft
+S:ms005a:0:51:1268	That much should do, I'd say... There... that's that.{n}		draft
+S:ms005a:0:51:1373	{fast}Man:{/fast} Take my advice: you'd better bring some SS Photon.{n}Special rounds like these come in handy when you've got them.{n}		draft
+S:ms005a:0:51:1571	{fast}Man:{/fast} Uh... say, show me how much 7.62mm Standard you've got on you?{n}		draft
+S:ms005a:0:51:1659	{fast}Man:{/fast} 		draft
+S:ms005a:0:51:1677	Hmm... that's cutting it a bit thin...{n}Ditch something else and make room for ammo, eh? All right?{n}		draft
+S:ms005a:0:51:1770	That much should do, I'd say...{n}		draft
+S:ms005a:0:51:1921	{fast}Man:{/fast} Enhanced rounds don't get issued often.{n}Take them while you can!!{n}		draft
+S:ms005a:0:51:2088	{fast}Man:{/fast} Let me have a look at how much SS Standard you've got, eh?{n}		draft
+S:ms005a:0:51:2166	{fast}Man:{/fast} 		draft
+S:ms005a:0:51:2184	Hmm... that's cutting it a bit thin...{n}Ditch something else and make room for ammo, eh? All right?{n}		draft
+S:ms005a:0:51:2277	That much should do, I'd say... We'll call that good.{n}		draft
+S:ms005a:0:52:57	{fast}Emi:{/fast} We really did take down Bael, didn't we...!{n}		draft
+S:ms005a:0:52:104	{fast}Hayasaka:{/fast} I still can't quite believe it...{n}		draft
+S:ms005a:0:52:143	{fast}Sonoda:{/fast} Yeah. ...That goes for losing Kamikawa, too...{n}		draft
+S:ms005a:0:52:190	{fast}Emi:{/fast} Kamikawa-kun...{n}		draft
+S:ms005a:0:52:213	{fast}Hayasaka:{/fast} ...		draft
+S:ms005a:0:52:227	There's no use brooding forever.{n}Doing this won't bring Kamikawa back.{n}		draft
+S:ms005a:0:52:301	{fast}Sonoda:{/fast} ...You're right. We still have things to do.{n}		draft
+S:ms005a:0:52:348	{fast}Emi:{/fast} ...Yeah.{n}		draft
+S:ms005a:0:52:371	{fast}Hayasaka:{/fast} We'll go on down ahead of you.{n}		draft
+S:ms005a:0:52:408	...I have to admit, I'm worn out...{n}		draft
+S:ms005a:0:52:435	{fast}Emi:{/fast} Well then, 		draft
+S:ms005a:0:52:455	-kun, Sonoda-kun. We'll go on ahead.{n}See you later.{n}		draft

@@ -1,0 +1,25 @@
+id	english	fit	status
+S:ms0103:0:0:0	Anything else?{n}		draft
+S:ms0103:0:1:0	Hey, welcome. Buying something today?{n}		draft
+S:ms0103:0:2:0	So, what are you going to buy?{n}		draft
+S:ms0103:0:3:0	Ah, we don't deal in that here. Sorry.{n}		draft
+S:ms0103:0:4:0	Which one are you selling me?{n}		draft
+S:ms0103:0:5:0	Looks like you're short on money.{n}		draft
+S:ms0103:0:6:0	Is that everything?{n}		draft
+S:ms0103:0:7:0	Looks like you can't carry any more.{n}		draft
+S:ms0103:0:8:0	Hmm, even for you, 		draft
+S:ms0103:0:8:20	-kun, I can't knock it down that far.{n}		draft
+S:ms0103:0:9:0	Hmm, that's a bit much...{n}How about this?{n}		draft
+S:ms0103:0:10:0	Don't tell anyone else, OK?{n}		draft
+S:ms0103:0:11:0	Thanks a lot!{n}Take good care of it.{n}		draft
+S:ms0103:0:12:0	Is that everything?{n}		draft
+S:ms0103:0:13:0	No good. At that price I'd be out of business.{n}		draft
+S:ms0103:0:14:0	Hmm, let me see...{n}Could you settle for about this?{n}		draft
+S:ms0103:0:15:0	OK, I'll buy it at that price.{n}		draft
+S:ms0103:0:16:0	Thanks a lot.{n}If there's anything you don't need, I'll take it off your hands again.{n}		draft
+S:ms0103:0:17:0	Oh, right, 		draft
+S:ms0103:0:17:14	-kun, wait a second.{n}		draft
+S:ms0103:0:18:0	Come back when you want to buy something else. See you.{n}		draft
+S:ms0103:0:19:0	Come back when you've got something else to sell. Later.{n}		draft
+S:ms0103:0:20:0	Come again. Even if you're just looking, you're welcome.{n}		draft
+S:ms0103:0:21:2	{fast}Clerk:{/fast} Here, this is for you.{n}Oh, don't be shy. You're one of my best customers.{n}		draft

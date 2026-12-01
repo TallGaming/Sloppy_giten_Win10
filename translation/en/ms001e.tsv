@@ -1,0 +1,421 @@
+id	english	fit	status
+S:ms001e:0:0:66	{fast}Yamase:{/fast} Oh, so you got it.{n}		draft
+S:ms001e:0:0:95	{fast}Nishino:{/fast} Now then, next you will train on the Virtual Trainer{n}with Hayasaka and 		draft
+S:ms001e:0:0:123	.{n}		draft
+S:ms001e:0:0:180	{fast}Hayasaka:{/fast} Right, off to the Virtual Trainer, you two!{n}		draft
+S:ms001e:0:1:104	{fast}Nishino:{/fast} So you are back.{n}		draft
+S:ms001e:0:1:127	Now, Kirishima, Yamase. Explain the programs to these two.{n}		draft
+S:ms001e:0:1:176	{fast}Yamase:{/fast} Riiight, the power hidden in our Arm Terminals{n}goes way beyond what the Captain just told you.{n}		draft
+S:ms001e:0:1:268	{fast}Emi:{/fast} That's right. These two programs, DDS and DDC,{n}are what really prove their worth when you actually meet a demon.{n}		draft
+S:ms001e:0:1:364	{fast}Emi:{/fast} The surface belongs to the demons now, but among them{n}there are races that aren't necessarily hostile to humankind.{n}		draft
+S:ms001e:0:1:466	{fast}Yamase:{/fast} Ahem!!{n}Rather than waste our strength picking fights with such demons, we DBs{n}make it policy to single out the more vicious ones and wipe them out first.{n}		draft
+S:ms001e:0:1:611	{fast}Yamase:{/fast} With neutral demons, talks don't just avoid pointless battles:{n}now and then such a demon can even be made a servant, 		draft
+S:ms001e:0:1:720	-kun!{n}		draft
+S:ms001e:0:1:731	{fast}Emi:{/fast} What was developed for that is DDC:{n}the Digital Devil Communicator.{n}		draft
+S:ms001e:0:1:806	{fast}Emi:{/fast} Normally, talking with a demon carries the danger of having{n}your mind taken over, and calls for a high level of training.{n}But DDC makes it possible to talk with demons at low risk.{n}		draft
+S:ms001e:0:1:938	{fast}Yamase:{/fast} Of course, without a fair amount of willpower and personal charm,{n}it's still risky. That goes without saying.{n}		draft
+S:ms001e:0:1:1036	{fast}Yamase:{/fast} Well, you'd need at least as much charm as me!{n}		draft
+S:ms001e:0:1:1093	{fast}Nishino:{/fast} Yamase!{n}		draft
+S:ms001e:0:1:1112	{fast}Nishino:{/fast} However charming the form it takes, a demon is a demon.{n}Given any opening, they mean to take over our minds{n}and make puppets of human beings. Engrave that on your heart.{n}		draft
+S:ms001e:0:1:1253	{fast}Emi:{/fast} Now, DDC and 		draft
+S:ms001e:0:1:1281	-kun's wits can make a demon your servant,{n}and that demon can be saved as a Digital Devil{n}in the memory of your Arm Terminal.{n}		draft
+S:ms001e:0:1:1390	{fast}Yamase:{/fast} And then you can summon that demon whenever you need it{n}and put it to wooork!{n}		draft
+S:ms001e:0:1:1455	{fast}Emi:{/fast} What makes that possible is DDS, the Digital Devil Summoner.{n}		draft
+S:ms001e:0:1:1518	{fast}Emi:{/fast} Remember that the saved data isn't the demon itself:{n}it's the data the demon needs to materialize in this world.{n}		draft
+S:ms001e:0:1:1612	{fast}Yamase:{/fast} And to materialize a demon, you need loads of living Magnetite,{n}which is life energy.{n}		draft
+S:ms001e:0:1:1706	{fast}Yamase:{/fast} Since ancient times there've been rituals that offer up{n}sacrifices to extract living Magnetite and summon demons.{n}But we can't go offering sacrifices, right?{n}		draft
+S:ms001e:0:1:1834	{fast}Emi:{/fast} And if the living Magnetite were drawn from the summoner,{n}you'd be dead in no time.{n}		draft
+S:ms001e:0:1:1928	{fast}Yamase:{/fast} So what we do is help ourselves to it from other demons!{n}		draft
+S:ms001e:0:1:1991	{fast}Emi:{/fast} When a demon is defeated, living Magnetite scatters from{n}the body that gave it shape. Our Arm Terminals have a function{n}that collects it and stores it in a battery: the MAG Battery.{n}		draft
+S:ms001e:0:1:2164	{fast}Emi:{/fast} Handy, isn't it?{n}		draft
+S:ms001e:0:1:2191	{fast}Nishino:{/fast} Lastly: when and by whom these astonishing inventions{n}were developed is still not known.{n}		draft
+S:ms001e:0:1:2281	{fast}Nishino:{/fast} We do know that a mysterious man called Dr. Stephen{n}appeared all over the world before the Great Cataclysm, distributing{n}these programs, and the hardware the Arm Terminal grew from, far and wide.{n}		draft
+S:ms001e:0:1:2434	{fast}Nishino:{/fast} That is the outline of the programs and the Arm Terminal.{n}		draft
+S:ms001e:0:1:2493	{fast}Emi:{/fast} Oh, right. The Arm Terminal you were just issued doesn't have{n}the DDS and DDC programs we just explained.{n}		draft
+S:ms001e:0:1:2587	Those come later, 		draft
+S:ms001e:0:1:2597	-kun, once you have more experience... okay?{n}		draft
+S:ms001e:0:2:0	{fast}Emi:{/fast} And that's the end of today's lecture!{n}		draft
+S:ms001e:0:2:47	{fast}Yamase:{/fast} You got it aaall, with the great me explaining, right?{n}That was the ultra-great me's oh-so-graaacious explanation, after all!{n}		draft
+S:ms001e:0:2:135	{fast}Hayasaka:{/fast} 		draft
+S:ms001e:0:2:149	 showed a real knack for it.{n}		draft
+S:ms001e:0:2:180	{fast}Nishino:{/fast} That is good to hear. I look forward to the future.{n}		draft
+S:ms001e:0:2:223	{fast}Hayasaka:{/fast} 		draft
+S:ms001e:0:2:237	 put up a good fight too.{n}She has healing skills as well. That's reassuring to have.{n}		draft
+S:ms001e:0:2:303	{fast}Nishino:{/fast} Both of you, do not neglect your daily training.{n}		draft
+S:ms001e:0:2:350	{fast}Yamase:{/fast} Yeah, yeah. We don't need anybody slowing us down.{n}		draft
+S:ms001e:0:2:408	{fast}DB Member:{/fast} Good work, all. It is nearly time for the shift change!{n}		draft
+S:ms001e:0:2:465	{fast}Yamase:{/fast} Been waiting for that!{n}		draft
+S:ms001e:0:2:488	{fast}Nishino:{/fast} Then that is all for today. Dismissed!{n}		draft
+S:ms001e:0:3:261	{fast}DB Member:{/fast} Civilians are not allowed in here.{n}		draft
+S:ms001e:0:3:316	Be so good as to leave.{n}		draft
+S:ms001e:0:3:449	{alt}There is no one here...{n}		draft
+S:ms001e:0:3:583	{fast}DB Member:{/fast} Unit 2 has been confined to quarters, so we, DB Unit 3,{n}have been put on duty in its place at short notice.{n}		draft
+S:ms001e:0:3:668	{fast}DB Member:{/fast} Now, anyone without business here, move along!{n}		draft
+S:ms001e:0:3:832	{fast}DB Member:{/fast} If you have no business here, move along!{n}		draft
+S:ms001e:0:3:968	{fast}Hayasaka:{/fast} Geez, what's Yamase up to?{n}		draft
+S:ms001e:0:3:1005	{fast}Nishino:{/fast} Our duty shift has already begun, and yet...{n}		draft
+S:ms001e:0:3:1048	{fast}Emi:{/fast} I bet he stayed up late modding his Arm Terminal again.{n}		draft
+S:ms001e:0:3:1127	{fast}Nishino:{/fast} ...He is hopeless.{n}		draft
+S:ms001e:0:3:1158	{fast}Nishino:{/fast} Oh, 		draft
+S:ms001e:0:3:1176	.{n}		draft
+S:ms001e:0:3:1183	If you run into Yamase, tell him to get here quickly.{n}		draft
+S:ms001e:0:3:1324	{fast}Hayasaka:{/fast} 		draft
+S:ms001e:0:3:1338	, did something happen? Hm?{n}		draft
+S:ms001e:0:3:1365	If anything comes up, tell us, okay?{n}		draft
+S:ms001e:0:3:1392	{fast}Hayasaka:{/fast} We're posted here until the shift change.{n}		draft
+S:ms001e:0:3:1438	{fast}Yamase:{/fast} Ahh, this is sooo dull!! I'm bored stiff, I swear.{n}		draft
+S:ms001e:0:3:1493	{fast}Hayasaka:{/fast} Go clean your guns or something.{n}They mean more to you than a girlfriend, right?{n}		draft
+S:ms001e:0:3:1550	{fast}Hayasaka:{/fast} 		draft
+S:ms001e:0:3:1564	, this guy's an ultra gun freak, you know.{n}		draft
+S:ms001e:0:3:1599	Liking guns better than real women. That's not healthy!{n}		draft
+S:ms001e:0:3:1644	{fast}Yamase:{/fast} Ohh, so that's how you want to play it?{n}		draft
+S:ms001e:0:3:1683	Listen, there are other things that matter more than women.{n}		draft
+S:ms001e:0:3:1728	{fast}Emi:{/fast} What? Like what?{n}		draft
+S:ms001e:0:3:1755	{fast}Yamase:{/fast} This modded-to-the-max Ultra Arm Terminal, that's what!{n}		draft
+S:ms001e:0:3:1806	Heh hehh!!{n}		draft
+S:ms001e:0:3:1827	{fast}Hayasaka:{/fast} Good grief. You modded it again?{n}		draft
+S:ms001e:0:3:1866	And quit sticking "ultra" on the front of everything.{n}		draft
+S:ms001e:0:3:1911	{fast}Yamase:{/fast} This one's really something... See, it...{n}		draft
+S:ms001e:0:3:1956	{fast}Hayasaka:{/fast} Spare me the explanation.{n}		draft
+S:ms001e:0:3:1981	So what happened to the last one? It still works, doesn't it?{n}		draft
+S:ms001e:0:3:2024	{fast}Yamase:{/fast} Ugh, spare me. Guys who get by on muscle alone...{n}		draft
+S:ms001e:0:3:2079	{fast}Hayasaka:{/fast} Say that again!!{n}		draft
+S:ms001e:0:3:2104	{fast}Emi:{/fast} Now, now. 		draft
+S:ms001e:0:3:2128	-kun's staring at you two in disbelief.{n}		draft
+S:ms001e:0:3:2155	{fast}Emi:{/fast} Sorry about them. They're always like this.{n}		draft
+S:ms001e:0:3:2196	{fast}Hayasaka:{/fast} Come to think of it, 		draft
+S:ms001e:0:3:2218	, did something happen? Hm?{n}		draft
+S:ms001e:0:3:2245	If anything comes up, tell us.{n}		draft
+S:ms001e:0:3:2270	{fast}Yamase:{/fast} You can count on us. We're the ultra DBs, after all!{n}		draft
+S:ms001e:0:3:2424	{fast}Emi:{/fast} 		draft
+S:ms001e:0:3:2438	-kun! Thank you so much for earlier!{n}		draft
+S:ms001e:0:3:2467	{fast}Yamase:{/fast} The Captain?{n}He's off reporting to Administration right now.{n}		draft
+S:ms001e:0:3:2521	{fast}Yamase:{/fast} He said he'd get his arm treated at the medical facility{n}on the way... so you could probably catch him there now.{n}		draft
+S:ms001e:0:3:2690	{fast}Emi:{/fast} 		draft
+S:ms001e:0:3:2704	-kun. Thank you so much for earlier, really.{n}		draft
+S:ms001e:0:3:2733	{fast}Hayasaka:{/fast} Yamase's been hospitalized, but thanks to cybernetic{n}treatment they say he can be out tomorrow.{n}		draft
+S:ms001e:0:3:2808	{fast}Emi:{/fast} It might be nice to go visit him.{n}I think the Captain is with Yamase right now, too.{n}		draft
+S:ms001e:0:3:2895	:{/fast} Oh, 		draft
+S:ms001e:0:3:2909	-kun.{n}Everyone's gone to the medical facility for treatment right now.{n}		draft
+S:ms001e:0:3:2999	:{/fast} Captain Nishino has gone to the medical facility.{n}		draft
+S:ms001e:0:3:3046	:{/fast} The Captain told me. To think the Lab's demon data{n}can't be relied on... it's a bit of a shock.{n}		draft
+S:ms001e:0:3:3239	{fast}Nishino:{/fast} Administration, too, thinks very highly of what you did.{n}		draft
+S:ms001e:0:3:3298	{fast}Nishino:{/fast} In short, it has been decided: you pass by special exception.{n}		draft
+S:ms001e:0:3:3351	Your dream has come true. Congratulations, 		draft
+S:ms001e:0:3:3383	-kun.{n}		draft
+S:ms001e:0:3:3394	{fast}Yamase:{/fast} Well, didn't you luck out! Hey, 		draft
+S:ms001e:0:3:3432	!{n}		draft
+S:ms001e:0:3:3441	{fast}Yamase:{/fast} Me, I flunked the entrance exam twice.{n}		draft
+S:ms001e:0:3:3492	A Devil Buster at your age? Talk about spoiled!{n}		draft
+S:ms001e:0:3:3590	{fast}Nishino:{/fast} Administration, too, thinks very highly of what you did.{n}		draft
+S:ms001e:0:3:3649	{fast}Nishino:{/fast} In short, it has been decided: you pass by special exception.{n}		draft
+S:ms001e:0:3:3702	Your dream has come true. Congratulations, 		draft
+S:ms001e:0:3:3734	-kun.{n}		draft
+S:ms001e:0:3:3745	{fast}Nishino:{/fast} Further, you have been assigned to my unit.{n}		draft
+S:ms001e:0:3:3790	As of today you are officially a combatant of Devil Buster Unit 2.{n}		draft
+S:ms001e:0:3:3835	{fast}Nishino:{/fast} Your first duty is to go through the various basic training{n}		draft
+S:ms001e:0:3:3888	and to master the operation of the various devices.{n}		draft
+S:ms001e:0:3:3943	{fast}Nishino:{/fast} Hayasaka and Kirishima will be your instructors.{n}		draft
+S:ms001e:0:3:3982	{fast}Nishino:{/fast} Train hard, and become as soon as you can{n}		draft
+S:ms001e:0:3:4037	a full-fledged Devil Buster, fit for real combat.{n}		draft
+S:ms001e:0:3:4068	{fast}Nishino:{/fast} That is all.{n}		draft
+S:ms001e:0:3:4091	{fast}Nishino:{/fast} For now, go back to your room and stand by.{n}		draft
+S:ms001e:0:3:4146	You will be told whatever is needed in due course.{n}		draft
+S:ms001e:0:3:4182	{fast}DB Member:{/fast} Good work, all. It is nearly time for the shift change!{n}		draft
+S:ms001e:0:3:4239	{fast}Nishino:{/fast} Then that is all for today. Dismissed!{n}		draft
+S:ms001e:0:3:4439	{fast}Yamase:{/fast} Yo! You're late!{n}		draft
+S:ms001e:0:3:4470	{fast}Hayasaka:{/fast} Yamase! You're early, for once.{n}		draft
+S:ms001e:0:3:4509	{fast}Yamase:{/fast} I can do without the "for once."{n}		draft
+S:ms001e:0:3:4540	{fast}Hayasaka:{/fast} 		draft
+S:ms001e:0:3:4554	 and 		draft
+S:ms001e:0:3:4562	-san, you're here too?{n}Early, both of you.{n}		draft
+S:ms001e:0:3:4606	{fast}Nishino:{/fast} Commendable. See that you keep it up!{n}Now, without delay, I will issue the standard gear for new Devil Busters.{n}		draft
+S:ms001e:0:3:4684	{fast}Nishino:{/fast} 		draft
+S:ms001e:0:3:4697	This is for 		draft
+S:ms001e:0:3:4709	: Devil Buster gear and an Arm Terminal.{n}		draft
+S:ms001e:0:3:4760	{alt}Nishino handed 		draft
+S:ms001e:0:3:4772	 the full DB gear, Arm Terminal and all.{n}		draft
+S:ms001e:0:3:4826	This is for the two of you: Devil Buster gear and Arm Terminals.{n}		draft
+S:ms001e:0:3:4887	{alt}Nishino handed 		draft
+S:ms001e:0:3:4899	 and 		draft
+S:ms001e:0:3:4907	 the full DB gear, Arm Terminal and all.{n}		draft
+S:ms001e:0:3:4958	{fast}Nishino:{/fast} First, go to the locker room over there{n}and change into the gear you have just been given.{n}		draft
+S:ms001e:0:3:5221	{fast}Hayasaka:{/fast} Oh! It suits you.{n}		draft
+S:ms001e:0:3:5258	{fast}Yamase:{/fast} Really, really! Woo-hoo! So coool!{n}		draft
+S:ms001e:0:3:5317	{fast}Nishino:{/fast} First, I will explain the Arm Terminal you were just issued.{n}		draft
+S:ms001e:0:3:5384	{fast}Nishino:{/fast} The Arm Terminal you were issued has become{n}a symbol of the DB member.{n}		draft
+S:ms001e:0:3:5459	{fast}Nishino:{/fast} Even among DB members, it is issued only to those who are{n}at home with computers and have the willpower to face a demon.{n}Handle it with the greatest possible care.{n}		draft
+S:ms001e:0:3:5588	{fast}Nishino:{/fast} It comes installed with excellent software{n}developed for fighting demons.{n}		draft
+S:ms001e:0:3:5667	{fast}Nishino:{/fast} First, the Mapper. Even in a place you have never been,{n}it sends out sensor pulses and gives you a rough idea{n}of the lie of the land.{n}		draft
+S:ms001e:0:3:5767	{fast}Nishino:{/fast} It always shows your position as a white triangle.{n}By an option, you can keep north fixed at the top,{n}or always keep the way you are facing at the top.{n}		draft
+S:ms001e:0:3:5910	{fast}Nishino:{/fast} It also receives information about your location{n}from a satellite in real time.{n}		draft
+S:ms001e:0:3:5988	{fast}Nishino:{/fast} Auto Mapping automatically records where you have been{n}and can show that record on the screen at the touch of a button.{n}A most useful program.{n}		draft
+S:ms001e:0:3:6141	{fast}Nishino:{/fast} Practice using these navigation programs{n}inside the shelter.{n}		draft
+S:ms001e:0:3:6213	{fast}Nishino:{/fast} Not that we go outside these days, short of an emergency...{n}		draft
+S:ms001e:0:3:6278	{fast}Nishino:{/fast} There are also the programs called DDC and DDS,{n}but I will have Kirishima and Yamase explain those later.{n}		draft
+S:ms001e:0:3:6366	{fast}Nishino:{/fast} Now, Kirishima has been improving a program{n}for the Arm Terminal. It seems to have taken her until morning,{n}but she should be about finished.{n}		draft
+S:ms001e:0:3:6462	{fast}Nishino:{/fast} Go to Kirishima and have her install the improved program.{n}		draft
+S:ms001e:0:3:6526	{fast}Nishino:{/fast} 		draft
+S:ms001e:0:3:6540	-kun, 		draft
+S:ms001e:0:3:6550	-kun could use company. Go along.{n}I am counting on you!{n}		draft
+S:ms001e:0:3:6592	{fast}Nishino:{/fast} What is it, 		draft
+S:ms001e:0:3:6612	?{n}Have you had the program installed?{n}		draft
+S:ms001e:0:3:6651	{fast}Nishino:{/fast} Not yet?{n}Go and have it installed, quickly.{n}		draft
+S:ms001e:0:3:6699	{fast}Nishino:{/fast} There is still more to do after this.{n}		draft
+S:ms001e:0:3:6847	{fast}DB Member:{/fast} 		draft
+S:ms001e:0:3:6871	Yes? Who are you?{n}		draft
+S:ms001e:0:3:6897	{fast}DB Member:{/fast} Ah, you're the kid who passed the Devil Buster exam.{n}		draft
+S:ms001e:0:3:6954	{fast}DB Member:{/fast} The lecture is tomorrow.{n}Well, keen is fine, but don't get so fired up that you slip up!{n}		draft
+S:ms001e:0:3:7044	You are... the kid who took the exam, if I remember right?{n}		draft
+S:ms001e:0:3:7085	{fast}DB Member:{/fast} You failed this time, didn't you?{n}Your name wasn't on the list, after all.{n}		draft
+S:ms001e:0:3:7163	{fast}DB Member:{/fast} Well, don't give up. Have another try.{n}Though this time there's nothing for it but to give up.{n}		draft
+S:ms001e:0:3:7253	Oh? Your unit isn't on duty, is it?{n}Well, being keen on the job is a fine thing.{n}		draft
+S:ms001e:0:3:7329	Unit 2 has many wounded, so we were put on duty at short notice.{n}		draft
+S:ms001e:0:3:7380	{fast}DB Member:{/fast} Nishino-san and the others have gone home.{n}		draft
+S:ms001e:0:3:7426	What is it?{n}		draft
+S:ms001e:0:3:7441	{fast}DB Member:{/fast} Unit 2 should be off duty today.{n}Drop by all you like, there's nobody here.{n}		draft
+S:ms001e:0:4:102	{fast}Yamase:{/fast} I'm sooo booored I could diiie!!{n}		draft
+S:ms001e:0:4:153	{fast}Hayasaka:{/fast} Give it a rest.{n}		draft
+S:ms001e:0:4:182	If we're bored, it means the shelter is at peace.{n}		draft
+S:ms001e:0:4:223	{fast}Hayasaka:{/fast} As if we'd want to be busy!{n}		draft
+S:ms001e:0:4:256	{fast}Emi:{/fast} He's right, Yamase!{n}		draft
+S:ms001e:0:4:279	It's better if nothing ever happens.{n}		draft
+S:ms001e:0:4:314	{fast}Yamase:{/fast} Yeah, yeah. Getting nagged by the married couple, I can't win.{n}		draft
+S:ms001e:0:4:377	{fast}Hayasaka:{/fast} D-don't be stupid!{n}		draft
+S:ms001e:0:4:414	{fast}Emi:{/fast} M-married couple?! What do you mean!{n}		draft
+S:ms001e:0:4:445	{fast}Nishino:{/fast} That is enough.{n}		draft
+S:ms001e:0:4:472	Look, 		draft
+S:ms001e:0:4:484	-kun's and 		draft
+S:ms001e:0:4:494	-kun's belongings:		draft
+S:ms001e:0:4:508	{n}Yamase, you help put them in order.{n}		draft
+S:ms001e:0:4:541	{fast}Yamase:{/fast} Whaaat!{n}		draft
+S:ms001e:0:4:566	{fast}Hayasaka:{/fast} Lucky you, not bored anymore!{n}		draft
+S:ms001e:0:4:603	{fast}Yamase:{/fast} Tch!{n}		draft
+S:ms001e:0:4:664	{fast}Emi:{/fast} Yes, this is Devil Buster Unit 2.{n}		draft
+S:ms001e:0:4:697	{fast}Emi:{/fast} ............Yes,{n}		draft
+S:ms001e:0:4:718	............yes,{n}		draft
+S:ms001e:0:4:731	understood. I will report to Nishino at once and we will move out.{n}		draft
+S:ms001e:0:4:778	{fast}Nishino:{/fast} Has something happened?{n}		draft
+S:ms001e:0:4:807	{fast}Emi:{/fast} Yes.{n}		draft
+S:ms001e:0:4:824	It appears a demon is attacking the shelter bulkhead from outside.{n}		draft
+S:ms001e:0:4:869	{fast}Emi:{/fast} Administration orders us to drive it off at once.{n}		draft
+S:ms001e:0:4:916	{fast}Nishino:{/fast} Data on the demon?{n}		draft
+S:ms001e:0:4:941	{fast}Emi:{/fast} It is being sent over now		draft
+S:ms001e:0:4:977	... I have it.{n}		draft
+S:ms001e:0:4:998	I can't tell its name, but it appears to be a plant-type demon{n}of the demon world.{n}		draft
+S:ms001e:0:4:1045	{fast}Yamase:{/fast} Let's see, let's see.{n}		draft
+S:ms001e:0:4:1068	Uh-huuuh. The only magic it uses is mind magic...{n}		draft
+S:ms001e:0:4:1109	And its Intelligence is low, too. This'll be a cakewalk.{n}		draft
+S:ms001e:0:4:1158	{fast}Nishino:{/fast} Good. We move out at once.{n}Yamase, Hayasaka, Kirishima, get ready!{n}		draft
+S:ms001e:0:4:1215	{fast}Everyone:{/fast} Roger!!{n}		draft
+S:ms001e:0:4:1240	{fast}Nishino:{/fast} 		draft
+S:ms001e:0:4:1254	-kun!{n}		draft
+S:ms001e:0:4:1273	:{/fast} Y-yes!{n}		draft
+S:ms001e:0:4:1292	{fast}Nishino:{/fast} It is too soon for you to see real combat.{n}Nor does this seem to be much of an enemy.{n}		draft
+S:ms001e:0:4:1357	You will remain here and stand by as our contact.{n}		draft
+S:ms001e:0:4:1406	:{/fast} Roger!{n}		draft
+S:ms001e:0:4:1423	{fast}Yamase:{/fast} Ready to go!{n}		draft
+S:ms001e:0:4:1452	{fast}Emi:{/fast} Oh, I'll go and get Newton.{n}		draft
+S:ms001e:0:4:1485	I should have him run an Analyze to build up our demon files...{n}		draft
+S:ms001e:0:4:1518	{fast}Nishino:{/fast} Good. Hurry!{n}		draft
+S:ms001e:0:4:1543	We will head to the scene ahead of you.{n}		draft
+S:ms001e:0:4:1572	{fast}Emi:{/fast} Roger!{n}		draft
+S:ms001e:0:4:1601	{fast}Nishino:{/fast} Then let's go!!{n}		draft
+S:ms001e:0:4:1646	{fast}Yamase:{/fast} Oh yeah, 		draft
+S:ms001e:0:4:1664	, once I'm back I've got something good for you.{n}		draft
+S:ms001e:0:4:1701	{fast}Yamase:{/fast} Till then, you and 		draft
+S:ms001e:0:4:1725	-san go have yourselves a gooood time!{n}		draft
+S:ms001e:0:4:1752	See ya!{n}		draft
+S:ms001e:0:4:1775	{alt}Nishino and the others moved out in a rush.{n}		draft
+S:ms001e:0:4:1846	:{/fast} Phew. Yamase-san is always saying strange things.{n}		draft
+S:ms001e:0:4:1891	Um, please don't take it the wrong way, 		draft
+S:ms001e:0:4:1925	-kun.{n}		draft
+S:ms001e:0:4:1952	{choice}I'm glad, if anything{choice}It's a bit of a bother		draft
+S:ms001e:0:4:2008	:{/fast} Oh...{n}		draft
+S:ms001e:0:4:2035	's face turned pink all over, like cherry blossom petals.{n}		draft
+S:ms001e:0:4:2076	It seems she does not mind the idea at all.{n}		draft
+S:ms001e:0:4:2121	:{/fast} Um... sh-shall I make some tea?{n}		draft
+S:ms001e:0:4:2168	:{/fast} Making tea is about the only thing I can do here so far!{n}		draft
+S:ms001e:0:4:2227	:{/fast} 		draft
+S:ms001e:0:4:2237	-kun, what would you like?{n}		draft
+S:ms001e:0:4:2272	{choice}Green tea, for sure!{choice}Black tea, to be stylish{choice}Coffee, to be cool		draft
+S:ms001e:0:4:2342	:{/fast} Hee hee, I'm glad.{n}		draft
+S:ms001e:0:4:2365	My father loves green tea. So this is the one thing I'm sure of.{n}		draft
+S:ms001e:0:4:2422	:{/fast} Wait just a moment.{n}		draft
+S:ms001e:0:4:2453	{alt}Over in the kitchenette, 		draft
+S:ms001e:0:4:2475	 is bustling about.{n}		draft
+S:ms001e:0:4:2502	A little stiff in some ways, but she may be surprisingly cute...{n}		draft
+S:ms001e:0:4:2583	:{/fast} Here you are! These are the only cups we have, though.{n}		draft
+S:ms001e:0:4:2628	The taste is guaranteed. Probably. Go on, please have some.{n}		draft
+S:ms001e:0:4:2679	{alt}There, close at hand, sits green tea in a rugged aluminum cup.{n}		draft
+S:ms001e:0:4:2732	Beyond the steam is 		draft
+S:ms001e:0:4:2768	, looking nervous.{n}		draft
+S:ms001e:0:4:2781	Not a bad picture. Better still if this were not the squad room.{n}		draft
+S:ms001e:0:4:2875	:{/fast} Oh, a call.{n}		draft
+S:ms001e:0:4:2898	Um, I press this button here, and...{n}		draft
+S:ms001e:0:4:2970	{fast}Yamase:{/fast} This is... kshhh... Yamase... the door's...{n}		draft
+S:ms001e:0:4:3007	...plate's... kshhh... dem... kshhh-beep...{n}		draft
+S:ms001e:0:4:3052	{alt}The static grew worse still, and then, suddenly, there was silence.{n}		draft
+S:ms001e:0:4:3115	:{/fast} Oh no, it's on speaker. I press this button, and...{n}		draft
+S:ms001e:0:4:3174	:{/fast} Come in! Come in!!{n}		draft
+S:ms001e:0:4:3209	:{/fast} Um, to place a call... like this... let me see, there.{n}		draft
+S:ms001e:0:4:3272	:{/fast} Come in! This is 		draft
+S:ms001e:0:4:3292	. Please respond!{n}		draft
+S:ms001e:0:4:3358	:{/fast} It's no good, there's no answer.{n}		draft
+S:ms001e:0:4:3401	:{/fast} Something must have happened!{n}		draft
+S:ms001e:0:4:3428	What should I do...!!{n}		draft
+S:ms001e:0:4:3467	 seems to be thinking desperately about what she ought to do.{n}		draft
+S:ms001e:0:4:3520	The air grows tense...{n}		draft
+S:ms001e:0:4:3555	Lost in thought until then, 		draft
+S:ms001e:0:4:3569	 raised her head.{n}		draft
+S:ms001e:0:4:3586	The look of unease was gone; her face had turned resolute.{n}		draft
+S:ms001e:0:4:3647	:{/fast} 		draft
+S:ms001e:0:4:3657	-kun.{n}		draft
+S:ms001e:0:4:3678	:{/fast} You aren't a Devil Buster, but if you take this,{n}you can get past the Gate Robot.{n}		draft
+S:ms001e:0:4:3756	:{/fast} And a small radio.{n}		draft
+S:ms001e:0:4:3791	:{/fast} I'll ask Administration for backup, so I'd like you{n}to go up to 1F and see what is happening.{n}		draft
+S:ms001e:0:4:3874	:{/fast} If their radio isn't completely broken, you may be able{n}to reach them once you get close.{n}		draft
+S:ms001e:0:4:3954	:{/fast} Please! Hurry!!{n}		draft
+S:ms001e:0:4:3985	{alt}Before a word could be put in, 		draft
+S:ms001e:0:4:4015	 had handed over{n}an ID card and a small radio.{n}		draft
+S:ms001e:0:4:4056	But if something has happened to Nishino and the others,{n}it cannot simply be left alone.{n}		draft
+S:ms001e:0:4:4127	 was answered with a look, and 		draft
+S:ms001e:0:4:4149	 left the squad room.{n}		draft
+S:ms001e:0:4:4194	:{/fast} All right. Wait just a moment.{n}		draft
+S:ms001e:0:4:4233	{alt}Over in the kitchenette, 		draft
+S:ms001e:0:4:4253	 is bustling about.{n}		draft
+S:ms001e:0:4:4312	:{/fast} I'm sorry!{n}		draft
+S:ms001e:0:4:4333	It looks like we're out of both black tea and coffee.{n}		draft
+S:ms001e:0:4:4378	:{/fast} Would green tea be all right?{n}		draft
+S:ms001e:0:4:4419	{choice}Then never mind{choice}That's fine		draft
+S:ms001e:0:4:4465	:{/fast} ...I'm sorry, 		draft
+S:ms001e:0:4:4489	-kun.{n}		draft
+S:ms001e:0:4:4510	 looked down.{n}		draft
+S:ms001e:0:4:4527	A heavy silence falls...{n}		draft
+S:ms001e:0:4:4562	:{/fast} U-um, 		draft
+S:ms001e:0:4:4582	-kun.{n}		draft
+S:ms001e:0:4:4606	:{/fast} Oh... R-right, of course. I'm sorry, 		draft
+S:ms001e:0:4:4646	-kun.{n}		draft
+S:ms001e:0:4:4665	's face clouded for an instant.{n}		draft
+S:ms001e:0:4:4694	...But only for an instant.{n}		draft
+S:ms001e:0:4:4719	Perhaps by an effort, she puts on a brighter manner than before.{n}		draft
+S:ms001e:0:5:110	{fast}Nishino:{/fast} 		draft
+S:ms001e:0:5:123	Ah, 		draft
+S:ms001e:0:5:133	. Here at last.{n}Yoko has told me most of it.{n}		draft
+S:ms001e:0:5:177	{fast}Nishino:{/fast} I have just reported what I was told to Administration.{n}		draft
+S:ms001e:0:5:234	{fast}Yamase:{/fast} Yeah, buuut. 		draft
+S:ms001e:0:5:253	What is the matter, 		draft
+S:ms001e:0:5:272	-kun		draft
+S:ms001e:0:5:274	? You look shaken.{n}		draft
+S:ms001e:0:5:295	Has something happened?{n}		draft
+S:ms001e:0:5:324	 reported the emergency call from Harajuku to Nishino in detail.{n}		draft
+S:ms001e:0:5:375	{fast}Yamase:{/fast} 		draft
+S:ms001e:0:5:383	Harajuku's a way bigger shelter than our Hatsudai!{n}		draft
+S:ms001e:0:5:440	{fast}Yamase:{/fast} So it's got that many more Devil Busters,{n}and its defenses are stronger too.{n}		draft
+S:ms001e:0:5:495	{fast}Yamase:{/fast} You sure this isn't bogus?{n}		draft
+S:ms001e:0:5:532	{fast}Nishino:{/fast} Of course, it may well be false.{n}		draft
+S:ms001e:0:5:577	But if it should be true, every moment counts.{n}		draft
+S:ms001e:0:5:660	{fast}Nishino:{/fast} Yes, this is Devil Buster Unit 2.{n}		draft
+S:ms001e:0:5:701	{fast}Nishino:{/fast} We will report to Administration and ask for instructions.{n}		draft
+S:ms001e:0:5:740	{alt}Nishino put a call through to Administration.{n}		draft
+S:ms001e:0:5:769	{fast}Nishino:{/fast} This is Nishino, captain of Devil Buster Unit 2.{n}		draft
+S:ms001e:0:5:810	Put me through to Officer 		draft
+S:ms001e:0:5:820	 Kanetsugu in Administration.{n}		draft
+S:ms001e:0:5:855	{alt}Nishino passed on to Administration everything 		draft
+S:ms001e:0:5:867	 had reported, leaving nothing out.{n}		draft
+S:ms001e:0:5:918	{fast}Nishino:{/fast} ...Sir, but in that case, if the worst should... Yes.{n}		draft
+S:ms001e:0:5:959	{fast}Nishino:{/fast} ............I see. Understood.{n}		draft
+S:ms001e:0:5:1002	{fast}Hayasaka:{/fast} What did they say, Captain?!{n}		draft
+S:ms001e:0:5:1037	{fast}Emi:{/fast} Do we move out right away!?{n}		draft
+S:ms001e:0:5:1070	{fast}Nishino:{/fast} Administration's position is that it wishes to look into{n}the facts first, and then consider whether an order to move out is needed.{n}		draft
+S:ms001e:0:5:1156	{fast}Emi:{/fast} ...How can they!{n}		draft
+S:ms001e:0:5:1177	{fast}Emi:{/fast} If it turns out to be false, as they suspect, fine.{n}But if demons really have gotten into Harajuku Shelter{n}and it is in danger, what do they intend to do then?!{n}		draft
+S:ms001e:0:5:1295	{fast}Nishino:{/fast} I said the same.{n}		draft
+S:ms001e:0:5:1326	But the only order given was to stand by until it is confirmed.{n}		draft
+S:ms001e:0:5:1379	{fast}Hayasaka:{/fast} How can they sit around like that!!{n}		draft
+S:ms001e:0:5:1412	{fast}Hayasaka:{/fast} A call plainly asking for help has come in from Harajuku!{n}		draft
+S:ms001e:0:5:1473	{fast}Hayasaka:{/fast} And Captain, Devil Buster Kirishima's parents{n}are in Harajuku Shelter, and so is 		draft
+S:ms001e:0:5:1523	-san's mother.{n}		draft
+S:ms001e:0:5:1553	I know it's personal, but I can't just stand by and do nothing!{n}		draft
+S:ms001e:0:5:1600	{fast}Hayasaka:{/fast} I'll take whatever punishment comes.{n}		draft
+S:ms001e:0:5:1641	{fast}Hayasaka:{/fast} I'm going, even if I go alone!{n}		draft
+S:ms001e:0:5:1672	{fast}Emi:{/fast} Tatsuya... ah... Devil Buster Hayasaka!!{n}		draft
+S:ms001e:0:5:1713	{alt}Hayasaka dashed out of the squad room alone.{n}		draft
+S:ms001e:0:5:1750	{fast}Emi:{/fast} Captain, I'm going too... I'm sorry!{n}		draft
+S:ms001e:0:5:1815	:{/fast} Emi-san, wait!{n}		draft
+S:ms001e:0:5:1848	:{/fast} I'm sorry, Captain... I'm going too!{n}		draft
+S:ms001e:0:5:1901	{alt}Emi, and 		draft
+S:ms001e:0:5:1915	 too, had gone.{n}		draft
+S:ms001e:0:5:1934	Nishino, who had watched them go in silence,{n}		draft
+S:ms001e:0:5:1965	slowly reached for the call button and called Administration.{n}		draft
+S:ms001e:0:5:2018	{fast}Nishino:{/fast} From DB Unit 2: a Harajuku relief unit formed of volunteers only{n}		draft
+S:ms001e:0:5:2081	is moving out for Harajuku Shelter as of now, on an emergency basis.{n}		draft
+S:ms001e:0:5:2128	{fast}Nishino:{/fast} Saving lives comes first.{n}		draft
+S:ms001e:0:5:2157	We intend to look into the facts at the same time... That is all!!{n}		draft
+S:ms001e:0:5:2212	{alt}Without waiting for Administration's reply, Nishino cut the call,{n}turned his eyes to Yamase, and said:{n}		draft
+S:ms001e:0:5:2288	{fast}Nishino:{/fast} I am going to Harajuku now.{n}		draft
+S:ms001e:0:5:2323	I will not tell you to come with me against your will.{n}		draft
+S:ms001e:0:5:2366	But neither can I leave Hayasaka and the others on their own.{n}		draft
+S:ms001e:0:5:2413	{fast}Yamase:{/fast} Going against orders from the brass?{n}That's insane. Count me out, thanks.{n}		draft
+S:ms001e:0:5:2496	{fast}Nishino:{/fast} I see...{n}		draft
+S:ms001e:0:5:2521	{fast}Nishino:{/fast} Then, 		draft
+S:ms001e:0:5:2539	, what will you do?{n}		draft
+S:ms001e:0:5:2574	{choice}Go{choice}Stay		draft
+S:ms001e:0:5:2620	 let Nishino know of a readiness to go along.{n}		draft
+S:ms001e:0:5:2665	{fast}Nishino:{/fast} Then, 		draft
+S:ms001e:0:5:2683	, there is no time. Let's go!!{n}		draft
+S:ms001e:0:5:2712	{alt}Harajuku Shelter in peril...		draft
+S:ms001e:0:5:2732	 A first step outside the shelter...{n}		draft
+S:ms001e:0:5:2761	's heart was seized by a tension beyond all words		draft
+S:ms001e:0:5:2841	{fast}Nishino:{/fast} I see.{n}		draft
+S:ms001e:0:5:2862	Then I order the two of you to stand by here.{n}		draft
+S:ms001e:0:5:2905	In an emergency, act on your own sound judgment... That is all.{n}		draft
+S:ms001e:0:5:2969	{fast}Nishino:{/fast} I see. Then it cannot be helped.{n}		draft
+S:ms001e:0:5:3002	{fast}Nishino:{/fast} Yamase, I order you to stand by here.{n}		draft
+S:ms001e:0:5:3047	In an emergency, act on your own sound judgment.{n}		draft
+S:ms001e:0:5:3092	{fast}Nishino:{/fast} And 		draft
+S:ms001e:0:5:3112	-kun.{n}		draft
+S:ms001e:0:5:3121	I am sorry to ask, but Yamase alone is not enough hands.{n}		draft
+S:ms001e:0:5:3160	{fast}Nishino:{/fast} Until we return, help Yamase out{n}as a radio operator.{n}		draft
+S:ms001e:0:5:3237	{fast}Nishino:{/fast} Put any call from Administration through to my terminal.{n}		draft
+S:ms001e:0:5:3294	I am counting on you.{n}		draft
+S:ms001e:0:5:3344	{alt}An oppressive silence hangs on in the squad room...{n}		draft
+S:ms001e:0:5:3419	A call has come in from the unit in the field, it seems, with a report...{n}		draft
+S:ms001e:0:5:3464	Switching to speaker{n}so that Yamase could hear too, 		draft
+S:ms001e:0:5:3504	 flipped the radio switch.{n}		draft
+S:ms001e:0:5:3539	{fast}Nishino:{/fast} We are now...{n}before the bulkhead door of Harajuku Shelter.{n}		draft
+S:ms001e:0:5:3585	{fast}Nishino:{/fast} All electrical systems in the shelter are down,{n}and the bulkhead cannot be opened.{n}		draft
+S:ms001e:0:5:3661	{fast}Nishino:{/fast} Nor can we confirm any survivors.{n}		draft
+S:ms001e:0:5:3698	{fast}Nishino:{/fast} Judging that we have no further means to hand,{n}		draft
+S:ms001e:0:5:3749	we are returning now.{n}		draft
+S:ms001e:0:5:3774	{alt}Yamase, who had been listening in silence, snatched up the microphone.{n}		draft
+S:ms001e:0:5:3827	{fast}Yamase:{/fast} What's the situation at Harajuku Shelter?!{n}		draft
+S:ms001e:0:5:3874	{fast}Nishino:{/fast} The situation at Harajuku Shelter is extremely grave.{n}		draft
+S:ms001e:0:5:3917	{fast}Nishino:{/fast} However, no trace can be seen from outside{n}		draft
+S:ms001e:0:5:3966	of its having been devastated by a demon incursion.{n}		draft
+S:ms001e:0:5:4001	{fast}Nishino:{/fast} Some accident has certainly occurred inside,{n}but the call for help may also have been a false alarm{n}from residents in a panic.{n}		draft
+S:ms001e:0:5:4122	{fast}Nishino:{/fast} Yet with the electrical systems dead,{n}it is very likely that the supply of oxygen{n}inside the shelter has been cut off.{n}		draft
+S:ms001e:0:5:4225	{fast}Nishino:{/fast} They need rescue all the same.{n}		draft
+S:ms001e:0:5:4274	{fast}Nishino:{/fast} Therefore...{n}I have decided to ask the other units{n}for a rescue party with engineers attached.{n}		draft
+S:ms001e:0:5:4357	{fast}Nishino:{/fast} That is the situation at Harajuku Shelter.{n}		draft
+S:ms001e:0:5:4400	{fast}Yamase:{/fast} Roger! Please come back right away.{n}		draft
+S:ms001e:0:5:4441	{alt}The call from Nishino ended.{n}		draft
+S:ms001e:0:5:4468	There was something heartwarming in how seriously Yamase,{n}of all people, was worrying about Nishino and the others.{n}		draft
+S:ms001e:0:5:4529	{fast}Yamase:{/fast} What's with you, 		draft
+S:ms001e:0:5:4551	.{n}		draft
+S:ms001e:0:5:4558	Quit grinning at me like that!!{n}		draft
+S:ms001e:0:5:4637	{alt}A call came in. From Administration, it seems...{n}		draft
+S:ms001e:0:5:4676	{fast}Administration:{/fast} Those members of Devil Buster Unit 2{n}who defied orders and went to the relief of Harajuku{n}are to report to Administration upon their return.{n}		draft
+S:ms001e:0:5:4764	{fast}Administration:{/fast} I repeat...{n}		draft
+S:ms001e:0:5:4791	{alt}Before the call from Administration was even over,{n}Nishino and the others returned.{n}		draft
+S:ms001e:0:5:4936	{fast}Nishino:{/fast} I received the call from Administration as well.{n}		draft
+S:ms001e:0:5:4977	{fast}Hayasaka:{/fast} It's my fault!{n}		draft
+S:ms001e:0:5:5002	Captain, I've brought trouble on you again...{n}		draft
+S:ms001e:0:5:5037	{fast}Nishino:{/fast} I never meant to leave Harajuku to its fate either.{n}		draft
+S:ms001e:0:5:5088	Besides, had I truly thought it wrong, I would have stopped you then.{n}		draft
+S:ms001e:0:5:5143	{fast}Nishino:{/fast} Still, for a captain who puts his people first,{n}		draft
+S:ms001e:0:5:5208	the right thing would have been to stop you then, whatever it took.{n}		draft
+S:ms001e:0:5:5239	{fast}Hayasaka:{/fast} Captain...{n}		draft
+S:ms001e:0:5:5260	{fast}Nishino:{/fast} Now, we will report to Administration.{n}		draft
+S:ms001e:0:5:5301	, Yamase, you two are dismissed.{n}		draft
+S:ms001e:0:5:5376	{fast}Yamase:{/fast} Well, guess I'll head home. See ya!{n}		draft

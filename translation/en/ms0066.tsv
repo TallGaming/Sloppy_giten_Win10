@@ -1,0 +1,204 @@
+id	english	fit	status
+S:ms0066:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms0066:0:1:44	{fast}Man:{/fast} 		draft
+S:ms0066:0:1:59	A Devil Buster patient? Hmm... don't know.{n}		draft
+S:ms0066:0:1:94	{fast}Man:{/fast} Me neither...... Loads of patients get brought in here every day,{n}and plenty of them die before treatment can reach them.{n}		draft
+S:ms0066:0:1:210	{fast}Man:{/fast} Just patients like us, we wouldn't really know.{n}		draft
+S:ms0066:0:1:258	But this hospital sure has good facilities, huh.{n}		draft
+S:ms0066:0:1:291	{fast}Man:{/fast} Yeah. Most places have hardly any equipment, or charge a fortune.{n}		draft
+S:ms0066:0:1:366	{fast}Man:{/fast} This is about the only place that'll treat you cheap.{n}Well, inside a shelter it'd be another story!{n}		draft
+S:ms0066:0:2:22	{fast}Boy:{/fast} I'm so borrred!{n}Hey, come talk with me!{n}		draft
+S:ms0066:0:2:84	{choice}Sure{choice}No way!		draft
+S:ms0066:0:2:118	{fast}Boy:{/fast} Yaaay!{n}		draft
+S:ms0066:0:2:153	 talked with the boy......{n}		draft
+S:ms0066:0:2:180	{fast}Boy:{/fast} 		draft
+S:ms0066:0:2:197	Oh yeah, the other day, somebody in clothes like yours, Mister,{n}got carried in. 		draft
+S:ms0066:0:2:280	Is he your friend, Mister?{n}		draft
+S:ms0066:0:2:305	{fast}Emi:{/fast} Wh-where is he?{n}		draft
+S:ms0066:0:2:332	{fast}Boy:{/fast} Dunno......{n}		draft
+S:ms0066:0:2:363	{fast}Emi:{/fast} Tatsuya......!{n}		draft
+S:ms0066:0:2:381	Thanks for talking with me, all of you.{n}Let's talk again! Bye-bye!{n}		draft
+S:ms0066:0:2:448	{fast}Boy:{/fast} Phooey! You're no fun!{n}		draft
+S:ms0066:0:2:491	{fast}Boy:{/fast} Come when you've got time! I'm sooo bored.{n}		draft
+S:ms0066:0:3:22	{fast}Woman:{/fast} A demon got me in the ruins, and as I lay suffering, the people here{n}kindly found me, and now they are giving me treatment like this.{n}		draft
+S:ms0066:0:3:130	{fast}Woman:{/fast} I am truly grateful.{n}		draft
+S:ms0066:0:4:22	{fast}Man:{/fast} 		draft
+S:ms0066:0:4:37	The equipment here's pretty good, but it still can't beat Ichigaya's.{n}		draft
+S:ms0066:0:4:98	{fast}Man:{/fast} Just once, I'd like to try gettin' treated there.{n}...Not that I've got that kind of money.{n}		draft
+S:ms0066:0:4:171	Is it true this hospital's in cahoots with corpse collectors......{n}		draft
+S:ms0066:0:5:22	{fast}Nurse:{/fast} 		draft
+S:ms0066:0:5:39	Huh? A Devil Buster patient?{n}...I'm sorry. I don't remember one.{n}		draft
+S:ms0066:0:5:95	So that rumor turned out to be true after all......{n}		draft
+S:ms0066:0:5:132	{fast}Nurse:{/fast} Dead bodies turning into money... how awful...{n}		draft
+S:ms0066:0:5:176	Lately there's been a rumor going around{n}that this hospital is in league with the corpse collectors.{n}		draft
+S:ms0066:0:5:237	{fast}Nurse:{/fast} If it's true, it's a scandal. Our reputation will hit rock bottom.{n}		draft
+S:ms0066:0:6:30	{fast}Doctor:{/fast} 		draft
+S:ms0066:0:6:64	And who might you people be?{n}		draft
+S:ms0066:0:6:87	{fast}Emi:{/fast} You are Dr. Yamamoto, aren't you?{n}		draft
+S:ms0066:0:6:116	{fast}Doctor:{/fast} I am, but... what do you want with me?{n}		draft
+S:ms0066:0:6:159	{choice}Ask politely{choice}Ask forcefully		draft
+S:ms0066:0:6:213	 began, in a polite tone: there were some questions to ask{n}about a badly burned patient named Hayasaka Tatsuya.{n}		draft
+S:ms0066:0:6:293	{fast}Emi:{/fast} Another doctor told us you were the one who treated him.{n}		draft
+S:ms0066:0:6:342	{fast}Doctor:{/fast} Ah... yes, a patient like that was brought in the other day.{n}		draft
+S:ms0066:0:6:395	{fast}Doctor:{/fast} ...But though we did all we could, he passed away.{n}		draft
+S:ms0066:0:6:461	 laid out what was known: that a badly burned patient named Hayasaka{n}had been brought in, and that Dr. Yamamoto, it was said, had treated him;{n}and then demanded, in an overbearing manner, to know about Hayasaka.{n}		draft
+S:ms0066:0:6:586	{fast}Doctor:{/fast} You! That is quite an attitude for someone asking questions!{n}As if you were saying I had done something wrong...{n}		draft
+S:ms0066:0:6:680	{fast}Doctor:{/fast} I have no duty to answer someone as rude as you!{n}		draft
+S:ms0066:0:6:745	{choice}Mend your manners{choice}Keep up the pressure		draft
+S:ms0066:0:6:799	 softened at once and apologized to the doctor.{n}		draft
+S:ms0066:0:6:832	{fast}Doctor:{/fast} Hmph. As long as you understand.{n}		draft
+S:ms0066:0:6:867	{fast}Doctor:{/fast} So, it was a patient called Hayasaka, was it?{n}		draft
+S:ms0066:0:6:906	{fast}Emi:{/fast} Yes.{n}		draft
+S:ms0066:0:6:925	{fast}Doctor:{/fast} When he was brought in here, he had terrible burns.{n}		draft
+S:ms0066:0:6:976	{fast}Doctor:{/fast} I did all I could, but... 		draft
+S:ms0066:0:6:1008	he passed away.{n}		draft
+S:ms0066:0:6:1042	 kept up the overbearing manner and pressed the doctor hard.{n}		draft
+S:ms0066:0:6:1091	{fast}Doctor:{/fast} What insolence! I will call for help!!{n}		draft
+S:ms0066:0:6:1138	{fast}Emi:{/fast} Stop it! 		draft
+S:ms0066:0:6:1164	-kun!{n}		draft
+S:ms0066:0:6:1175	{fast}Sanshiro:{/fast} ...I'm sorry.{n}We've only just found word of a friend we were long separated from...{n}		draft
+S:ms0066:0:6:1253	{alt}As Emi and Sanshiro tried to say more, 		draft
+S:ms0066:0:6:1291	 cut them off{n}and apologized to the doctor.{n}		draft
+S:ms0066:0:6:1318	{fast}Doctor:{/fast} ...Hmph. Very well.{n}I shall let it pass, out of regard for you two.{n}		draft
+S:ms0066:0:6:1377	{alt}The color drained from Emi's face.{n}		draft
+S:ms0066:0:6:1412	{fast}Emi:{/fast} ...No... then...{n}Then, this jacket...{n}		draft
+S:ms0066:0:6:1462	{alt}So saying, Emi clutched the jacket tightly.{n}		draft
+S:ms0066:0:6:1509	Seeing the jacket, Dr. Yamamoto looked startled for an instant;{n}		draft
+S:ms0066:0:6:1568	 did not fail to see it.{n}		draft
+S:ms0066:0:6:1595	{choice}Politely explain its origin{choice}Press him hard		draft
+S:ms0066:0:6:1659	 politely explained where Hayasaka's jacket had come from.{n}		draft
+S:ms0066:0:6:1706	{fast}Sanshiro:{/fast} How did this end up with a junk dealer, I wonder?{n}Normally, unless they are real garbage, a patient's effects{n}go in the case with the body, don't they?{n}		draft
+S:ms0066:0:6:1834	{fast}Sanshiro:{/fast} The junk dealer who sold it to us said he picked it up{n}from this hospital's garbage dump.{n}		draft
+S:ms0066:0:6:1922	{fast}Sanshiro:{/fast} It's well worn, but still clean. To throw such a thing away...{n}Isn't that a bit much?{n}		draft
+S:ms0066:0:6:2004	{fast}Sanshiro:{/fast} And this hospital is suspected of ties with corpse collectors.{n}As friends of Hayasaka-san, we can't help being worried.{n}		draft
+S:ms0066:0:6:2108	{fast}Emi:{/fast} So... won't you let us see the body?{n}		draft
+S:ms0066:0:6:2149	{fast}Doctor:{/fast} ...N-no. The body cannot be shown to anyone but those concerned!{n}		draft
+S:ms0066:0:6:2210	{fast}Emi:{/fast} Since when is there a rule like that?{n}		draft
+S:ms0066:0:6:2245	{fast}Doctor:{/fast} ...For that matter, there is no telling whether you people{n}are really friends of this patient Hayasaka!{n}		draft
+S:ms0066:0:6:2327	{fast}Doctor:{/fast} And for all I know, that jacket is a replica!{n}		draft
+S:ms0066:0:6:2382	{fast}Emi:{/fast} ...That will be clear too, if you let us see the body.{n}		draft
+S:ms0066:0:6:2437	{fast}Doctor:{/fast} I have told you, no!{n}		draft
+S:ms0066:0:6:2470	{fast}Sanshiro:{/fast} ...Excuse me, but we have recorded this whole conversation{n}on our Arm Terminals.{n}		draft
+S:ms0066:0:6:2556	{fast}Sanshiro:{/fast} We'll take this record round to the other doctors.{n}To see whether such a rule really exists...{n}		draft
+S:ms0066:0:6:2642	{fast}Doctor:{/fast} ...Ngh...!{n}		draft
+S:ms0066:0:6:2672	{alt}Why had the doctor looked startled at the sight of the jacket?{n}Was it not because he believed this jacket{n}could not possibly be here?{n}		draft
+S:ms0066:0:6:2791	 thought as much, and pressed the doctor hard.{n}		draft
+S:ms0066:0:6:2824	{fast}Sanshiro:{/fast} And the junk dealer found it in this hospital's garbage dump.{n}He told us so himself.{n}{fast}Doctor:{/fast} What nonsense.{n}		draft
+S:ms0066:0:6:2927	{fast}Sanshiro:{/fast} Could it be... that the one selling bodies to the dealers{n}is you...?{n}		draft
+S:ms0066:0:6:2990	{fast}Doctor:{/fast} ...H-how dare you! I am a doctor; would I do such a thing!{n}		draft
+S:ms0066:0:6:3045	{alt}Seeing the body would make everything clear.{n}		draft
+S:ms0066:0:6:3092	 demanded to be shown the body.{n}		draft
+S:ms0066:0:6:3125	{fast}Doctor:{/fast} Th-the body cannot be shown to anyone but those concerned!{n}		draft
+S:ms0066:0:6:3174	{fast}Emi:{/fast} Not even his friends? There's no such rule... there can't be!{n}		draft
+S:ms0066:0:6:3234	{alt}Knowing, perhaps, that there was no escape now, Dr. Yamamoto hung his head.{n}		draft
+S:ms0066:0:6:3301	{fast}Doctor:{/fast} ...The body... I sold it... to the dealers...{n}		draft
+S:ms0066:0:6:3340	{fast}Sanshiro:{/fast} So the rumored ties with the corpse collectors were your doing.{n}		draft
+S:ms0066:0:6:3405	{fast}Doctor:{/fast} Yes. I did it all. The other doctors have nothing to do with it.{n}		draft
+S:ms0066:0:6:3462	{fast}Emi:{/fast} ...Tatsuya... Tatsuya...{n}		draft
+S:ms0066:0:6:3487	{fast}Sanshiro:{/fast} Where are the corpse collectors?{n}		draft
+S:ms0066:0:6:3524	{fast}Doctor:{/fast} That, even I do not know.{n}They move all over Tokyo, turning up anywhere, out of nowhere...{n}		draft
+S:ms0066:0:6:3596	{fast}Doctor:{/fast} But most of the bodies, I hear, are bought{n}by the laboratory in Ichigaya...{n}		draft
+S:ms0066:0:6:3659	{fast}Emi:{/fast} 		draft
+S:ms0066:0:6:3672	Ichigaya... Dr. Kusaka, maybe he...!{n}		draft
+S:ms0066:0:6:3704	Ichigaya... 		draft
+S:ms0066:0:6:3712	Let's go to Ichigaya Shelter!{n}		draft
+S:ms0066:0:6:3750	A Devil Buster patient?{n}...Hm, I really could not say, I am afraid...{n}		draft
+S:ms0066:0:6:3783	What is it? Who are you people?{n}If you have no business here, kindly leave.{n}		draft
+S:ms0066:0:7:43	{fast}Man:{/fast} Damn! So you sniffed out this place too!!{n}		draft
+S:ms0066:0:7:88	{alt}On the table were laid out all kinds of junk and old clothes,{n}picked up who knew where.{n}		draft
+S:ms0066:0:7:170	{fast}Man:{/fast} You lot! What's so fun about messin' with my business!?{n}Same thing the other day, too......{n}		draft
+S:ms0066:0:7:248	{fast}Man:{/fast} Yeah... sure, I pick up stuff like this from the dump here and sell it.{n}		draft
+S:ms0066:0:7:327	{fast}Man:{/fast} But what's wrong with that, huh? It's all recycling, ain't it?{n}		draft
+S:ms0066:0:7:392	{fast}Man:{/fast} That Devil Buster uniform the other day came from the dump here too.{n}		draft
+S:ms0066:0:7:453	{fast}Man:{/fast} This dump here, see...{n}Patients' things, and stuff that belonged to folks who *were* patients,{n}get thrown out here a lot.{n}		draft
+S:ms0066:0:7:559	{alt}Emi brought out the DB uniform she had taken from him the other day{n}and asked him.{n}		draft
+S:ms0066:0:7:612	{fast}Emi:{/fast} So, you don't know who owned this uniform?{n}		draft
+S:ms0066:0:7:661	{fast}Man:{/fast} Nope. Ain't like I saw 'em throw it out.{n}		draft
+S:ms0066:0:7:716	{fast}Emi:{/fast} I see......{n}		draft
+S:ms0066:0:7:739	{fast}Man:{/fast} But hey, if you take that uniform around askin', somebody might know.{n}		draft
+S:ms0066:0:7:810	{fast}Emi:{/fast} Thanks... I'll do that.{n}		draft
+S:ms0066:0:7:843	{fast}Man:{/fast} ...See ya!!{n}		draft
+S:ms0066:0:7:880	{alt}Quick as ever, the man bundled up the junk and old clothes on the table{n}and was off and away.{n}		draft
+S:ms0066:0:8:27	{fast}Man:{/fast} Treatment here's cheap; it's a lifesaver!{n}...Compared to Ichigaya, that is.{n}		draft
+S:ms0066:0:8:118	{fast}Man:{/fast} Patients get brought in here every day.{n}But plenty of folks die before treatment can save 'em.{n}		draft
+S:ms0066:0:9:22	{fast}Woman:{/fast} 		draft
+S:ms0066:0:9:37	A Devil Buster? No... I haven't seen one.{n}I only just came here myself......{n}		draft
+S:ms0066:0:9:88	Going cyber makes all kinds of things easier, but on the other hand,{n}there's a lot that's a hassle too, like maintenance.{n}		draft
+S:ms0066:0:10:22	{fast}Old Woman:{/fast} 		draft
+S:ms0066:0:10:37	Eh? A Devil Buster?{n}Well...... maybe I've seen one... maybe I haven't...{n}		draft
+S:ms0066:0:10:76	However far medicine advances,{n}there's no cure for going senile, is there...{n}		draft
+S:ms0066:0:10:139	{fast}Old Woman:{/fast} ...Now, then? When did I have my dinner, I wonder?{n}		draft
+S:ms0066:0:11:22	{fast}Young Man:{/fast} 		draft
+S:ms0066:0:11:37	A Devil Buster? Don't know.{n}Lots of patients get carried in here, after all.{n}I can't keep an eye on every one of them.{n}		draft
+S:ms0066:0:11:123	What do you want? If you've got no business here, get out.{n}		draft
+S:ms0066:0:12:22	{fast}Nurse:{/fast} 		draft
+S:ms0066:0:12:39	A patient wearing Devil Buster clothes?{n}Come to think of it, someone with bad burns was brought in.{n}		draft
+S:ms0066:0:12:113	{fast}Nurse:{/fast} ...Who was in charge of him, I don't quite remember.{n}Sorry.{n}		draft
+S:ms0066:0:12:174	Oh, are you a patient?{n}Not here; please go to the treatment room.{n}		draft
+S:ms0066:0:13:22	{fast}Doctor:{/fast} 		draft
+S:ms0066:0:13:46	Ah. A patient in a Devil Buster uniform came in about a week ago.{n}		draft
+S:ms0066:0:13:113	{fast}Doctor:{/fast} His belongings told us his name, too. Hayasaka, I believe it was.{n}		draft
+S:ms0066:0:13:172	{fast}Emi:{/fast} Really!?{n}		draft
+S:ms0066:0:13:199	{fast}Doctor:{/fast} Yes. But he was not my patient. He had terrible burns.{n}From the look of it, he would be Dr. Yamamoto's.{n}		draft
+S:ms0066:0:13:291	{fast}Emi:{/fast} Where is he!?{n}		draft
+S:ms0066:0:13:320	{fast}Doctor:{/fast} Probably on B1F, I think, but...{n}		draft
+S:ms0066:0:13:365	{fast}Emi:{/fast} Thank you very much!!{n}		draft
+S:ms0066:0:13:394	{fast}Emi:{/fast} Come on, you two! Let's hurry!{n}		draft
+S:ms0066:0:13:440	{fast}Doctor:{/fast} With burns like that, his life is probably in danger.{n}		draft
+S:ms0066:0:13:487	{fast}Emi:{/fast} Tatsuya......!{n}Come on. Let's hurry to Dr. Yamamoto!!{n}		draft
+S:ms0066:0:13:544	So Dr. Yamamoto was in league with the dealers......{n}		draft
+S:ms0066:0:13:579	{fast}Doctor:{/fast} For a man who calls himself a doctor to do such a thing......{n}		draft
+S:ms0066:0:13:623	The rumors never stop: that this hospital{n}is in league with the corpse collectors......{n}		draft
+S:ms0066:0:13:680	{fast}Doctor:{/fast} One of the doctors seems to be in league with the dealers,{n}but we cannot get hold of any proof.{n}		draft
+S:ms0066:0:13:757	{fast}Doctor:{/fast} With bodies piling up one after another like this,{n}managing them is hard work too.{n}		draft
+S:ms0066:0:14:22	{fast}Old Woman:{/fast} They go on about corpse collecting and this and that, but if this{n}old body of mine can be of use even after I die, that's fine, isn't it......{n}		draft
+S:ms0066:0:15:22	{fast}Nurse:{/fast} 		draft
+S:ms0066:0:15:39	Someone wearing a Devil Buster uniform?{n}		draft
+S:ms0066:0:15:64	{fast}Nurse:{/fast} About a week ago, someone was brought in as an emergency.{n}Downstairs, I think it was, but...{n}		draft
+S:ms0066:0:15:151	Are you here to visit someone?{n}There are no patients in this room.{n}		draft
+S:ms0066:0:17:27	{fast}Nurse:{/fast} The patient here was discharged a little while ago.{n}		draft
+S:ms0066:0:17:78	{fast}Nurse:{/fast} Medical technology has come a wonderful way, you know.{n}A stay in hospital is over in no time at all.{n}		draft
+S:ms0066:0:17:185	{fast}Woman:{/fast} Argh, so frustratiiing! That stupid demon!!{n}Next time I see it, I'm sooo gonna kill it~!{n}		draft
+S:ms0066:0:18:27	{fast}Doctor:{/fast} A Devil Buster patient? I would not know.{n}Try asking elsewhere.{n}		draft
+S:ms0066:0:18:112	{fast}Doctor:{/fast} However much we do to treat them, people die when their time comes.{n}		draft
+S:ms0066:0:18:183	{fast}Doctor:{/fast} We did our very best, yet watching a life slip away is hard...{n}		draft
+S:ms0066:0:18:293	{fast}Doctor:{/fast} Oh, an emergency. Sorry, but I must go.{n}		draft
+S:ms0066:0:18:346	{alt}The doctor left......{n}{/alt}		draft
+S:ms0066:0:19:22	{fast}Man:{/fast} 		draft
+S:ms0066:0:19:43	A Devil Buster patient?{n}Oh, yeah, the other day I saw a big guy in clothes like that{n}being carried in.{n}		draft
+S:ms0066:0:19:134	{fast}Emi:{/fast} Where did they take him?{n}		draft
+S:ms0066:0:19:157	{fast}Man:{/fast} Well, that much I couldn't tell you...{n}I couldn't see his face well, and since then I haven't seen anyone like him{n}in the other rooms.{n}		draft
+S:ms0066:0:19:268	{fast}Emi:{/fast} ...Tatsuya...!{n}		draft
+S:ms0066:0:19:286	You lot again?{n}I don't know any more than that.{n}		draft
+S:ms0066:0:19:332	{fast}Man:{/fast} While you're at it, why not try the doctors?{n}		draft
+S:ms0066:0:19:388	So they found the doctor in cahoots with the corpse collectors, huh.{n}Making money off dead bodies... what a lowlife!{n}		draft
+S:ms0066:0:19:477	This is just between us, okay?{n}They say this hospital sells off the bodies that keep piling up...{n}to the corpse collectors.{n}		draft
+S:ms0066:0:19:557	{fast}Man:{/fast} Gives me the creeps, thinking my body might get used in experiments.{n}		draft
+S:ms0066:0:20:22	{fast}Little Girl:{/fast} 		draft
+S:ms0066:0:20:45	Huh? Someone in a Devil Buster uniform?{n}		draft
+S:ms0066:0:20:76	{fast}Little Girl:{/fast} Ummm, I don't really know, but the doctor said{n}a man with bad burns got brought in the other day.{n}		draft
+S:ms0066:0:20:170	{fast}Little Girl:{/fast} The other doctors said burns like that would be Dr. Yamamoto's.{n}		draft
+S:ms0066:0:20:236	I don't know any more than that.{n}		draft
+S:ms0066:0:20:268	My sickness is getting better and better, they said!{n}I'm so happy!{n}		draft
+S:ms0066:0:20:315	I have an incurable disease......{n}When the very last leaf falls, my life, too...{n}		draft
+S:ms0066:0:20:388	{fast}Little Girl:{/fast} Just kiddiiing! It was a joke!{n}		draft
+S:ms0066:0:20:437	{fast}Voice:{/fast} Hey, you! Miwa-chan!{n}No playing tricks on people!{n}		draft
+S:ms0066:0:20:505	{fast}Little Girl:{/fast} Okaaay!{n}		draft
+S:ms0066:0:21:22	{fast}Doctor:{/fast} 		draft
+S:ms0066:0:21:41	A man in a Devil Buster uniform?{n}		draft
+S:ms0066:0:21:66	{fast}Emi:{/fast} Yes. Wasn't he brought in here?{n}		draft
+S:ms0066:0:21:115	{fast}Doctor:{/fast} I believe one was brought in a little while ago, but...{n}Sorry. I cannot say without looking at the records.{n}		draft
+S:ms0066:0:21:199	{fast}Doctor:{/fast} ...Hm? I was sure I had left the records here.{n}Strange.{n}		draft
+S:ms0066:0:21:262	I am sure I left the records right here, but...{n}		draft
+S:ms0066:0:21:298	Dr. Yamamoto, whose ties with the corpse collectors came to light,{n}has been dismissed.{n}		draft
+S:ms0066:0:21:359	{fast}Doctor:{/fast} He was a skilled one, too......{n}		draft
+S:ms0066:0:21:389	What is it, you people?{n}If you want treatment, go to the treatment room on 1F.{n}		draft
+S:ms0066:0:22:25	{fast}Man:{/fast} Hey, mister... I got some good stuff for ya....{n}		draft
+S:ms0066:0:22:71	{fast}Man:{/fast} Gah!! It's you lot!!{n}		draft
+S:ms0066:0:22:110	{alt}The man ran off......{n}		draft
+S:ms0066:0:23:174	{alt}For all the way they had come, there was still no trace of Hayasaka.{n}It seemed more searching was needed here......{n}		draft
+S:ms0066:0:23:261	{fast}Emi:{/fast} Wait!{n}There's something that's really bothering me......{n}		draft
+S:ms0066:0:23:311	{fast}Emi:{/fast} So I want to ask around this hospital a little more.{n}Please, okay?{n}		draft
+S:ms0066:0:23:381	{alt}Swayed by Emi's eagerness, the party went back into the hospital......{n}		draft
+S:ms0066:0:23:435	{fast}Emi:{/fast} Not yet... We still haven't found any clue to Tatsuya.{n}		draft
+S:ms0066:0:23:484	{fast}Emi:{/fast} I can't leave here until I know where Tatsuya is!!{n}		draft

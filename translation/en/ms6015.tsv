@@ -1,0 +1,201 @@
+id	english	fit	status
+S:ms6015:1:2:51	{choice}Tell the truth{choice}Gloss it over		draft
+S:ms6015:1:3:0	...You're... 		draft
+S:ms6015:1:3:16	{n}...aren't you?{n}		draft
+S:ms6015:1:4:0	Free me... free me from this curse!{n}		draft
+S:ms6015:1:5:0	I-I can't... any... more...{n}		draft
+S:ms6015:1:6:0	Gh... HAAAAAH!{n}EAT, EAT, EAAAT!{n}		draft
+S:ms6015:1:7:0	Ugaaah! I'LL K-KILL YOU!{n}		draft
+S:ms6015:1:8:0	Stay away from me!{n}		draft
+S:ms6015:1:9:0	Hngggh!{n}M-my head, my head hurts!{n}		draft
+S:ms6015:1:10:0	Aaah! HELP ME!{n}		draft
+S:ms6015:1:11:0	Ohhh! What have I...{n}		draft
+S:ms6015:1:12:0	You mustn't come near...{n}		draft
+S:ms6015:1:13:0	Ah! My body is falling apart...!{n}		draft
+S:ms6015:2:0:0	Please... 		draft
+S:ms6015:2:1:0	I see... 		draft
+S:ms6015:4:0:0	Eeeeh! What did I ever do?!{n}		draft
+S:ms6015:4:1:0	I have no business with you...{n}		draft
+S:ms6015:4:2:0	Take this...{n}		draft
+S:ms6015:4:3:0	What are you doing?!{n}		draft
+S:ms6015:4:4:0	Is that true...? 		draft
+S:ms6015:4:5:0	Fine. 		draft
+S:ms6015:4:6:0	Thanks...{n}		draft
+S:ms6015:4:7:0	I can't forgive this!{n}		draft
+S:ms6015:4:8:0	First, 		draft
+S:ms6015:4:9:0	Die!{n}		draft
+S:ms6015:4:10:0	Don't know you.{n}		draft
+S:ms6015:4:11:0	So you're 		draft
+S:ms6015:4:11:12	, huh...{n}		draft
+S:ms6015:4:12:0	Okay then, 		draft
+S:ms6015:4:13:0	See you...{n}		draft
+S:ms6015:4:14:0	Come here...{n}		draft
+S:ms6015:4:15:0	I'm sorry...{n}		draft
+S:ms6015:4:16:0	I'll come to you...{n}		draft
+S:ms6015:4:17:0	You fell for it!{n}		draft
+S:ms6015:4:18:0	Ohhh...{n}		draft
+S:ms6015:4:19:0	You're a good guy...{n}		draft
+S:ms6015:4:20:0	Give me more!{n}		draft
+S:ms6015:4:21:0	At least give me 		draft
+S:ms6015:4:21:12	...{n}		draft
+S:ms6015:12:0:0	At least... 		draft
+S:ms6015:14:0:0	Haah, hahahahaha!{n}		draft
+S:ms6015:14:1:0	Oh... ohh...{n}My head feels light... Haha.{n}		draft
+S:ms6015:14:2:0	My head's clear...{n}		draft
+S:ms6015:14:3:0	I won't fall for that!{n}		draft
+S:ms6015:14:4:0	Hmm? 		draft
+S:ms6015:14:6:0	Wh-what's happened to me...?{n}Am I dead?{n}		draft
+S:ms6015:14:7:0	Somehow... my body's all crumbly...{n}all squishy...{n}		draft
+S:ms6015:14:8:0	U		draft
+S:ms6015:14:8:6	{delay-on}...{n}{delay-off}Uwaaaaaaaaaaaaah!{n}		draft
+S:ms6015:14:9:0	What happened to my body?!{n}		draft
+S:ms6015:14:10:0	H-hey...{n}answer me...{n}		draft
+S:ms6015:14:11:10	{delay-on}... {delay-off}my head hurts...{n}Something else is swirling around in my brain...{n}		draft
+S:ms6015:14:12:0	Ohhhh... no good...{n}I'm not myself anymore...{n}		draft
+S:ms6015:14:13:0	So...{n}		draft
+S:ms6015:14:14:0	Get out of my sight...{n}		draft
+S:ms6015:14:15:0	Wander with me!{n}		draft
+S:ms6015:14:16:0	I... 		draft
+S:ms6015:14:17:0	I'll disappear from your sight.{n}It's better for both of us...{n}		draft
+S:ms6015:14:18:0	Who made my body like this?!{n}Who was it?! Answer me!{n}		draft
+S:ms6015:14:18:56	Uuu... 		draft
+S:ms6015:14:18:68	{delay-on}ANSWER{delay-off} MEEE...{n}		draft
+S:ms6015:14:19:0	...I HATE HIM! HIM...{n}I HATE EVERYTHIIING!!!{n}		draft
+S:ms6015:14:20:0	Who are you people...? 		draft
+S:ms6015:14:21:0	What? A Devil Buster, you say?{n}		draft
+S:ms6015:14:22:0	That's... 		draft
+S:ms6015:14:23:0	You don't look like one...{n}		draft
+S:ms6015:14:24:0	Even you will do.{n}		draft
+S:ms6015:14:25:0	Please... 		draft
+S:ms6015:14:26:0	help me... 		draft
+S:ms6015:14:27:0	You... 		draft
+S:ms6015:14:28:0	You pity me...?{n}		draft
+S:ms6015:14:29:0	I'll give you this, so 		draft
+S:ms6015:14:30:0	leave me be...{n}		draft
+S:ms6015:14:31:0	Don't say that!{n}		draft
+S:ms6015:14:32:0	Y-you're a Devil Buster{n}just like him?!{n}		draft
+S:ms6015:14:33:0	Fwahahahaha!{n}		draft
+S:ms6015:14:34:0	Killed by a Devil Buster... raised again...{n}and now wiped out by a Devil Buster...{n}		draft
+S:ms6015:14:35:0	Pathetic...{n}		draft
+S:ms6015:14:36:0	You're wide open!{n}		draft
+S:ms6015:14:37:0	Next time we meet,{n}you'll be a fellow 		draft
+S:ms6015:14:37:33	!{n}		draft
+S:ms6015:14:38:0	Ngh...{n}		draft
+S:ms6015:14:39:0	Don't waste good food!{n}		draft
+S:ms6015:14:40:0	I see... 		draft
+S:ms6015:14:41:0	Then, 		draft
+S:ms6015:14:42:0	What?{n}		draft
+S:ms6015:14:43:0	I suppose so...{n}		draft
+S:ms6015:14:44:0	If you find a Devil Buster, tell me...{n}		draft
+S:ms6015:14:45:0	They made us like this...{n}		draft
+S:ms6015:14:46:0	If you're done, get lost!{n}		draft
+S:ms6015:14:47:0	That smell...{n}		draft
+S:ms6015:14:48:0	You're Devil Busters, aren't you!{n}		draft
+S:ms6015:14:49:0	What? Is that true?{n}		draft
+S:ms6015:14:50:0	Oh! My years of hatred...{n}now feel them!{n}		draft
+S:ms6015:14:51:8	 is giving 		draft
+S:ms6015:14:51:16	{n}a long, hard stare{n}{/alt}		draft
+S:ms6015:14:52:0	No! It's not you! Damn it!{n}Where did he go?!{n}		draft
+S:ms6015:14:53:0	You're just mocking me?! Damn you!{n}		draft
+S:ms6015:14:54:0	...		draft
+S:ms6015:14:55:0	What a bore...{n}		draft
+S:ms6015:14:56:0	If you've no business, don't speak to me...{n}		draft
+S:ms6015:14:57:0	So... 		draft
+S:ms6015:14:58:0	Are you doing well?{n}		draft
+S:ms6015:14:59:0	I'm scared! Your face is SCAAARY!{n}		draft
+S:ms6015:14:60:0	Eee! Uwaaaaah!{n}		draft
+S:ms6015:14:61:0	Ohh! Ohh!{n}		draft
+S:ms6015:14:62:0	Good for you...{n}		draft
+S:ms6015:14:63:0	That's right.{n}		draft
+S:ms6015:14:64:0	Money... 		draft
+S:ms6015:14:65:0	What are you doing?!{n}		draft
+S:ms6015:14:66:0	Don't end up like me...{n}		draft
+S:ms6015:14:67:0	Magnetite... 		draft
+S:ms6015:14:68:0	you short on it?{n}		draft
+S:ms6015:14:69:0	Magic stones... 		draft
+S:ms6015:14:70:0	Don't say that. Just take it!{n}		draft
+S:ms6015:14:71:0	Okay? That's fine, right?{n}		draft
+S:ms6015:14:72:0	After I was being nice!{n}		draft
+S:ms6015:14:73:0	Sorry I couldn't help...{n}		draft
+S:ms6015:14:74:6	, huh? You mocking us?!{n}		draft
+S:ms6015:14:75:0	Me, 		draft
+S:ms6015:14:76:0	I'll finish you off!{n}		draft
+S:ms6015:14:77:0	Heal your wounds with this...{n}		draft
+S:ms6015:14:78:0	Must be nice to have a living body!{n}		draft
+S:ms6015:14:79:0	Shut up!{n}		draft
+S:ms6015:14:80:0	Don't get in my way!{n}		draft
+S:ms6015:14:81:0	Leave me alone...{n}		draft
+S:ms6015:14:82:0	You want to be my ally?{n}		draft
+S:ms6015:14:83:0	Of course, the more allies the better...{n}		draft
+S:ms6015:14:84:0	Uah! 		draft
+S:ms6015:14:84:14	{delay-on}.....{n}{delay-off}M-my head hurts...{n}		draft
+S:ms6015:14:85:4	{delay-on}...{delay-off}Huh?! Ohhhhh...{n}Wh-what was I about to do...{n}		draft
+S:ms6015:14:86:0	I'll eat you!{n}		draft
+S:ms6015:14:87:0	Come on, 		draft
+S:ms6015:14:88:0	die and be one of us!{n}		draft
+S:ms6015:14:89:0	You become a drag queen too!{n}		draft
+S:ms6015:14:90:0	Ah! 		draft
+S:ms6015:14:91:0	Go, go!{n}		draft
+S:ms6015:14:92:0	Y-you... you saved me...{n}Thank you... 		draft
+S:ms6015:14:93:0	My eyeball... want to try eating it?{n}		draft
+S:ms6015:14:94:0	Well? Is it tasty...?{n}		draft
+S:ms6015:14:95:0	Haha... of course it is... 		draft
+S:ms6015:14:96:0	My allies would eat it...{n}		draft
+S:ms6015:14:97:0	Nasty bastard...{n}		draft
+S:ms6015:14:98:0	Nice! You threw the eyeball back{n}		draft
+S:ms6015:14:98:31	 caught it, and it popped{n}right back into its socket!{n}		draft
+S:ms6015:14:99:0	But 		draft
+S:ms6015:14:100:0	I'll give you something good.{n}		draft
+S:ms6015:14:101:0	But first, let me bite you just once...{n}		draft
+S:ms6015:14:102:0	 bit into the armor!{n}		draft
+S:ms6015:14:103:0	Y-you! I told you not to move!{n}		draft
+S:ms6015:14:104:0	Gwaaaaaaaah!{n}		draft
+S:ms6015:14:105:0	It bit into the computer{n}and got a shock!{n}		draft
+S:ms6015:14:106:0	S-so good...{n}		draft
+S:ms6015:14:107:0	...? Wait. I'll call a friend.{n}We'll deal after that.{n}		draft
+S:ms6015:14:108:0	What are you hesitating for...{n}Come on! Hurry!{n}		draft
+S:ms6015:14:109:0	Never satisfied...{n}		draft
+S:ms6015:14:110:0	I'll make you understand too!{n}		draft
+S:ms6015:14:111:0	I want you!{n}So much I could eat you!{n}		draft
+S:ms6015:14:112:0	Let me rest in peace...{n}		draft
+S:ms6015:14:113:0	Ahh		draft
+S:ms6015:14:113:8	{delay-on}.....{n}{delay-off}that scene, there in the light...{n}		draft
+S:ms6015:14:114:0	It isn't raw meat, but...{n}		draft
+S:ms6015:14:115:0	Candy Nandy		draft
+S:ms6015:14:116:0	Angel Tea		draft
+S:ms6015:14:117:0	Kikimora Milk		draft
+S:ms6015:14:118:0	Brownie Cookies		draft
+S:ms6015:14:119:0	Legion Gummies		draft
+S:ms6015:14:120:0	Turdak Calcium		draft
+S:ms6015:14:121:0	I'll be starving again soon anyway...{n}For now, at least... a moment's satisfaction...{n}		draft
+S:ms6015:14:122:0	Ohhhh... I'm satisfied...{n}		draft
+S:ms6015:14:123:0	That was goood...{n}		draft
+S:ms6015:14:124:0	I want to eat living flesh!{n}		draft
+S:ms6015:14:125:0	Can you understand this hunger?!{n}		draft
+S:ms6015:14:126:0	So dry...{n}I want to be filled! I want to be filled!{n}		draft
+S:ms6015:14:127:0	M-my body is soaked in blood...{n}Whose blood is this...{n}		draft
+S:ms6015:14:128:0	Now I have no regrets...{n}I can vanish with a clean body...{n}		draft
+S:ms6015:14:129:0	Please! Let me thank you!{n}		draft
+S:ms6015:14:130:0	Clean the filth off me...{n}		draft
+S:ms6015:14:131:0	Don't stop!{n}		draft
+S:ms6015:14:132:0	Let's dance together...{n}and forget the pain...{n}		draft
+S:ms6015:14:133:0	Dance! Dance!{n}		draft
+S:ms6015:14:134:0	Take this... thank you...{n}		draft
+S:ms6015:14:135:0	Still more, 		draft
+S:ms6015:14:136:0	You're a bad dancer...{n}		draft
+S:ms6015:14:137:0	 to have come to a decision{n}		draft
+S:ms6015:14:138:0	sheer intensity{n}and looked away!{n}		draft
+S:ms6015:14:139:0	eyeball fell out!{n}		draft
+S:ms6015:14:140:0	face took a direct hit!{n}		draft
+S:ms6015:14:141:0	The eyeball went flying off somewhere!{n}		draft
+S:ms6015:14:142:0	body clean{n}		draft
+S:ms6015:14:143:0	The filth won't come off{n}		draft
+S:ms6015:14:144:0	smell is getting worse{n}		draft
+S:ms6015:14:145:0	The smell is unbearable!{n}		draft
+S:ms6015:14:146:0	Not bad...{n}		draft
+S:ms6015:14:147:0	No...{n}That's enough.{n}		draft
+S:ms6015:14:148:0	Fool!{n}		draft
+S:ms6015:14:149:0	Tired?{n}		draft
+S:ms6015:14:150:0	Your eyes grew tired, so you both stopped{n}		draft
+S:ms6015:14:151:0	Done already?{n}		draft
+S:ms6015:14:152:0	Uuu... do we have to suffer{n}even after we're dead...?{n}		draft

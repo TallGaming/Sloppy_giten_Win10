@@ -1,0 +1,330 @@
+id	english	fit	status
+S:ms0061:0:0:0	{alt}Shinjuku Ground Zero: Underground Coliseum Entrance{n}		draft
+S:ms0061:0:0:124	 and the others arrived in front of the Ground Zero coliseum.{n}		draft
+S:ms0061:0:0:163	Thanks to arriving early, it seemed no one had been sacrificed...{n}		draft
+S:ms0061:0:0:218	The party went on into the coliseum...{n}		draft
+S:ms0061:0:0:491	{alt}By the coliseum entrance, because 		draft
+S:ms0061:0:0:523	 and the others came too late,{n}the victims hung crucified...{n}		draft
+S:ms0061:0:0:575	The party went on into the coliseum...{n}		draft
+S:ms0061:0:0:625	{/alt}> Go in?{n}		draft
+S:ms0061:0:1:36	{alt}Kishimojin Entrance{n}		draft
+S:ms0061:0:1:57	{/alt}> Go in?{n}		draft
+S:ms0061:0:2:26	{fast}Man:{/fast} Hey, mister, wanna buy a Devil Buster uniform?{n}		draft
+S:ms0061:0:2:79	{choice}Buy{choice}No thanks		draft
+S:ms0061:0:2:113	{fast}Man:{/fast} The price is 10,000 Macca!{n}It's been worn, but it's clean goods.{n}And I can't knock off a single Macca more!{n}		draft
+S:ms0061:0:2:216	{fast}Emi:{/fast} 		draft
+S:ms0061:0:2:230	-kun! Wait a second!{n}Hey, let me get a better look at that uniform!{n}		draft
+S:ms0061:0:2:280	{alt}Before the man could say a thing, Emi snatched the uniform from his hands{n}and was examining it...{n}		draft
+S:ms0061:0:2:352	{fast}Man:{/fast} Hey, hey, little lady.{n}No call to go grabbin' a man's stuff like that.{n}		draft
+S:ms0061:0:2:428	{fast}Man:{/fast} And no runnin' off with it, neither...{n}		draft
+S:ms0061:0:2:469	{fast}Emi:{/fast} I knew it! This is Tatsuya's!!{n}		draft
+S:ms0061:0:2:510	{fast}Emi:{/fast} Where did you get this uniform?!{n}		draft
+S:ms0061:0:2:551	{fast}Man:{/fast} ...Now that I can't tell ya...{n}		draft
+S:ms0061:0:2:602	{choice}Hand him money{choice}Threaten him		draft
+S:ms0061:0:2:638	{fast}Man:{/fast} Whoa, that one's a trade secret.{n}Tell folks that and I'm out of business.{n}		draft
+S:ms0061:0:2:726	{choice}Threaten him{choice}Ask nicely		draft
+S:ms0061:0:2:772	 asked him nicely to tell.{n}		draft
+S:ms0061:0:2:813	{fast}Man:{/fast} Nope. That I can't tell nobody!{n}		draft
+S:ms0061:0:2:862	{alt}Emi, who had been listening to the exchange, deliberately cut in.{n}		draft
+S:ms0061:0:2:917	{fast}Emi:{/fast} Oh, honestly! This is driving me crazy!{n}		draft
+S:ms0061:0:2:956	{fast}Emi:{/fast} Hey, where did you get this?{n}If you don't tell me...{n}		draft
+S:ms0061:0:2:1014	{alt}So saying, she fired her gun into the sky.{n}		draft
+S:ms0061:0:2:1068	 drew a sword and pressed it to the man's neck.{n}		draft
+S:ms0061:0:2:1109	{fast}Man:{/fast} Yikes!! D-doin' that won't do ya no good.{n}I ain't never gonna talk!{n}		draft
+S:ms0061:0:2:1183	{fast}Sanshiro:{/fast} Hmm, then you'll die in a ditch right here.{n}There's three of us here with plenty of battle experience, pal.{n}		draft
+S:ms0061:0:2:1271	{fast}Sanshiro:{/fast} And in times like these, if you up and die here all by yourself,{n}nobody's gonna care.{n}		draft
+S:ms0061:0:2:1363	{fast}Man:{/fast} ...O-okay. I'll talk. I'll talk, I swear!{n}So put that away, quick!!{n}		draft
+S:ms0061:0:2:1435	{fast}Emi:{/fast} ...So glad you're being reasonable.{n}		draft
+S:ms0061:0:2:1476	{fast}Man:{/fast} I found it in the garbage dump at Millennium General Hospital.{n}		draft
+S:ms0061:0:2:1545	{fast}Man:{/fast} It was still clean... Figured it'd sell for a good price, see.{n}		draft
+S:ms0061:0:2:1604	{fast}Emi:{/fast} Millennium General Hospital... Tatsuya might be there...{n}		draft
+S:ms0061:0:2:1651	{fast}Emi:{/fast} Let's go!!{n}		draft
+S:ms0061:0:3:5	{alt}Yaesu, reduced to ruins...{n}In the shadows of the rubble, several figures flitted in and out of sight.{n}		draft
+S:ms0061:0:3:71	One of them, a boy who seemed to be their leader, stepped forward.{n}		draft
+S:ms0061:0:3:136	{fast}Boy:{/fast} Hey, you guys, this is our turf!{n}Get lost, quick!{n}		draft
+S:ms0061:0:4:26	{fast}Baal Soldier:{/fast} 		draft
+S:ms0061:0:4:46	... Prepare yourself!!!{n}		draft
+S:ms0061:0:4:71	{alt}A Baal Soldier suddenly attacked!{n}		draft
+S:ms0061:0:4:180	 and the others, worn down by wave after wave of Baal Soldiers,{n}finally collapsed...{n}		draft
+S:ms0061:0:4:241	Consciousness slipped away...{n}		draft
+S:ms0061:0:5:0	{alt}A huge mass of rubble blocked the road; there was no getting through...{n}		draft
+S:ms0061:0:5:118	Unless some way through could be found, there was no getting to Ginza.{n}		draft
+S:ms0061:0:5:179	Sanshiro might know a good way, perhaps...?{n}		draft
+S:ms0061:0:5:220	{fast}Sanshiro:{/fast} Rubble like this, I can handle...{n}		draft
+S:ms0061:0:5:265	{fast}Sanshiro:{/fast} Tsuchigumo!!{n}		draft
+S:ms0061:0:5:344	{fast}Tsuchigumo:{/fast} ...You called...{n}		draft
+S:ms0061:0:5:375	{fast}Sanshiro:{/fast} Do something about this rubble.{n}		draft
+S:ms0061:0:5:412	{fast}Tsuchigumo:{/fast} As you wish...{n}		draft
+S:ms0061:0:5:453	{alt}Tsuchigumo sprang at the rubble and in an instant tore the heap down,{n}shoving it to the side of the road.{n}		draft
+S:ms0061:0:5:562	{fast}Tsuchigumo:{/fast} Will this suffice?{n}		draft
+S:ms0061:0:5:607	{fast}Sanshiro:{/fast} Yeah. Thanks for the trouble.{n}		draft
+S:ms0061:0:5:642	{fast}Tsuchigumo:{/fast} Then, until next time. Call on me whenever you have need...{n}		draft
+S:ms0061:0:5:693	{alt}Tsuchigumo vanished into the ground...{n}		draft
+S:ms0061:0:5:730	{fast}Sanshiro:{/fast} All right! Let's go!{n}		draft
+S:ms0061:0:6:12	{alt}On the wasteland, a Western-style torii gate stood quietly...{n}		draft
+S:ms0061:0:6:175	{fast}Sanshiro:{/fast} ...When did a thing like this get here...?{n}Back then there wasn't a trace of anything like it...{n}		draft
+S:ms0061:0:6:255	{choice}What do you mean?{choice}Oh, really		draft
+S:ms0061:0:6:297	{fast}Sanshiro:{/fast} ...This place was burned down once, by Astarte's hellfire.{n}		draft
+S:ms0061:0:6:368	{fast}Sanshiro:{/fast} Back then, Nishino-san and I were here...{n}		draft
+S:ms0061:0:6:413	{fast}Sanshiro:{/fast} Not long after we got to this Gokokuji, Astarte came{n}leading an army of demons.{n}		draft
+S:ms0061:0:6:513	{choice}What for?{choice}And then?		draft
+S:ms0061:0:6:553	{fast}Sanshiro:{/fast} ...I don't really know either...{n}		draft
+S:ms0061:0:6:588	{fast}Sanshiro:{/fast} Anyway, they wrecked this place completely and burned it down...{n}		draft
+S:ms0061:0:6:647	{fast}Sanshiro:{/fast} Maybe something here was real inconvenient for them...{n}		draft
+S:ms0061:0:6:712	{fast}Sanshiro:{/fast} The warrior monks of this temple all burned to death too.{n}		draft
+S:ms0061:0:6:761	{fast}Sanshiro:{/fast} We didn't just sit there twiddling our thumbs, either.{n}We fought back alongside them.{n}		draft
+S:ms0061:0:6:842	{fast}Sanshiro:{/fast} They wrecked Gokokuji completely and burned it down...{n}Of course, we fought back alongside the temple's warrior monks.{n}		draft
+S:ms0061:0:6:944	{fast}Sanshiro:{/fast} But against Astarte's hellfire, we were powerless...{n}		draft
+S:ms0061:0:6:1007	{fast}Sanshiro:{/fast} Just when I thought it was over, Nishino-san cast a spell on me.{n}When I came to, I was in the grounds of Kishimojin...{n}		draft
+S:ms0061:0:6:1105	{fast}Sanshiro:{/fast} All by myself...{n}		draft
+S:ms0061:0:6:1136	{fast}Sanshiro:{/fast} I rushed back to Gokokuji, but it was already all over.{n}Everything around was burned flat, and nothing moved...{n}		draft
+S:ms0061:0:6:1246	{choice}Then the Captain too...{choice}......		draft
+S:ms0061:0:6:1288	{fast}Sanshiro:{/fast} ...Yeah.{n}		draft
+S:ms0061:0:6:1324	 could find no words, and stayed silent...{n}		draft
+S:ms0061:0:6:1365	{fast}Sanshiro:{/fast} I couldn't give up. I dug through the rubble, looking for him...{n}		draft
+S:ms0061:0:6:1418	{fast}Sanshiro:{/fast} Sooner than I expected... I found Nishino-san's body...{n}		draft
+S:ms0061:0:6:1469	{fast}Sanshiro:{/fast} The other monks were burned away, not even bones left,{n}and yet Nishino-san's body alone... 		draft
+S:ms0061:0:6:1556	was left untouched, beautiful,{n}as if he were only sleeping...{n}		draft
+S:ms0061:0:6:1597	{fast}Sanshiro:{/fast} But there was no mistaking it: it was a corpse...{n}		draft
+S:ms0061:0:6:1646	{fast}Sanshiro:{/fast} So I buried Nishino-san here.{n}		draft
+S:ms0061:0:6:1691	{fast}Sanshiro:{/fast} Nishino-san... rest in peace...{n}		draft
+S:ms0061:0:6:1783	{alt}Jukai stood beneath the torii gate...{n}		draft
+S:ms0061:0:6:1818	{fast}Jukai:{/fast} ...The time is not yet ripe...{n}Set precious stones in the Fudo, and give them eyes...{n}		draft
+S:ms0061:0:6:1886	{fast}Jukai:{/fast} But the blue Fudo lies far from this place; so when you have given{n}eyes to the other four Fudo, this humble monk shall guide you there.{n}		draft
+S:ms0061:0:6:1990	{fast}Jukai:{/fast} At that time, come here once more...{n}		draft
+S:ms0061:0:6:2068	{fast}Jukai:{/fast} It seems the Fudo of the four colors have been given their eyes...{n}		draft
+S:ms0061:0:6:2125	{fast}Jukai:{/fast} Then, do you have precious stones to fit both eyes of the blue Fudo?{n}		draft
+S:ms0061:0:6:2206	{fast}Jukai:{/fast} Then you have not enough for both of the Fudo's eyes.{n}Obtain them somewhere, and come again...{n}		draft
+S:ms0061:0:6:2291	{fast}Jukai:{/fast} ...You have enough to fill both eyes.{n}		draft
+S:ms0061:0:6:2340	{fast}Jukai:{/fast} Then I shall guide you to the blue Fudo...{n}		draft
+S:ms0061:0:6:2466	The Yata Mirror and the sakaki were joined into a himorogi{n}and set beneath the torii.{n}		draft
+S:ms0061:0:6:2570	The mirror shone with a dazzling light, and beneath the torii{n}a gate to another dimension appeared.{n}		draft
+S:ms0061:0:6:2633	{/alt}> Step inside?{n}		draft
+S:ms0061:0:6:2689	> Go to the land of Yomi?{n}		draft
+S:ms0061:0:6:2838	{alt}On the wasteland, a Western-style torii gate stood quietly...{n}		draft
+S:ms0061:0:7:0	{alt}An invisible force bars the way; there is no getting in!!{n}		draft
+S:ms0061:0:8:27	{alt}A figure in green stood on the road ahead......{n}		draft
+S:ms0061:0:8:68	Seeing the party, the figure walked over.{n}		draft
+S:ms0061:0:8:109	{fast}Man:{/fast} I have been waiting for you		draft
+S:ms0061:0:8:188	... Oh?{n}So the all-important 		draft
+S:ms0061:0:8:207	-kun is in such a state, I see.{n}		draft
+S:ms0061:0:8:236	{fast}Man:{/fast} Perhaps I should call this good timing...{n}		draft
+S:ms0061:0:8:339	{fast}Emi:{/fast} ...Who... are you...?{n}		draft
+S:ms0061:0:8:368	Ah?! Could it be...!!{n}		draft
+S:ms0061:0:8:397	{fast}Man:{/fast} Oh... have you finally noticed?{n}Yes, I am Leraje.{n}		draft
+S:ms0061:0:8:455	{fast}Leraje:{/fast} Yes... the one who ate your friend!{n}		draft
+S:ms0061:0:8:504	{fast}Emi:{/fast} Wh... what does a demon like you want...?{n}		draft
+S:ms0061:0:8:541	{fast}Leraje:{/fast} Surely you know already, do you not?{n}		draft
+S:ms0061:0:8:590	{fast}Emi:{/fast} ............{n}		draft
+S:ms0061:0:8:613	{fast}Leraje:{/fast} Yes. I have come for the left arm that you obtained, I hear.{n}		draft
+S:ms0061:0:8:690	{fast}Leraje:{/fast} The girl's right arm will not merge with me,{n}yet it has brought me marvelous power.{n}		draft
+S:ms0061:0:8:771	{fast}Emi:{/fast} ...So... now you want this left arm too?{n}		draft
+S:ms0061:0:8:818	{fast}Leraje:{/fast} And so I thought I might strike a bargain with you...{n}Hand me the left arm you carry, and I shall let you go.{n}		draft
+S:ms0061:0:8:922	{fast}Emi:{/fast} ...As if... I could ever do that!!{n}		draft
+S:ms0061:0:8:965	{fast}Leraje:{/fast} A pity... I had thought you a little wiser than that...{n}		draft
+S:ms0061:0:8:1028	Then you may regret it in the next world...{n}		draft
+S:ms0061:0:8:1066	{fast}Sanshiro:{/fast} 		draft
+S:ms0061:0:8:1086	{delay-on}Who are you?{n}		draft
+S:ms0061:0:8:1103	{fast}Man:{/fast} Hm. Small wonder you do not know me.{n}This should be the first time we have met, after all.{n}		draft
+S:ms0061:0:8:1189	{fast}Man:{/fast} The young lady there and 		draft
+S:ms0061:0:8:1221	-kun, however, should know me well.{n}		draft
+S:ms0061:0:8:1252	{fast}Sanshiro:{/fast} You... Are you mixed up in the fall of Hatsudai Shelter?{n}		draft
+S:ms0061:0:8:1299	{fast}Man:{/fast} Well... you might say so.{n}I suppose I should introduce myself... My name is Leraje.{n}		draft
+S:ms0061:0:8:1379	{fast}Leraje:{/fast} I will be frank.{n}I have no business with you.{n}		draft
+S:ms0061:0:8:1437	{fast}Leraje:{/fast} My business is with the part that 		draft
+S:ms0061:0:8:1467	-kun carries.{n}		draft
+S:ms0061:0:8:1492	{fast}Sanshiro:{/fast} The part...{n}		draft
+S:ms0061:0:8:1515	{fast}Leraje:{/fast} After all, you are nothing to 		draft
+S:ms0061:0:8:1543	-kun and the others.{n}If you will leave that part behind, I shall let you go.{n}		draft
+S:ms0061:0:8:1637	{fast}Sanshiro:{/fast} ...And if I say... no?{n}		draft
+S:ms0061:0:8:1672	{fast}Leraje:{/fast} Then I shall simply take it by force.{n}Surely you need not die here, for those who are nothing to you.{n}		draft
+S:ms0061:0:8:1772	{fast}Leraje:{/fast} Is it not the wiser course to leave that part quietly behind?{n}		draft
+S:ms0061:0:8:1851	{fast}Sanshiro:{/fast} ...I refuse!!{n}I'm not handing a dear friend's things over to some demon!!{n}		draft
+S:ms0061:0:8:1927	{fast}Leraje:{/fast} Hmph... What tiresome creatures humans are.{n}Throwing your lives away for something like duty... how foolish.{n}We cannot understand it...{n}		draft
+S:ms0061:0:8:2048	{fast}Leraje:{/fast} Here I come... You may regret your choice in the underworld.{n}		draft
+S:ms0061:0:8:2108	, 		draft
+S:ms0061:0:8:2116	.{n}I am Leraje. We have met once before, have we not?{n}		draft
+S:ms0061:0:8:2168	{fast}Leraje:{/fast} Yes. At Hatsudai Shelter, I was the one who ate your sweetheart!{n}		draft
+S:ms0061:0:8:2235	{fast}Leraje:{/fast} Thanks to that, my power has leapt up......{n}It has yet to merge with me, but it is great power...{n}		draft
+S:ms0061:0:8:2325	{fast}Leraje:{/fast} I waited for you here because I heard you had beaten Abaddon{n}and taken the left arm...{n}		draft
+S:ms0061:0:8:2413	{fast}Leraje:{/fast} I was sure you would come here, to Ichigaya,{n}to ask how to preserve it; and so you have.{n}		draft
+S:ms0061:0:8:2515	{fast}Leraje:{/fast} What I want is the left arm you carry.{n}But you came here to bring your sweetheart back to life.{n}		draft
+S:ms0061:0:8:2599	{fast}Leraje:{/fast} Nor do I expect you to hand it over quietly.{n}		draft
+S:ms0061:0:8:2658	{fast}Leraje:{/fast} Fight me. If I win, I take the left arm you carry.{n}Should you by some chance win, the right arm I hold is yours.{n}		draft
+S:ms0061:0:8:2770	{fast}Leraje:{/fast} Not a bad offer, is it?{n}		draft
+S:ms0061:0:8:2817	{choice}Fight{choice}Run away		draft
+S:ms0061:0:8:2863	 tried to run away...{n}		draft
+S:ms0061:0:8:2945	But unless Leraje was beaten, 		draft
+S:ms0061:0:8:2975	's body would never be whole.{n}		draft
+S:ms0061:0:8:2998	Besides, the enemy did not look likely to let anyone go quietly.{n}		draft
+S:ms0061:0:8:3048	{fast}Emi:{/fast} What are you doing?! 		draft
+S:ms0061:0:8:3080	-kun!!{n}Unless we beat him, 		draft
+S:ms0061:0:8:3115	-chan's body will never be whole!!{n}		draft
+S:ms0061:0:8:3150	{fast}Emi:{/fast} No matter what, we have to fight here!!{n}		draft
+S:ms0061:0:8:3195	{fast}Leraje:{/fast} Heh heh... The young lady over there understands things better.{n}		draft
+S:ms0061:0:8:3270	{fast}Leraje:{/fast} Just as the young lady says. There is nothing for it but to fight...{n}Here I come!!{n}		draft
+S:ms0061:0:8:3354	 decided to accept the challenge.{n}		draft
+S:ms0061:0:8:3381	{fast}Leraje:{/fast} Heh heh heh... A fine attitude... Here I come!!{n}		draft
+S:ms0061:0:8:3502	{fast}Leraje:{/fast} !! That you could go this far...!{n}It seems I underestimated you...{n}		draft
+S:ms0061:0:8:3578	{fast}Leraje:{/fast} ...But... do not let beating me... go to your head...{n}There are others besides me... who hold her flesh...{n}		draft
+S:ms0061:0:8:3674	{fast}Leraje:{/fast} Unless you beat them... she will not come back!{n}The last laugh... will be ours!!{n}		draft
+S:ms0061:0:8:3754	{alt}With those words, Leraje collapsed where he stood.{n}		draft
+S:ms0061:0:8:3803	The fallen Leraje's body faded away, little by little...{n}		draft
+S:ms0061:0:8:3852	Only the right arm remained, giving off a soft white light.{n}		draft
+S:ms0061:0:8:3955	 picked up the right arm.{n}It was unmistakably 		draft
+S:ms0061:0:8:3994	's.{n}		draft
+S:ms0061:0:8:4011	Like the left arm from Abaddon, the right arm had a pulse of its own.{n}		draft
+S:ms0061:0:8:4070	In any case, some way of preserving this arm had to be found.{n}		draft
+S:ms0061:0:8:4121	If it had been kept alive inside the demon's body, then that supply{n}of energy must now be cut off...{n}		draft
+S:ms0061:0:8:4215	 pressed on, with mixed feelings.{n}		draft
+S:ms0061:0:9:5	{alt}Meiji Jingu Entrance{n}{/alt}> Go in?{n}		draft
+S:ms0061:0:9:112	> Go into the shrine?{n}		draft
+S:ms0061:0:9:209	{fast}Orc Chief:{/fast} A human...{n}Ya wanna get through here?{n}		draft
+S:ms0061:0:9:267	{choice}Yes{choice}Not really		draft
+S:ms0061:0:9:297	{fast}Orc Chief:{/fast} If ya wanna get through, ya gotta beat me first!!{n}...If ya wanna back out, now's yer chance!{n}		draft
+S:ms0061:0:9:389	{choice}Fight{choice}Back out		draft
+S:ms0061:0:9:421	{fast}Orc Chief:{/fast} Hmph!! Cryin' later won't do ya no good!!{n}		draft
+S:ms0061:0:9:540	{fast}Orc Chief:{/fast} Gugeeh!!! T-too strong...{n}		draft
+S:ms0061:0:9:599	{alt}A dense, dark forest stretched on...{n}		draft
+S:ms0061:0:9:630	{/alt}> What will you do?{n}		draft
+S:ms0061:0:9:651	{choice}Go on{choice}Go back		draft
+S:ms0061:0:9:704	{alt}From somewhere came a low growling...{n}		draft
+S:ms0061:0:9:749	{/alt}> What will you do?{n}		draft
+S:ms0061:0:9:770	{choice}Go on{choice}Go back		draft
+S:ms0061:0:9:821	{alt}Suddenly, a single beast appeared right in front.{n}Without a moment's pause, it attacked!!{n}		draft
+S:ms0061:0:9:922	{fast}Garm:{/fast} Kyaiiiiieeeeen!!{n}		draft
+S:ms0061:0:9:967	{alt}With one last howl, Garm breathed its last.{n}		draft
+S:ms0061:0:9:1002	The path still went on......{n}		draft
+S:ms0061:0:9:1025	Even more growls could be heard than before...{n}		draft
+S:ms0061:0:9:1074	{/alt}> Go on further?{n}		draft
+S:ms0061:0:9:1105	{choice}Go on{choice}Go back		draft
+S:ms0061:0:9:1158	{alt}Suddenly, a whole pack of beasts appeared right in front.{n}Without a moment's pause, they attacked!!{n}		draft
+S:ms0061:0:9:1264	{fast}Garm:{/fast} Kyaiiiiieeeeen!!{n}		draft
+S:ms0061:0:9:1309	{alt}With one last howl, Garm breathed its last.{n}		draft
+S:ms0061:0:9:1344	The path still went on......{n}		draft
+S:ms0061:0:9:1367	{/alt}> What will you do?{n}		draft
+S:ms0061:0:9:1388	{choice}Go on{choice}Go back		draft
+S:ms0061:0:9:1492	{fast}Orc Chief:{/fast} Then get goin', quick!{n}Before I change my mind!!{n}		draft
+S:ms0061:0:9:1567	{fast}Orc Chief:{/fast} Then clear outta here, quick!{n}		draft
+S:ms0061:0:10:15	 was met by two priestesses of Mother Venus.{n}		draft
+S:ms0061:0:10:107	{fast}Priestess:{/fast} You seem to have had a hard fight...{n}Please drink this.{n}		draft
+S:ms0061:0:10:167	{fast}Priestess:{/fast} I bring water from the spring that feeds our order's fountain.{n}If you drink it, you will recover at once...{n}		draft
+S:ms0061:0:10:265	{fast}Priestess:{/fast} Come, your companions too, please drink.{n}It will heal the wounds of battle...{n}		draft
+S:ms0061:0:10:331	{alt}The party drank the water the priestess offered.{n}		draft
+S:ms0061:0:10:374	{fast}Priestess:{/fast} 		draft
+S:ms0061:0:10:390	-sama. Your defeat of Lamashtu was splendid.{n}		draft
+S:ms0061:0:10:437	{fast}Priestess:{/fast} With this, little remains of Ishtar-sama's body...{n}Shizuna-sama says there is something she would like to tell you.{n}		draft
+S:ms0061:0:10:547	{fast}Priestess:{/fast} It is something for which you simply must come.{n}Forgive us for troubling you, but please come to our temple.{n}		draft
+S:ms0061:0:10:663	{alt}Gentle as they were, the two priestesses had an air that brooked no refusal.{n}		draft
+S:ms0061:0:10:734	 quietly decided to go along with them.{n}		draft
+S:ms0061:0:11:0	{alt}Togo Shrine{n}Go further in?{n}		draft
+S:ms0061:0:11:36	{choice}Go on{choice}Go back		draft
+S:ms0061:0:11:134	Suddenly the Yata Mirror began to shine!{n}		draft
+S:ms0061:0:11:206	{alt}When the glow faded, a black hole gaped open in the middle of the path.{n}		draft
+S:ms0061:0:11:271	{/alt}> What will you do?{n}		draft
+S:ms0061:0:11:312	{choice}Go further in{choice}Look around{choice}Enter the hole{choice}Go back		draft
+S:ms0061:0:11:393	{choice}Go further in{choice}Enter the hole{choice}Go back		draft
+S:ms0061:0:11:444	The Yata Mirror began to shine......{n}		draft
+S:ms0061:0:11:486	The path went on further in...{n}		draft
+S:ms0061:0:11:537	{choice}Go further in{choice}Look around{choice}Go back		draft
+S:ms0061:0:11:604	{choice}Go further in{choice}Go back		draft
+S:ms0061:0:11:648	 looked around.{n}		draft
+S:ms0061:0:11:671	And there, growing nearby, was a sakaki tree.{n}Take some sakaki?{n}		draft
+S:ms0061:0:11:758	The sakaki was left alone.{n}		draft
+S:ms0061:0:11:795	A sprig or two of sakaki was taken.{n}		draft
+S:ms0061:0:11:913	{alt}There is no one here...{n}		draft
+S:ms0061:0:11:954	{fast}Old Man:{/fast} You seem to have the token...{n}		draft
+S:ms0061:0:11:997	{alt}The old man vanished all of a sudden...{n}		draft
+S:ms0061:0:11:1038	{fast}Old Man:{/fast} Listen here: when Japan fought Russia, I was just a little kid.{n}		draft
+S:ms0061:0:11:1113	{fast}Old Man:{/fast} Admiral Togo rode the Imperial Navy battleship Mikasa and wiped out{n}Russia's Baltic Fleet, the one they called invincible.{n}And without a single loss on our side, mind!{n}		draft
+S:ms0061:0:11:1248	{fast}Old Man:{/fast} That's what won us the Russo-Japanese War, see.{n}Ain't that grand?{n}		draft
+S:ms0061:0:11:1316	{fast}Old Man:{/fast} Young folks these days don't know a thing about it;{n}they only ever come to a shrine for the New Year's visit.{n}		draft
+S:ms0061:0:11:1395	{fast}Old Man:{/fast} They don't know any of Japan's history. What I mean is...{n}		draft
+S:ms0061:0:11:1456	{alt}The old man's talk looked like it would go on and on. Turn back?{n}		draft
+S:ms0061:0:11:1507	{choice}Keep listening{choice}Turn back		draft
+S:ms0061:0:11:1545	{fast}Old Man:{/fast} What it comes down to is, Togo-san stood in the line of fire{n}and served the Meiji Emperor nobly.{n}		draft
+S:ms0061:0:11:1636	{fast}Old Man:{/fast} So Togo Shrine, where Togo-san is enshrined, holds up Meiji Jingu,{n}where the Meiji Emperor is enshrined, with a loyal subject's warm love.{n}		draft
+S:ms0061:0:11:1750	{fast}Old Man:{/fast} So that Togo Shrine can help if anything happens to Meiji Jingu,{n}this Togo Shrine and Meiji Jingu are joined by a secret path.{n}		draft
+S:ms0061:0:11:1878	{fast}Old Man:{/fast} That path... that path...{n}		draft
+S:ms0061:0:11:1911	They won't let you use it unless you've got some kind of token, I reckon.{n}		draft
+S:ms0061:0:11:1973	{alt}Quietly, so as not to be noticed by the old man, a retreat was made...{n}		draft
+S:ms0061:0:12:29	{alt}Just outside the building, there was a near collision with someone!!{n}		draft
+S:ms0061:0:12:82	{fast}Man:{/fast} Whoa!! Watch it!!{n}Look where you're goin'!!{n}		draft
+S:ms0061:0:12:142	{fast}Man:{/fast} ...!? Wh-whoa!!{n}You...!!!{n}		draft
+S:ms0061:0:12:202	{choice}Who are you, then?{choice}What are you doing here?		draft
+S:ms0061:0:12:250	{fast}Man:{/fast} Geh!! That's cold!{n}After what you did to me, you forgot?!{n}What a brain you've got!{n}		draft
+S:ms0061:0:12:347	{fast}Man:{/fast} Just so ya know, I ain't got no Devil Buster uniforms this time!{n}I've had it with Devil Buster uniforms!{n}		draft
+S:ms0061:0:12:431	{alt}So saying, the man moved rubble aside and rummaged through the garbage.{n}Then he pulled out some cloth and stuffed it in his backpack.{n}		draft
+S:ms0061:0:12:539	's gaze seemed to bother him: he turned around suddenly{n}and spoke as if making excuses.{n}		draft
+S:ms0061:0:12:604	{fast}Man:{/fast} I-I ain't doin' nothin' wrong right now.{n}For some reason, folks throw out a lotta clothes round here.{n}		draft
+S:ms0061:0:12:702	{fast}Man:{/fast} So I'm just collectin' the clothes they throw out!!{n}It cleans up the trash, and it's recyclin', so it's all good!{n}		draft
+S:ms0061:0:12:804	{fast}Man:{/fast} Look here, this Baal Soldier cape!!{n}Give a thing like this a quick wash, and it's good as new!{n}		draft
+S:ms0061:0:12:894	{fast}Man:{/fast} Ya can't get good merchandise like this anywhere else!{n}And everything I pick up is pure profit!{n}		draft
+S:ms0061:0:12:966	{fast}Man:{/fast} ...Hmm... This here's a Millennium Guardian's uniform.{n}Lame!! Them guys are low-rank, so they're hard to sell...{n}		draft
+S:ms0061:0:12:1082	{fast}Man:{/fast} I do business in Akihabara, see.{n}So if you guys feel like it, come take a look.{n}		draft
+S:ms0061:0:12:1166	{fast}Man:{/fast} Not that I'll give ya anything for free!{n}		draft
+S:ms0061:0:12:1209	{alt}With that, he picked all sorts of things out of the rubble and trash,{n}shouldered his backpack, and was gone in no time.{n}		draft
+S:ms0061:0:13:30	{fast}Ose:{/fast} Heh heh heh... With this, I am free at last...{n}		draft
+S:ms0061:0:13:79	Child of man... you have my thanks...{n}		draft
+S:ms0061:0:13:106	{fast}Ose:{/fast} But... while I was in Yomi, it seems another demon has risen to power.{n}I must do something about him...!{n}		draft
+S:ms0061:0:13:192	{fast}Ose:{/fast} Well, no matter. For a while, I shall keep quiet.{n}		draft
+S:ms0061:0:13:243	{fast}Ose:{/fast} Should you ever go to defeat Bael, I shall lend you my aid as well.{n}		draft
+S:ms0061:0:13:316	{fast}Ose:{/fast} Until then, farewell!!{n}		draft
+S:ms0061:0:13:355	{alt}With that, Ose flew off toward Ikebukuro...{n}		draft
+S:ms0061:0:14:12	{alt}Suddenly, 		draft
+S:ms0061:0:14:26	's mind rang with a voice...{n}		draft
+S:ms0061:0:14:59	{fast}Voice:{/fast} 		draft
+S:ms0061:0:14:73	...{n}Do you hear my voice...?{n}		draft
+S:ms0061:0:14:107	{fast}Voice:{/fast} Have no fear... I am Hiruko...{n}		draft
+S:ms0061:0:14:148	{fast}Hiruko:{/fast} I have heard of you... Come to Ariake, I pray, if only once...{n}		draft
+S:ms0061:0:14:221	{fast}Hiruko:{/fast} Only... my attendants may not let you see me so easily...{n}		draft
+S:ms0061:0:14:290	{fast}Hiruko:{/fast} With our power of mind, we have laid a bridge to Ariake...{n}Your journey may be pressing, but come to Ariake once...{n}We shall bid you welcome...{n}		draft
+S:ms0061:0:14:427	{alt}Near the Rainbow Bridge, a voice echoed all around...{n}		draft
+S:ms0061:0:14:484	{fast}Voice:{/fast} ...You are the ones sent by Amaterasu-Omikami, are you not...{n}		draft
+S:ms0061:0:14:533	{fast}Voice:{/fast} 		draft
+S:ms0061:0:14:547	-dono... Yamato-Takeru-no-Mikoto...{n}		draft
+S:ms0061:0:14:576	{fast}Voice:{/fast} We bid you welcome...{n}		draft
+S:ms0061:0:14:613	Please, cross the bridge and come this way...{n}		draft
+S:ms0061:0:14:645	 came to, and found the Rainbow Bridge close by.{n}		draft
+S:ms0061:0:14:696	The Rainbow Bridge, made by the people of Ariake, had vanished{n}completely...{n}		draft
+S:ms0061:0:14:774	Just then, a mutant of Ariake appeared out of thin air.{n}		draft
+S:ms0061:0:14:847	{fast}Mutant:{/fast} Is that... 		draft
+S:ms0061:0:14:891	-sama, standing there...?{n}...		draft
+S:ms0061:0:14:910	-sama, thank heaven you are safe...!!!{n}		draft
+S:ms0061:0:14:941	{fast}Mutant:{/fast} But... our lord, Hiruko-sama, is... I am sorry to say...{n}		draft
+S:ms0061:0:14:1004	{alt}With that, the mutant's head sank.{n}		draft
+S:ms0061:0:14:1047	Tell of meeting Hiruko in Yomi?{n}		draft
+S:ms0061:0:14:1128	 told of meeting Hiruko in Yomi...{n}		draft
+S:ms0061:0:14:1177	{fast}Mutant:{/fast} ...What!! Then Hiruko-sama has not perished!{n}Then one day, back to us...!!{n}		draft
+S:ms0061:0:14:1277	{fast}Mutant:{/fast} Thank you.{n}When I tell everyone this, they will rejoice...{n}		draft
+S:ms0061:0:14:1347	{fast}Mutant:{/fast} Now I shall go back and pass this on to everyone.{n}		draft
+S:ms0061:0:14:1406	-sama, fare you well...{n}		draft
+S:ms0061:0:14:1440	 said nothing of meeting Hiruko in Yomi.{n}		draft
+S:ms0061:0:14:1481	{fast}Mutant:{/fast} ...Hiruko-sama...{n}I cannot believe one as great as Hiruko-sama would perish,{n}soul and all, from such a thing...{n}		draft
+S:ms0061:0:14:1579	{fast}Mutant:{/fast} If only one day you would come back to us...{n}		draft
+S:ms0061:0:14:1640	{fast}Mutant:{/fast} If there were some way to bring a soul back from the land of Yomi...{n}		draft
+S:ms0061:0:14:1699	{fast}Mutant:{/fast} ...Forgive me. Talking of such things...{n}I have other business, so I will take my leave.{n}		draft
+S:ms0061:0:14:1795	{fast}Mutant:{/fast} 		draft
+S:ms0061:0:14:1819	-sama, please take care...{n}That demon called Decarabia has hidden itself away somewhere...{n}		draft
+S:ms0061:0:14:1905	{fast}Mutant:{/fast} Then... I shall be going...{n}		draft
+S:ms0061:0:14:1950	{alt}The mutant vanished...{n}		draft
+S:ms0061:0:15:51	{fast}Man:{/fast} 		draft
+S:ms0061:0:15:67	-sama!!{n}		draft
+S:ms0061:0:15:81	Oh... what a terrible thing... 		draft
+S:ms0061:0:15:105	-sama, of all people...!{n}		draft
+S:ms0061:0:15:120	{fast}Young Man:{/fast} Katsumi-sama's medicine... use it on 		draft
+S:ms0061:0:15:158	-sama...!{n}		draft
+S:ms0061:0:15:173	{fast}Man:{/fast} Oh! Of course.{n}		draft
+S:ms0061:0:15:210	-sama, bear with it just a little longer...{n}		draft
+S:ms0061:0:15:261	{fast}Young Man:{/fast} 		draft
+S:ms0061:0:15:277	-sama... thank goodness...!{n}		draft
+S:ms0061:0:15:296	{fast}Man:{/fast} Now, the rest of you, drink this too...{n}		draft
+S:ms0061:0:15:346	{fast}Man:{/fast} 		draft
+S:ms0061:0:15:362	-sama. We came all this way for one reason only.{n}		draft
+S:ms0061:0:15:406	Please! Save us!{n}		draft
+S:ms0061:0:15:439	{fast}Young Man:{/fast} A while ago the barrier's power began to weaken,{n}and demons started getting into Shibuya.{n}		draft
+S:ms0061:0:15:506	{fast}Man:{/fast} Just now, it seems, the barrier vanished completely.{n}		draft
+S:ms0061:0:15:551	{fast}Young Man:{/fast} At this rate, Shibuya may be wiped out.{n}If only the archangel would descend at a time like this...{n}		draft
+S:ms0061:0:15:633	{fast}Man:{/fast} 		draft
+S:ms0061:0:15:649	-sama! We beg you!{n}You are our only hope!{n}		draft
+S:ms0061:0:15:695	{fast}Young Man:{/fast} Please, save Shibuya!{n}		draft

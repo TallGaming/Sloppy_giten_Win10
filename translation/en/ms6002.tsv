@@ -1,0 +1,119 @@
+id	english	fit	status
+S:ms6002:0:0:49	 began to talk		draft
+S:ms6002:0:0:65	{delay-on}.....{n}{delay-off}		draft
+S:ms6002:0:2:6	 seems to have taken offense{n}		draft
+S:ms6002:0:2:41	{choice}Flatter{choice}Listen		draft
+S:ms6002:0:3:16	> How?{n}		draft
+S:ms6002:0:3:41	{choice}Sweet-talk{choice}Give gifts		draft
+S:ms6002:0:4:7	{delay-on}.....{n}{delay-off}		draft
+S:ms6002:0:6:16	 began to talk		draft
+S:ms6002:0:6:32	{delay-on}.....{n}{delay-off}		draft
+S:ms6002:0:7:5	{delay-on}.....{delay-off}		draft
+S:ms6002:0:7:50	 seems satisfied, for now{n}		draft
+S:ms6002:0:8:0	{delay-on}.....{n}{delay-off}		draft
+S:ms6002:0:8:17	 fell into a Panic!{n}		draft
+S:ms6002:0:11:42	{choice}An ally{choice}Item{choice}MAG{choice}Macca{choice}Your life{choice}Go away		draft
+S:ms6002:0:12:24	{choice}Then die{choice}Give up		draft
+S:ms6002:1:1:26	{choice}Wait a moment{choice}Goodbye		draft
+S:ms6002:1:1:86	{choice}Apologize{choice}Not really		draft
+S:ms6002:1:1:168	 is deeply moved{n}Wide open!{n}> Attack?{n}		draft
+S:ms6002:1:1:289	{choice}Gladly{choice}If I must{choice}Not for the likes of you		draft
+S:ms6002:1:1:521	{choice}That's right{choice}That's not true		draft
+S:ms6002:1:1:725	{choice}Soothe{choice}Scold		draft
+S:ms6002:1:1:784	{choice}Gladly{choice}If I must{choice}Not for the likes of you		draft
+S:ms6002:2:0:28	{choice}Cut the bad jokes!{choice}Whoa, you scared me		draft
+S:ms6002:2:0:102	{choice}I guess so{choice}Nope, not forgiving you		draft
+S:ms6002:2:1:23	{choice}I do!{choice}I don't!		draft
+S:ms6002:2:2:23	{choice}Get angry{choice}Ignore{choice}Attack		draft
+S:ms6002:2:2:92	...{n}		draft
+S:ms6002:2:2:130	 is laughing!{n}		draft
+S:ms6002:2:2:155	{choice}Get angry{choice}Ignore{choice}Attack		draft
+S:ms6002:2:2:314	{choice}Nod{choice}Deny it{choice}Ignore		draft
+S:ms6002:2:3:132	 is about to leave{n}		draft
+S:ms6002:2:3:159	{choice}Call out{choice}Leave it be{choice}Attack		draft
+S:ms6002:2:3:224	 ignored you and left{n}		draft
+S:ms6002:3:0:60	{choice}All right{choice}No way		draft
+S:ms6002:3:2:25	 had some sake!{n}		draft
+S:ms6002:3:2:106	 luckily had some sake!{n}		draft
+S:ms6002:3:2:136	But there was no sake{n}		draft
+S:ms6002:3:3:8	 shared sake with 		draft
+S:ms6002:3:3:16	, cup for cup{n}		draft
+S:ms6002:3:3:68	 fell asleep{n}		draft
+S:ms6002:3:3:96	 fell asleep{n}		draft
+S:ms6002:3:3:150	 is Happy{n}		draft
+S:ms6002:3:4:37	{choice}Oh, fine{choice}Not a chance		draft
+S:ms6002:5:0:78	{choice}Join me{choice}Give me something{choice}Nothing...		draft
+S:ms6002:5:0:495	{choice}Item{choice}Life Stone{choice}MAG{choice}Macca		draft
+S:ms6002:5:0:709	 seems to be waiting for your move{n}> What will you do?{n}		draft
+S:ms6002:5:0:751	{choice}Crack a gag{choice}Sing{choice}Dance{choice}Persuade{choice}Use your charm{choice}Give gifts		draft
+S:ms6002:5:0:843	 pulled a painfully corny gag!{n}		draft
+S:ms6002:5:0:918	 sang with heart and soul!{n}		draft
+S:ms6002:5:0:967	 did not seem pleased{n}> What will you do?{n}		draft
+S:ms6002:5:0:1005	{choice}Give up{choice}Persuade{choice}Give gifts		draft
+S:ms6002:5:0:1165	 danced with heart and soul!{n}		draft
+S:ms6002:5:0:1224	{delay-on}.....{n}{delay-off}		draft
+S:ms6002:5:0:1328	 grinned!{n}		draft
+S:ms6002:5:0:1352	{delay-on}.....{delay-off}		draft
+S:ms6002:5:0:1490	{choice}Give me something{choice}Just heal something		draft
+S:ms6002:6:0:25	{choice}That's right{choice}Get angry{choice}Attack		draft
+S:ms6002:6:0:85	 is sneering!{n}		draft
+S:ms6002:6:0:112	{choice}Stay silent{choice}Attack		draft
+S:ms6002:6:0:344	{choice}Soothe{choice}Glare{choice}Ignore		draft
+S:ms6002:6:0:456	...		draft
+S:ms6002:6:0:525	{choice}Ignore{choice}Apologize		draft
+S:ms6002:6:0:782	{choice}All right{choice}Stay back!		draft
+S:ms6002:6:1:51	 seems very agitated{n}> What will you do?{n}		draft
+S:ms6002:6:1:90	{choice}Leave it be{choice}Soothe{choice}Apologize		draft
+S:ms6002:6:1:221	{choice}I guess so{choice}No way		draft
+S:ms6002:6:1:309	 is glaring{n}> What will you do?{n}		draft
+S:ms6002:6:1:339	{choice}Persuade{choice}Get angry		draft
+S:ms6002:6:1:478	 had to sit through a long sermon!{n}		draft
+S:ms6002:6:1:631	{choice}Exactly!{choice}No		draft
+S:ms6002:6:1:691	{choice}Join me{choice}Give me something{choice}I refuse!		draft
+S:ms6002:6:1:747	{delay-on}.......{n}{delay-off}		draft
+S:ms6002:6:1:766	 is hesitating{n}> What will you do?{n}		draft
+S:ms6002:6:1:796	{choice}Offer something{choice}Persuade		draft
+S:ms6002:6:1:886	{choice}All right{choice}I refuse!		draft
+S:ms6002:6:1:1199	{choice}Play dumb{choice}Apologize		draft
+S:ms6002:6:1:1246	...		draft
+S:ms6002:6:1:1327	{choice}Apologize profusely{choice}Get defiant		draft
+S:ms6002:6:3:14	{choice}Join me{choice}Give me something{choice}Go away		draft
+S:ms6002:6:4:17	{choice}Soothe{choice}Try it		draft
+S:ms6002:6:4:130	 was cowed{n}		draft
+S:ms6002:6:4:139	 was too much to stand up to!{n}		draft
+S:ms6002:7:0:21	{choice}Join me{choice}Give me something{choice}Get lost{choice}Never		draft
+S:ms6002:7:0:142	{choice}Oh, fine{choice}Never{choice}Then give me something		draft
+S:ms6002:7:0:258	{choice}Oh, fine{choice}Never, ever		draft
+S:ms6002:7:0:379	{choice}Oh, fine{choice}Never{choice}Then give me something		draft
+S:ms6002:7:0:580	{choice}Item{choice}Money{choice}MAG{choice}Life Stone{choice}Jewel		draft
+S:ms6002:7:0:975	{choice}Get angry{choice}Apologize		draft
+S:ms6002:7:0:1072	{choice}Glare{choice}Warning shots		draft
+S:ms6002:7:0:1122	The staring contest goes on		draft
+S:ms6002:7:0:1187	But there's no gun equipped!{n}		draft
+S:ms6002:7:0:1290	{choice}That's right{choice}No!		draft
+S:ms6002:8:0:10	Well, 		draft
+S:ms6002:8:0:33	{choice}I suppose so{choice}I wonder about that		draft
+S:ms6002:8:4:17	{choice}Give your name{choice}Ignore him		draft
+S:ms6002:10:0:80	 came closer		draft
+S:ms6002:10:0:116	 moved swiftly!{n}		draft
+S:ms6002:10:0:137	But 		draft
+S:ms6002:10:0:147	 dodged at the last second!{n}		draft
+S:ms6002:10:0:213	 grinned!{n}		draft
+S:ms6002:11:0:75	{choice}I'll make you stronger{choice}I'll give you what you like{choice}Nothing really		draft
+S:ms6002:11:0:172	...		draft
+S:ms6002:11:0:209	...		draft
+S:ms6002:13:0:37	{choice}No!{choice}That's right		draft
+S:ms6002:13:0:274	{choice}That's right{choice}No!		draft
+S:ms6002:13:0:329	{choice}Very well{choice}I refuse!		draft
+S:ms6002:13:0:380	{choice}Because I like it{choice}For my lover{choice}For the world		draft
+S:ms6002:13:0:457	{choice}That's right{choice}No!		draft
+S:ms6002:13:0:517	{choice}That's right{choice}No!		draft
+S:ms6002:13:0:603	{choice}It's fun{choice}It's cool		draft
+S:ms6002:13:0:676	{choice}That's right{choice}No!		draft
+S:ms6002:13:0:855	...{n}		draft
+S:ms6002:13:0:890	...{n}		draft
+S:ms6002:13:0:991	{choice}Anything!{choice}Well...		draft
+S:ms6002:14:0:20	{choice}It's thrilling!{choice}It's a little sad...{choice}Not really...		draft
+S:ms6002:14:0:124	{choice}That's not it{choice}I guess		draft
+S:ms6002:14:0:185	{choice}Exactly!{choice}It's not like that...		draft
+S:ms6002:14:0:271	{choice}I guess{choice}Well...		draft

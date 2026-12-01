@@ -1,0 +1,374 @@
+id	english	fit	status
+S:ms0006:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms0006:0:1:58	{fast}Take Katsumi:{/fast} 		draft
+S:ms0006:0:1:76	-sama!{n}So you did come!!{n}		draft
+S:ms0006:0:1:116	{fast}Take Katsumi:{/fast} It seems we were in time, somehow...{n}		draft
+S:ms0006:0:1:153	For a while I truly thought all was lost...{n}		draft
+S:ms0006:0:1:194	{fast}Take Katsumi:{/fast} Some demons seem to remain, but so slight{n}an evil presence should be no hindrance.{n}		draft
+S:ms0006:0:1:263	{fast}Take Katsumi:{/fast} The angels will surely see to it.{n}		draft
+S:ms0006:0:1:349	{fast}Take Katsumi:{/fast} 		draft
+S:ms0006:0:1:367	-sama!{n}So you did come!!{n}		draft
+S:ms0006:0:1:407	{fast}Take Katsumi:{/fast} It seems we were in time, somehow...{n}For a while I truly thought all was lost...{n}		draft
+S:ms0006:0:1:481	{fast}Take Katsumi:{/fast} Look, up there...!{n}		draft
+S:ms0006:0:1:522	{fast}Take Katsumi:{/fast} At this very moment, the archangel Gabriel-sama{n}is about to descend upon this place!!{n}		draft
+S:ms0006:0:1:613	{alt}Unable to contain her excitement, her face flushed, Take Katsumi had{n}no sooner said so than she knelt where she stood and began to pray.{n}		draft
+S:ms0006:0:1:719	Overhead, a dazzling light had begun to appear at the ceiling,{n}slowly spreading, and now descending.{n}		draft
+S:ms0006:0:1:817	So dazzling was it that 		draft
+S:ms0006:0:1:845	 could not help closing both eyes...{n}		draft
+S:ms0006:0:1:905	{alt}Eyes slowly opening again...{n}		draft
+S:ms0006:0:1:936	The piercing light of a moment before had faded, and in the middle{n}of the great hall stood the archangel Gabriel.{n}		draft
+S:ms0006:0:1:1026	Take Katsumi stayed on her knees, perfectly still.{n}		draft
+S:ms0006:0:1:1069	Gabriel held a hand over Take Katsumi's head and bade her be at ease.{n}		draft
+S:ms0006:0:1:1146	 then heard the archangel speak.{n}		draft
+S:ms0006:0:1:1167	The voice was clear as crystal, and yet strong.{n}		draft
+S:ms0006:0:1:1210	{fast}Gabriel:{/fast} Valiant one...		draft
+S:ms0006:0:1:1238	 and you who are lost...		draft
+S:ms0006:0:1:1256	 I shall answer your doubts.{n}		draft
+S:ms0006:0:1:1313	{choice}Myself{choice}		draft
+S:ms0006:0:1:1331	 herself{choice}Bael himself		draft
+S:ms0006:0:1:1410	 herself{choice}Bael himself		draft
+S:ms0006:0:1:1469	{fast}Gabriel:{/fast} Now that I have answered two questions,{n}the one thing left for me to answer concerns Bael...{n}		draft
+S:ms0006:0:1:1573	{fast}Gabriel:{/fast} Now that I have answered two questions,{n}the one thing left for me to answer concerns 		draft
+S:ms0006:0:1:1643	...{n}		draft
+S:ms0006:0:1:1689	{choice}Myself{choice}Bael himself		draft
+S:ms0006:0:1:1750	{fast}Gabriel:{/fast} Now that I have answered two questions,{n}the one thing left for me to answer concerns you yourself...{n}		draft
+S:ms0006:0:1:1868	{choice}Myself{choice}		draft
+S:ms0006:0:1:1886	 herself		draft
+S:ms0006:0:1:1935	{/alt}> What will you ask about yourself?{n}		draft
+S:ms0006:0:1:1978	{choice}Am I the Messiah?{choice}What is my mission?{choice}Am I a god reborn too?		draft
+S:ms0006:0:1:2052	{fast}Gabriel:{/fast} You now bear the mark...		draft
+S:ms0006:0:1:2096	 But you are not the Messiah.{n}		draft
+S:ms0006:0:1:2123	{fast}Gabriel:{/fast} You are the one who tills the soil{n}before the Messiah is sent down to it.{n}		draft
+S:ms0006:0:1:2201	{fast}Gabriel:{/fast} You...{n}		draft
+S:ms0006:0:1:2230	are bound to Bael and to Ishtar by a deep karma.{n}		draft
+S:ms0006:0:1:2283	{fast}Gabriel:{/fast} In this life you must find some resolution to that karma.{n}		draft
+S:ms0006:0:1:2364	{fast}Gabriel:{/fast} And...{n}		draft
+S:ms0006:0:1:2393	{fast}Gabriel:{/fast} When you have spent all your strength and stand face to face{n}with Bael, then, and only then, will the answer come.{n}		draft
+S:ms0006:0:1:2488	{fast}Gabriel:{/fast} You were once a hunter god who slew a dragon god in Babylonia.{n}You have since been born several times in this eastern land of the gods,{n}and each time you have slain a dragon and won a goddess...{n}		draft
+S:ms0006:0:1:2643	{/alt}> What will you ask about 		draft
+S:ms0006:0:1:2653	?{n}		draft
+S:ms0006:0:1:2692	{choice}Is she really a demon?{choice}What is she to me?{choice}Will she come back to life?		draft
+S:ms0006:0:1:2774	{fast}Gabriel:{/fast} Long ago... Babylonia was the city of the goddess Ishtar.{n}		draft
+S:ms0006:0:1:2841	{fast}Gabriel:{/fast} Much blood was shed for Ishtar...{n}		draft
+S:ms0006:0:1:2894	and the goddess went down the road to insatiable greed.{n}		draft
+S:ms0006:0:1:2939	{fast}Gabriel:{/fast} We...{n}		draft
+S:ms0006:0:1:2966	came at last to war with that goddess, and overthrew the wanton one.{n}		draft
+S:ms0006:0:1:3029	{fast}Gabriel:{/fast} The Almighty Father tore her soul apart...{n}and cast the lustful part down into Hell, as Astarte.{n}		draft
+S:ms0006:0:1:3119	{fast}Gabriel:{/fast} The goddess's motherly heart dwells in every woman,{n}and showed itself in the Holy Mother Mary as well.{n}		draft
+S:ms0006:0:1:3208	{fast}Gabriel:{/fast} The one you love is the showing forth of that good part...{n}but by Bael's hand her soul has been defiled with blood, and the white lily{n}is now smeared with the filth of fear and hatred.{n}		draft
+S:ms0006:0:1:3344	{fast}Gabriel:{/fast} You are a soul that was once offered up to the goddess Ishtar.{n}		draft
+S:ms0006:0:1:3411	{fast}Gabriel:{/fast} Ishtar loves as a mother, yet she is a jealous goddess of lust.{n}In the Babylonia of the far past, you were a hunter god{n}caught in the goddess's insatiable craving.{n}		draft
+S:ms0006:0:1:3572	{fast}Gabriel:{/fast} For the goddess you slew the dragon god and made her yours,{n}and were made hers in turn.{n}		draft
+S:ms0006:0:1:3670	{fast}Gabriel:{/fast} That goddess is the one you love.{n}		draft
+S:ms0006:0:1:3726	{fast}Gabriel:{/fast} The one you love is not yet dead.{n}Her soul remains in the flesh, and still surely breathes.{n}		draft
+S:ms0006:0:1:3818	{fast}Gabriel:{/fast} This is the working of a life that is not human...{n}		draft
+S:ms0006:0:1:3867	{fast}Gabriel:{/fast} Because Bael offers many sacrifices of blood each day,{n}that power knows no waning.{n}		draft
+S:ms0006:0:1:3948	{fast}Gabriel:{/fast} Rather, it grows.{n}		draft
+S:ms0006:0:1:3989	{fast}Gabriel:{/fast} If only her body is gathered, she will easily come back to life.{n}		draft
+S:ms0006:0:1:4054	{fast}Gabriel:{/fast} But the source of that power is steeped in fear and hatred.{n}		draft
+S:ms0006:0:1:4115	Her heart may no longer be that of the 		draft
+S:ms0006:0:1:4137	 you once knew.{n}		draft
+S:ms0006:0:1:4188	{/alt}> What will you ask about Bael?{n}		draft
+S:ms0006:0:1:4233	{choice}What is Bael?{choice}		draft
+S:ms0006:0:1:4257	 and Bael: what ties them?{choice}Bael and I: what ties us?		draft
+S:ms0006:0:1:4309	{fast}Gabriel:{/fast} Bael is an old and mighty god, once called the god Baal.{n}		draft
+S:ms0006:0:1:4372	{fast}Gabriel:{/fast} The name Bael means "lord," and he was ever the enemy{n}of my Almighty Father.{n}		draft
+S:ms0006:0:1:4451	{fast}Gabriel:{/fast} Bael was reborn again and again...{n}		draft
+S:ms0006:0:1:4498	He held rites of blood, and in the end died by those rites himself.{n}		draft
+S:ms0006:0:1:4557	{fast}Gabriel:{/fast} Through those rites Bael grew stronger still,{n}and each time he rose again he craved new blood.{n}		draft
+S:ms0006:0:1:4638	{fast}Gabriel:{/fast} The Almighty Father and we angels went to war with Bael,{n}overthrew this evil god and destroyed him.{n}		draft
+S:ms0006:0:1:4728	{fast}Gabriel:{/fast} His evil soul was cut into many parts...{n}and cast down into Hell.{n}		draft
+S:ms0006:0:1:4808	{fast}Gabriel:{/fast} In Hell, Bael devoured those soul fragments, gained yet more{n}power, and appeared on earth once again.{n}		draft
+S:ms0006:0:1:4896	{fast}Gabriel:{/fast} Bael is the god Baal, who once ruled over Palestine.{n}		draft
+S:ms0006:0:1:4959	The one you love was the goddess Ishtar, wife of that god Baal.{n}		draft
+S:ms0006:0:1:5018	{fast}Gabriel:{/fast} Given many sacrifices, and bathed in the blood of Baal himself{n}each time he was reborn, Ishtar became ageless and deathless forever.{n}		draft
+S:ms0006:0:1:5132	{fast}Gabriel:{/fast} To break a bond with Ishtar in which he himself is the sacrifice,{n}		draft
+S:ms0006:0:1:5213	 was torn apart by him, and is kept alive on human blood.{n}		draft
+S:ms0006:0:1:5269	{fast}Gabriel:{/fast} You are an old soul, once offered up to Ishtar.{n}And... so too is Bael.{n}		draft
+S:ms0006:0:1:5357	{fast}Gabriel:{/fast} In both, one can find a wavelength of the same color.{n}		draft
+S:ms0006:0:1:5420	{fast}Gabriel:{/fast} You carry one of Bael's soul fragments hidden within you.{n}		draft
+S:ms0006:0:1:5479	{fast}Gabriel:{/fast} By that fragment's power, your fate was woven into this tale.{n}		draft
+S:ms0006:0:1:5556	{fast}Gabriel:{/fast} And should you lose your life, the fragment will draw your soul{n}down to Bael, become one with him, and make that demon lord mightier still.{n}		draft
+S:ms0006:0:1:5685	{fast}Gabriel:{/fast} This is all that I can do...{n}		draft
+S:ms0006:0:1:5732	{fast}Gabriel:{/fast} The rest is up to you...{n}		draft
+S:ms0006:0:1:5771	The path you should take, you must find for yourself.{n}		draft
+S:ms0006:0:1:5824	{fast}Gabriel:{/fast} The Almighty Father...{n}		draft
+S:ms0006:0:1:5859	and we angels as well...{n}		draft
+S:ms0006:0:1:5878	can now do nothing but watch over you.{n}		draft
+S:ms0006:0:1:5913	{fast}Gabriel:{/fast} Now, go.{n}		draft
+S:ms0006:0:1:5952	Now that the Goshiki Fudo are restored, every barrier in Tokyo is void.{n}		draft
+S:ms0006:0:1:6007	{fast}Gabriel:{/fast} Now you will be able to enter Bael's Castle.{n}		draft
+S:ms0006:0:1:6062	{fast}Gabriel:{/fast} From now on I must keep pouring out all my power{n}to restore Shibuya's holy barrier and to maintain it.{n}		draft
+S:ms0006:0:1:6168	{fast}Gabriel:{/fast} Henceforth I shall be able to reach you only through Take Katsumi.{n}		draft
+S:ms0006:0:1:6247	{fast}Gabriel:{/fast} So great is the power of the Goshiki Fudo.{n}		draft
+S:ms0006:0:1:6313	{alt}Gabriel goes on pouring out power to maintain the barrier...{n}		draft
+S:ms0006:0:2:0	{fast}Investigator:{/fast} What does Bael mean to do with Ishtar...?{n}		draft
+S:ms0006:0:2:51	We have conducted our own inquiry into this question.{n}		draft
+S:ms0006:0:2:100	{fast}Investigator:{/fast} As a result...{n}		draft
+S:ms0006:0:2:127	{fast}Investigator:{/fast} Bael means to revive Ishtar, draw out the goddess's{n}sexual power, and make his hold over Tokyo unshakable.{n}		draft
+S:ms0006:0:2:247	{fast}Investigator:{/fast} If Ishtar is revived, Tokyo will rise again as New Babylon{n}and reign as the imperial capital of demons.{n}		draft
+S:ms0006:0:3:0	{fast}Investigator:{/fast} Why did Bael kill Ishtar once already...?{n}We have conducted our own inquiry into this question.{n}		draft
+S:ms0006:0:3:102	{fast}Investigator:{/fast} As a result...{n}		draft
+S:ms0006:0:3:129	{fast}Investigator:{/fast} It seems the reborn Ishtar had a heart{n}that was not to Bael's liking.{n}		draft
+S:ms0006:0:3:198	{fast}Investigator:{/fast} What follows is conjecture...{n}		draft
+S:ms0006:0:3:231	We think he may intend to wipe that heart away through death,{n}and then to revive her as his obedient wife.{n}		draft
+S:ms0006:0:4:0	{fast}Investigator:{/fast} Vast numbers of sacrifices are being sent to Bael's new base.{n}		draft
+S:ms0006:0:4:69	{fast}Investigator:{/fast} This is plain from the gap between Shinjuku's present{n}population and the food brought in. Where the food falls short,{n}we believe the young men and women sent to Shinjuku are being bled.{n}		draft
+S:ms0006:0:4:211	{fast}Investigator:{/fast} The number cannot be fewer than 300 a month.{n}		draft
+S:ms0006:0:5:0	{fast}Investigator:{/fast} Several things we have observed suggest that Bael{n}deliberately entrusted Ishtar's body to his rivals among the demons.{n}		draft
+S:ms0006:0:5:110	{fast}Investigator:{/fast} What this means...{n}		draft
+S:ms0006:0:5:147	The particulars are still under investigation.{n}		draft
+S:ms0006:0:6:0	{fast}Investigator:{/fast} A demon lord of Bael's rank will, in most cases,{n}have soul fragments of himself reborn at the same time as he is.{n}		draft
+S:ms0006:0:6:79	{fast}Investigator:{/fast} We believe demons such as Adonis and Baal Hadad{n}are probably soul fragments of Bael.{n}		draft
+S:ms0006:0:6:171	{fast}Investigator:{/fast} And yet you defeat those fragments one after another.{n}		draft
+S:ms0006:0:6:220	{fast}Investigator:{/fast} One would normally expect Bael's power to weaken, then.{n}But that does not seem to be so.{n}		draft
+S:ms0006:0:6:314	{fast}Investigator:{/fast} We have confirmed that, strangely, Bael's power has grown{n}each time you have defeated one of his fragments.{n}		draft
+S:ms0006:0:6:408	{fast}Investigator:{/fast} The precise mechanism is still being studied and analyzed.{n}		draft
+S:ms0006:0:7:0	{fast}Investigator:{/fast} Not only the demon lord Bael...{n}His wife Ishtar, too: our inquiry has established that two people{n}have been reborn in this age as soul fragments of her.{n}		draft
+S:ms0006:0:7:123	{fast}Investigator:{/fast} One is 		draft
+S:ms0006:0:7:147	...{n}		draft
+S:ms0006:0:7:160	{fast}Investigator:{/fast} As for the other, we know that she exists...{n}but we have been quite unable to find the girl.{n}		draft
+S:ms0006:0:8:0	{fast}Investigator:{/fast} Bael, it seems, was originally worshipped{n}among the Philistines as a god called Baal.{n}		draft
+S:ms0006:0:8:81	{fast}Investigator:{/fast} By his nature, I might add, he is of the Holy King kind...{n}		draft
+S:ms0006:0:8:132	{fast}Investigator:{/fast} That is, for a set term he ruled as king and god,{n}the husband of the goddess Ishtar; then a priest slew him with a knife,{n}and his atoning blood saved the people and gave the world new vigor.{n}		draft
+S:ms0006:0:8:313	{fast}Investigator:{/fast} It is a religious system very like the customs{n}of the Aztecs and Maya, or of the ancient Celts.{n}		draft
+S:ms0006:0:8:409	{fast}Investigator:{/fast} It is also held that this Holy King is always reborn,{n}and comes into the world as the next Holy King.{n}		draft
+S:ms0006:0:8:488	{fast}Investigator:{/fast} We intend to go on with our own inquiry into this matter.{n}		draft
+S:ms0006:0:9:0	{fast}Investigator:{/fast} Baal, it seems, was a god of fertility connected with rain.{n}		draft
+S:ms0006:0:9:59	{fast}Investigator:{/fast} And his father is a strange god in the shape of a fish,{n}called Dagon.{n}		draft
+S:ms0006:0:9:128	{fast}Investigator:{/fast} Here too, it seems, the fish was thought to stand{n}as a symbol of fruitfulness.{n}		draft
+S:ms0006:0:10:6	{fast}Investigator:{/fast} I cannot speak of my findings here.{n}If you wish to know them, please come to my own room later.{n}		draft
+S:ms0006:0:10:108	{fast}Investigator:{/fast} I cannot leave my post, but I shall leave word{n}with my subordinate. Please hear it from him...{n}		draft
+S:ms0006:0:10:196	{fast}Investigator:{/fast} My room is the northernmost in the east wing of 2F.{n}		draft
+S:ms0006:0:10:255	{fast}Investigator:{/fast} Have you heard my findings?{n}		draft
+S:ms0006:0:10:342	I see.{n}If you wish to hear them, please go to my room.{n}		draft
+S:ms0006:0:10:406	{fast}Investigator:{/fast} I have left word with my subordinate to tell you{n}everything when you come.{n}		draft
+S:ms0006:0:10:486	{fast}Investigator:{/fast} Then do you need to hear them once more?{n}		draft
+S:ms0006:0:10:583	I see.{n}Then I have nothing else to tell you for the present.{n}		draft
+S:ms0006:0:11:22	{fast}Angel:{/fast} 		draft
+S:ms0006:0:11:42	By Gabriel-sama's power, Shibuya is once again a holy land{n}of the chosen, guarded by the holy barrier.{n}		draft
+S:ms0006:0:11:128	{fast}Angel:{/fast} All is safe now.{n}		draft
+S:ms0006:0:11:168	{fast}Angel:{/fast} Please, lend us your strength, 		draft
+S:ms0006:0:11:210	-sama!{n}At this rate the holy land of Shibuya will fall into the demons' hands!!{n}		draft
+S:ms0006:0:11:274	{fast}Angel:{/fast} Tokyo is being violated and defiled by demons.{n}		draft
+S:ms0006:0:11:323	We were sent by God to lead this Tokyo onto the true path.{n}		draft
+S:ms0006:0:11:377	Go and meet our little flower, Take Katsumi.{n}		draft
+S:ms0006:0:11:420	{fast}Angel:{/fast} She is one chosen by God...{n}		draft
+S:ms0006:0:11:457	One of the saints who guard the holy land of Shibuya{n}and clear the path the savior must walk.{n}		draft
+S:ms0006:0:12:22	{fast}Angel:{/fast} 		draft
+S:ms0006:0:12:42	Now that Gabriel-sama has descended, there is nothing more to fear.{n}		draft
+S:ms0006:0:12:101	{fast}Angel:{/fast} Shibuya is out of danger.{n}		draft
+S:ms0006:0:12:149	Weak demons, we can deal with ourselves.{n}		draft
+S:ms0006:0:12:190	{fast}Angel:{/fast} But the demon that holds the top floor is beyond even us.{n}		draft
+S:ms0006:0:12:253	{fast}Angel:{/fast} Valiant one...{n}Will you not use your strength and defeat the demons?{n}		draft
+S:ms0006:0:12:321	{fast}Angel:{/fast} At this rate, Shibuya will be destroyed at the demons' hands.{n}		draft
+S:ms0006:0:12:390	Tokyo is being violated and defiled by demons.{n}		draft
+S:ms0006:0:12:429	We were sent by God to lead this Tokyo onto the true path.{n}		draft
+S:ms0006:0:12:483	Have you met Take Katsumi yet?{n}		draft
+S:ms0006:0:12:518	{fast}Angel:{/fast} She is in the great hall on the top floor.{n}		draft
+S:ms0006:0:12:563	{fast}Angel:{/fast} Meeting her will, I think, prove most worthwhile for you too.{n}		draft
+S:ms0006:0:13:35	{fast}Take Katsumi:{/fast} 		draft
+S:ms0006:0:13:92	{fast}Take Katsumi:{/fast} Someone must have restored the Goshiki Fudo.{n}		draft
+S:ms0006:0:13:155	{fast}Take Katsumi:{/fast} With the Goshiki Fudo at work, every barrier in Tokyo{n}was made void, and so demons could break in even here in Shibuya.{n}		draft
+S:ms0006:0:13:261	{fast}Take Katsumi:{/fast} However...{n}		draft
+S:ms0006:0:13:284	{fast}Take Katsumi:{/fast} that should mean the barrier of Bael's Castle{n}in Shinjuku has been made void as well...{n}		draft
+S:ms0006:0:13:351	{fast}Take Katsumi:{/fast} We shall need the state of Bael's Castle looked into at once.{n}		draft
+S:ms0006:0:13:415	{fast}Take Katsumi:{/fast} Since the archangel Gabriel-sama descended here,{n}Shibuya's holy barrier has regained its proper working.{n}		draft
+S:ms0006:0:13:529	{fast}Take Katsumi:{/fast} As long as Gabriel-sama keeps pouring power into it...{n}		draft
+S:ms0006:0:13:584	in other words, until Gabriel-sama leaves this place, the barrier holds.{n}		draft
+S:ms0006:0:13:654	{fast}Take Katsumi:{/fast} According to what the investigators have learned,{n}the barrier of Bael's Castle in Shinjuku has vanished like ours,{n}and it can now be entered from outside...{n}		draft
+S:ms0006:0:13:770	{fast}Take Katsumi:{/fast} What is puzzling is that, by every sign,{n}nothing at all is being done to restore that barrier.{n}		draft
+S:ms0006:0:13:854	{fast}Take Katsumi:{/fast} To restore the barrier of Bael's Castle and maintain it{n}would take demons with power equal to Gabriel-sama's,{n}at least five times as many as here in Shibuya.{n}		draft
+S:ms0006:0:13:978	{fast}Take Katsumi:{/fast} Seen in that light it may not be puzzling at all, and yet{n}I cannot help feeling that Bael is trying to draw someone to him.{n}		draft
+S:ms0006:0:13:1104	{fast}Take Katsumi:{/fast} And... that someone is, most likely,		draft
+S:ms0006:0:13:1153	you, I believe.{n}		draft
+S:ms0006:0:13:1178	{fast}Take Katsumi:{/fast} ...A great battle that will decide{n}the fate of Tokyo is about to begin.{n}		draft
+S:ms0006:0:13:1250	{fast}Take Katsumi:{/fast} 		draft
+S:ms0006:0:13:1268	-san...		draft
+S:ms0006:0:13:1278	 I believe in you.{n}		draft
+S:ms0006:0:13:1311	{fast}Take Katsumi:{/fast} And I pray that you will see this great cause{n}through, and come to no harm.{n}		draft
+S:ms0006:0:13:1387	{fast}Take Katsumi:{/fast} As for information, please ask the investigators directly.{n}		draft
+S:ms0006:0:13:1446	They are in the hall across the way.{n}		draft
+S:ms0006:0:13:1481	{fast}Take Katsumi:{/fast} They can explain it in far more detail than I could.{n}		draft
+S:ms0006:0:13:1564	-san, I presume...?{n}I have been waiting for you to come.{n}		draft
+S:ms0006:0:13:1636	{fast}Take Katsumi:{/fast} You are someone who thinks as we do...{n}		draft
+S:ms0006:0:13:1683	I believe that you will understand our ideas and work with us.{n}		draft
+S:ms0006:0:13:1742	{fast}Take Katsumi:{/fast} What matters most at present is nothing other{n}than saving the people from the demons.{n}		draft
+S:ms0006:0:13:1812	{fast}Take Katsumi:{/fast} You are a clever person, so I shall be frank with you.{n}		draft
+S:ms0006:0:13:1877	{fast}Take Katsumi:{/fast} I do not suppose that you will join our side{n}as someone who thinks as we do.{n}		draft
+S:ms0006:0:13:1965	{fast}Take Katsumi:{/fast} I grant that our views differ in many ways.{n}		draft
+S:ms0006:0:13:2020	{fast}Take Katsumi:{/fast} But is not the present need{n}to save the people from the demons?{n}		draft
+S:ms0006:0:13:2088	{fast}Take Katsumi:{/fast} For that, our strength still falls far short.{n}		draft
+S:ms0006:0:13:2141	{fast}Take Katsumi:{/fast} We have only just raised a barrier over Shibuya{n}and begun to gather our strength.{n}		draft
+S:ms0006:0:13:2218	{fast}Take Katsumi:{/fast} And yet...{n}		draft
+S:ms0006:0:13:2243	{fast}Take Katsumi:{/fast} I believe that you and yours can defeat Bael in our place,{n}and be the forerunners who free Tokyo... Japan...{n}and then the world from the demons.{n}		draft
+S:ms0006:0:13:2371	{fast}Take Katsumi:{/fast} We shall give you all the information we can{n}toward the overthrow of Bael.{n}		draft
+S:ms0006:0:13:2448	{fast}Take Katsumi:{/fast} For now, giving you information and entrusting you{n}with powerful weapons is about all that we can do...{n}		draft
+S:ms0006:0:13:2531	{fast}Take Katsumi:{/fast} What do you say...?		draft
+S:ms0006:0:13:2557	 Will you do this for us?{n}		draft
+S:ms0006:0:13:2620	{fast}Take Katsumi:{/fast} Thank you...{n}		draft
+S:ms0006:0:13:2643	{fast}Take Katsumi:{/fast} Then for information, please ask the investigators directly.{n}		draft
+S:ms0006:0:13:2704	They are in the hall across the way.{n}		draft
+S:ms0006:0:13:2739	{fast}Take Katsumi:{/fast} They can explain it in far more detail than I could.{n}		draft
+S:ms0006:0:13:2812	{fast}Take Katsumi:{/fast} 		draft
+S:ms0006:0:13:2830	-san...		draft
+S:ms0006:0:13:2840	 I believe in you.{n}		draft
+S:ms0006:0:13:2869	{fast}Take Katsumi:{/fast} And I pray that you will see this great cause{n}through, and come to no harm.{n}		draft
+S:ms0006:0:13:2939	{fast}Take Katsumi:{/fast} I see... That is a pity...{n}		draft
+S:ms0006:0:13:2976	{fast}Take Katsumi:{/fast} But I believe in you.{n}I believe you will surely come to see the right path to take...{n}		draft
+S:ms0006:0:13:3078	{fast}Take Katsumi:{/fast} To help you judge... even though you do not agree,{n}we shall give you the information we have gathered about Bael.{n}		draft
+S:ms0006:0:13:3184	{fast}Take Katsumi:{/fast} As for information, please ask the investigators directly.{n}		draft
+S:ms0006:0:13:3241	They are in the hall across the way.{n}		draft
+S:ms0006:0:13:3276	{fast}Take Katsumi:{/fast} They can explain it in far more detail than I could.{n}		draft
+S:ms0006:0:13:3349	{fast}Take Katsumi:{/fast} 		draft
+S:ms0006:0:13:3367	-san...		draft
+S:ms0006:0:13:3377	 I believe in you.{n}		draft
+S:ms0006:0:14:22	{fast}Young Man:{/fast} God is the light within us.{n}		draft
+S:ms0006:0:14:61	{fast}Young Man:{/fast} Even if we fall with our work half done, if we die{n}holding that light, our souls simply return to God's side.{n}		draft
+S:ms0006:0:14:159	{fast}Young Man:{/fast} What we should fear is to defile the light within us{n}for passing gain or to save our lives, and so be cut off from God's love.{n}		draft
+S:ms0006:0:15:40	{fast}Angel:{/fast} O... Lord! 		draft
+S:ms0006:0:15:68	Save us, we pray...!!{n}		draft
+S:ms0006:0:15:119	{fast}Angel:{/fast} When I think of Phanuel-sama's grief and suffering...{n}		draft
+S:ms0006:0:15:174	I feel as if my heart would break.{n}		draft
+S:ms0006:0:15:209	{fast}Angel:{/fast} And...{n}		draft
+S:ms0006:0:15:232	{fast}Angel:{/fast} the one who had the power to save, yet left Phanuel-sama to die...{n}		draft
+S:ms0006:0:15:295	: that is the human's name.{n}		draft
+S:ms0006:0:15:314	{fast}Angel:{/fast} That human can never be forgiven...!!{n}		draft
+S:ms0006:0:15:365	{fast}Angel:{/fast} Prepare yourself!!{n}		draft
+S:ms0006:0:15:462	{fast}Angel:{/fast} This is a holy land, guarded by a holy barrier...{n}		draft
+S:ms0006:0:15:505	{fast}Angel:{/fast} Only the chosen... only those whom God loves may come here.{n}		draft
+S:ms0006:0:16:22	{fast}Woman:{/fast} 		draft
+S:ms0006:0:16:42	O... Lord! 		draft
+S:ms0006:0:16:60	Save us, we pray...!!{n}		draft
+S:ms0006:0:16:94	A pure soul is offered up to the Lord.{n}...That is what daily prayer is.{n}		draft
+S:ms0006:0:16:148	{fast}Woman:{/fast} Only the call of such pure souls can touch the Lord's will{n}and make it manifest in this world.{n}		draft
+S:ms0006:0:17:22	{fast}Man:{/fast} 		draft
+S:ms0006:0:17:42	The Lord will never forsake us.{n}This is a trial the Lord has given us!!{n}		draft
+S:ms0006:0:17:113	When our hearts truly become one and call upon the Lord,{n}He will surely send the Messiah and sweep from the earth{n}the demons and the wicked who side with them.{n}		draft
+S:ms0006:0:18:22	{fast}Woman:{/fast} 		draft
+S:ms0006:0:18:42	To think that demons would come even to this holy place...{n}		draft
+S:ms0006:0:18:75	O God! 		draft
+S:ms0006:0:18:91	Protect us, we pray...!!{n}		draft
+S:ms0006:0:18:129	The end came in this form for one reason only: people wished it so.{n}		draft
+S:ms0006:0:18:190	{fast}Woman:{/fast} People have poured their desires into nothing but money and lust,{n}into ruling others and seeking power.{n}		draft
+S:ms0006:0:18:284	{fast}Woman:{/fast} Such outpourings of the heart are no different{n}from hymns offered up to demons...{n}		draft
+S:ms0006:0:18:349	{fast}Woman:{/fast} Modern people, captives of material desire,{n}were as good as captives of the demons.{n}		draft
+S:ms0006:0:18:420	{fast}Woman:{/fast} And at last came the age in which the demons take everything.{n}		draft
+S:ms0006:0:19:35	{fast}Young Man:{/fast} Can desire be called a necessary evil of living?{n}		draft
+S:ms0006:0:19:92	{fast}Young Man:{/fast} Of course, even we believers carry all kinds of desire within us.{n}		draft
+S:ms0006:0:19:163	{fast}Young Man:{/fast} But we keep it under control.{n}		draft
+S:ms0006:0:19:204	{fast}Young Man:{/fast} The people outside Shibuya do not control such desires.{n}They simply let their hearts sink as they will.{n}		draft
+S:ms0006:0:19:296	{fast}Young Man:{/fast} And that is the slope that slides down to the way of the demons.{n}		draft
+S:ms0006:0:20:35	{fast}Boy:{/fast} 		draft
+S:ms0006:0:20:57	They say this place is guarded by God's power again,{n}because Gabriel-sama came down.{n}		draft
+S:ms0006:0:20:124	{fast}Boy:{/fast} We're the chosen people.{n}No way demons could ever beat us.{n}		draft
+S:ms0006:0:20:191	Are you one of the chosen people too, mister?{n}You look a bit grubby for that...{n}		draft
+S:ms0006:0:21:22	{fast}Young Man:{/fast} We are far too weak to face the demons{n}with real force and win.{n}		draft
+S:ms0006:0:21:103	{fast}Young Man:{/fast} That is why we need a warrior with a heart like yours.{n}Please, fight for us all.{n}		draft
+S:ms0006:0:22:35	{fast}Little Girl:{/fast} Everyone says the people outside are heartless{n}and only copy the outward forms, but...{n}		draft
+S:ms0006:0:22:108	{fast}Little Girl:{/fast} I think we ought to hold out a helping hand{n}to any human being at all.{n}		draft
+S:ms0006:0:23:22	{fast}Young Man:{/fast} 		draft
+S:ms0006:0:23:42	What is this... Demons, setting foot in this place...{n}		draft
+S:ms0006:0:23:83	Has God forsaken us...?!{n}		draft
+S:ms0006:0:23:115	Like John the Baptist, you are fated to go before{n}and clear the way for the true Messiah.{n}		draft
+S:ms0006:0:23:203	{fast}Young Man:{/fast} Like John's, your head may be asked for by Salome...{n}and set before King Herod.{n}		draft
+S:ms0006:0:23:303	{fast}Young Man:{/fast} But your pure deeds will be the first step{n}on the road to the world's salvation.{n}		draft
+S:ms0006:0:24:44	{fast}Woman:{/fast} 		draft
+S:ms0006:0:24:64	Is it true that the holy barrier has vanished!?{n}		draft
+S:ms0006:0:24:109	{fast}Woman:{/fast} O God!{n}		draft
+S:ms0006:0:24:134	Protect us, I pray... and protect this child!!{n}		draft
+S:ms0006:0:24:177	{fast}Boy:{/fast} Mommy, I'm scared...{n}		draft
+S:ms0006:0:24:213	Do you know the story of John and Salome?{n}		draft
+S:ms0006:0:24:290	You are the very one who bears the role of John the Baptist.{n}		draft
+S:ms0006:0:24:343	{fast}Woman:{/fast} King Herod, that is, is Bael.{n}		draft
+S:ms0006:0:24:380	And Ishtar is Salome herself, who cast off the seven veils{n}before the king her father and danced with her body bared.{n}		draft
+S:ms0006:0:24:478	{fast}Woman:{/fast} The enemy will send a Salome to your side. Be on your guard.{n}		draft
+S:ms0006:0:24:543	{fast}Boy:{/fast} Be careful, mister!{n}		draft
+S:ms0006:0:24:587	{fast}Woman:{/fast} By John I mean John the Baptist.{n}He appeared as the forerunner, before the Lord Jesus appeared as the Christ.{n}		draft
+S:ms0006:0:24:703	{fast}Woman:{/fast} He was active as a teacher of the Essenes, a Jewish sect.{n}In those days the Essenes seem to have had a part in the great war{n}between the demons and God.{n}		draft
+S:ms0006:0:24:819	{fast}Woman:{/fast} They knew that the savior would appear,{n}and it was they who prepared for the coming of Jesus.{n}		draft
+S:ms0006:0:24:915	{fast}Woman:{/fast} Would you like to know more about the Essenes?{n}		draft
+S:ms0006:0:24:1000	{fast}Woman:{/fast} Well, then. 		draft
+S:ms0006:0:24:1019	{fast}Woman:{/fast} John acted according to the Essenes' plan: he baptized Jesus{n}in the Sea of Galilee, and made him the Christ, the savior.{n}		draft
+S:ms0006:0:24:1133	{fast}Woman:{/fast} With his many disciples, John chose to follow the Lord Jesus.{n}John and the Lord Jesus are said to have been kin,{n}so the Lord himself was probably an Essene.{n}		draft
+S:ms0006:0:24:1294	{fast}Woman:{/fast} Not only that: the Holy Mother Mary and Joseph the carpenter,{n}the Lord Jesus's father in name, were Essenes as well.{n}		draft
+S:ms0006:0:24:1392	{fast}Woman:{/fast} Like those Essenes of old, we of the Messian Church fight{n}the demons and prepare for the coming of a new savior.{n}		draft
+S:ms0006:0:24:1508	{fast}Woman:{/fast} 		draft
+S:ms0006:0:24:1518	Would you like to know about John and Salome?{n}		draft
+S:ms0006:0:24:1593	{fast}Woman:{/fast} As his mother Elizabeth was martyred, so John was martyred too.{n}John the Baptist was killed by Herod, the worldly king of Judea.{n}		draft
+S:ms0006:0:24:1725	{fast}Woman:{/fast} This Herod was the son of the Herod who slaughtered every infant{n}around Bethlehem when the Lord was born.{n}And he also lent a hand in the Lord's crucifixion: a tool of the demons.{n}		draft
+S:ms0006:0:24:1862	{fast}Woman:{/fast} A loathsome tale is told of this blood-stained family.{n}Herod's daughter Salome was in love with John, and when he refused her{n}she wanted to make him hers at any cost.{n}		draft
+S:ms0006:0:24:2017	{fast}Woman:{/fast} So she danced the Dance of the Seven Veils before her father.{n}In it the dancer sheds seven veils one by one until she is all but naked:{n}an obscene and wanton thing.{n}		draft
+S:ms0006:0:24:2190	{fast}Woman:{/fast} Of all things, she danced that before her own father,{n}and asked for John's head as her reward.{n}		draft
+S:ms0006:0:24:2278	{fast}Woman:{/fast} John was beheaded, and his head was brought to Salome.{n}Can such a thing be called love?{n}		draft
+S:ms0006:0:25:22	{fast}Investigator:{/fast} 		draft
+S:ms0006:0:25:44	Ohh... What a thing to happen...!{n}Demons, in this place...!{n}		draft
+S:ms0006:0:25:88	By Katsumi-sama's order, we carry out inquiries of many kinds.{n}		draft
+S:ms0006:0:25:142	I have been expecting you.{n}My superior has told me about you.{n}		draft
+S:ms0006:0:25:194	{fast}Investigator:{/fast} Then let me tell you at once what our inquiry has found.{n}		draft
+S:ms0006:0:25:253	{fast}Investigator:{/fast} ...The fact is that Christ and Bael share a theme:{n}both save the world by sacrificing themselves.{n}		draft
+S:ms0006:0:25:351	{fast}Investigator:{/fast} Before the Cross, women anointed Christ with fragrant oil.{n}But one who is to be king of the Jews must be anointed by the elders.{n}		draft
+S:ms0006:0:25:483	{fast}Investigator:{/fast} If that was the work of Mary Magdalene and other priestesses,{n}then Christ must have been meant for sacrifice from the very start.{n}		draft
+S:ms0006:0:25:607	{fast}Investigator:{/fast} For in ancient times there was such a thing as a Holy King,{n}which means a man offered up to a goddess.{n}		draft
+S:ms0006:0:25:699	{fast}Investigator:{/fast} For a set term... while he is in his prime, or for one{n}fixed year, he rules the land as the goddess's husband. When the term ends{n}or his strength fails, the Holy King is fated to be killed.{n}		draft
+S:ms0006:0:25:876	{fast}Investigator:{/fast} That Holy King had fragrant oil rubbed on his body{n}by the priestesses of the goddess.{n}		draft
+S:ms0006:0:25:949	{fast}Investigator:{/fast} The goddess's priestesses, as today's Ishtar Cult shows,{n}practiced sacred prostitution... To put it bluntly,{n}they were prostitutes, the same as Mary Magdalene.{n}		draft
+S:ms0006:0:25:1095	{fast}Investigator:{/fast} ...Ahem. This is awkward.{n}		draft
+S:ms0006:0:25:1134	{fast}Investigator:{/fast} Christ, the Messiah, is in truth a son of God{n}with the same nature as Bael...?{n}		draft
+S:ms0006:0:25:1211	{fast}Investigator:{/fast} The Messiah who is to save this world may in truth{n}be reborn as a god of the same line as Bael.{n}		draft
+S:ms0006:0:25:1305	{fast}Investigator:{/fast} Where on earth the truth lies...		draft
+S:ms0006:0:25:1345	 I have not the faintest idea.{n}		draft
+S:ms0006:0:25:1374	{fast}Investigator:{/fast} That is everything our inquiry has found.{n}We intend to keep pursuing this matter on our own.{n}		draft
+S:ms0006:0:25:1477	I have already told you everything my inquiry turned up.{n}Do you wish to hear it once more?{n}		draft
+S:ms0006:0:25:1595	{fast}Investigator:{/fast} ...I see.{n}Then let me tell it once more from the beginning.{n}		draft
+S:ms0006:0:25:1662	...I see.{n}Then I have nothing else to tell you for the present.{n}		draft
+S:ms0006:0:26:35	{fast}Young Man:{/fast} 		draft
+S:ms0006:0:26:55	With Gabriel-sama's descent, Shibuya's barrier{n}has returned to what it was.{n}		draft
+S:ms0006:0:26:126	{fast}Young Man:{/fast} ...But we still cannot take in refugees.{n}		draft
+S:ms0006:0:26:179	{fast}Young Man:{/fast} A barrier is weak against a flaw from within. However great{n}Gabriel-sama's power may be, we cannot let evil in.{n}		draft
+S:ms0006:0:26:304	The holy barrier that guards Shibuya is kept up by the holy{n}power of us believers who live here, and of the angels who have descended.{n}		draft
+S:ms0006:0:26:404	{fast}Young Man:{/fast} We cannot let in the refugees who crowd Ebisu and elsewhere,{n}because their souls, full of selfish desire, would break the holy barrier.{n}		draft
+S:ms0006:0:26:520	{fast}Young Man:{/fast} That is one more reason why only the chosen may enter here.{n}		draft
+S:ms0006:0:27:32	Perhaps it is you who are the Messiah.{n}		draft
+S:ms0006:0:27:77	{fast}Man:{/fast} 		draft
+S:ms0006:0:27:105	Within you I see the love of God shining...{n}		draft
+S:ms0006:0:27:149	But your heart is still lost...{n}and wanders somewhere that is not here...{n}		draft
+S:ms0006:0:27:202	But your heart seethes, craving power and carnal love.{n}		draft
+S:ms0006:0:27:251	{fast}Man:{/fast} Ah, I cannot bear to look at it...{n}		draft
+S:ms0006:0:27:307	Please, lend us your strength!!{n}		draft
+S:ms0006:0:27:344	We have no means of fighting demons like those!!{n}		draft
+S:ms0006:0:27:389	{fast}Man:{/fast} And Take Katsumi-sama is on the top floor.{n}Please, please, save Katsumi-sama at least!!{n}		draft
+S:ms0006:0:27:480	Take Katsumi-sama is a saint beyond any doubt.{n}Her pure soul, like a clear spring, heals multitudes{n}and gives people the light of love...{n}		draft
+S:ms0006:0:29:22	{fast}Young Man:{/fast} 		draft
+S:ms0006:0:29:42	Ahh...{n}Our strength is no match for the demons.{n}Please, save Shibuya with your power.{n}		draft
+S:ms0006:0:29:137	{fast}Young Man:{/fast} Please... I beg you!!{n}		draft
+S:ms0006:0:29:173	All I can do is trust in the Lord and pray...{n}		draft
+S:ms0006:0:29:216	{fast}Young Man:{/fast} But this prayer will surely be heard.{n}We are a people whom God loves.{n}		draft
+S:ms0006:0:30:22	{fast}Boy:{/fast} 		draft
+S:ms0006:0:30:44	I'm scared! I'm scared... God, help us!!{n}		draft
+S:ms0006:0:30:85	I prayed so much! Hurry up and save us!!{n}		draft
+S:ms0006:0:30:133	I never miss my prayers, not one day.{n}Because we're the chosen!{n}		draft
+S:ms0006:0:31:54	O Lord... I pray...{n}keep my child and me from the demons' hands...{n}		draft
+S:ms0006:0:31:111	{fast}Woman:{/fast} They say there are refugees in Ebisu who settled there{n}because they want to get in here.{n}		draft
+S:ms0006:0:31:188	{fast}Woman:{/fast} They imitate us, I am told...{n}and, foolishly, offer up prayers to God.{n}		draft
+S:ms0006:0:31:284	{fast}Woman:{/fast} It is truly deplorable.{n}To copy the outward form without a pure soul{n}is nothing but blasphemy against God...{n}		draft
+S:ms0006:0:32:35	{fast}Man:{/fast} 		draft
+S:ms0006:0:32:55	To think the barrier could be made void...{n}Could it be that the curse of the heathen images has come back...?{n}		draft
+S:ms0006:0:32:127	{fast}Man:{/fast} Even if that is so, we are safe now.{n}		draft
+S:ms0006:0:32:168	{fast}Man:{/fast} Our prayers were heard, and the archangel Gabriel-sama has descended.{n}		draft
+S:ms0006:0:32:240	Before Shibuya had its holy barrier, the investigators were sent{n}by the angels to look into some heathen idols... the Goshiki Fudo,{n}I think they were called.{n}		draft
+S:ms0006:0:32:362	{fast}Man:{/fast} The idols, it seems, carried a peculiar curse, and the finding{n}was that the curse kept the holy barrier from taking effect.{n}		draft
+S:ms0006:0:32:484	{fast}Man:{/fast} With much trouble the investigators found a way to lift the curse,{n}and so the barrier came to work as it should.{n}		draft
+S:ms0006:0:32:578	{fast}Man:{/fast} The investigators are able people, to be sure,{n}		draft
+S:ms0006:0:32:625	but Take Katsumi-sama, who leads them, is a truly great person.{n}		draft
+S:ms0006:0:34:50	{fast}Morax:{/fast} So you are 		draft
+S:ms0006:0:34:78	...{n}		draft
+S:ms0006:0:34:87	Turned into the angels' dog, and working for them. Deplorable.{n}		draft
+S:ms0006:0:34:138	{fast}Morax:{/fast} If this Shibuya falls, one thing that stands in our way is gone.{n}		draft
+S:ms0006:0:34:201	And if I defeat you, there goes another...{n}		draft
+S:ms0006:0:34:252	{fast}Morax:{/fast} I regret it, but you shall die here... Heh heh heh!!{n}		draft
+S:ms0006:0:34:383	{fast}Morax:{/fast} Gahh...!!{n}You... Truly... worthy of one who has struck down our comrades...{n}		draft
+S:ms0006:0:34:459	{fast}Morax:{/fast} But... defeating me... changes nothing...{n}		draft
+S:ms0006:0:34:508	{delay-on}The one who laughs last...!{n}		draft
+S:ms0006:0:37:40	{alt}The elevator has stopped at the top floor...{n}		draft
+S:ms0006:0:38:0	{alt}The elevator seems to have been destroyed...{n}		draft

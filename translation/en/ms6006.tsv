@@ -1,0 +1,91 @@
+id	english	fit	status
+S:ms6006:0:0:18	> Out of talking range.{n} Get closer to the one you want to talk to.{n}		draft
+S:ms6006:0:0:114	{choice}Attack{choice}Comfort the soul{choice}Give food		draft
+S:ms6006:2:0:20	{choice}Great{choice}Getting by{choice}I'm done for		draft
+S:ms6006:2:0:132	 passed on to peace!{n}		draft
+S:ms6006:2:0:156	{alt}Nothing happened!{n}{/alt}		draft
+S:ms6006:2:0:181	...		draft
+S:ms6006:2:0:203	...{n}		draft
+S:ms6006:2:1:23	{choice}Go ahead and eat{choice}No		draft
+S:ms6006:2:2:26	{choice}That's right{choice}That's not true		draft
+S:ms6006:2:2:80	 tried to flee, but couldn't!{n}{/alt}		draft
+S:ms6006:2:2:118	Ngh!{n}		draft
+S:ms6006:2:2:188	 passed on to peace!{n}		draft
+S:ms6006:2:2:212	{alt}Nothing happened!{n}{/alt}		draft
+S:ms6006:3:0:9	Gone mad!{n}		draft
+S:ms6006:3:2:18	 is stunned!{n}		draft
+S:ms6006:3:2:45	{choice}Attack{choice}Call out		draft
+S:ms6006:3:4:15	...)		draft
+S:ms6006:3:6:195	...{n}		draft
+S:ms6006:3:6:221	 passed on in peace{n}		draft
+S:ms6006:3:6:235	But nothing happened{n}		draft
+S:ms6006:9:0:36	 passed on to peace!{n}		draft
+S:ms6006:9:3:17	{choice}Accept{choice}No, thanks		draft
+S:ms6006:9:6:16	 had nothing, but{n}pretended to hand over food{n}and suddenly{n}		draft
+S:ms6006:9:6:69	 got punched!{n}		draft
+S:ms6006:9:6:94	 held out some food!{n}		draft
+S:ms6006:9:10:17	Gone mad!{n}		draft
+S:ms6006:9:11:17	{choice}Devil Buster{choice}A drifter{choice}Ignore{choice}Flaunt my name		draft
+S:ms6006:13:7:37	{choice}Laugh{choice}Leave{choice}Wipe it off		draft
+S:ms6006:13:9:13	 attacked from behind!{n}		draft
+S:ms6006:13:10:20	 is wiping 		draft
+S:ms6006:13:10:28	's{n}		draft
+S:ms6006:13:10:56	{choice}Keep wiping{choice}Stop		draft
+S:ms6006:13:11:28	{choice}Keep going{choice}Stop		draft
+S:ms6006:13:15:52	 came closer{n}		draft
+S:ms6006:13:15:75	{choice}Let it bite{choice}Think again{choice}Attack		draft
+S:ms6006:13:15:131	 fell over!{n}		draft
+S:ms6006:13:17:15	 made a mistake...{n}		draft
+S:ms6006:13:18:6	 lunged and		draft
+S:ms6006:13:19:19	{choice}Let it bite{choice}I'll pass		draft
+S:ms6006:13:25:6	 had a Shelter special:{n}		draft
+S:ms6006:13:26:3	!{n}		draft
+S:ms6006:13:27:3	!{n}		draft
+S:ms6006:13:28:3	!{n}		draft
+S:ms6006:13:29:3	!{n}		draft
+S:ms6006:13:30:3	!{n}		draft
+S:ms6006:13:31:3	!{n}		draft
+S:ms6006:13:32:0	...		draft
+S:ms6006:13:32:19	Nothing happened!{n}...{n}		draft
+S:ms6006:13:35:5	Gone mad!{n}		draft
+S:ms6006:13:37:5	...{n}		draft
+S:ms6006:13:39:0	...		draft
+S:ms6006:13:39:12	 is glaring{n}		draft
+S:ms6006:13:39:37	{choice}Look away{choice}Glare back		draft
+S:ms6006:13:40:2	...		draft
+S:ms6006:13:40:13	The staring contest goes on...{n}		draft
+S:ms6006:13:40:41	The staring contest goes on...{n}		draft
+S:ms6006:13:40:103	 could not bear 		draft
+S:ms6006:13:40:111	's{n}		draft
+S:ms6006:13:40:151	: you could not bear the{n}		draft
+S:ms6006:13:51:18	...		draft
+S:ms6006:13:53:2	...{n}		draft
+S:ms6006:13:55:31	{choice}Who are you?{choice}I'm fine{choice}Not great		draft
+S:ms6006:13:55:97	{choice}Of course{choice}Not really		draft
+S:ms6006:13:68:49	 walked right past{n}		draft
+S:ms6006:13:68:72	...or so it seemed, until{n}an attack came from behind!{n}		draft
+S:ms6006:13:69:37	 fell over!{n}		draft
+S:ms6006:13:69:62	{choice}Help{choice}Attack{choice}Walk away		draft
+S:ms6006:13:69:116	Can't back away!{n}		draft
+S:ms6006:13:72:6	's 		draft
+S:ms6006:13:72:25	{choice}Apologize{choice}Throw it back{choice}Throw it away		draft
+S:ms6006:13:81:38	's 		draft
+S:ms6006:13:86:10	...		draft
+S:ms6006:13:88:15	 is about to attack!{n}		draft
+S:ms6006:13:88:50	{choice}Attack{choice}Don't resist		draft
+S:ms6006:13:88:107	 fell over!{n}		draft
+S:ms6006:13:89:13	Moved faster{n}than the enemy!{n}		draft
+S:ms6006:13:89:41	Too late!{n}		draft
+S:ms6006:13:90:0	Your move was read!{n}		draft
+S:ms6006:13:97:8	's 		draft
+S:ms6006:13:97:33	{choice}Keep wiping{choice}Stop		draft
+S:ms6006:13:98:27	's 		draft
+S:ms6006:13:98:53	{choice}Keep wiping{choice}Stop		draft
+S:ms6006:13:99:37	{choice}Run{choice}Lay it to rest		draft
+S:ms6006:13:104:3	...{n}		draft
+S:ms6006:13:109:9	 has gone quiet and sad!{n}		draft
+S:ms6006:13:109:38	{choice}Attack{choice}Comfort{choice}Wait and see		draft
+S:ms6006:13:111:2	...{n}		draft
+S:ms6006:13:111:15	 seems		draft
+S:ms6006:13:114:6	 staggered closer{n}		draft
+S:ms6006:13:114:39	{choice}Attack{choice}Wait and see		draft

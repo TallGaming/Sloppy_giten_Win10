@@ -1,0 +1,71 @@
+id	english	fit	status
+S:ms610a:0:0:38	{choice}Join me{choice}Please give me something{choice}Go away		draft
+S:ms610a:0:0:159	 is about to leave{n}		draft
+S:ms610a:0:0:186	{choice}Call out{choice}Leave it be{choice}Attack		draft
+S:ms610a:0:0:252	 ignored you and left{n}		draft
+S:ms610a:0:0:406	{choice}No big deal{choice}Honestly, I'm scared		draft
+S:ms610a:0:0:650	{choice}For my lover{choice}World peace{choice}World conquest		draft
+S:ms610a:0:0:864	{choice}Understood{choice}No way{choice}You're the servant here		draft
+S:ms610a:0:0:1032	{delay-on}.....{n}{delay-off}		draft
+S:ms610a:0:0:1116	 began to talk		draft
+S:ms610a:0:0:1132	{delay-on}.....{n}{delay-off}		draft
+S:ms610a:0:1:58	{choice}That's right{choice}That's not so		draft
+S:ms610a:0:1:137	{choice}I hate you{choice}For peace{choice}To get stronger{choice}No real reason		draft
+S:ms610a:0:1:314	{choice}Yes{choice}Heavens, no		draft
+S:ms610a:0:1:438	{choice}I hate you{choice}You're in the way{choice}To get stronger{choice}No real reason		draft
+S:ms610a:0:1:517	 is about to leave{n}> Attack?{n}		draft
+S:ms610a:0:1:645	{choice}What?!{choice}Say what you like		draft
+S:ms610a:0:1:838	{choice}Understood{choice}No{choice}You're the servant here		draft
+S:ms610a:0:1:1004	{delay-on}.....{n}{delay-off}		draft
+S:ms610a:0:1:1135	{choice}Give me something{choice}Tell me something{choice}Go away		draft
+S:ms610a:0:1:1276	{choice}Yes{choice}Don't be absurd!		draft
+S:ms610a:0:2:18	Lackey of God! 		draft
+S:ms610a:0:2:28	Rather than serve the likes of you...{n}		draft
+S:ms610a:3:0:17	{choice}It is{choice}What's fine about it?{choice}Ignore		draft
+S:ms610a:3:0:147	 came closer{n}		draft
+S:ms610a:3:0:174	{choice}Leave it{choice}Stay back!		draft
+S:ms610a:3:0:353	...		draft
+S:ms610a:3:0:610	{choice}Yes{choice}Heavens, no		draft
+S:ms610a:3:0:682	 had some liquor{n}		draft
+S:ms610a:3:0:741	 fell asleep{n}		draft
+S:ms610a:3:0:765	 fell asleep{n}		draft
+S:ms610a:3:0:815	 is Happy{n}		draft
+S:ms610a:3:0:895	{choice}Oh, fine{choice}Not a chance		draft
+S:ms610a:3:0:966	 luckily had some liquor{n}		draft
+S:ms610a:3:0:1003	But you had no liquor{n}		draft
+S:ms610a:3:0:1105	{choice}Apologize{choice}Ignore		draft
+S:ms610a:3:0:1173	{choice}All right{choice}No way		draft
+S:ms610a:4:0:18	Spoken like a hypocrite! 		draft
+S:ms610a:4:0:32	How very convenient for you!{n}		draft
+S:ms610a:4:1:18	Filthy hypocrite! 		draft
+S:ms610a:4:1:36	I will beat that attitude out of you!!{n}		draft
+S:ms610a:4:2:18	To a lackey of God, 		draft
+S:ms610a:4:2:34	I have nothing to say!{n}		draft
+S:ms610a:4:3:0	One of my clan seems to be unwell.{n}		draft
+S:ms610a:4:4:0	If one of my clan has been wounded,{n}I cannot refuse to help.{n}I shall heal them myself!{n}		draft
+S:ms610a:4:5:0	I entrust my clansman to you.{n}		draft
+S:ms610a:4:6:0	I cannot betray my clan.{n}		draft
+S:ms610a:4:7:18	Lackey of God! 		draft
+S:ms610a:4:7:28	I have no business with the likes of you!{n}		draft
+S:ms610a:4:8:18	This one belongs to the accursed God...{n}		draft
+S:ms610a:4:8:51	Bothering with a fool like this{n}would sully our name!{n}		draft
+S:ms610a:4:9:0	You would have me betray my clan?{n}		draft
+S:ms610a:4:10:18	Go to your God!{n}		draft
+S:ms610a:4:10:39	Die!!{n}		draft
+S:ms610a:4:11:0	My clan will not let this pass.{n}		draft
+S:ms610a:4:12:18	Filthy, foolish servant of God!{n}		draft
+S:ms610a:4:12:47	Blood! Offer me your blood!!{n}		draft
+S:ms610a:4:13:7	A fine moonlit night.{n}		draft
+S:ms610a:4:13:17	A fine dark night.{n}		draft
+S:ms610a:4:14:0	Defeat me if you can!{n}		draft
+S:ms610a:4:15:0	A lackey of God... 		draft
+S:ms610a:4:16:0	I will, without being told!{n}		draft
+S:ms610a:4:17:0	How low you have sunk.{n}		draft
+S:ms610a:4:18:0	You would have me become a lackey of God?{n}		draft
+S:ms610a:4:19:0	Begone!{n}		draft
+S:ms610a:4:20:0	To think anyone would speak to me, a fallen angel.{n}		draft
+S:ms610a:4:21:0	If you become my servant and swear to defy God,{n}I might forgive you.{n}		draft
+S:ms610a:4:22:0	So you cannot forgive those who defy God?{n}		draft
+S:ms610a:4:23:0	Why do you seek to destroy me?{n}		draft
+S:ms610a:4:24:0	Darkness alone is beautiful. Do you not think so?{n}		draft
+S:ms610a:4:25:0	So you are a lackey of God!{n}		draft

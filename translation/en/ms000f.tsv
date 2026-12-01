@@ -1,0 +1,232 @@
+id	english	fit	status
+S:ms000f:0:0:10	{alt}There is no one here...{n}		draft
+S:ms000f:0:0:51	{alt}Ose looks perfectly at ease, ringed by youths turned into demons.{n}		draft
+S:ms000f:0:0:220	{fast}Ose:{/fast} ...A rare guest... One of the living, and with the same scent as I...{n}Do you mean to say you have come to strike me down?{n}		draft
+S:ms000f:0:0:354	{fast}Ose:{/fast} Heh heh... Bold of you... I like that.{n}		draft
+S:ms000f:0:0:399	{fast}Ose:{/fast} What would you say to a bargain with me?{n}		draft
+S:ms000f:0:0:442	{choice}What is it?{choice}I won't hear it		draft
+S:ms000f:0:0:484	{fast}Ose:{/fast} I shall give you the sacred sword I hold.{n}		draft
+S:ms000f:0:0:529	{fast}Ose:{/fast} In return, you need only put me inside that computer of yours{n}and carry me up to the world above.{n}		draft
+S:ms000f:0:0:613	{fast}Ose:{/fast} A simple matter, is it not?{n}Well? Will you bargain with me?{n}		draft
+S:ms000f:0:0:677	{choice}Make the bargain{choice}Refuse		draft
+S:ms000f:0:0:717	{fast}Ose:{/fast} Heh heh... The pact is sealed.{n}		draft
+S:ms000f:0:0:773	{fast}Ose:{/fast} Now then, I shall be counting on you...{n}		draft
+S:ms000f:0:0:935	 obtained the Kusanagi Sword!{n}		draft
+S:ms000f:0:0:959	{fast}Ose:{/fast} I see... I had thought the terms were good...{n}		draft
+S:ms000f:0:0:1004	{fast}Ose:{/fast} A pity. I had taken you for a somewhat cleverer human.{n}The talks are over. If you want the sword, try taking it by force!!{n}		draft
+S:ms000f:0:0:1127	{fast}Ose:{/fast} No bargains with demons. Is that it?{n}The terms were good ones, you know. A pity.{n}		draft
+S:ms000f:0:0:1205	{fast}Ose:{/fast} It is too late to think of bargaining now.{n}I do not trust those who change their tune so easily.{n}		draft
+S:ms000f:0:0:1297	{fast}Ose:{/fast} It is time this chatter ended. Die!!{n}		draft
+S:ms000f:0:0:1351	{fast}Ose:{/fast} Then what is your business?{n}		draft
+S:ms000f:0:0:1388	{choice}Join me{choice}Give me the sword{choice}Nothing		draft
+S:ms000f:0:0:1438	{fast}Ose:{/fast} That is out of the question.{n}Why should I serve you as you are now?{n}		draft
+S:ms000f:0:0:1510	{fast}Ose:{/fast} Though if a short while would suffice, that is another matter...{n}		draft
+S:ms000f:0:0:1571	{choice}What do you mean?{choice}That's no good		draft
+S:ms000f:0:0:1611	{fast}Ose:{/fast} I mean that you take me among your allies and carry me out of here.{n}		draft
+S:ms000f:0:0:1684	{fast}Ose:{/fast} Once I am out of this place, I have no more use for a sword like this.{n}It is yours to keep.{n}		draft
+S:ms000f:0:0:1765	{fast}Ose:{/fast} Then there is nothing to discuss.{n}I had thought you somewhat cleverer...{n}It seems I gave you too much credit.{n}		draft
+S:ms000f:0:0:1856	{fast}Ose:{/fast} The talks are over.{n}If you want me for an ally, try it by force!{n}		draft
+S:ms000f:0:0:1931	{fast}Ose:{/fast} Give you the sacred sword?{n}You come straight to the point...{n}		draft
+S:ms000f:0:0:1985	{fast}Ose:{/fast} Very well. You may have such a thing.{n}		draft
+S:ms000f:0:0:2028	{fast}Ose:{/fast} Provided, that is, that you accept my terms...{n}		draft
+S:ms000f:0:0:2093	{choice}What is it?{choice}I won't hear it		draft
+S:ms000f:0:0:2135	{fast}Ose:{/fast} ...What an amusing fellow you are...{n}		draft
+S:ms000f:0:0:2172	{fast}Ose:{/fast} Then allow me to offer you my hospitality...{n}		draft
+S:ms000f:0:0:2232	{fast}Ose:{/fast} Oho... A rare guest indeed... Welcome...{n}Allow me to offer you my hospitality at once...{n}		draft
+S:ms000f:0:0:2589	{fast}Ose:{/fast} Heh heh... So it should be. Else I would have no sport at all.{n}		draft
+S:ms000f:0:0:2717	{fast}Ose:{/fast} Then I shall face you with all my strength...{n}		draft
+S:ms000f:0:0:2766	Here I come!!{n}		draft
+S:ms000f:0:0:2786	Let me hear your name...{n}		draft
+S:ms000f:0:0:2821	{choice}Give your name{choice}Ignore him		draft
+S:ms000f:0:0:2863	 ignored Ose's question and kept silent.{n}		draft
+S:ms000f:0:0:2904	{fast}Ose:{/fast} Heh... heh heh heh! No name to give to a mere demon, is that it?!{n}How lightly I am taken...{n}		draft
+S:ms000f:0:0:2996	{fast}Ose:{/fast} You... It is too late to regret that insolence...{n}As a parting gift... I shall face you with all my strength...{n}		draft
+S:ms000f:0:0:3095	 gave Ose the name asked for.{n}		draft
+S:ms000f:0:0:3126	{fast}Ose:{/fast} 		draft
+S:ms000f:0:0:3142	, is it...{n}Count it an honor to die by my hand!! Here I come!!{n}		draft
+S:ms000f:0:0:3279	{fast}Ose:{/fast} Graaaaagh!!{n}That I should be beaten by a human yet again...		draft
+S:ms000f:0:0:3340	{n}You... Whose reincarna... Urgh!{n}		draft
+S:ms000f:0:0:3443	{alt}Obtained Kusanagi Sword!{n}		draft
+S:ms000f:0:1:5	{alt}There is no one here...{n}		draft
+S:ms000f:0:1:24	{/alt}> Return to the world above?{n}		draft
+S:ms000f:0:1:62	{fast}Okuninushi:{/fast} 		draft
+S:ms000f:0:1:97	Th-that is the sacred sword!!{n}		draft
+S:ms000f:0:1:119	To think you won it back from Ose himself...!!{n}		draft
+S:ms000f:0:1:158	{fast}Okuninushi:{/fast} ...That sword is yours.{n}You will put it to better use than we would, hoarding it away.{n}{fast}Okuninushi:{/fast} 		draft
+S:ms000f:0:1:263	To think you truly won it back from Ose...!!{n}		draft
+S:ms000f:0:1:310	{fast}Okuninushi:{/fast} A fine feat... With this, Yomi should know peace for some time.{n}		draft
+S:ms000f:0:1:371	{fast}Okuninushi:{/fast} As promised, the sacred sword is yours.{n}		draft
+S:ms000f:0:1:416	Put it to good use!{n}		draft
+S:ms000f:0:1:445	{fast}Okuninushi:{/fast} 		draft
+S:ms000f:0:1:460	The sacred sword can take in the power of a god{n}and change into another sword.{n}The finest of them, I should say, is Hinokagutsuchi.{n}		draft
+S:ms000f:0:1:558	{fast}Okuninushi:{/fast} Now then, do you wish to return to the world above?{n}		draft
+S:ms000f:0:1:672	You...!! What is the meaning of this...!{n}		draft
+S:ms000f:0:1:703	{fast}Ose:{/fast} I shall choke the life out of you...{n}And first, I shall make this Yomi mine!!{n}		draft
+S:ms000f:0:1:789	{choice}Fight{choice}Leave		draft
+S:ms000f:0:1:904	{fast}Okuninushi:{/fast} Ohhh... You... How could you...{n}		draft
+S:ms000f:0:1:959	{alt}Fighting the Kunitsukami is something best avoided if possible.{n}		draft
+S:ms000f:0:1:1010	Besides, the promise to Ose was to take Ose to the world above.{n}That, and nothing more.{n}		draft
+S:ms000f:0:1:1086	 silently turned to head for the world above.{n}		draft
+S:ms000f:0:1:1119	{fast}Ose:{/fast} Where are you going?{n}		draft
+S:ms000f:0:1:1156	 made to return to the world above,{n}and Ose seemed to grasp what that meant.{n}		draft
+S:ms000f:0:1:1219	{fast}Ose:{/fast} ...Tch!!{n}		draft
+S:ms000f:0:1:1248	{alt}Vexed as Ose looked, he followed along meekly.{n}		draft
+S:ms000f:0:1:1320	What!! To take Ose as an ally...!!{n}		draft
+S:ms000f:0:1:1365	{fast}Okuninushi:{/fast} You... What have you done...{n}On your head be it... Disaster will befall the world of the living...{n}		draft
+S:ms000f:0:1:1472	We ourselves can do nothing but stand by.{n}One who could win back the sacred sword was never likely to appear...{n}		draft
+S:ms000f:0:1:1566	Attempt any mischief here in Yomi,{n}and we shall sink you deep beneath its soil!{n}		draft
+S:ms000f:0:1:1642	Well? How goes it with that Ose?{n}Do you think it can be managed?{n}		draft
+S:ms000f:0:2:27	{alt}One of the Kunitsukami stood barring the party's way.{n}		draft
+S:ms000f:0:2:74	{fast}Kunitsukami:{/fast} One after another you come, and never learn...!{n}		draft
+S:ms000f:0:2:288	{choice}Huh?{choice}Who are you?		draft
+S:ms000f:0:2:338	{fast}Rui:{/fast} ...? Wait a moment!{n}What are you talking about?! One after another...?{n}		draft
+S:ms000f:0:2:409	{fast}Kunitsukami:{/fast} I will show no mercy, even to a dog!!{n}That uncanny shape... You are surely a minion of the demons!!{n}		draft
+S:ms000f:0:2:487	{fast}Newton:{/fast} ...! Whine...{n}		draft
+S:ms000f:0:2:522	{fast}Kunitsukami:{/fast} Do not feign ignorance!{n}Minion of the demons, who would seize even this Yomi!!{n}		draft
+S:ms000f:0:2:615	{choice}What do you mean?{choice}It wasn't me		draft
+S:ms000f:0:2:667	{fast}Rui:{/fast} Now listen!! Save that sort of talk until you've heard us out!!{n}We've got absolutely nothing to do with the demons who attacked here!{n}		draft
+S:ms000f:0:2:783	{fast}Kunitsukami:{/fast} I cannot trust that...{n}		draft
+S:ms000f:0:2:816	{fast}Rui:{/fast} But I'm only telling you the truth!{n}We used the mirror under the torii at Gokokuji, and suddenly here we were!{n}		draft
+S:ms000f:0:2:914	{alt}So saying, Rui took out the Yata Mirror.{n}		draft
+S:ms000f:0:2:964	{fast}Newton:{/fast} ............{n}		draft
+S:ms000f:0:2:985	{alt}Newton thought for a while, then pulled the Yata Mirror out of the baggage{n}and showed it to the Kunitsukami.{n}		draft
+S:ms000f:0:2:1059	{fast}Kunitsukami:{/fast} ...What... is this mirror...{n}		draft
+S:ms000f:0:2:1094	...This is...!{n}		draft
+S:ms000f:0:2:1111	{fast}Kunitsukami:{/fast} Why, this is the Yata Mirror!!{n}Could it be... that you are...{n}		draft
+S:ms000f:0:2:1174	{fast}Kunitsukami:{/fast} Hmph! So you mean to feign ignorance to the end?{n}You vex me!! Then I shall put the question to your body!!{n}		draft
+S:ms000f:0:2:1275	{fast}Kunitsukami:{/fast} Then how did you, one of the living, come to be here in Yomi?{n}		draft
+S:ms000f:0:2:1354	{choice}Tell the whole story{choice}Stay silent		draft
+S:ms000f:0:2:1398	{fast}Kunitsukami:{/fast} What!! The Yata Mirror, you say!!{n}		draft
+S:ms000f:0:2:1441	{fast}Kunitsukami:{/fast} ............{n}I am Hatsuseo-no-Mikoto. Pray forgive my discourtesy just now.{n}		draft
+S:ms000f:0:2:1516	{fast}Kunitsukami:{/fast} Why are you silent?{n}Did you use some means you dare not speak of?{n}		draft
+S:ms000f:0:2:1586	{choice}Tell the whole story{choice}It's a secret!!{choice}Stay silent still		draft
+S:ms000f:0:2:1650	{fast}Kunitsukami:{/fast} Grr... You mock me at every turn!!!{n}Then I shall make you talk, by force if I must!!{n}		draft
+S:ms000f:0:2:1751	{fast}Kunitsukami:{/fast} My name is Hatsuseo-no-Mikoto.{n}		draft
+S:ms000f:0:2:1796	{fast}Hatsuseo-no-Mikoto:{/fast} And what is yours?{n}		draft
+S:ms000f:0:2:1847	{choice}Give your name{choice}Ignore him		draft
+S:ms000f:0:2:1889	 gave the name asked for.{n}		draft
+S:ms000f:0:2:1906	{fast}Hatsuseo-no-Mikoto:{/fast} What, 		draft
+S:ms000f:0:2:1940	, you say?{n}		draft
+S:ms000f:0:2:1953	 is the name of the one who, all but alone,{n}is driving back the armies of this Bael in the world of the living!{n}		draft
+S:ms000f:0:2:2031	{fast}Hatsuseo-no-Mikoto:{/fast} Can you truly be that one...?{n}		draft
+S:ms000f:0:2:2078	...You are no ordinary person, that much is certain... and yet...{n}		draft
+S:ms000f:0:2:2116	{fast}Hatsuseo-no-Mikoto:{/fast} ...One who will not give a name is suspect!!{n}I cannot trust you...{n}		draft
+S:ms000f:0:2:2196	{fast}Hatsuseo-no-Mikoto:{/fast} Now, face me fair and square!!{n}		draft
+S:ms000f:0:2:2302	{fast}Hatsuseo-no-Mikoto:{/fast} Ngh... W-well done... A worthy foe...{n}Quickly... deal the finishing blow...{n}		draft
+S:ms000f:0:2:2400	{choice}Finish him{choice}Spare him{choice}Think it over		draft
+S:ms000f:0:2:2467	 brought the sword down on Hatsuseo-no-Mikoto...{n}		draft
+S:ms000f:0:2:2543	{fast}Okuninushi:{/fast} Ohh... What have you done...{n}When the fight was already decided...{n}		draft
+S:ms000f:0:2:2613	{fast}Okuninushi:{/fast} How cold-blooded... Go where you will, and be gone!!{n}		draft
+S:ms000f:0:2:2680	{fast}Okuninushi:{/fast} In any case, the sacred sword is in Ose's hands!!{n}You will never gather the sacred treasures!{n}Go and be devoured by him!!{n}		draft
+S:ms000f:0:2:2785	{fast}Okuninushi:{/fast} The sacred sword from Ose, the magatama from Hiruko...{n}Without those two, the Three Sacred Treasures cannot be gathered...{n}		draft
+S:ms000f:0:2:2877	{fast}Okuninushi:{/fast} You will never open the way to Takamagahara!!{n}		draft
+S:ms000f:0:2:2945	{fast}Voice:{/fast} That is enough! The fight is already decided.{n}Let that be the end of it.{n}		draft
+S:ms000f:0:2:3026	{fast}Voice:{/fast} Really, caution is all very well, but too much of it is a nuisance.{n}		draft
+S:ms000f:0:2:3095	{fast}Hatsuseo-no-Mikoto:{/fast} Okuninushi-sama!!{n}		draft
+S:ms000f:0:2:3163	{fast}Okuninushi:{/fast} Honored guests, pray forgive the discourtesy shown you.{n}		draft
+S:ms000f:0:2:3218	{fast}Okuninushi:{/fast} As some small token of apology...{n}		draft
+S:ms000f:0:2:3255	let me heal you all...{n}		draft
+S:ms000f:0:2:3312	{fast}Okuninushi:{/fast} This land, too, now lies under the threat of demons,{n}and so everyone here is on edge.{n}		draft
+S:ms000f:0:2:3395	{fast}Okuninushi:{/fast} You see, long ago one Soma Kojiro, Lord Masakado reborn,{n}struck down the demon Ose, a President of Hell.{n}		draft
+S:ms000f:0:2:3495	{fast}Okuninushi:{/fast} By rights he and his kind should have fallen far deeper,{n}but in their last moments they touched the spirit of Konohana Sakuya-hime,{n}and so they came to rest, barely, here in Yomi.{n}		draft
+S:ms000f:0:2:3636	{fast}Okuninushi:{/fast} The deaths of the Demonquake swelled Yomi,{n}and that Ose has used them to regain his strength.{n}		draft
+S:ms000f:0:2:3738	{fast}Okuninushi:{/fast} As he fell, he also seized our sacred sword,{n}the Kusanagi Sword...{n}		draft
+S:ms000f:0:2:3819	{fast}Okuninushi:{/fast} The sword's power is immense and we cannot touch him;{n}taking advantage of that, he schemes to seize Yomi itself!{n}		draft
+S:ms000f:0:2:3925	{fast}Okuninushi:{/fast} He will feed on the dead of a further Great Cataclysm to come,{n}and surely means not only to take this Yomi{n}but at last to rise again in the world above!{n}		draft
+S:ms000f:0:2:4061	{fast}Okuninushi:{/fast} ...And so I have a request of you.{n}Child of man though you are, you have far more power than we.{n}		draft
+S:ms000f:0:2:4149	{fast}Okuninushi:{/fast} It is this: ...I would have you win back the sacred sword.{n}		draft
+S:ms000f:0:2:4208	{fast}Okuninushi:{/fast} You will be rewarded, of course.{n}Win back the sacred sword, and it is yours.{n}		draft
+S:ms000f:0:2:4285	{fast}Okuninushi:{/fast} Better it serve you than us, who merely cling to it to live.{n}		draft
+S:ms000f:0:2:4366	{fast}Okuninushi:{/fast} Your mirror, Hiruko's magatama, and the sword taken from Ose:{n}with those, the Three Sacred Treasures will be gathered.{n}		draft
+S:ms000f:0:2:4468	{fast}Okuninushi:{/fast} Then the door to Takamagahara,{n}the High Plain of Heaven, will open.{n}		draft
+S:ms000f:0:2:4521	{fast}Okuninushi:{/fast} Well? Will you do this for us?{n}		draft
+S:ms000f:0:2:4570	{choice}I'll do it{choice}No		draft
+S:ms000f:0:2:4609	{fast}Okuninushi:{/fast} Oh! You will! I am grateful...{n}Ose is on the level of Yomi below this one. Be on your guard...{n}		draft
+S:ms000f:0:2:4718	{fast}Okuninushi:{/fast} ...As I feared...{n}No one would challenge a President of Hell armed with the sacred sword...{n}		draft
+S:ms000f:0:3:5	{alt}There is no one here...{n}		draft
+S:ms000f:0:3:40	 came to in a dim, shadowy space...{n}		draft
+S:ms000f:0:3:107	There, Hiruko appeared.{n}		draft
+S:ms000f:0:3:191	In a dazzling burst of light, Hiruko changed in an instant{n}from an eerie infant into a radiant child of the sun.{n}		draft
+S:ms000f:0:3:273	{fast}Hiruko:{/fast} This is Yomi, yet there is no cause for fear.{n}I but cast off an old garment to gain a greater one.{n}		draft
+S:ms000f:0:3:363	{fast}Hiruko:{/fast} But your duty is not yet done.{n}Put on the old garment once more...{n}		draft
+S:ms000f:0:3:542	{fast}Hiruko:{/fast} 		draft
+S:ms000f:0:3:559	Your heart is falling captive to the dark.{n}One held by the dark may never again come forth beneath the sun...{n}		draft
+S:ms000f:0:3:644	Your duty is not yet done...{n}		draft
+S:ms000f:0:4:0	{fast}Dead Soul:{/fast} 		draft
+S:ms000f:0:4:16	...Uuh... A demon... came at me...{n}		draft
+S:ms000f:0:4:47	{fast}Dead Soul:{/fast} !! ...Stay awaaay!!{n}		draft
+S:ms000f:0:4:91	What... what's happened to me...{n}I don't know... A demon, all at once... right in front of me...{n}		draft
+S:ms000f:0:5:0	{fast}Dead Soul:{/fast} I started up... the computer... and suddenly...{n}		draft
+S:ms000f:0:5:43	{fast}Dead Soul:{/fast} The next thing I knew, I was here...{n}Why... am I...?{n}Could it be... that I died...?{n}		draft
+S:ms000f:0:6:0	{fast}Child:{/fast} 		draft
+S:ms000f:0:6:16	...Right in front of me... Daddy and Mommy...{n}		draft
+S:ms000f:0:6:47	{fast}Child:{/fast} But... Daddy and Mommy aren't here...{n}I'm all alone...{n}		draft
+S:ms000f:0:6:106	They say there's an even scarier demon further in...{n}		draft
+S:ms000f:0:7:0	{fast}Lost Soul:{/fast} 		draft
+S:ms000f:0:7:16	Uoooooh... Come back to me...{n}Yoshikooo...{n}		draft
+S:ms000f:0:7:75	I'm me... I'm not one with the likes of you...{n}		draft
+S:ms000f:0:7:118	{fast}Lost Soul:{/fast} You're the one... Quit sticking to me...{n}		draft
+S:ms000f:0:7:169	{fast}Lost Soul:{/fast} ...This is my body... I won't give it to anyone...{n}		draft
+S:ms000f:0:8:0	{fast}Child:{/fast} Onii-chan... you're different from us, somehow...{n}		draft
+S:ms000f:0:9:0	{fast}Dead Soul:{/fast} ...Why did no one come to help us...?{n}		draft
+S:ms000f:0:9:51	{fast}Dead Soul:{/fast} We did send distress calls to the other shelters...{n}Hatsudai, Ochanomizu... In the end they only care about themselves...{n}		draft
+S:ms000f:0:10:0	{fast}Dead Soul:{/fast} 		draft
+S:ms000f:0:10:16	Suddenly... suddenly, zombies came up from the floor below.{n}		draft
+S:ms000f:0:10:59	{fast}Dead Soul:{/fast} We couldn't do a thing... Next I knew, I was here...{n}And my own body's gone like a zombie's, too...{n}		draft
+S:ms000f:0:10:139	{fast}Dead Soul:{/fast} Weren't the shelters supposed to be safe...?{n}		draft
+S:ms000f:0:10:177	...Ah... The last thing I saw... it's stayed with me...{n}		draft
+S:ms000f:0:10:222	{fast}Dead Soul:{/fast} A Devil Buster... A Devil Buster... did this to me...{n}		draft
+S:ms000f:0:11:0	{fast}Dead Soul:{/fast} 		draft
+S:ms000f:0:11:16	Out of the computer... a demon...{n}The demon... flames... and I...{n}		draft
+S:ms000f:0:11:62	{fast}Dead Soul:{/fast} The mail... came from Hatsudai...{n}How cruel... How cruel...{n}		draft
+S:ms000f:0:11:118	{fast}Dead Soul:{/fast} But... at the very end I saw it... a light...{n}		draft
+S:ms000f:0:11:160	There's a spring further in...{n}But using a thing like that won't bring us back to life...{n}		draft
+S:ms000f:0:12:0	{fast}Dead Soul:{/fast} Demons... using D.D.M.? It can't be...{n}		draft
+S:ms000f:0:12:42	{fast}Dead Soul:{/fast} Officer 		draft
+S:ms000f:0:12:58	... the transmission...{n}		draft
+S:ms000f:0:13:0	{fast}Dead Soul:{/fast} 		draft
+S:ms000f:0:13:16	It's hopeless... In the end... the Devil Busters...{n}were never anyone to count on...{n}		draft
+S:ms000f:0:13:67	You... are you a Devil Buster?{n}So everyone died...?{n}		draft
+S:ms000f:0:13:97	{fast}Dead Soul:{/fast} Everyone... everyone died...{n}Here too... all kinds of people... all of them dead...{n}		draft
+S:ms000f:0:13:163	{fast}Dead Soul:{/fast} Now I see: only shelter people get to live in comfort...{n}		draft
+S:ms000f:0:14:33	{fast}Yomotsu-Shikome:{/fast} Oh...? Is that not one of the living standing there?{n}		draft
+S:ms000f:0:14:90	{fast}Yomotsu-Shikome:{/fast} This is Yomotsu Hirasaka. The living may not enter.{n}You are not yet one fated to die.{n}		draft
+S:ms000f:0:14:190	{fast}Yomotsu-Shikome:{/fast} How you came to set foot here I do not know,{n}but begone at once!{n}		draft
+S:ms000f:0:14:279	{choice}What do you mean?{choice}Ignore her and go on{choice}Leave quietly		draft
+S:ms000f:0:14:341	{fast}Yomotsu-Shikome:{/fast} That is what I would ask of you.{n}		draft
+S:ms000f:0:14:382	{fast}Yomotsu-Shikome:{/fast} Why are you, one of the living, here on Yomotsu Hirasaka?{n}That is what I cannot fathom!!{n}		draft
+S:ms000f:0:14:480	{fast}Yomotsu-Shikome:{/fast} None of the living has come here since the god Izanagi...{n}The very memory of that time sickens me!!{n}		draft
+S:ms000f:0:14:598	{choice}I'm not here by choice...{choice}Ignore her and go on{choice}Leave		draft
+S:ms000f:0:14:662	{fast}Yomotsu-Shikome:{/fast} Then begone at once!!{n}Or do you mean to say you do not know the way back?{n}		draft
+S:ms000f:0:14:778	{fast}Yomotsu-Shikome:{/fast} Then I shall send you back to the world of the living.{n}		draft
+S:ms000f:0:14:839	{fast}Yomotsu-Shikome:{/fast} Vanish from my sight this instant!!{n}		draft
+S:ms000f:0:14:901	{fast}Yomotsu-Shikome:{/fast} Enough!! You dare to make sport of me!!!{n}		draft
+S:ms000f:0:14:958	{fast}Yomotsu-Shikome:{/fast} Then I shall devour you!!{n}I shall eat you and leave not one scrap of your soul!!!{n}		draft
+S:ms000f:0:14:1054	{alt}So saying, Yomotsu-Shikome crouched to spring at 		draft
+S:ms000f:0:14:1082	.{n}		draft
+S:ms000f:0:14:1113	At that moment, a voice called out within 		draft
+S:ms000f:0:14:1125	's mind.{n}		draft
+S:ms000f:0:14:1158	{fast}Voice:{/fast} ...No!! ...{n}		draft
+S:ms000f:0:14:1185	-kun... you must not die yet...{n}...You have... not yet done your duty...{n}		draft
+S:ms000f:0:14:1241	{fast}Voice:{/fast} ...Go back to the world of the living... and then... me...!!!{n}		draft
+S:ms000f:0:14:1288	{alt}A gentle woman's voice rang out, and then a great gust of wind arose.{n}		draft
+S:ms000f:0:14:1357	 could not stand against it and was blown away,{n}escaping Yomotsu-Shikome's attack by a hair's breadth.{n}		draft
+S:ms000f:0:14:1443	 was carried on by the wind and flung into a pitch-black void.{n}		draft
+S:ms000f:0:14:1497	{fast}Yomotsu-Shikome:{/fast} Halt!! Beyond here is a world of the truly dead alone!{n}I cannot let you pass!!{n}		draft
+S:ms000f:0:14:1589	{fast}Yomotsu-Shikome:{/fast} Force your way through and you will not go unpunished.{n}I shall devour you and leave not one scrap of your soul!!{n}		draft
+S:ms000f:0:14:1701	{fast}Yomotsu-Shikome:{/fast} A soul devoured cannot be revived, nor even reborn...{n}Your very existence will vanish!!{n}		draft
+S:ms000f:0:14:1815	{choice}Stand and fight{choice}Run		draft
+S:ms000f:0:14:1855	{fast}Yomotsu-Shikome:{/fast} Wretch!! When your allotted span has not yet run out...!{n}To throw your life away so...!!{n}		draft
+S:ms000f:0:14:1939	{fast}Yomotsu-Shikome:{/fast} If your life means so little to you,{n}then I shall devour you, as you wish!!{n}		draft
+S:ms000f:0:14:2027	 turned and fled.{n}		draft
+S:ms000f:0:14:2046	{fast}Yomotsu-Shikome:{/fast} Do you flee?!{n}		draft
+S:ms000f:0:14:2083	{fast}Yomotsu-Shikome:{/fast} ...So be it. Never show yourself before me again!!{n}		draft
+S:ms000f:0:14:2150	{alt}Almost before Yomotsu-Shikome had finished speaking,{n}a great gust of wind arose with a roar.{n}		draft
+S:ms000f:0:14:2253	{fast}Yomotsu-Shikome:{/fast} Your allotted span has not run out!{n}Begone from here!!!{n}		draft
+S:ms000f:0:14:2321	{fast}Yomotsu-Shikome:{/fast} Vanish from my sight, quickly!!{n}		draft
+S:ms000f:0:14:2374	{alt}The instant Yomotsu-Shikome cried out,{n}a great gust of wind arose with a roar.{n}		draft
+S:ms000f:0:14:2455	 was helplessly blown away by the wind.{n}		draft
+S:ms000f:0:14:2498	Yomotsu-Shikome's figure shrank away in a moment, and 		draft
+S:ms000f:0:14:2544	{n}was flung into a pitch-black void.{n}		draft
+S:ms000f:0:14:2580	Tossed up and down through the empty, pitch-black void,{n}before long 		draft
+S:ms000f:0:14:2647	 slipped out of consciousness...{n}		draft

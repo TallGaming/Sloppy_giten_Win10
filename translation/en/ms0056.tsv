@@ -1,0 +1,160 @@
+id	english	fit	status
+S:ms0056:0:0:31	{alt}Entering the small chemical warfare suit room kept for the DBs,{n}the party stared aghast at the suit cases ranged before them.{n}		draft
+S:ms0056:0:0:125	There were cases for five suits, but only three suits were in them.{n}		draft
+S:ms0056:0:0:204	{fast}Nishino:{/fast} I am the captain. I cannot possibly save myself and let you die.{n}		draft
+S:ms0056:0:0:271	{fast}Nishino:{/fast} I will not wear one... The rest of you, put yours on, quickly!{n}		draft
+S:ms0056:0:0:354	{fast}Hayasaka:{/fast} What are you saying, sir?!{n}I... I don't want to let you die in a place like this, Captain...{n}		draft
+S:ms0056:0:0:428	{fast}Hayasaka:{/fast} Until you put one on, Captain, I'm not wearing one either!!{n}		draft
+S:ms0056:0:0:475	{fast}Nishino:{/fast} Do not talk nonsense!{n}		draft
+S:ms0056:0:0:506	{fast}Hayasaka:{/fast} If I live by sacrificing you here, I'll regret it all my life,{n}and go on living in torment.{n}		draft
+S:ms0056:0:0:600	{fast}Hayasaka:{/fast} I don't want to survive for a future like that!!{n}		draft
+S:ms0056:0:0:681	{fast}Emi:{/fast} Stop it!! I'll stay behind!!{n}		draft
+S:ms0056:0:0:724	{fast}Hayasaka:{/fast} What are you saying, Emi!!{n}		draft
+S:ms0056:0:0:757	{fast}Emi:{/fast} I hate it too... living at the cost of Tatsuya or the Captain!{n}I'd only slow you down anyway... so all of you, live!!{n}		draft
+S:ms0056:0:0:869	{alt}No one wants a single life given up...{n}While the others wrangled over the ultimate choice, 		draft
+S:ms0056:0:0:932	 thought.{n}		draft
+S:ms0056:0:0:961	{choice}Give up my own place{choice}Hurry into a suit		draft
+S:ms0056:0:0:1106	 flatly volunteered to be the one sacrificed.{n}		draft
+S:ms0056:0:0:1143	{fast}Hayasaka:{/fast} 		draft
+S:ms0056:0:0:1157	...!{n}		draft
+S:ms0056:0:0:1168	{fast}Nishino:{/fast} No!! I absolutely will not allow it!!{n}		draft
+S:ms0056:0:0:1215	{fast}Nishino:{/fast} If I let you do that, I could never face your father.{n}And besides, my life is a life your father saved.{n}		draft
+S:ms0056:0:0:1324	, if I were saved by you as well, I...{n}		draft
+S:ms0056:0:0:1363	{alt}But pushed to the very limit, 		draft
+S:ms0056:0:0:1383	 no longer heard a thing.{n}		draft
+S:ms0056:0:0:1428	 rushed out of the suit room.{n}		draft
+S:ms0056:0:0:1461	{fast}Nishino:{/fast} Wait!! Come back!! 		draft
+S:ms0056:0:0:1501	!!{n}		draft
+S:ms0056:0:0:1512	{fast}Emi:{/fast} 		draft
+S:ms0056:0:0:1526	-kun!{n}Newton, go!! Protect 		draft
+S:ms0056:0:0:1553	-kun!!{n}		draft
+S:ms0056:0:0:1596	{fast}Newton:{/fast} Awoooooo!!{n}		draft
+S:ms0056:0:0:1645	's destination was never in doubt.{n}		draft
+S:ms0056:0:0:1672	 had died there... 		draft
+S:ms0056:0:0:1687	the control computer room.{n}		draft
+S:ms0056:0:0:1710	Newton, sent after by Emi, caught up{n}and kept pace at 		draft
+S:ms0056:0:0:1738	's side, close as a shadow.{n}		draft
+S:ms0056:0:0:1785	, without a glance back, ran through the flooding poison gas{n}toward the control computer room.{n}		draft
+S:ms0056:0:0:1890	, leaving the others to their wrangling, began putting on a suit.{n}		draft
+S:ms0056:0:0:1947	{fast}Nishino:{/fast} Enough of this! Put it on, now!!{n}		draft
+S:ms0056:0:0:1996	{fast}Hayasaka:{/fast} No, sir, I will not put one on!!{n}		draft
+S:ms0056:0:0:2033	{fast}Nishino:{/fast} ...Then there is no help for it!!{n}		draft
+S:ms0056:0:0:2078	{alt}Nishino shoved Hayasaka aside and rushed out of the room.{n}		draft
+S:ms0056:0:0:2158	{fast}Hayasaka:{/fast} Captain!! Captaaaaain!{n}		draft
+S:ms0056:0:0:2207	{fast}Emi:{/fast} Captain!{n}		draft
+S:ms0056:0:0:2230	{fast}Emi:{/fast} Newton, go!! Protect the Captain!!{n}		draft
+S:ms0056:0:0:2293	{fast}Newton:{/fast} Awoooooo!!{n}		draft
+S:ms0056:0:0:2355	{alt}Hayasaka rushed out of the room after Nishino.{n}		draft
+S:ms0056:0:0:2394	...But he was back almost at once.{n}		draft
+S:ms0056:0:0:2435	{fast}Hayasaka:{/fast} It's no good, he's already out of sight...{n}Newton seems to have gone after him by his sensors, but...{n}		draft
+S:ms0056:0:0:2505	{fast}Hayasaka:{/fast} ...Captain... Dammit... Dammit!!!{n}		draft
+S:ms0056:0:0:2548	{fast}Emi:{/fast} Captain...{n}		draft
+S:ms0056:0:0:2571	{alt}Great tears spilled from Hayasaka's eyes.{n}		draft
+S:ms0056:0:0:2614	To Hayasaka, Nishino was the one he trusted most:{n}the one person who understood him, and could never be replaced.{n}		draft
+S:ms0056:0:0:2675	{fast}Hayasaka:{/fast} ...The Captain gave us these lives. We can't waste them.{n}Suits on, everyone!! We get out of here without a moment's delay!!{n}		draft
+S:ms0056:0:0:2769	{alt}At Hayasaka's words they all came to themselves and got into the suits.{n}		draft
+S:ms0056:0:0:2828	{fast}Hayasaka:{/fast} Before we get out, let's pick up software{n}from the control computer room. Programs never hurt to have.{n}		draft
+S:ms0056:0:0:2916	{fast}Emi:{/fast} Let's stop by the food store and the armory for food and weapons too.{n}We're going outside, so we have to be fully prepared...{n}		draft
+S:ms0056:0:0:3020	{fast}Hayasaka:{/fast} Agreed. Let's do that.{n}		draft
+S:ms0056:0:0:3053	{fast}Emi:{/fast} Then the control computer room comes first.{n}		draft
+S:ms0056:0:0:3094	{fast}Emi:{/fast} I'm not sure I can handle a monster of a computer like that...{n}		draft
+S:ms0056:0:0:3149	But I'll do what I can!{n}		draft
+S:ms0056:0:0:3182	 and the others headed for the control computer room.{n}		draft
+S:ms0056:0:1:5	{alt}The Virtual Dungeon's system has been destroyed...{n}		draft
+S:ms0056:0:1:116	{fast}DB Examiner:{/fast} We will now begin the practical test.{n}		draft
+S:ms0056:0:1:165	{fast}DB Examiner:{/fast} Candidates will enter the dungeon in pairs.{n}		draft
+S:ms0056:0:1:242	{alt}With that, the Devil Buster examiner divided the candidates into two pairs.{n}		draft
+S:ms0056:0:1:335	:{/fast} 		draft
+S:ms0056:0:1:345	-kun, so you're my partner.{n}		draft
+S:ms0056:0:1:392	:{/fast} But I'm glad it's you, 		draft
+S:ms0056:0:1:406	-kun.{n}After all, everyone else is a stranger to me.{n}		draft
+S:ms0056:0:1:472	:{/fast} ...Let's both do our best!{n}		draft
+S:ms0056:0:1:538	{fast}DB Examiner:{/fast} For the practical test, the program is set to give you{n}a Devil Buster's minimum equipment.{n}		draft
+S:ms0056:0:1:616	{fast}DB Examiner:{/fast} That equipment includes a Nambu Super and 9mm Standard rounds.{n}		draft
+S:ms0056:0:1:691	{fast}DB Examiner:{/fast} You know this, I trust, but Virtual Dungeon or not,{n}handle them with all due care.{n}		draft
+S:ms0056:0:1:789	{fast}DB Examiner:{/fast} Well then, candidates. Good luck in there!{n}		draft
+S:ms0056:0:1:1199	{fast}Scholar:{/fast} We are now investigating what made the data run wild.{n}		draft
+S:ms0056:0:1:1248	{fast}Scholar:{/fast} Until the cause is found and the adjustments are done,{n}use of the Virtual Dungeon is suspended.{n}		draft
+S:ms0056:0:1:1321	{fast}Scholar:{/fast} While this is out of use, kindly use the Virtual Trainer on B6F.{n}		draft
+S:ms0056:0:2:16	:{/fast} ...It's awfully quiet... isn't it...{n}		draft
+S:ms0056:0:2:49	{fast}Nishino:{/fast} Yes. In any case, we arm ourselves better at the armory.{n}Wiping out the zombies comes after that.{n}		draft
+S:ms0056:0:2:121	{fast}Nishino:{/fast} Do not let your guard down!{n}		draft
+S:ms0056:0:2:330	{fast}Nishino:{/fast} Well done, both of you.{n}		draft
+S:ms0056:0:2:367	{fast}Hayasaka:{/fast} That was some pretty good fighting.{n}		draft
+S:ms0056:0:2:410	{fast}Yamase:{/fast} Me, I've got a whole new picture of 		draft
+S:ms0056:0:2:430	-chan.{n}		draft
+S:ms0056:0:2:465	{fast}Yamase:{/fast} Bright, ladylike and gifted, and on top of that{n}a fearless fighting woman, huh.{n}		draft
+S:ms0056:0:2:548	:{/fast} ...Oh, no, I...{n}		draft
+S:ms0056:0:2:567	{fast}Emi:{/fast} Don't mind every little thing Yamase says.{n}		draft
+S:ms0056:0:2:614	But you two really were something. I mean it!{n}		draft
+S:ms0056:0:2:659	{fast}Nishino:{/fast} While we're at it.{n}		draft
+S:ms0056:0:2:682	You two are future Devil Busters, so let us introduce ourselves.{n}		draft
+S:ms0056:0:2:737	{fast}Hayasaka:{/fast} I'm Hayasaka Tatsuya, DB Unit 2.{n}		draft
+S:ms0056:0:2:784	{fast}Hayasaka:{/fast} Close combat's my main strength.{n}Unlike Kirishima, I'm no good with computers.{n}		draft
+S:ms0056:0:2:848	{fast}Emi:{/fast} Kirishima Emi, also of DB Unit 2.{n}		draft
+S:ms0056:0:2:899	{fast}Emi:{/fast} Machines are what I'm best at, but these days it's mostly{n}upgrading the programs the Lab develops{n}and managing our unit's own demon data.{n}		draft
+S:ms0056:0:2:1028	{fast}Emi:{/fast} In battle I mostly handle healing.{n}		draft
+S:ms0056:0:2:1069	Nice to meet you!{n}		draft
+S:ms0056:0:2:1088	{fast}Yamase:{/fast} The name's Yamase Isamu.{n}I play the cool, cynical one no hero squad show can do without.{n}		draft
+S:ms0056:0:2:1162	{fast}Yamase:{/fast} For the record, no miniskirt, but Kirishima's our one girl.{n}And Hayasaka's the yellow one: a dimwit who loves curry.{n}		draft
+S:ms0056:0:2:1278	{fast}Hayasaka:{/fast} What's that supposed to mean!?{n}You've been watching weird movies from the old age again!!{n}		draft
+S:ms0056:0:2:1337	{fast}Yamase:{/fast} Joking aside, gunfights are my specialty.{n}When it comes to hitting the mark, nobody beats me!{n}		draft
+S:ms0056:0:2:1441	{fast}Yamase:{/fast} Aaand!{n}		draft
+S:ms0056:0:2:1464	My hobbies are modding Arm Terminals and the culture of the old age.{n}I've got my eye on upgrading the DDS system, too.{n}		draft
+S:ms0056:0:2:1566	{fast}Hayasaka:{/fast} A nerd, that's what he is,		draft
+S:ms0056:0:2:1596	{delay-on} a n-e-r-d!{n}		draft
+S:ms0056:0:2:1621	{delay-on}{fast}Yamase:{/fast} Butt out, curry-lover!{n}		draft
+S:ms0056:0:2:1666	{fast}Yamase:{/fast} Good to know you, fledglings... Heh.{n}		draft
+S:ms0056:0:2:1713	{fast}Nishino:{/fast} ...And the captain of Unit 2 is myself, Nishino Yoshio.{n}		draft
+S:ms0056:0:2:1768	{fast}Emi:{/fast} Oh, and this one's name is Newton!{n}		draft
+S:ms0056:0:2:1807	He's my precious combat companion animal.{n}		draft
+S:ms0056:0:2:1856	{fast}Newton:{/fast} Bow-wow!!{n}		draft
+S:ms0056:0:2:1883	{fast}Nishino:{/fast} Well, that should do for introductions.{n}		draft
+S:ms0056:0:2:1930	{fast}Nishino:{/fast} Now, 		draft
+S:ms0056:0:2:1948	about the test in the Virtual Dungeon just now...{n}		draft
+S:ms0056:0:2:2001	{fast}Nishino:{/fast} An accident occurred and we stepped in. Even so, you fought{n}an enemy that strong to the very end, and as an exam result{n}I consider that beyond reproach.{n}		draft
+S:ms0056:0:2:2135	{fast}Nishino:{/fast} By rights, an accident during the exam means sitting it again{n}at a later date. But I will report this case to Administration{n}in full, and see to it that no resit is needed.{n}		draft
+S:ms0056:0:2:2298	{fast}Emi:{/fast} Nobody wants the hassle, after all!{n}		draft
+S:ms0056:0:2:2341	{fast}Nishino:{/fast} With that, your entrance exam is over in full.{n}		draft
+S:ms0056:0:2:2392	Now go to the meeting room and wait for the result.{n}		draft
+S:ms0056:0:2:2473	{fast}DB Member:{/fast} You will all stand by until the results are announced.{n}		draft
+S:ms0056:0:2:2534	Come, I will show you the way.{n}		draft
+S:ms0056:0:3:10	{alt}The doors are welded firmly shut...{n}		draft
+S:ms0056:0:3:98	{delay-on}{fast}Emi:{/fast} OK, it's done!!{n}		draft
+S:ms0056:0:4:71	{alt}Being attacked in the confines of an elevator would be too much.{n}The stairs would be safer.{n}		draft
+S:ms0056:0:4:154	{fast}Emi:{/fast} The elevator's dangerous. Let's take the stairs.{n}		draft
+S:ms0056:0:4:211	{alt}The doors are welded firmly shut.{n}		draft
+S:ms0056:0:5:0	{alt}The door is locked.{n}		draft
+S:ms0056:0:5:37	A lock like this could probably be broken with a gun.{n}		draft
+S:ms0056:0:5:72	{/alt}> What will you do?{n}		draft
+S:ms0056:0:5:93	{choice}Break the lock{choice}Leave it		draft
+S:ms0056:0:5:150	{fast}Nishino:{/fast} Hm, a lock like this can be broken with a gun.{n}		draft
+S:ms0056:0:5:216	Nishino		draft
+S:ms0056:0:5:218	's shot struck home, and the lock was blown off the door.{n}		draft
+S:ms0056:0:5:274	{/alt}> What will you do?{n}		draft
+S:ms0056:0:5:301	{choice}Go in{choice}Leave		draft
+S:ms0056:0:5:339	{alt}There may be survivors...{n}		draft
+S:ms0056:0:5:376	 went on into the meeting room...{n}		draft
+S:ms0056:0:5:414	 broke the lock and no more, and turned to leave.{n}		draft
+S:ms0056:0:5:459	{fast}Voice:{/fast} W-wait...!{n}		draft
+S:ms0056:0:5:490	{alt}Then a voice came from inside the room. A survivor, it seems.{n}		draft
+S:ms0056:0:5:549	 went on into the room...{n}		draft
+S:ms0056:0:5:575	{fast}Nishino:{/fast} We are going in. There may be survivors.{n}		draft
+S:ms0056:0:5:642	{alt}But there are still zombies left.{n}Wiping out every one of them comes first.{n}		draft
+S:ms0056:0:5:697	{fast}Nishino:{/fast} But for now, wiping out the zombies comes first.{n}		draft
+S:ms0056:0:5:758	 left the locked door as it was and walked away.{n}		draft
+S:ms0056:0:6:0	{fast}Scientist:{/fast} 		draft
+S:ms0056:0:6:17	The Demon Repulsion Program...{n}It interests us too, I admit.{n}		draft
+S:ms0056:0:6:65	{fast}Scientist:{/fast} Sad to say, we have no staff to spare for it.{n}		draft
+S:ms0056:0:6:107	This floor, B8F, is known as the Technocrat:{n}the place that governs, so to speak, the shelter's "thinking".{n}		draft
+S:ms0056:0:7:0	{fast}Scientist:{/fast} The Lab's main work is developing the DDS program{n}and the programs around it, analyzing demon data, and running{n}the Virtual Dungeon and the Virtual Trainer.{n}		draft
+S:ms0056:0:8:0	{fast}DB Member:{/fast} We have a training facility here called the Virtual Dungeon,{n}where mock combat training can be done in virtual space.{n}		draft
+S:ms0056:0:8:118	{fast}DB Member:{/fast} It is closed for now, after the accident during the last exam,{n}but the Virtual Trainer, which is open to the public too,{n}does the same job if you set the level high.{n}		draft
+S:ms0056:0:8:277	{fast}DB Member:{/fast} Thanks to this facility, we Devil Busters can train{n}both safely and efficiently.{n}		draft
+S:ms0056:0:8:377	{fast}DB Member:{/fast} Well, confined to quarters or not, see that you keep in training.{n}		draft
+S:ms0056:0:9:0	{fast}DB Member:{/fast} Once you are a Devil Buster, the armory will issue you{n}weapons, armor and other equipment.{n}		draft
+S:ms0056:0:9:88	{fast}DB Member:{/fast} What is issued is limited by your level, but you can get{n}what suits you without any trouble.{n}		draft
+S:ms0056:0:10:12	{alt}As soon as they were down on B8, Emi set about welding the door.{n}		draft
+S:ms0056:0:10:126	 cut the weld on the door to head for B7F.{n}		draft
+S:ms0056:0:10:235	{alt}There is no telling what enemies lie in wait ahead.{n}It would be wise to get properly equipped at the armory...{n}		draft
+S:ms0056:0:10:365	{alt}The door to the stairs going up is welded firmly shut.{n}		draft

@@ -1,0 +1,55 @@
+id	english	fit	status
+S:ms6005:0:2:40	 and 		draft
+S:ms6005:0:2:48	 had a long talk{n}		draft
+S:ms6005:0:2:64	{delay-on}.....{n}{delay-off}		draft
+S:ms6005:0:5:131	{choice}Join me{choice}Nothing really{choice}Go away		draft
+S:ms6005:2:0:74	{choice}Hunting demons{choice}Taking a walk		draft
+S:ms6005:2:0:135	{choice}For peace{choice}For myself		draft
+S:ms6005:2:0:256	{choice}I guess{choice}Not really		draft
+S:ms6005:2:4:232	{choice}I guess{choice}I wonder about that?		draft
+S:ms6005:3:0:11	{alt}> How will you start talking?{n}{/alt}		draft
+S:ms6005:3:0:46	{choice}Friendly{choice}Intimidating		draft
+S:ms6005:3:1:11	{alt}> How will you start talking?{n}{/alt}		draft
+S:ms6005:3:1:46	{choice}Friendly{choice}Intimidating		draft
+S:ms6005:5:0:78	{choice}Join me{choice}Give me something{choice}Nothing...		draft
+S:ms6005:5:1:66	{choice}Give me something{choice}Just heal something		draft
+S:ms6005:5:2:84	{choice}Item{choice}Life Stone{choice}MAG{choice}Macca		draft
+S:ms6005:6:0:25	{choice}That's right{choice}Get angry{choice}Attack		draft
+S:ms6005:6:0:91	{choice}Stay silent{choice}Attack		draft
+S:ms6005:6:0:308	{choice}Soothe{choice}Glare{choice}Ignore		draft
+S:ms6005:6:0:467	{choice}Ignore{choice}Apologize		draft
+S:ms6005:6:0:718	{choice}All right{choice}Stay back!		draft
+S:ms6005:6:1:35	 threw a stone!...{n}		draft
+S:ms6005:6:1:63	 dodged at the last second!{n}		draft
+S:ms6005:6:1:96	A hit!{n}		draft
+S:ms6005:6:1:299	{choice}Play dumb{choice}Apologize		draft
+S:ms6005:6:1:346	...		draft
+S:ms6005:6:1:427	{choice}Apologize profusely{choice}Get defiant		draft
+S:ms6005:6:3:14	{choice}Join me{choice}Give me something{choice}Go away		draft
+S:ms6005:6:4:17	{choice}Soothe{choice}Try it		draft
+S:ms6005:6:4:130	 was cowed{n}		draft
+S:ms6005:6:4:139	 was too much to stand up to!{n}		draft
+S:ms6005:7:0:21	{choice}Join me{choice}Give me something{choice}Get lost{choice}Never		draft
+S:ms6005:7:0:142	{choice}Oh, fine{choice}Never{choice}Then give me something		draft
+S:ms6005:7:0:261	{choice}Oh, fine{choice}Never, ever		draft
+S:ms6005:7:0:382	{choice}Oh, fine{choice}Never{choice}Then give me something		draft
+S:ms6005:7:0:616	{choice}Item{choice}Money{choice}MAG{choice}Life Stone{choice}Jewel		draft
+S:ms6005:7:0:1010	{choice}Get angry{choice}Apologize		draft
+S:ms6005:7:0:1107	{choice}Glare{choice}Warning shots		draft
+S:ms6005:7:0:1157	The staring contest goes on		draft
+S:ms6005:7:0:1222	But there's no gun equipped!{n}		draft
+S:ms6005:7:0:1350	{choice}That's right{choice}No!		draft
+S:ms6005:13:0:37	{choice}No!{choice}That's right		draft
+S:ms6005:13:0:274	{choice}That's right{choice}No!		draft
+S:ms6005:13:0:329	{choice}Very well{choice}I refuse!		draft
+S:ms6005:13:0:380	{choice}Because I like it{choice}For my lover{choice}For the world		draft
+S:ms6005:13:0:457	{choice}That's right{choice}No!		draft
+S:ms6005:13:0:517	{choice}That's right{choice}No!		draft
+S:ms6005:13:0:603	{choice}It's fun{choice}It's cool		draft
+S:ms6005:13:0:676	{choice}That's right{choice}No!		draft
+S:ms6005:13:0:855	...{n}		draft
+S:ms6005:13:0:890	...{n}		draft
+S:ms6005:13:0:993	{choice}Anything!{choice}Well...		draft
+S:ms6005:14:0:30	{choice}For myself{choice}For the one I love{choice}For the world		draft
+S:ms6005:14:0:127	{choice}Of course{choice}No!		draft
+S:ms6005:14:0:215	{choice}Life and death mean nothing in this world{choice}Some things matter more than life		draft

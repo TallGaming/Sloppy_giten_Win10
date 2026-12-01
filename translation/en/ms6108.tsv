@@ -1,0 +1,241 @@
+id	english	fit	status
+S:ms6108:0:1:0	Looks like you don't want to fight.{n}		draft
+S:ms6108:0:2:0	We all need help at times.{n}		draft
+S:ms6108:0:3:0	If you've got no business with me, don't stop me.{n}		draft
+S:ms6108:0:4:0	You and I don't see eye to eye.{n}		draft
+S:ms6108:0:5:0	So your game is to squeeze{n}the Resistance's precious supplies out of me?{n}		draft
+S:ms6108:0:6:0	Take this, and get lost.{n}		draft
+S:ms6108:1:1:22	{choice}That's right{choice}That's not true		draft
+S:ms6108:1:3:0	So there are humans lower than demons.{n}		draft
+S:ms6108:1:4:0	Have you thrown away your dignity as a human!{n}		draft
+S:ms6108:1:5:0	As a human being, I can't forgive what you've done!{n}		draft
+S:ms6108:1:6:0	Fine!{n}Then I won't think of you as human either!{n}		draft
+S:ms6108:1:7:0	Then you're saying a human heart{n}can live in a demon's body?{n}		draft
+S:ms6108:1:8:0	That's the demon talking!{n}		draft
+S:ms6108:1:9:0	So you're another scumbag{n}who sold his soul to the demons!{n}		draft
+S:ms6108:1:10:0	Humans aren't God's children, and they don't serve demons!{n}Humans clear their own path with their own strength!{n}		draft
+S:ms6108:1:11:0	Neither a goddess's love nor a demon's ambition{n}can save humanity!{n}		draft
+S:ms6108:1:12:0	Think like that, and someday it'll be the end of you.{n}		draft
+S:ms6108:1:13:0	Oh! Comrade!{n}Let's keep driving out the demons and build a new road for humanity,{n}the right road for people!{n}		draft
+S:ms6108:1:14:0	You must be 		draft
+S:ms6108:1:14:8	-dono!{n}I've heard all about you from headquarters!{n}		draft
+S:ms6108:1:15:0	Please, let me come with you!{n}		draft
+S:ms6108:1:16:0	So you're the kind who sucks up to demons{n}to scrape by!{n}		draft
+S:ms6108:1:17:0	I want our kids to have{n}a safe life, like we used to.{n}		draft
+S:ms6108:1:18:0	We'll win back true peace with human strength!{n}		draft
+S:ms6108:2:0:17	{choice}Get angry{choice}Ignore{choice}Attack		draft
+S:ms6108:2:0:83	{choice}Get angry{choice}Attack		draft
+S:ms6108:2:1:0	That'll be the death of you.{n}		draft
+S:ms6108:2:2:0	I see.{n}		draft
+S:ms6108:2:3:0	I won't be fooled by you!{n}		draft
+S:ms6108:2:4:0	Insolent wretch!{n}		draft
+S:ms6108:2:5:0	That getup...{n}		draft
+S:ms6108:2:6:0	What are you doing in a place like this?{n}		draft
+S:ms6108:2:7:0	Do you like fighting?{n}		draft
+S:ms6108:2:8:0	Why do you fight?{n}		draft
+S:ms6108:2:9:0	Not a care in the world, huh.{n}		draft
+S:ms6108:2:10:0	Looks like you're in trouble.{n}		draft
+S:ms6108:2:11:0	I will help you.{n}		draft
+S:ms6108:2:12:0	Admirable.{n}		draft
+S:ms6108:2:13:0	Is there anything I can do for you?{n}		draft
+S:ms6108:2:14:0	Your partner's beyond anything I can do.{n}		draft
+S:ms6108:2:15:0	Without the power of demons{n}you can't do a thing. You're useless!{n}		draft
+S:ms6108:2:16:0	You can act the hero,{n}but you're just a human, same as us!{n}		draft
+S:ms6108:2:17:0	I don't accept you!{n}		draft
+S:ms6108:2:18:0	Do not forget that!{n}		draft
+S:ms6108:2:19:0	As aid for our cause,{n}		draft
+S:ms6108:2:20:0	Ha ha ha!{n}		draft
+S:ms6108:2:21:0	Please! Let me go!{n}		draft
+S:ms6108:2:22:0	Just spare my life!{n}		draft
+S:ms6108:2:23:0	I'm begging you!{n}		draft
+S:ms6108:4:0:0	Who are you!{n}		draft
+S:ms6108:4:1:0	You want me to join you?{n}		draft
+S:ms6108:4:2:0	Well then, 		draft
+S:ms6108:4:3:0	You say you want something?{n}		draft
+S:ms6108:4:4:0	Oh, is that so.{n}		draft
+S:ms6108:4:5:0	Well, so long!{n}		draft
+S:ms6108:4:6:0	What do you want?{n}		draft
+S:ms6108:4:7:0	I have long served as a 		draft
+S:ms6108:4:7:27	, at your service.{n}		draft
+S:ms6108:4:7:46	I'm counting on you from now on!{n}		draft
+S:ms6108:4:8:0	I will give you this!{n}		draft
+S:ms6108:4:9:0	Sorry, but 		draft
+S:ms6108:4:10:0	Looks like I don't have any right now.{n}		draft
+S:ms6108:4:11:0	In its place...{n}		draft
+S:ms6108:4:12:0	Can you give us some aid?{n}		draft
+S:ms6108:4:13:0	I don't think you and I would get along.{n}		draft
+S:ms6108:4:14:0	No way.{n}		draft
+S:ms6108:4:15:0	Sorry about that.{n}		draft
+S:ms6108:4:16:0	What do you want?{n}		draft
+S:ms6108:4:17:0	Is there something else?{n}		draft
+S:ms6108:4:18:0	How very convenient for you!{n}		draft
+S:ms6108:4:19:0	I've had enough of you.{n}		draft
+S:ms6108:4:20:0	Very well.{n}		draft
+S:ms6108:4:21:0	I'll beat that attitude out of you!{n}		draft
+S:ms6108:4:22:0	Too soft!{n}		draft
+S:ms6108:4:23:0	What are you doing?!{n}		draft
+S:ms6108:4:24:0	Stop it!{n}		draft
+S:ms6108:4:25:0	Do not trifle with me!{n}		draft
+S:ms6108:4:26:0	I've got nothing to say to you!{n}		draft
+S:ms6108:4:27:0	You just wanted to talk?{n}		draft
+S:ms6108:4:28:0	Try it, if you think you can!{n}		draft
+S:ms6108:4:29:0	Dammit!{n}		draft
+S:ms6108:4:30:0	I'll do what you say,{n}so give me a break already.{n}		draft
+S:ms6108:4:31:0	You'll regret this!{n}		draft
+S:ms6108:4:32:0	Thanks.{n}		draft
+S:ms6108:4:33:0	But 		draft
+S:ms6108:4:34:0	I'll tell you.{n}		draft
+S:ms6108:4:35:0	Something good... 		draft
+S:ms6108:4:36:0	That's no fun!{n}		draft
+S:ms6108:4:37:0	It seems one of my comrades is with you.{n}		draft
+S:ms6108:4:38:0	Looks like one of my comrades is in bad shape.{n}		draft
+S:ms6108:4:39:0	My comrade!!!!{n}		draft
+S:ms6108:4:40:0	I won't forgive this!!{n}		draft
+S:ms6108:4:41:0	I'll treat my comrade.{n}		draft
+S:ms6108:4:42:0	Make sure you fix them up properly.{n}		draft
+S:ms6108:4:43:0	Say hi to my comrade for me!{n}		draft
+S:ms6108:4:44:0	I can't betray my comrades.{n}		draft
+S:ms6108:4:45:0	Your party's full. Dropping someone?{n}		draft
+S:ms6108:4:46:0	Interesting!{n}		draft
+S:ms6108:4:47:0	I'll take your life!{n}		draft
+S:ms6108:4:48:0	I won't forget you.{n}		draft
+S:ms6108:4:49:0	I've got no business with the likes of you.{n}		draft
+S:ms6108:4:50:6	: that much, please.{n}		draft
+S:ms6108:4:51:6	: could you spare that much?{n}		draft
+S:ms6108:4:52:0	A magic stone, please.{n}		draft
+S:ms6108:4:53:0	How about a Gem?{n}		draft
+S:ms6108:4:54:0	Talking to someone like you is pointless.{n}		draft
+S:ms6108:4:55:0	Everyone, back to your posts!{n}		draft
+S:ms6108:4:56:0	So it's you! You're the one doing as you please!{n}		draft
+S:ms6108:4:57:0	Don't ignore me!{n}		draft
+S:ms6108:4:58:0	I can't trust you.{n}		draft
+S:ms6108:4:59:2	 is all you talk to.{n}Got no business with me?{n}		draft
+S:ms6108:4:60:0	Guess I'm in the way.{n}		draft
+S:ms6108:4:61:0	Show me you mean it!{n}		draft
+S:ms6108:4:62:0	You're all right.{n}		draft
+S:ms6108:4:63:0	Tch. That's disgusting!{n}		draft
+S:ms6108:4:64:0	That's enough!{n}		draft
+S:ms6108:4:65:0	Don't say that.{n}		draft
+S:ms6108:4:66:0	I could raise a ruckus right here and call my comrades!{n}		draft
+S:ms6108:4:67:0	I will give this back.{n}		draft
+S:ms6108:4:68:0	If it's come to this, I've got no choice!{n}		draft
+S:ms6108:4:69:0	What?!{n}		draft
+S:ms6108:4:70:0	You don't even have it!{n}		draft
+S:ms6108:4:71:0	Not enough MAG, you say?{n}		draft
+S:ms6108:4:72:0	Not enough Macca?{n}		draft
+S:ms6108:4:73:0	Then it can't be helped.{n}		draft
+S:ms6108:4:74:0	Enough... 		draft
+S:ms6108:4:75:0	This time... 		draft
+S:ms6108:4:76:0	That's not enough.{n}		draft
+S:ms6108:4:77:0	One more... 		draft
+S:ms6108:4:78:0	I've got no time for heartless people.{n}		draft
+S:ms6108:4:79:0	Let me join you!{n}		draft
+S:ms6108:4:80:0	Understood.{n}		draft
+S:ms6108:4:81:0	You mean to kill me?{n}		draft
+S:ms6108:4:82:0	I'll join you, so give me a break.{n}		draft
+S:ms6108:4:83:0	You idiot!{n}		draft
+S:ms6108:4:84:0	At least take this.{n}		draft
+S:ms6108:4:85:0	You don't want to fight?{n}		draft
+S:ms6108:4:86:0	You want me to betray my comrades?{n}		draft
+S:ms6108:4:87:0	Take this, and give me a break.{n}		draft
+S:ms6108:4:88:0	What are you saying, at this point?{n}		draft
+S:ms6108:4:89:0	Let's let bygones be bygones.{n}		draft
+S:ms6108:4:90:0	Let me hear it.{n}		draft
+S:ms6108:4:91:0	You betrayed me!{n}		draft
+S:ms6108:4:92:0	I know of you.{n}		draft
+S:ms6108:4:93:0	Never heard of you.{n}		draft
+S:ms6108:4:94:0	How rude!{n}		draft
+S:ms6108:4:95:0	I will remember that!{n}		draft
+S:ms6108:4:96:0	So I don't matter, is that it?{n}		draft
+S:ms6108:4:97:0	A guy like you?{n}		draft
+S:ms6108:4:98:0	Can you defeat me?{n}		draft
+S:ms6108:4:99:0	I'll forgive you.{n}		draft
+S:ms6108:4:100:0	Hypocrite!{n}		draft
+S:ms6108:4:101:0	Pitiful.{n}		draft
+S:ms6108:4:102:0	This is hopeless.{n}		draft
+S:ms6108:4:103:0	Good luck with that.{n}		draft
+S:ms6108:4:104:0	But 		draft
+S:ms6108:4:105:0	Just like they say... 		draft
+S:ms6108:4:106:0	How cruel!{n}		draft
+S:ms6108:4:107:0	Have you lost your memory or something?{n}		draft
+S:ms6108:4:108:0	Oh, really?{n}		draft
+S:ms6108:4:109:0	Don't make me laugh.{n}		draft
+S:ms6108:4:110:0	Then take this!{n}		draft
+S:ms6108:4:111:0	Do not lie!{n}		draft
+S:ms6108:4:112:0	Really?{n}		draft
+S:ms6108:4:113:0	I will trust you.{n}		draft
+S:ms6108:4:114:0	First, 		draft
+S:ms6108:4:115:0	By the way, 		draft
+S:ms6108:4:116:0	A pity.{n}		draft
+S:ms6108:4:117:0	So it was you.{n}		draft
+S:ms6108:4:118:0	You are nothing special.{n}		draft
+S:ms6108:4:119:0	Take me with you!{n}		draft
+S:ms6108:4:120:0	Do you have enough fighters?{n}		draft
+S:ms6108:4:121:0	See you again!{n}		draft
+S:ms6108:4:122:0	That was fun.{n}		draft
+S:ms6108:4:123:0	Die!!{n}		draft
+S:ms6108:4:124:0	I'll give you a little charity.{n}		draft
+S:ms6108:4:125:0	You are who you are. That is enough.{n}		draft
+S:ms6108:4:126:0	Put down your weapon.{n}		draft
+S:ms6108:4:127:0	Come closer.{n}		draft
+S:ms6108:4:128:0	I will come to you.{n}		draft
+S:ms6108:4:129:0	You're awfully straightforward.{n}		draft
+S:ms6108:4:130:0	To hear that from the likes of you...{n}		draft
+S:ms6108:4:131:0	Now we can talk without worrying.{n}		draft
+S:ms6108:4:132:0	You're saying you can't trust me?{n}		draft
+S:ms6108:4:133:0	My comrades won't let this go.{n}		draft
+S:ms6108:4:134:0	Is that what you want?{n}		draft
+S:ms6108:4:135:0	What a creature you are!{n}		draft
+S:ms6108:4:136:0	That's it. Good, that's fine.{n}		draft
+S:ms6108:4:137:0	You've got guts.{n}		draft
+S:ms6108:4:138:0	I figured as much.{n}		draft
+S:ms6108:4:139:0	I might think about it.{n}		draft
+S:ms6108:4:140:0	I don't have time for that.{n}		draft
+S:ms6108:4:141:0	That is irrelevant.{n}		draft
+S:ms6108:4:142:0	You're not planning to fuse me{n}with a demon, are you?{n}		draft
+S:ms6108:4:143:0	Are you that hard up?{n}		draft
+S:ms6108:4:144:0	Why should I, for you!{n}		draft
+S:ms6108:4:145:0	Heh heh heh{n}		draft
+S:ms6108:4:146:0	Could you give a little more?{n}		draft
+S:ms6108:4:147:0	Murderer!{n}		draft
+S:ms6108:4:148:0	Hey! 		draft
+S:ms6108:4:148:14	, right?{n}How's it going?{n}		draft
+S:ms6108:4:149:0	Stay back!{n}		draft
+S:ms6108:4:150:0	I'll let you go.{n}		draft
+S:ms6108:4:151:0	I'll show you what I can do!{n}		draft
+S:ms6108:4:152:0	Looks like you're no ordinary civilian.{n}Then let's have a match!!{n}		draft
+S:ms6108:4:153:0	I feel sick....{n}		draft
+S:ms6108:4:154:0	I won't take charity from the likes of you.{n}		draft
+S:ms6108:4:155:0	What a fine night!{n}		draft
+S:ms6108:4:156:0	I don't need your pity!{n}		draft
+S:ms6108:4:157:0	I don't even want to hear what you have to say!{n}		draft
+S:ms6108:4:158:0	Earlier, 		draft
+S:ms6108:4:159:0	You won't fool me with that!{n}		draft
+S:ms6108:8:0:0	I'm truly grateful.{n}		draft
+S:ms6108:8:1:0	How divine...{n}		draft
+S:ms6108:8:2:0	Just between us...{n}		draft
+S:ms6108:8:3:0	Looks like you're the enemy.{n}		draft
+S:ms6108:8:4:0	Looks like you're one of our comrades.{n}		draft
+S:ms6108:8:5:0	Our new leader!{n}		draft
+S:ms6108:8:6:0	Please, put this to good use!{n}		draft
+S:ms6108:8:7:0	You dare pose as our new leader...{n}		draft
+S:ms6108:8:8:0	You won't give your name?{n}		draft
+S:ms6108:8:9:0	Well, that's fine too.{n}		draft
+S:ms6108:8:10:0	How valiant.{n}		draft
+S:ms6108:8:11:0	Civilians should just stay out of it.{n}		draft
+S:ms6108:10:0:0	I misjudged you.{n}		draft
+S:ms6108:11:0:0	A civilian who knows nothing, how dare you!{n}		draft
+S:ms6108:13:0:0	Do you think some sacrifice is unavoidable{n}if you're to follow the path you believe in?{n}		draft
+S:ms6108:13:1:0	So as long as you are fine, nothing else matters?{n}		draft
+S:ms6108:13:2:0	There's one thing I want to ask you.{n}		draft
+S:ms6108:13:3:0	To think there are still people like you{n}outside the Resistance.{n}		draft
+S:ms6108:13:4:0	You... could you be 		draft
+S:ms6108:13:4:18	?{n}		draft
+S:ms6108:13:5:0	So I was right.{n}		draft
+S:ms6108:13:6:0	Even demon fusion?{n}		draft
+S:ms6108:13:7:0	Is it because you seek power?{n}		draft
+S:ms6108:13:8:0	What is it, then?{n}		draft
+S:ms6108:13:9:0	For all your swagger, what can you do?{n}		draft
+S:ms6108:14:0:0	Are you afraid of death?{n}		draft
+S:ms6108:14:1:0	Then are you also afraid{n}to sacrifice yourself for the one you love?{n}		draft
+S:ms6108:14:2:0	Why do you not fear it?{n}		draft

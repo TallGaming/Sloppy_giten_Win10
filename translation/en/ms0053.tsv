@@ -1,0 +1,153 @@
+id	english	fit	status
+S:ms0053:0:0:88	{fast}Doctor:{/fast} What on earth has happened?!{n}		draft
+S:ms0053:0:0:125	{fast}Doctor:{/fast} We can hardly keep the patients from panicking!		draft
+S:ms0053:0:0:167	{n}And we cannot get through to Administration either...{n}		draft
+S:ms0053:0:0:196	{fast}Voice:{/fast} Doctor! The patient's condition...!!{n}		draft
+S:ms0053:0:0:239	{fast}Doctor:{/fast} All right! I'm coming!!{n}Dammit... 		draft
+S:ms0053:0:0:278	Please, do something about this, and quickly!!{n}		draft
+S:ms0053:0:0:330	:{/fast} Ah... 		draft
+S:ms0053:0:0:344	-kun... I...?{n}		draft
+S:ms0053:0:0:365	{alt}On the way into the medical facility, 		draft
+S:ms0053:0:0:391	 came round.{n}		draft
+S:ms0053:0:0:448	{choice}You fainted{choice}Are you all right?		draft
+S:ms0053:0:0:494	:{/fast} ...Yes... I think I'm all right...{n}		draft
+S:ms0053:0:0:533	 says so, but she is still unsteady on her feet,{n}and her color is not good.{n}		draft
+S:ms0053:0:0:606	{choice}Rest in a bed{choice}Hold her up		draft
+S:ms0053:0:0:658	 held up the swaying 		draft
+S:ms0053:0:0:674	.{n}...A weight so slight it seems about to vanish settles on both hands...{n}		draft
+S:ms0053:0:0:780	:{/fast} ...Please... 		draft
+S:ms0053:0:0:800	-kun...{n}		draft
+S:ms0053:0:0:813	Take me to a bed in the sickroom...{n}		draft
+S:ms0053:0:0:854	:{/fast} I want to rest a little...{n}		draft
+S:ms0053:0:0:891	 looks ready to collapse again at any moment...{n}And no wonder, so soon after a thing like that.{n}		draft
+S:ms0053:0:0:961	 decided to take 		draft
+S:ms0053:0:0:969	 to the sickroom.{n}		draft
+S:ms0053:0:0:1017	 suggested that 		draft
+S:ms0053:0:0:1025	 rest in a bed in the sickroom.{n}		draft
+S:ms0053:0:0:1072	:{/fast} ...Thank you... I think I will...{n}		draft
+S:ms0053:0:0:1113	 answers weakly.{n}		draft
+S:ms0053:0:0:1146	, lending 		draft
+S:ms0053:0:0:1154	 a shoulder, went into one of the rooms on the ward.{n}		draft
+S:ms0053:0:0:1264	{fast}Nishino:{/fast} So you are back...{n}		draft
+S:ms0053:0:0:1308	{fast}Nishino:{/fast} ...! Hayasaka!! Hold on!{n}		draft
+S:ms0053:0:0:1353	{fast}Nishino:{/fast} Talk can wait. We are taking him to the treatment room!{n}		draft
+S:ms0053:0:0:1453	{fast}Nishino:{/fast} Hm? That much will not go around everyone.{n}Go and bring back a good deal more.{n}		draft
+S:ms0053:0:0:1536	{fast}Nishino:{/fast} Kirishima and 		draft
+S:ms0053:0:0:1554	 are in the sickroom.{n}The floor is hardly the place to rest one's body.{n}		draft
+S:ms0053:0:0:1620	{fast}Nishino:{/fast} Hayasaka, lock the door.{n}		draft
+S:ms0053:0:0:1659	{fast}Hayasaka:{/fast} Roger.{n}		draft
+S:ms0053:0:0:1680	{alt}Hayasaka locked the door at the entrance of the medical facility.{n}With that, it is safe in here, for the time being.{n}		draft
+S:ms0053:0:0:1750	{fast}Nishino:{/fast} Ah, it is about time I contacted Yamase.{n}		draft
+S:ms0053:0:0:1797	{alt}Nishino decided to raise Yamase, who was in the Farm, by radio.{n}He set his Arm Terminal to radio mode and called him...{n}		draft
+S:ms0053:0:0:1919	{fast}Nishino:{/fast} This is Nishino.{n}		draft
+S:ms0053:0:0:1938	... Yamase, please respond!{n}		draft
+S:ms0053:0:0:1969	{fast}Yamase:{/fast} ... Yes, this is Yamase.{n}		draft
+S:ms0053:0:0:1998	{fast}Nishino:{/fast} Let us report our situations to each other.{n}		draft
+S:ms0053:0:0:2041	First, how things stand here...{n}		draft
+S:ms0053:0:0:2070	{alt}Nishino told Yamase how things stood, and gave detailed instructions{n}in answer to Yamase's report.{n}		draft
+S:ms0053:0:0:2142	{fast}Nishino:{/fast} ... That is all.{n}		draft
+S:ms0053:0:0:2173	{fast}Yamase:{/fast} Roger. I'll handle it as instructed.{n}		draft
+S:ms0053:0:0:2214	{fast}Yamase:{/fast} And one more thing...{n}		draft
+S:ms0053:0:0:2241	{fast}Nishino:{/fast} Hm? Ah, so Yoko and Chita are safe too... Thank goodness.{n}I am obliged to you, Yamase.{n}		draft
+S:ms0053:0:0:2309	{fast}Nishino:{/fast} I am relying on you!{n}		draft
+S:ms0053:0:0:2340	{fast}Hayasaka:{/fast} How was it?{n}		draft
+S:ms0053:0:0:2365	{fast}Nishino:{/fast} Nothing unusual so far, he says.{n}		draft
+S:ms0053:0:0:2400	{fast}Nishino:{/fast} But at roll call, as we feared, almost no one from the Lab's{n}floor down was there.{n}		draft
+S:ms0053:0:0:2473	{fast}Nishino:{/fast} And, Hayasaka.{n}Your parents were evacuated safely too. Rest easy.{n}		draft
+S:ms0053:0:0:2545	{fast}Hayasaka:{/fast} They're safe!{n}		draft
+S:ms0053:0:0:2570	{fast}Nishino:{/fast} Now, let us go into the sickroom ourselves.{n}		draft
+S:ms0053:0:0:2607	We eat, and rest, if only for a short while.{n}		draft
+S:ms0053:0:0:2735	{alt}Nishino and the others seem to be back.{n}		draft
+S:ms0053:0:0:2764	 unlocks the door and lets them in.{n}		draft
+S:ms0053:0:0:2909	{fast}Nishino:{/fast} What is the matter? Where is the food?{n}Fetch it quickly; we must rest, if only a little.{n}		draft
+S:ms0053:0:0:3029	{fast}Nishino:{/fast} The food store is in the middle of B6F! Be careful!{n}		draft
+S:ms0053:0:1:97	{fast}Nishino:{/fast} ...It is done.{n}The elevator is welded shut as well.{n}		draft
+S:ms0053:0:1:159	{fast}Nishino:{/fast} 		draft
+S:ms0053:0:1:173	-kun? How is she?{n}		draft
+S:ms0053:0:1:194	:{/fast} She has come round, but she seems to feel unwell...{n}She is in the sickroom now.{n}		draft
+S:ms0053:0:1:264	{fast}Nishino:{/fast} I see...{n}Then we let her rest as she is, and take some rest ourselves.{n}		draft
+S:ms0053:0:1:330	{fast}Emi:{/fast} Then I'll see to everyone's wounds.{n}Wait a moment, I'll go and get what I need.{n}		draft
+S:ms0053:0:1:449	{fast}Emi:{/fast} Then, 		draft
+S:ms0053:0:1:469	-kun first... Hold still, now.{n}		draft
+S:ms0053:0:1:525	{fast}Emi:{/fast} ...Right, that's you done!{n}		draft
+S:ms0053:0:1:560	{fast}Emi:{/fast} Next is...{n}		draft
+S:ms0053:0:1:583	{fast}Nishino:{/fast} I can wait. See to Hayasaka.{n}		draft
+S:ms0053:0:1:624	{fast}Hayasaka:{/fast} Sorry, Captain.{n}		draft
+S:ms0053:0:1:700	{fast}Hayasaka:{/fast} Ow! Ow-ow-ow-ow!!!{n}		draft
+S:ms0053:0:1:739	{fast}Emi:{/fast} I said hold still! That's why it hurts!{n}		draft
+S:ms0053:0:1:784	{fast}Hayasaka:{/fast} Well, I can't help it... Go a little easier on me.{n}		draft
+S:ms0053:0:1:835	{fast}Emi:{/fast} Honestly!!{n}		draft
+S:ms0053:0:1:856	{fast}Hayasaka:{/fast} Yeowch! I said that hurts!!{n}		draft
+S:ms0053:0:1:895	{fast}Emi:{/fast} There! One more all patched uuup!!{n}		draft
+S:ms0053:0:1:936	{fast}Nishino:{/fast} Now, I am sorry to ask so soon, but Hayasaka and 		draft
+S:ms0053:0:1:972	,{n}would you two go to the food store and bring back food for everyone?{n}		draft
+S:ms0053:0:1:1042	{fast}Nishino:{/fast} While we rest, I would have us eat as well.{n}		draft
+S:ms0053:0:1:1097	{fast}Hayasaka:{/fast} Understood.{n}		draft
+S:ms0053:0:1:1132	:{/fast} We're off!{n}		draft
+S:ms0053:0:2:0	{fast}Nishino:{/fast} This... what on earth is this?{n}		draft
+S:ms0053:0:2:35	{fast}Hayasaka:{/fast} Demons, on this floor... and demons with bodies of flesh, at that!{n}		draft
+S:ms0053:0:2:86	{fast}Emi:{/fast} Has the barrier been broken? But how?{n}		draft
+S:ms0053:0:2:125	{fast}Nishino:{/fast} I fear for the residents who were evacuated. Contact Yamase!{n}		draft
+S:ms0053:0:2:178	{fast}Emi:{/fast} Roger!{n}		draft
+S:ms0053:0:2:199	{fast}Nishino:{/fast} This is grave.{n}Is it the work of that demon Murmur, the one that got away from us then?!{n}		draft
+S:ms0053:0:2:279	{fast}Emi:{/fast} Captain, I keep calling, but Yamase isn't answering!!{n}		draft
+S:ms0053:0:2:340	{fast}Nishino:{/fast} Tch...! To the Farm on B6F, quickly!!{n}Never mind the demons on this floor. Ignore them and break through!{n}		draft
+S:ms0053:0:2:428	{fast}Everyone:{/fast} Roger!!{n}		draft
+S:ms0053:0:4:12	{alt}The elevator car is locked...{n}		draft
+S:ms0053:0:4:74	{/alt}> Release the car lock?{n}		draft
+S:ms0053:0:4:151	 decided not to use the elevator.{n}		draft
+S:ms0053:0:4:197	 decided to release the car lock.{n}		draft
+S:ms0053:0:4:231	{fast}Emi:{/fast} Releasing the car lock!{n}		draft
+S:ms0053:0:4:300	{alt}Having come as far as the elevator, 		draft
+S:ms0053:0:4:339	It would be possible to abandon Kanetsugu, take the elevator and go up.{n}		draft
+S:ms0053:0:4:420	{choice}Take the elevator{choice}Head for B9		draft
+S:ms0053:0:4:472	On the point of boarding the elevator, 		draft
+S:ms0053:0:4:513	But then the memory of Father rose to mind.{n}		draft
+S:ms0053:0:4:546	Father laid down his life so that the men under him could get away.{n}		draft
+S:ms0053:0:4:593	At the thought, 		draft
+S:ms0053:0:4:611	 felt ashamed of meaning to abandon Kanetsugu{n}and walked away from the elevator.{n}		draft
+S:ms0053:0:4:688	Nishino always used to say:{n}whoever it may be, someone asking for help cannot be left to their fate...{n}		draft
+S:ms0053:0:4:768	 walked away from the elevator to head for B9.{n}		draft
+S:ms0053:0:4:820	{alt}Whoever it may be, someone asking for help cannot be left to their fate...{n}		draft
+S:ms0053:0:4:893	{fast}Nishino:{/fast} 		draft
+S:ms0053:0:4:907	, we cannot abandon our superior officer!{n}		draft
+S:ms0053:0:4:963	{alt}The elevator car is locked...{n}		draft
+S:ms0053:0:5:39	{alt}Trying to release the car lock, 		draft
+S:ms0053:0:5:71	...{n}		draft
+S:ms0053:0:5:82	But unfamiliar work and frantic haste make it far from easy.{n}		draft
+S:ms0053:0:5:142	Even so, the car lock was somehow released, and the elevator boarded.{n}		draft
+S:ms0053:0:5:226	{alt}Emi set about releasing the elevator's car lock.{n}From haste, or is it imagination? Her hands seem to be shaking.{n}		draft
+S:ms0053:0:5:363	{fast}Emi:{/fast} Elevator car lock released!!{n}		draft
+S:ms0053:0:5:416	{fast}Nishino:{/fast} Good. Everyone in!!{n}		draft
+S:ms0053:0:5:451	{alt}They all hurried into the elevator.{n}		draft
+S:ms0053:0:7:38	{alt}...The task right now is to get food for everyone.{n}Better not to go off alone.{n}		draft
+S:ms0053:0:7:113	{fast}Hayasaka:{/fast} Hey, 		draft
+S:ms0053:0:7:133	. Where are you going?{n}The food store's on B6F.{n}		draft
+S:ms0053:0:7:177	{fast}Hayasaka:{/fast} Right now our job is getting food for everyone.{n}We'd better not go off on our own.{n}		draft
+S:ms0053:0:7:271	{fast}Nishino:{/fast} We will cover you, in case of the worst.{n}		draft
+S:ms0053:0:7:312	{fast}Nishino:{/fast} Kirishima, the retinal check!{n}		draft
+S:ms0053:0:7:347	{fast}Emi:{/fast} Roger!{n}		draft
+S:ms0053:0:7:368	{alt}Emi stepped forward to release the retinal key lock.{n}		draft
+S:ms0053:0:7:450	Emi lines her eye up with the lens and waits for the lock to release...{n}		draft
+S:ms0053:0:7:499	But something seems to be wrong.{n}		draft
+S:ms0053:0:7:530	{fast}Emi:{/fast} Huh? Why? Why won't the lock open?!{n}		draft
+S:ms0053:0:7:585	{fast}Nishino:{/fast} What is wrong, Kirishima?!{n}		draft
+S:ms0053:0:7:636	{fast}Emi:{/fast} C-Captain! ...The retinal key has been changed!{n}		draft
+S:ms0053:0:7:687	{fast}Nishino:{/fast} What!!{n}		draft
+S:ms0053:0:7:730	{fast}Emi:{/fast} I'll cut the weld...{n}		draft
+S:ms0053:0:7:783	{alt}Emi swiftly cut through the weld on the door.{n}		draft
+S:ms0053:0:7:820	{fast}Emi:{/fast} OK, that's it!{n}		draft
+S:ms0053:0:7:913	{alt}Cut the weld and go to B8?{n}		draft
+S:ms0053:0:7:958	 cut through the heavy weld and headed for the floor below...{n}		draft
+S:ms0053:0:7:1010	 decided against going to B8 and left.{n}		draft
+S:ms0053:0:8:4	{fast}Woman:{/fast} Eeeeeeeek!!!{n}		draft
+S:ms0053:0:8:49	{alt}Just then a woman's shrill scream rang out, piercing the air.{n}It seems to have come from the medical facility.{n}		draft
+S:ms0053:0:8:145	{fast}Hayasaka:{/fast} What was that scream?!{n}		draft
+S:ms0053:0:8:180	{fast}Yamase:{/fast} From the other side of the wall... so, the medical facility?{n}		draft
+S:ms0053:0:8:227	{fast}Emi:{/fast} You don't think... a demon!?{n}		draft
+S:ms0053:0:8:262	{fast}Nishino:{/fast} This can wait! We head for the medical facility!!{n}		draft
+S:ms0053:0:8:309	{fast}Everyone:{/fast} Roger.{n}		draft
+S:ms0053:0:10:18	{alt}The doors are welded firmly shut.{n}		draft
+S:ms0053:0:10:64	{fast}Emi:{/fast} Huh? Why? Why won't the lock open?!{n}		draft
+S:ms0053:0:10:119	{fast}Emi:{/fast} C-Captain! ...The retinal key has been changed!{n}		draft
+S:ms0053:0:10:170	{fast}Nishino:{/fast} What!!{n}		draft

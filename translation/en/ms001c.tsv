@@ -1,0 +1,189 @@
+id	english	fit	status
+S:ms001c:0:0:76	{alt}There is no one in the food store: not even Masaru, who is always here...{n}		draft
+S:ms001c:0:0:148	{choice}Safe, I hope...{choice}No use worrying		draft
+S:ms001c:0:0:216	{choice}Safe, I hope...{choice}No use worrying		draft
+S:ms001c:0:0:261	{fast}Hayasaka:{/fast} Dad... are you safe...?{n}		draft
+S:ms001c:0:0:315	{fast}Hayasaka's Father, Masaru:{/fast} 		draft
+S:ms001c:0:0:338	Hey there, Tatsuya! How are things? Hm?{n}		draft
+S:ms001c:0:0:373	{fast}Hayasaka:{/fast} Not bad... I guess. What about you, Dad?{n}You're getting on and your back's bad, so don't overdo it.{n}Leave the heavy lifting to the young guys.{n}		draft
+S:ms001c:0:0:490	{fast}Hayasaka's Father, Masaru:{/fast} Honestly... don't talk like your mother.{n}I'm still on the job, on the job! No need to worry about me.{n}You'd do better worrying about Emi-chan.{n}		draft
+S:ms001c:0:0:633	{fast}Hayasaka:{/fast} Still all talk, same as ever.{n}		draft
+S:ms001c:0:0:678	, if you're hungry, let's go to the dining hall.{n}Stay here and we'll only get stuck with Dad's old stories and grumbling.{n}		draft
+S:ms001c:0:0:764	{fast}Hayasaka's Father, Masaru:{/fast} Pipe down, you!{n}I'll have you know I've got plenty to keep me busy... honestly.{n}		draft
+S:ms001c:0:0:847	Tatsuya? 		draft
+S:ms001c:0:0:857	He's not in his room?{n}		draft
+S:ms001c:0:0:884	{fast}Hayasaka's Father, Masaru:{/fast} I've been here all day...{n}and he hasn't come by.{n}		draft
+S:ms001c:0:0:973	Oh, 		draft
+S:ms001c:0:0:985	-kun and Emi-chan, is it?{n}		draft
+S:ms001c:0:0:1013	-kun, is it?{n}		draft
+S:ms001c:0:0:1022	What's gotten into that Tatsuya lately?{n}		draft
+S:ms001c:0:0:1051	{fast}Hayasaka's Father, Masaru:{/fast} I haven't seen him for days now.{n}I thought he might be sick, but when I call there's no answer at all.{n}		draft
+S:ms001c:0:0:1151	{fast}Hayasaka's Father, Masaru:{/fast} What on earth is he up to...{n}		draft
+S:ms001c:0:0:1192	{fast}Hayasaka's Father, Masaru:{/fast} Sorry to ask, but would you look in on him?{n}It's no good with us, but to you		draft
+S:ms001c:0:0:1268	 two		draft
+S:ms001c:0:0:1270	 he might open up.{n}		draft
+S:ms001c:0:0:1322	That Tatsuya... what's come over him...{n}		draft
+S:ms001c:0:0:1364	Hm? What, you're looking for Emi-chan?{n}		draft
+S:ms001c:0:0:1407	{fast}Hayasaka's Father, Masaru:{/fast} Sorry, but I haven't seen her.{n}		draft
+S:ms001c:0:0:1454	{fast}Hayasaka's Father, Masaru:{/fast} Why not ask my wife?{n}She's always in the kitchen, so she may know something.{n}		draft
+S:ms001c:0:0:1550	Yeah, I heard from my wife.{n}What on earth has happened to Emi-chan...{n}		draft
+S:ms001c:0:0:1617	{fast}Hayasaka's Father, Masaru:{/fast} Tatsuya! This is just the time{n}you have to stick close by her!!{n}		draft
+S:ms001c:0:0:1699	Hey, 		draft
+S:ms001c:0:0:1711	-kun.{n}Tatsuya's no good with words, but he's a good kid at heart.{n}Keep looking out for him, will you?{n}		draft
+S:ms001c:0:0:1855	 went into the food store to gather food for everyone.{n}		draft
+S:ms001c:0:0:1910	{/alt}> What will you take?{n}		draft
+S:ms001c:0:0:1943	{choice}Rations{choice}Synthetic meat steak{choice}Frozen fried oysters		draft
+S:ms001c:0:0:2019	 secured rations, which need no cooking,{n}in a quantity ample for everyone.{n}		draft
+S:ms001c:0:0:2099	But Hayasaka's father, who should always be here, is nowhere to be seen.{n}		draft
+S:ms001c:0:0:2154	{choice}Safe, I hope...{choice}No use worrying		draft
+S:ms001c:0:0:2198	Is Hayasaka's father safe...?{n}		draft
+S:ms001c:0:0:2222	No body has been found, and needless worry does no good.{n}		draft
+S:ms001c:0:0:2281	, with that thought, left the food store.{n}		draft
+S:ms001c:0:0:2317	{alt}But this cannot be eaten without cooking. Something else must be chosen...{n}		draft
+S:ms001c:0:0:2385	{fast}Hayasaka:{/fast} Right, I'll go look for food, so 		draft
+S:ms001c:0:0:2427	, you keep watch here.{n}		draft
+S:ms001c:0:0:2454	{alt}So saying, Hayasaka vanished into the food store.{n}		draft
+S:ms001c:0:0:2518	{alt}After a short wait, Hayasaka came back from inside.{n}		draft
+S:ms001c:0:0:2557	{fast}Hayasaka:{/fast} Let's see: mostly rations, lousy as they taste,{n}		draft
+S:ms001c:0:0:2606	plus whatever looked good that needs no cooking.{n}		draft
+S:ms001c:0:0:2667	{fast}Hayasaka:{/fast} Still, there was no sign of my old man...{n}I figure he's taken shelter somewhere... but is he all right...?{n}		draft
+S:ms001c:0:0:2741	{fast}Hayasaka:{/fast} There was no body, anyway. No use worrying myself sick...{n}		draft
+S:ms001c:0:0:2804	Let's head back.{n}		draft
+S:ms001c:0:0:2870	{alt}The errand now is to get food for everyone.{n}Food must be secured, even if it means throwing other things away.{n}		draft
+S:ms001c:0:0:3004	 decided to gather enough food to go around.{n}		draft
+S:ms001c:0:0:3066	 gathered enough rations from the food store to go around.{n}		draft
+S:ms001c:0:0:3120	{fast}Hayasaka:{/fast} Okay, I'll go and look.{n}		draft
+S:ms001c:0:0:3157	, you keep watch here.{n}		draft
+S:ms001c:0:0:3184	{alt}With that, Hayasaka vanished into the food store...{n}		draft
+S:ms001c:0:0:3248	A little later, Hayasaka came back.{n}		draft
+S:ms001c:0:0:3273	{fast}Hayasaka:{/fast} Sorry for the wait. This much should do.{n}Come on, let's head back.{n}		draft
+S:ms001c:0:0:3364	{fast}Hayasaka:{/fast} Even if we get outside, there's no telling{n}how long it'll take to find somewhere safe.{n}		draft
+S:ms001c:0:0:3456	{fast}Hayasaka:{/fast} Without weighing ourselves down, we've got to carry out{n}all the food we possibly can!{n}		draft
+S:ms001c:0:0:3533	{fast}Emi:{/fast} Got it. Let's split up the work!{n}		draft
+S:ms001c:0:0:3574	{alt}The party divided the work and gathered the food...{n}		draft
+S:ms001c:0:0:3712	{fast}Hayasaka:{/fast} ...We've got plenty of Ration Packs already...{n}		draft
+S:ms001c:0:0:3761	{fast}Hayasaka:{/fast} I meant to play it safe, but there's no point adding to the load.{n}Let's make do with what we have.{n}		draft
+S:ms001c:0:0:3836	{fast}Hayasaka:{/fast} Hey, with only this much we'll run out of food in no time.{n}		draft
+S:ms001c:0:0:3889	There's no telling how long we'll be wandering,{n}so let's take all the food we can.{n}		draft
+S:ms001c:0:0:3994	{fast}Emi:{/fast} Three Ration Packs... 		draft
+S:ms001c:0:0:4030	That's about the limit.{n}		draft
+S:ms001c:0:0:4055	{fast}Hayasaka:{/fast} All right, let's go!{n}		draft
+S:ms001c:0:0:4084	{alt}The party finished gathering food and left the food store.{n}		draft
+S:ms001c:0:0:4156	{fast}Hayasaka:{/fast} We can't carry any more.{n}		draft
+S:ms001c:0:0:4191	Getting greedy for no reason never ends well.{n}		draft
+S:ms001c:0:0:4234	{fast}Hayasaka:{/fast} Come on, let's go!!{n}		draft
+S:ms001c:0:0:4289	{alt}Newton reached the food store.{n}		draft
+S:ms001c:0:0:4320	Even once out of this shelter, there is no telling at all{n}how long it will take to find a safe place to stay...{n}		draft
+S:ms001c:0:0:4422	Newton added one Ration Pack to the load{n}as food for 		draft
+S:ms001c:0:0:4432	 and left the food store.{n}		draft
+S:ms001c:0:0:4541	{alt}There is no telling how long the wandering outside the shelter will last.{n}It would be well to take at least one Ration Pack...{n}		draft
+S:ms001c:0:0:4639	Newton made up his mind to throw away what was not needed.{n}		draft
+S:ms001c:0:0:4692	 was struck by a thought.{n}		draft
+S:ms001c:0:0:4723	Even going outside, there is no telling at all{n}how long it will take to find a safe place to stay...{n}		draft
+S:ms001c:0:0:4825	Would it not be wiser to take as much food as possible...?{n}		draft
+S:ms001c:0:0:4912	 added a single Ration Pack to the load:{n}as much as possible, yet not enough to be a burden.{n}		draft
+S:ms001c:0:0:5035	{alt}There is no telling how long the wandering outside the shelter will last.{n}It would be well to take at least one Ration Pack...{n}		draft
+S:ms001c:0:0:5154	 finished gathering food and left the food store.{n}		draft
+S:ms001c:0:0:5196	{alt}Carrying any more would slow the going.{n}		draft
+S:ms001c:0:0:5240	There is no end to wanting more.{n}		draft
+S:ms001c:0:0:5286	{alt}Newton gave up and left the food store.{n}		draft
+S:ms001c:0:0:5326	 decided to give up.{n}		draft
+S:ms001c:0:1:49	{fast}Hayasaka's Mother, Michie:{/fast} 		draft
+S:ms001c:0:1:74	Oh, Tatsuya. My, and 		draft
+S:ms001c:0:1:98	-kun too!{n}		draft
+S:ms001c:0:1:111	Did you come all this way just to see me?{n}		draft
+S:ms001c:0:1:144	{fast}Hayasaka:{/fast} Well, not exactly... you know.{n}		draft
+S:ms001c:0:1:181	{fast}Hayasaka's Mother, Michie:{/fast} No, I suppose not.{n}		draft
+S:ms001c:0:1:220	{fast}Cook:{/fast} Um, Hayasaka-san!{n}		draft
+S:ms001c:0:1:253	It looks like we're out of salmon fillets.{n}		draft
+S:ms001c:0:1:296	{fast}Hayasaka's Mother, Michie:{/fast} Coming!{n}		draft
+S:ms001c:0:1:327	Well, sorry, but...{n}		draft
+S:ms001c:0:1:348	{fast}Hayasaka:{/fast} Busy as ever, I see.{n}		draft
+S:ms001c:0:1:383	Don't overdo it.{n}		draft
+S:ms001c:0:1:402	{fast}Hayasaka's Mother, Michie:{/fast} I'm just fine!{n}		draft
+S:ms001c:0:1:433	Well then, 		draft
+S:ms001c:0:1:443	-kun. See you again.{n}		draft
+S:ms001c:0:1:476	Oh, 		draft
+S:ms001c:0:1:495	-kun and Emi-chan.{n}		draft
+S:ms001c:0:1:521	-kun.{n}		draft
+S:ms001c:0:1:532	How has Tatsuya been lately?{n}		draft
+S:ms001c:0:1:557	{fast}Hayasaka's Mother, Michie:{/fast} Tatsuya, of all people, hasn't shown{n}his face in the dining hall for days. And when I call his room,{n}there's no answer...{n}		draft
+S:ms001c:0:1:659	{fast}Hayasaka's Mother, Michie:{/fast} That boy tries not to make us worry,{n}and that only worries me more...{n}		draft
+S:ms001c:0:1:751	I heard from the waitress!{n}Tatsuya took out DB meals for 10 people?!{n}		draft
+S:ms001c:0:1:829	{fast}Hayasaka's Mother, Michie:{/fast} And she says the look in his eyes{n}wasn't normal... What on earth has happened to that boy...{n}		draft
+S:ms001c:0:1:908	...That boy... what's really happened to him...{n}		draft
+S:ms001c:0:1:969	Oh, 		draft
+S:ms001c:0:1:988	-kun, and Tatsuya too.{n}		draft
+S:ms001c:0:1:1012	-kun.{n}		draft
+S:ms001c:0:1:1023	How has Emi-chan been lately?{n}		draft
+S:ms001c:0:1:1054	{fast}Hayasaka's Mother, Michie:{/fast} I haven't seen her in the dining hall lately.{n}		draft
+S:ms001c:0:1:1115	{fast}Hayasaka's Mother, Michie:{/fast} I'm worried she may have fallen ill.{n}		draft
+S:ms001c:0:1:1191	I heard from the waitress!{n}Emi-chan took out DB meals for 10 people?!{n}		draft
+S:ms001c:0:1:1277	{fast}Hayasaka's Mother, Michie:{/fast} And she says the look in her eyes{n}wasn't normal... What on earth has happened to Emi-chan...{n}		draft
+S:ms001c:0:1:1358	...Emi-chan... what's really happened to her...{n}		draft
+S:ms001c:0:1:1406	Tatsuya can be reckless, you see. I worry.{n}		draft
+S:ms001c:0:1:1449	-kun, look after Tatsuya for me, won't you?{n}		draft
+S:ms001c:0:1:1532	{fast}Hayasaka:{/fast} ...Nobody here...{n}Mom... please be all right...!{n}		draft
+S:ms001c:0:1:1586	{alt}There is no one in the kitchen: not even Michie, who is always here...{n}		draft
+S:ms001c:0:1:1655	{choice}Safe, I hope...{choice}No use worrying		draft
+S:ms001c:0:1:1699	Is Hayasaka's mother safe...?{n}		draft
+S:ms001c:0:1:1723	No body has been found, and needless worry does no good.{n}		draft
+S:ms001c:0:1:1782	, with that thought, left the food store.{n}		draft
+S:ms001c:0:2:49	{fast}Waitress:{/fast} Welcooome!{n}		draft
+S:ms001c:0:2:92	{fast}Waitress:{/fast} Oh?{n}		draft
+S:ms001c:0:2:121	Sooorry. This dining room is for the elite only.{n}		draft
+S:ms001c:0:2:168	The general public should use the main dining hall over there, pleeease!{n}		draft
+S:ms001c:0:5:49	{fast}Hayasaka:{/fast} Hey, 		draft
+S:ms001c:0:5:69	, what are you doing here without a word to us?!{n}		draft
+S:ms001c:0:5:118	{fast}Emi:{/fast} The Captain's worried too. What on earth is the matter?{n}		draft
+S:ms001c:0:5:171	 hugged the great load of take-out food closer,{n}		draft
+S:ms001c:0:5:216	as if to keep Hayasaka and Emi from stealing it,{n}and glared at them with eyes that chilled the blood.{n}		draft
+S:ms001c:0:5:291	{fast}Hayasaka:{/fast} ...		draft
+S:ms001c:0:5:307	, you're acting strange.{n}		draft
+S:ms001c:0:5:328	{fast}Emi:{/fast} What's wrong? 		draft
+S:ms001c:0:5:352	-kun.{n}		draft
+S:ms001c:0:5:363	Listen, if something's troubling you, talk to us!{n}		draft
+S:ms001c:0:5:408	{alt}Everything Hayasaka and Emi said and did felt hateful and false,{n}and 		draft
+S:ms001c:0:5:460	 grew{n}		draft
+S:ms001c:0:5:467	unaccountably furious.{n}		draft
+S:ms001c:0:5:514	{choice}Quit playing the saint{choice}Leave me alone{choice}Out of my way		draft
+S:ms001c:0:5:580	 shoved Hayasaka and Emi aside with full force.{n}		draft
+S:ms001c:0:5:653	{fast}Emi:{/fast} Eek!{n}		draft
+S:ms001c:0:5:676	{fast}Hayasaka:{/fast} 		draft
+S:ms001c:0:5:690	!!{n}		draft
+S:ms001c:0:5:828	{fast}Emi:{/fast} Tatsuya!{n}		draft
+S:ms001c:0:5:845	What are you doing in a place like this?!{n}		draft
+S:ms001c:0:5:870	{alt}Hayasaka hugged the great load of take-out food closer, as if...{n}		draft
+S:ms001c:0:5:927	 and the other were out to steal it,{n}		draft
+S:ms001c:0:5:988	and glared at the two with eyes that chilled the blood.{n}		draft
+S:ms001c:0:5:1009	{fast}Emi:{/fast} ...Tatsuya. You're really acting strange!{n}		draft
+S:ms001c:0:5:1048	{fast}Emi:{/fast} What's wrong?{n}		draft
+S:ms001c:0:5:1069	Listen, if something's troubling you, talk to us!{n}		draft
+S:ms001c:0:5:1114	{fast}Hayasaka:{/fast} Enough of playing the saint! Leave me alone!!!{n}		draft
+S:ms001c:0:5:1173	{fast}Hayasaka:{/fast} Get out of my way!!{n}		draft
+S:ms001c:0:5:1250	{alt}With that, Hayasaka shoved Emi and 		draft
+S:ms001c:0:5:1276	 aside.{n}		draft
+S:ms001c:0:5:1297	{fast}Emi:{/fast} Eek... Tatsuya!!{n}		draft
+S:ms001c:0:5:1340	{alt}Having shoved the two aside, Hayasaka walked off without a backward glance.{n}		draft
+S:ms001c:0:5:1397	{fast}Emi:{/fast} 		draft
+S:ms001c:0:5:1411	-kun. I'm going after him...{n}		draft
+S:ms001c:0:5:1438	{alt}As she said it, tears spilled from Emi's eyes.{n}		draft
+S:ms001c:0:5:1481	Emi went off after Hayasaka.{n}		draft
+S:ms001c:0:5:1644	{fast}Hayasaka:{/fast} Emi!{n}		draft
+S:ms001c:0:5:1661	What are you doing in a place like this?!{n}		draft
+S:ms001c:0:5:1686	{alt}Emi hugged the great load of take-out food closer, as if...{n}		draft
+S:ms001c:0:5:1743	 and the other were out to steal it,{n}		draft
+S:ms001c:0:5:1804	and glared at the two with eyes that chilled the blood.{n}		draft
+S:ms001c:0:5:1825	{fast}Hayasaka:{/fast} ...Emi. You're really acting strange!{n}		draft
+S:ms001c:0:5:1866	{fast}Hayasaka:{/fast} Hey, what's wrong?{n}		draft
+S:ms001c:0:5:1893	If something's troubling you, talk to us!{n}		draft
+S:ms001c:0:5:1936	{fast}Emi:{/fast} Enough of playing the saint! Leave me alone!!!{n}		draft
+S:ms001c:0:5:1995	{fast}Emi:{/fast} Get out of my way!!{n}		draft
+S:ms001c:0:5:2060	{alt}With that, Emi shoved Hayasaka and 		draft
+S:ms001c:0:5:2086	 aside.{n}		draft
+S:ms001c:0:5:2107	{fast}Hayasaka:{/fast} Ugh... Emi!!{n}		draft
+S:ms001c:0:5:2140	{alt}Having shoved the two aside, Emi walked off without a backward glance.{n}		draft
+S:ms001c:0:5:2205	{fast}Hayasaka:{/fast} Hey, Emi! Wait!{n}		draft
+S:ms001c:0:5:2244	{alt}Hayasaka went off after Emi.{n}		draft
+S:ms001c:0:6:61	{fast}DB Member:{/fast} Spirit demons keep appearing,{n}so we are guarding this floor.{n}		draft
+S:ms001c:0:6:130	{fast}DB Member:{/fast} That said, the places open to civilians are mostly safe.{n}They gather on the upper levels, where the shield is weaker.{n}		draft

@@ -1,0 +1,66 @@
+id	english	fit	status
+S:ms00af:0:2:19	Sound No.		draft
+S:ms00af:0:2:98	+10		draft
+S:ms00af:0:2:119	-10		draft
+S:ms00af:0:2:140	Request		draft
+S:ms00af:0:2:165	EXIT		draft
+S:ms00af:0:4:279	{choice}Summon{choice}Cancel		draft
+S:ms00af:0:5:19	Pick a command		draft
+S:ms00af:0:5:121	Var +10		draft
+S:ms00af:0:5:146	Var -10		draft
+S:ms00af:0:5:171	Var +100		draft
+S:ms00af:0:5:198	Var -100		draft
+S:ms00af:0:5:225	Check		draft
+S:ms00af:0:5:244	Summon		draft
+S:ms00af:0:5:263	EXIT		draft
+S:ms00af:0:9:19	Point Name      Coords		draft
+S:ms00af:0:9:98	Map X		draft
+S:ms00af:0:9:133	Map Y		draft
+S:ms00af:0:9:168	Position X		draft
+S:ms00af:0:9:207	Position Y		draft
+S:ms00af:0:9:246	Execute		draft
+S:ms00af:0:11:19	No.           Item Name		draft
+S:ms00af:0:11:138	Number +10		draft
+S:ms00af:0:11:167	Number -10		draft
+S:ms00af:0:11:196	Number +100		draft
+S:ms00af:0:11:227	Number -100		draft
+S:ms00af:0:11:258	Get		draft
+S:ms00af:0:11:277	EXIT		draft
+S:ms00af:0:27:23	Stat		draft
+S:ms00af:0:27:126	L/D Alignment		draft
+S:ms00af:0:27:153	L/C Alignment		draft
+S:ms00af:0:27:180	Level		draft
+S:ms00af:0:27:201	Intuition		draft
+S:ms00af:0:27:220	Willpower		draft
+S:ms00af:0:27:241	Magic		draft
+S:ms00af:0:27:260	Intelligence		draft
+S:ms00af:0:27:279	Grace		draft
+S:ms00af:0:27:298	Strength		draft
+S:ms00af:0:27:317	Vitality		draft
+S:ms00af:0:27:336	Agility		draft
+S:ms00af:0:27:357	Dexterity		draft
+S:ms00af:0:27:378	Charisma		draft
+S:ms00af:0:27:397	Luck		draft
+S:ms00af:0:28:19	Raise or lower the value		draft
+S:ms00af:0:28:88	OK		draft
+S:ms00af:0:30:23	Map No./Floors/Map Name		draft
+S:ms00af:0:31:19	Where to?		draft
+S:ms00af:0:31:84	Floor Number		draft
+S:ms00af:0:31:125	X Position		draft
+S:ms00af:0:31:164	Y Position		draft
+S:ms00af:0:31:203	Execute		draft
+S:ms00af:0:31:222	Cancel		draft
+S:ms00af:0:33:19	Select Group		draft
+S:ms00af:0:35:143	~ON		draft
+S:ms00af:0:35:161	~OFF		draft
+S:ms00af:0:36:2	> The current game will be saved.{n} Choose a file to save to.{n}		draft
+S:ms00af:0:36:239	> This will overwrite the data. Is that all right?{n}		draft
+S:ms00af:0:36:334	{alt}> Save complete{n}		draft
+S:ms00af:0:36:356	{alt}> Report: the data could not be saved{n} There is not enough free space{n}		draft
+S:ms00af:0:37:40	 Player name      LEVEL Save point		draft
+S:ms00af:0:37:132	 ---------------- ----- ------------------		draft
+S:ms00af:0:38:6	> The data will be loaded.{n} Choose a file to load.{n}		draft
+S:ms00af:0:38:165	> This will load the data. Is that all right?{n}		draft
+S:ms00af:0:38:264	> Report: the data could not be loaded{n} The save data is damaged{n}		draft
+S:ms00af:0:39:40	 Player name      LEVEL Save point		draft
+S:ms00af:0:39:132	 ---------------- ----- ------------------		draft

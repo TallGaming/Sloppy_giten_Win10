@@ -1,0 +1,307 @@
+id	english	fit	status
+S:ms0034:0:0:8	:{/fast} 		draft
+S:ms0034:0:0:18	-kun, did your eligibility come through?{n}		draft
+S:ms0034:0:0:56	:{/fast} Not yet, I see.{n}		draft
+S:ms0034:0:0:83	:{/fast} But it will be fine, I'm sure. With you, 		draft
+S:ms0034:0:0:107	-kun...{n}		draft
+S:ms0034:0:0:132	:{/fast} Say, 		draft
+S:ms0034:0:0:152	-kun, wasn't your father a Devil Buster too?{n}Then that blouson you wear, 		draft
+S:ms0034:0:0:195	-kun, is a keepsake of your father...{n}		draft
+S:ms0034:0:0:246	{choice}Yes, it's his keepsake{choice}Nod without a word		draft
+S:ms0034:0:0:302	:{/fast} I'm sorry. I spoke without thinking...{n}		draft
+S:ms0034:0:0:347	:{/fast} 		draft
+S:ms0034:0:0:351	But that blouson looks comfortable to wear.{n}It's made of natural fabric, isn't it?{n}		draft
+S:ms0034:0:0:423	:{/fast} 		draft
+S:ms0034:0:0:433	-kun, it suits you so well.{n}		draft
+S:ms0034:0:0:472	{choice}Smile bashfully{choice}Thank you		draft
+S:ms0034:0:0:514	:{/fast} Tee hee hee... It's the truth.{n}It truly suits you, 		draft
+S:ms0034:0:0:559	-kun.{n}		draft
+S:ms0034:0:0:590	:{/fast} They're in fashion and many wear replicas, but 		draft
+S:ms0034:0:0:646	-kun,{n}I think it suits you best of all.{n}		draft
+S:ms0034:0:0:690	:{/fast} Say, 		draft
+S:ms0034:0:0:710	-kun, have you seen Emi-san and Nishino-san?{n}When I told them my eligibility had come through, they were so glad,{n}and they wondered how 		draft
+S:ms0034:0:0:795	-kun had fared.{n}		draft
+S:ms0034:0:0:837	:{/fast} If you haven't gone yet, perhaps you should.{n}		draft
+S:ms0034:0:0:894	:{/fast} Well then, 		draft
+S:ms0034:0:0:912	-kun, tell me when yours comes through!{n}		draft
+S:ms0034:0:0:958	:{/fast} It really does suit you.{n}		draft
+S:ms0034:0:0:995	:{/fast} And it isn't a replica: it's a real old-style blouson.{n}That's so cool.{n}		draft
+S:ms0034:0:0:1084	:{/fast} ...I'm sorry. I shouldn't have asked that...{n}		draft
+S:ms0034:0:0:1143	{choice}Don't worry about it{choice}...No, it's all right		draft
+S:ms0034:0:0:1197	:{/fast} I really am sorry. I meant no harm.{n}		draft
+S:ms0034:0:0:1250	{choice}Really, don't worry{choice}Yes, I'm fine, so...		draft
+S:ms0034:0:0:1312	:{/fast} Thank you...{n}		draft
+S:ms0034:0:0:1339	:{/fast} 		draft
+S:ms0034:0:0:1356	:{/fast} ............{n}		draft
+S:ms0034:0:0:1383	 looked sorry and fell completely silent.{n}		draft
+S:ms0034:0:0:1430	{choice}Really, don't worry{choice}Crack a joke{choice}Well, I'll be going		draft
+S:ms0034:0:0:1514	 suddenly cracked a joke!!{n}		draft
+S:ms0034:0:0:1557	:{/fast} ...!{n}		draft
+S:ms0034:0:0:1578	{alt}For a moment, 		draft
+S:ms0034:0:0:1616	 looked dumbfounded,{n}		draft
+S:ms0034:0:0:1629	and then burst into laughter like the tinkling of a little bell.{n}		draft
+S:ms0034:0:0:1680	...For now, at least, it does not seem to have earned her dislike...{n}		draft
+S:ms0034:0:0:1727	:{/fast} Hee hee... I couldn't breathe...{n}		draft
+S:ms0034:0:0:1766	:{/fast} 		draft
+S:ms0034:0:0:1776	-kun, you're funny!{n}I thought you weren't the kind of person to make jokes like that.{n}		draft
+S:ms0034:0:0:1851	:{/fast} Oh... um... I really am sorry!{n}		draft
+S:ms0034:0:0:1898	:{/fast} If you like, tell me whether your eligibility comes through...{n}		draft
+S:ms0034:0:0:1950	:{/fast} ...I'm sorry... I didn't mean it that way...{n}		draft
+S:ms0034:0:0:1997	 seems to be apologizing from the heart.{n}		draft
+S:ms0034:0:1:14	{choice}Yes, you're right{choice}But I'm not confident		draft
+S:ms0034:0:1:72	:{/fast} But they say rather few people pass the exam on the first try.{n}		draft
+S:ms0034:0:1:135	{choice}Is that so?{choice}So it seems		draft
+S:ms0034:0:1:183	:{/fast} Yes.{n}Even Yamase-san of Unit 2 said he failed twice.{n}		draft
+S:ms0034:0:1:251	{choice}It'll be fine{choice}We're not like Yamase		draft
+S:ms0034:0:1:305	:{/fast} ...Thank you, 		draft
+S:ms0034:0:1:321	-kun.{n}		draft
+S:ms0034:0:1:342	:{/fast} If we stay calm and do our best, we'll be fine, surely.{n}		draft
+S:ms0034:0:1:401	{choice}Well, I'll be going{choice}I hope we both pass		draft
+S:ms0034:0:1:461	:{/fast} Oh... yes. I'm sorry for keeping you so long.{n}Well then, let's do our best tomorrow!{n}		draft
+S:ms0034:0:1:540	:{/fast} Oh...{n}Yes! That would be wonderful.{n}		draft
+S:ms0034:0:1:594	:{/fast} I'm sorry for keeping you so long.{n}Well, let's do our best tomorrow!{n}		draft
+S:ms0034:0:1:661	:{/fast} But nothing says that will happen to us,{n}and it's better to think of doing our best than to worry needlessly.{n}		draft
+S:ms0034:0:1:767	{choice}That's true{choice}But I'm nervous		draft
+S:ms0034:0:1:823	:{/fast} Well then, let's do our best for tomorrow.{n}I'm sorry for keeping you so long.{n}		draft
+S:ms0034:0:1:898	:{/fast} At times like that, they say you should write the character{n}for "person" on your palm three times and pretend to swallow it.{n}		draft
+S:ms0034:0:1:984	:{/fast} It's a charm from before the Great Cataclysm.{n}		draft
+S:ms0034:0:1:1025	{choice}Thank you{choice}Cold comfort		draft
+S:ms0034:0:1:1069	:{/fast} You're welcome.{n}It's only a small comfort, but I'm glad if it helps.{n}		draft
+S:ms0034:0:1:1146	:{/fast} ...Yes. It's only a comfort.{n}But if it does comfort you, isn't that enough?{n}		draft
+S:ms0034:0:1:1224	:{/fast} Well, 		draft
+S:ms0034:0:1:1240	-kun.{n}Let's do our best tomorrow.{n}		draft
+S:ms0034:0:1:1277	:{/fast} You shouldn't say that. It isn't fair to Yamase-san.{n}		draft
+S:ms0034:0:1:1326	:{/fast} But it would be nice to pass on the first try, wouldn't it?{n}		draft
+S:ms0034:0:1:1381	{choice}I hope we both pass{choice}Will it go well...?		draft
+S:ms0034:0:1:1445	:{/fast} I know.{n}Everyone will have studied, and some will be sitting it{n}for the second or third time...{n}		draft
+S:ms0034:0:1:1532	:{/fast} But if we stay calm and do our best... we'll be fine, surely.{n}		draft
+S:ms0034:0:1:1593	:{/fast} And even if we fail, it isn't our only chance, after all.{n}Let's think about doing our best rather than worry needlessly.{n}		draft
+S:ms0034:0:1:1717	:{/fast} Well then, let's both do our best tomorrow!{n}		draft
+S:ms0034:0:1:1767	:{/fast} Don't say that! You've worked hard until now, haven't you?{n}Then you'll be fine, surely.{n}		draft
+S:ms0034:0:1:1829	{choice}Thanks, that's heartening{choice}You're right		draft
+S:ms0034:0:1:1877	:{/fast} Oh... no... heartening, me...?{n}		draft
+S:ms0034:0:1:1918	:{/fast} B-but I wonder how many people are taking the exam this time?{n}The fewer rivals, the better, don't you think?{n}		draft
+S:ms0034:0:1:2014	{choice}Yes{choice}More fires me up		draft
+S:ms0034:0:1:2062	:{/fast} I thought so.{n}With many candidates, that alone would make me nervous...{n}		draft
+S:ms0034:0:1:2140	:{/fast} The Devil Buster exam is famous for being hard, after all.{n}		draft
+S:ms0034:0:1:2189	{choice}I hope we pass{choice}First try may be too much		draft
+S:ms0034:0:1:2253	:{/fast} Yes.{n}It would be nice if we could pass together.{n}		draft
+S:ms0034:0:1:2305	:{/fast} ...Oh, I'm sorry for keeping you so long!{n}And with the exam tomorrow...{n}		draft
+S:ms0034:0:1:2379	{choice}Not at all{choice}Yes, true		draft
+S:ms0034:0:1:2431	:{/fast} Thank you, 		draft
+S:ms0034:0:1:2445	-kun.{n}		draft
+S:ms0034:0:1:2458	-kun, thanks to you I feel a little calmer.{n}		draft
+S:ms0034:0:1:2508	:{/fast} Oh... ah... I really am sorry.{n}Well then... let's do our best in the exam.{n}		draft
+S:ms0034:0:1:2583	:{/fast} No... you mustn't lose heart.{n}You have to believe you'll pass, and have confidence.{n}		draft
+S:ms0034:0:1:2661	:{/fast} Though too much confidence is its own problem... isn't it.{n}		draft
+S:ms0034:0:1:2711	:{/fast} Oh? 		draft
+S:ms0034:0:1:2729	-kun, is that how you are?{n}So you're the type that rivals fire up.{n}		draft
+S:ms0034:0:1:2791	:{/fast} True... they spur you on, but they're pressure as well.{n}		draft
+S:ms0034:0:1:2866	{choice}You have a point{choice}I wonder		draft
+S:ms0034:0:1:2916	:{/fast} I'm not very good under pressure.{n}So once I get nervous... I'm hopeless.{n}		draft
+S:ms0034:0:1:3000	{choice}It'll be fine{choice}I see		draft
+S:ms0034:0:1:3046	:{/fast} So, glad as I am to sit it, I'm already a little nervous...{n}		draft
+S:ms0034:0:1:3121	{choice}You can do it!{choice}Hmm		draft
+S:ms0034:0:1:3179	:{/fast} 		draft
+S:ms0034:0:1:3189	-kun. Aren't you nervous at all?{n}		draft
+S:ms0034:0:1:3226	{choice}I am{choice}I'm not		draft
+S:ms0034:0:1:3270	:{/fast} Are you? You don't look it at all...{n}		draft
+S:ms0034:0:1:3326	:{/fast} I envy you.{n}		draft
+S:ms0034:0:1:3362	:{/fast} Hee hee. 		draft
+S:ms0034:0:1:3380	-kun, you're strong, aren't you?{n}		draft
+S:ms0034:0:1:3413	:{/fast} I'm not very good under pressure.{n}So someone like you, 		draft
+S:ms0034:0:1:3466	-kun, makes me envious.{n}		draft
+S:ms0034:0:1:3507	{choice}Really?{choice}Aw, it's nothing much		draft
+S:ms0034:0:1:3561	:{/fast} Really.{n}		draft
+S:ms0034:0:1:3588	:{/fast} But talking to you, 		draft
+S:ms0034:0:1:3602	-kun, has relaxed me a little.{n}		draft
+S:ms0034:0:1:3664	:{/fast} Tee hee hee...{n}		draft
+S:ms0034:0:1:3699	:{/fast} 		draft
+S:ms0034:0:1:3709	-kun, talking with you has somehow put me at ease.{n}Thank you.{n}		draft
+S:ms0034:0:2:0	{alt}The air in the meeting room is stretched taut...{n}		draft
+S:ms0034:0:2:62	 spoke up in a small voice.{n}		draft
+S:ms0034:0:2:117	Because she is whispering, 		draft
+S:ms0034:0:2:153	 naturally leans in close.{n}		draft
+S:ms0034:0:2:178	Is it from her hair?{n}A faint, pleasant scent drifted over and tickled 		draft
+S:ms0034:0:2:223	's nose...{n}		draft
+S:ms0034:0:2:256	:{/fast} Say... 		draft
+S:ms0034:0:2:272	-kun...{n}I wonder if the results still aren't out...{n}		draft
+S:ms0034:0:2:320	{choice}Who knows...{choice}Soon, I'm sure		draft
+S:ms0034:0:2:372	:{/fast} ...Of course. You wouldn't know either, 		draft
+S:ms0034:0:2:394	-kun.{n}I'm sorry. I've just grown so uneasy...{n}		draft
+S:ms0034:0:2:473	:{/fast} In the practical test just now, we died partway, didn't we?{n}I think the points lost for that must be very large.{n}		draft
+S:ms0034:0:2:571	{choice}You'll be fine{choice}You're right		draft
+S:ms0034:0:2:617	:{/fast} Oh, no... I'm not very sure of the written test, either...{n}		draft
+S:ms0034:0:2:674	{choice}You'll be fine, I promise!{choice}No need to be so modest		draft
+S:ms0034:0:2:756	:{/fast} ...Thank you.{n}		draft
+S:ms0034:0:2:775	-kun, you're kind.{n}		draft
+S:ms0034:0:2:843	:{/fast} ...Oh, no... it's the truth. 		draft
+S:ms0034:0:2:871	I really am not confident.{n}		draft
+S:ms0034:0:2:906	{choice}Really?{choice}Say nothing		draft
+S:ms0034:0:2:954	:{/fast} Really.{n}I was so flustered during the test...{n}		draft
+S:ms0034:0:2:1010	:{/fast} I may have written some silly answers... 		draft
+S:ms0034:0:2:1048	I have that feeling.{n}		draft
+S:ms0034:0:2:1077	:{/fast} 		draft
+S:ms0034:0:2:1087	-kun, how about you?{n}		draft
+S:ms0034:0:2:1114	{choice}Full of confidence{choice}Not confident		draft
+S:ms0034:0:2:1168	:{/fast} That's amazing. I wish you could spare me some of it...{n}		draft
+S:ms0034:0:2:1260	:{/fast} Then we're the same.{n}		draft
+S:ms0034:0:2:1293	:{/fast} But we both did all we could, didn't we?{n}We can only trust in that and wait for the results...{n}		draft
+S:ms0034:0:2:1382	{alt}...An awkward silence falls between the two...{n}		draft
+S:ms0034:0:2:1466	 has grown subdued...{n}		draft
+S:ms0034:0:2:1503	{choice}You'll be fine{choice}Leave her be		draft
+S:ms0034:0:2:1555	:{/fast} ...Thank you.{n}But... 		draft
+S:ms0034:0:2:1576	-kun, what about you?{n}		draft
+S:ms0034:0:2:1599	{choice}I'll be fine, surely{choice}Probably failed		draft
+S:ms0034:0:2:1673	:{/fast} Yes. You'll be fine, surely.{n}I hope we can pass together.{n}		draft
+S:ms0034:0:2:1770	:{/fast} Oh, no!{n}		draft
+S:ms0034:0:2:1785	{alt}When 		draft
+S:ms0034:0:2:1803	 said it a little too loudly,{n}the eyes of the other two candidates fixed on 		draft
+S:ms0034:0:2:1843	.{n}		draft
+S:ms0034:0:2:1866	 lowered her voice again and said to 		draft
+S:ms0034:0:2:1890	:{n}		draft
+S:ms0034:0:2:1913	:{/fast} You mustn't. Don't give up so easily...{n}		draft
+S:ms0034:0:2:1966	 is quite worked up, forgetting how anxious she herself was...{n}		draft
+S:ms0034:0:2:2038	 let out a single small sigh and murmured.{n}		draft
+S:ms0034:0:2:2091	:{/fast} The results... aren't they out yet?{n}		draft
+S:ms0034:0:2:2141	:{/fast} Yes. But being kept waiting this long makes me uneasy.{n}		draft
+S:ms0034:0:2:2202	:{/fast} I start to imagine everyone else passing and only me failing.{n}		draft
+S:ms0034:0:2:2276	:{/fast} After all, in the practical test we died partway, didn't we?{n}I'm afraid the points lost for that must be very large...{n}		draft
+S:ms0034:0:2:2376	{choice}It'll be fine{choice}You're a worrier		draft
+S:ms0034:0:2:2426	:{/fast} ...I am a worrier, aren't I?{n}I know I shouldn't, but I can't help thinking such things.{n}		draft
+S:ms0034:0:2:2506	{choice}You have to relax{choice}You won't live long		draft
+S:ms0034:0:2:2588	:{/fast} Yes. You're right, 		draft
+S:ms0034:0:2:2608	-kun.{n}I'll never manage unless I learn to take things a little easier.{n}		draft
+S:ms0034:0:2:2694	:{/fast} I'm sorry for such gloomy talk.{n}		draft
+S:ms0034:0:2:2743	{choice}No, it's fine{choice}Yeah		draft
+S:ms0034:0:2:2815	:{/fast} I'm sorry. Truly...{n}		draft
+S:ms0034:0:2:2848	{alt}And with that, 		draft
+S:ms0034:0:2:2866	 fell silent...{n}		draft
+S:ms0034:0:2:2918	:{/fast} Hee hee... 		draft
+S:ms0034:0:2:2936	-kun, you say such old-fashioned things.{n}		draft
+S:ms0034:0:2:2983	:{/fast} But you're right.{n}Worrying over everything might well shorten my life.{n}		draft
+S:ms0034:0:2:3055	:{/fast} I wonder if the results will be announced soon?{n}		draft
+S:ms0034:0:2:3109	:{/fast} Oh... I... suppose so.{n}I'm sorry. All I do is worry...{n}		draft
+S:ms0034:0:2:3175	:{/fast} My worrying will make you, 		draft
+S:ms0034:0:2:3199	-kun, uneasy too.{n}		draft
+S:ms0034:0:2:3236	{choice}Not at all{choice}Well, yes		draft
+S:ms0034:0:2:3306	:{/fast} Thank you...{n}I hope we can pass together.{n}		draft
+S:ms0034:0:2:3367	:{/fast} I'm sorry...{n}		draft
+S:ms0034:0:3:0	Oh, 		draft
+S:ms0034:0:3:10	-kun!{n}		draft
+S:ms0034:0:3:31	:{/fast} Tell me, 		draft
+S:ms0034:0:3:47	-kun, were you called away after that too?{n}I was called to the Devil Buster squad room, remember?{n}		draft
+S:ms0034:0:3:127	 is talking excitedly.{n}		draft
+S:ms0034:0:3:162	:{/fast} What do you think happened there?{n}		draft
+S:ms0034:0:3:203	{choice}What happened?{choice}Who knows?		draft
+S:ms0034:0:3:253	's rather halfhearted answer brought a faint look of{n}displeasure to 		draft
+S:ms0034:0:3:287	's eyes.{n}		draft
+S:ms0034:0:3:324	But that, too, lasted only a moment, and 		draft
+S:ms0034:0:3:360	 went on with her story.{n}		draft
+S:ms0034:0:3:389	:{/fast} Well, when I reached the squad room, there were demons!{n}About three of them, like the Minor Devils from the exam...{n}		draft
+S:ms0034:0:3:495	{choice}What!{choice}Hmm		draft
+S:ms0034:0:3:539	:{/fast} The Devil Busters were in a melee, and some were down...{n}I didn't know what to do...{n}		draft
+S:ms0034:0:3:629	:{/fast} And then one demon came straight at me!{n}Before I knew it... I screamed...{n}		draft
+S:ms0034:0:3:715	{choice}Oho{choice}And then?		draft
+S:ms0034:0:3:759	:{/fast} I slashed at it in a frenzy with a knife that lay nearby.{n}		draft
+S:ms0034:0:3:822	:{/fast} The instant I thought the knife had struck, the demon vanished.{n}		draft
+S:ms0034:0:3:887	:{/fast} Then the Devil Busters around me all stopped fighting at once,{n}		draft
+S:ms0034:0:3:948	and said, "This was part of the exam too."{n}		draft
+S:ms0034:0:3:1001	:{/fast} 		draft
+S:ms0034:0:3:1005	They told me it was to see how we act in an emergency...{n}but that's a mean trick, isn't it?{n}		draft
+S:ms0034:0:3:1073	{choice}It is{choice}I wonder		draft
+S:ms0034:0:3:1119	:{/fast} You think so too, don't you?{n}There was no need to do it that way, I feel.{n}		draft
+S:ms0034:0:3:1223	:{/fast} Oh! A call!{n}The results, maybe... 		draft
+S:ms0034:0:3:1264	-kun, wait just a moment!{n}		draft
+S:ms0034:0:3:1295	{alt}So saying, 		draft
+S:ms0034:0:3:1311	 ran over to the computer.{n}		draft
+S:ms0034:0:3:1367	:{/fast} It wasn't the exam results...{n}They do take a long time to announce.{n}		draft
+S:ms0034:0:3:1429	:{/fast} Oh, 		draft
+S:ms0034:0:3:1445	-kun, yours haven't come either, have they?{n}I'm sorry for keeping you with my talk...{n}		draft
+S:ms0034:0:3:1523	:{/fast} Well then. I hope we've both passed.{n}		draft
+S:ms0034:0:3:1573	:{/fast} You mean it would be pointless unless it came without warning?{n}		draft
+S:ms0034:0:3:1644	:{/fast} ...Yes...{n}That is true, but...{n}		draft
+S:ms0034:0:3:1692	:{/fast} But still, I can't help thinking they needn't have done that.{n}		draft
+S:ms0034:0:3:1760	:{/fast} 		draft
+S:ms0034:0:3:1770	-kun... aren't you surprised?{n}		draft
+S:ms0034:0:3:1801	{choice}No{choice}Much the same happened to me...		draft
+S:ms0034:0:3:1855	:{/fast} Why...?{n}		draft
+S:ms0034:0:3:1874	-kun, are you the type nothing can shake?{n}		draft
+S:ms0034:0:3:1919	{choice}Much the same happened to me...{choice}I suppose		draft
+S:ms0034:0:3:1975	:{/fast} Then you'll be fine on that test.{n}I envy you. I was completely shaken.{n}		draft
+S:ms0034:0:3:2057	:{/fast} Even so, I thought my heart would stop.{n}		draft
+S:ms0034:0:3:2115	:{/fast} I see. 		draft
+S:ms0034:0:3:2133	-kun, you went through much the same.{n}		draft
+S:ms0034:0:3:2178	:{/fast} 		draft
+S:ms0034:0:3:2188	-kun, what did they have you do?{n}		draft
+S:ms0034:0:3:2227	{choice}Tell her about it{choice}I'm not telling		draft
+S:ms0034:0:3:2283	 told 		draft
+S:ms0034:0:3:2321	 about that test, leaving nothing out.{n}		draft
+S:ms0034:0:3:2356	:{/fast} My... so that's how it was...{n}		draft
+S:ms0034:0:3:2391	:{/fast} 		draft
+S:ms0034:0:3:2401	-kun, yours sounds harder.{n}		draft
+S:ms0034:0:3:2438	:{/fast} 		draft
+S:ms0034:0:3:2455	:{/fast} Oh! 		draft
+S:ms0034:0:3:2471	-kun, you're mean.{n}You could at least tell me, couldn't you?{n}		draft
+S:ms0034:0:3:2525	{choice}All right, I'll tell you{choice}Not a chance		draft
+S:ms0034:0:3:2579	:{/fast} ...I see...{n}		draft
+S:ms0034:0:3:2610	:{/fast} If you don't want to talk about it, I won't press you.{n}		draft
+S:ms0034:0:3:2668	:{/fast} Still, the notice hasn't come, has it...{n}		draft
+S:ms0034:0:4:8	:{/fast} Congratulations!!{n}		draft
+S:ms0034:0:4:41	:{/fast} Unit 2 means Nishino-san as captain, and the other members{n}are Hayasaka-san, Emi-san and Yamase-san, aren't they?{n}		draft
+S:ms0034:0:4:151	:{/fast} They're all people we know.{n}		draft
+S:ms0034:0:4:196	{choice}What about your unit?{choice}So glad it's Unit 2		draft
+S:ms0034:0:4:256	:{/fast} I'm in the same Unit 2.{n}That's why I'm so happy!{n}		draft
+S:ms0034:0:4:318	{choice}I'm happy too{choice}Oh, is that so		draft
+S:ms0034:0:4:364	{alt}With that, 		draft
+S:ms0034:0:4:384	's happy face shone brighter still.{n}		draft
+S:ms0034:0:4:429	:{/fast} Let's do our best together from tomorrow!{n}		draft
+S:ms0034:0:4:473	's eyes showed disappointment for just a moment.{n}		draft
+S:ms0034:0:4:526	:{/fast} ...It is a comfort to be among people we know, isn't it?{n}Another unit, full of strangers, would be daunting...{n}		draft
+S:ms0034:0:4:628	:{/fast} But I really am glad to be in the same unit as 		draft
+S:ms0034:0:4:654	-kun.{n}		draft
+S:ms0034:0:4:694	:{/fast} You see, I've been assigned to Unit 2 as well.{n}So I'm with you, 		draft
+S:ms0034:0:4:741	-kun.{n}		draft
+S:ms0034:0:4:770	{choice}Really? I'm so glad{choice}We're all together		draft
+S:ms0034:0:4:830	:{/fast} I'm glad too.{n}...To be with you, 		draft
+S:ms0034:0:4:857	-kun...{n}		draft
+S:ms0034:0:4:888	's cheeks flushed cherry pink.{n}		draft
+S:ms0034:0:4:932	:{/fast} Yes, all together.{n}		draft
+S:ms0034:0:4:967	:{/fast} But what made me happiest was...{n}		draft
+S:ms0034:0:4:1010	:{/fast} ...It's nothing.{n}		draft
+S:ms0034:0:4:1038	:{/fast} Let's do our best, 		draft
+S:ms0034:0:4:1062	-kun!{n}		draft
+S:ms0034:0:4:1069	Well then, see you tomorrow.{n}		draft
+S:ms0034:0:4:1108	 hurried off as hastily as she had come.{n}She must be very happy indeed.{n}		draft
+S:ms0034:0:5:8	:{/fast} Um... don't lose heart, 		draft
+S:ms0034:0:5:40	-kun.{n}You just had bad luck this time.{n}		draft
+S:ms0034:0:5:88	{choice}...You're right{choice}...		draft
+S:ms0034:0:5:130	:{/fast} Cheer up...{n}It isn't as if you can never become a Devil Buster...{n}		draft
+S:ms0034:0:5:186	{choice}You're right{choice}...		draft
+S:ms0034:0:5:226	:{/fast} That's right. Come on, cheer up!{n}I... I'm rooting for you.{n}		draft
+S:ms0034:0:5:284	 is gazing straight into 		draft
+S:ms0034:0:5:292	's eyes.{n}		draft
+S:ms0034:0:5:333	{choice}Thank you{choice}I'll take the thought		draft
+S:ms0034:0:5:381	 said thanks, and 		draft
+S:ms0034:0:5:401	 shook her head.{n}		draft
+S:ms0034:0:5:428	:{/fast} No. It's nothing to thank me for.{n}I really am rooting for you...{n}		draft
+S:ms0034:0:5:496	{alt}As she said it, 		draft
+S:ms0034:0:5:512	's cheeks seemed to flush a faint cherry pink.{n}		draft
+S:ms0034:0:5:557	:{/fast} Well then, 		draft
+S:ms0034:0:5:575	-kun. I'll come again!{n}		draft
+S:ms0034:0:5:613	:{/fast} Anything I say now, when I passed, must sound like gloating.{n}But truly, don't lose heart.{n}		draft
+S:ms0034:0:5:699	{choice}I'm fine{choice}...		draft
+S:ms0034:0:5:739	:{/fast} Really... are you really all right?{n}Don't say so and then take to your bed with disappointment...{n}		draft
+S:ms0034:0:5:827	{choice}I said I'm fine{choice}C-come on, it's not that bad...		draft
+S:ms0034:0:5:881	:{/fast} Well, if you say so...{n}		draft
+S:ms0034:0:5:914	:{/fast} If you really do feel unwell, let me know.{n}I'll nurse you...{n}		draft
+S:ms0034:0:5:984	:{/fast} Well then, see you...{n}Do your best! I'm rooting for you!{n}		draft
+S:ms0034:0:5:1045	:{/fast} Oh, I-I'm sorry!{n}I was worried... and so...{n}		draft
+S:ms0034:0:5:1103	 turned bright red and apologized.{n}		draft
+S:ms0034:0:5:1136	:{/fast} W-well then, I'll come again!{n}Do your best! I'm rooting for you!{n}		draft
+S:ms0034:0:5:1196	{alt}With that, 		draft
+S:ms0034:0:5:1214	 left the room, her cheeks still red...{n}		draft
+S:ms0034:0:5:1260	:{/fast} ...I'm sorry...{n}		draft
+S:ms0034:0:5:1293	:{/fast} Anything I say now, when I passed, must sound like gloating.{n}But truly, don't lose heart.{n}		draft
+S:ms0034:0:5:1379	:{/fast} ...Well then, I'll take my leave.{n}		draft
+S:ms0034:0:5:1426	:{/fast} Um... I'll... I'll come again!{n}		draft

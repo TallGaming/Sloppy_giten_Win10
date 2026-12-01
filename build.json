@@ -1,0 +1,793 @@
+{
+  "include": [
+    "include"
+  ],
+  "units": [
+    {
+      "name": "abortflag",
+      "source": "src/Game/abortflag.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "bitmapio",
+      "source": "src/Gfx/bitmapio.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "bitset",
+      "source": "src/Util/bitset.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "blit",
+      "source": "src/Gfx/blit.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "character",
+      "source": "src/Game/character.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "clock",
+      "source": "src/Game/clock.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "d3dapp",
+      "source": "src/Platform/d3dapp.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Ob0",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "d3dcommon",
+      "source": "src/Platform/d3dcommon.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Ob0",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "datafile",
+      "source": "src/File/datafile.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "debugmenu",
+      "source": "src/Game/debugmenu.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "devicesettings",
+      "source": "src/Platform/devicesettings.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Ob0",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "displayconfig",
+      "source": "src/Gfx/displayconfig.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "equipeffect",
+      "source": "src/Game/equipeffect.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "eventflags",
+      "source": "src/Script/eventflags.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "fieldmain",
+      "source": "src/Game/fieldmain.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "fieldobj",
+      "source": "src/Game/fieldobj.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "fieldscreen",
+      "source": "src/Game/fieldscreen.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "fieldview",
+      "source": "src/Game/fieldview.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "font",
+      "source": "src/Text/font.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Ob0",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "fontwin32",
+      "source": "src/Platform/fontwin32.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Ob0",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "fusion",
+      "source": "src/Game/fusion.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "gameloop",
+      "source": "src/Game/gameloop.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "gamestate",
+      "source": "src/Game/gamestate.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "handle",
+      "source": "src/Mem/handle.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "itemrecord",
+      "source": "src/Game/itemrecord.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "joystick",
+      "source": "src/Platform/joystick.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Ob0",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "menubox",
+      "source": "src/Ui/menubox.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "menuresult",
+      "source": "src/Ui/menuresult.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "message",
+      "source": "src/Ui/message.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "midistream",
+      "source": "src/Sound/midistream.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Ob0",
+        "/Zp1",
+        "/ML",
+        "/GX"
+      ]
+    },
+    {
+      "name": "mmio",
+      "source": "src/Sound/mmio.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Ob0",
+        "/Zp1",
+        "/ML",
+        "/GX"
+      ]
+    },
+    {
+      "name": "modeflags",
+      "source": "src/Game/modeflags.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "motion",
+      "source": "src/Gfx/motion.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "mouse",
+      "source": "src/Input/mouse.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "nibble",
+      "source": "src/Util/nibble.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "partyaction",
+      "source": "src/Game/partyaction.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "playtime",
+      "source": "src/Game/playtime.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "pool",
+      "source": "src/Mem/pool.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "recordcache",
+      "source": "src/Script/recordcache.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "savegame",
+      "source": "src/Game/savegame.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "screensave",
+      "source": "src/Gfx/screensave.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "scriptactor",
+      "source": "src/Script/scriptactor.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "scriptctx",
+      "source": "src/Script/scriptctx.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "scriptfield",
+      "source": "src/Script/scriptfield.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "scriptop",
+      "source": "src/Script/scriptop.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "scriptswitch",
+      "source": "src/Script/scriptswitch.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "scripttext",
+      "source": "src/Script/scripttext.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "scriptvars",
+      "source": "src/Script/scriptvars.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "scriptvm",
+      "source": "src/Script/scriptvm.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "shot",
+      "source": "src/Gfx/shot.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "skilluse",
+      "source": "src/Game/skilluse.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "statestack",
+      "source": "src/Game/statestack.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "statuspanel",
+      "source": "src/Game/statuspanel.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "textapi",
+      "source": "src/Text/textapi.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "textchar",
+      "source": "src/Text/textchar.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "textstate",
+      "source": "src/Script/textstate.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "treasurebox",
+      "source": "src/Game/treasurebox.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "vec3",
+      "source": "src/Math/vec3.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "videostate",
+      "source": "src/Gfx/videostate.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "vram",
+      "source": "src/Gfx/vram.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "vramaccess",
+      "source": "src/Gfx/vramaccess.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "vramcell",
+      "source": "src/Gfx/vramcell.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "waitstate",
+      "source": "src/Game/waitstate.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "windowcolor",
+      "source": "src/Script/windowcolor.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "windowtext",
+      "source": "src/Text/windowtext.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    },
+    {
+      "name": "winmain",
+      "source": "src/Platform/winmain.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Ob0",
+        "/Zp1",
+        "/ML",
+        "/GX"
+      ]
+    },
+    {
+      "name": "gamemain",
+      "source": "src/Game/gamemain.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Ob0",
+        "/Zp1",
+        "/ML",
+        "/GX"
+      ]
+    },
+    {
+      "name": "worldtravel",
+      "source": "src/Game/worldtravel.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/Ox",
+        "/Zp1",
+        "/ML"
+      ]
+    }
+  ],
+  "link": {
+    "flags": [
+      "/NOLOGO",
+      "/SUBSYSTEM:WINDOWS",
+      "/BASE:0x400000",
+      "/INCREMENTAL:NO",
+      "/ENTRY:WinMainCRTStartup",
+      "/FIXED",
+      "/OPT:NOREF",
+      "/OPT:NOICF"
+    ],
+    "libraries": [
+      "kernel32.lib",
+      "user32.lib",
+      "gdi32.lib",
+      "advapi32.lib",
+      "ddraw.lib",
+      "dsound.lib",
+      "dinput.lib",
+      "winmm.lib",
+      "dxguid.lib",
+      "uuid.lib"
+    ]
+  }
+}

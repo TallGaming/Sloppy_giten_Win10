@@ -1,0 +1,34 @@
+id	english	fit	status
+S:ms0036:0:0:4	{alt}The tracks divide.{n}		draft
+S:ms0036:0:0:35	{choice}Go left{choice}Go right{choice}Go back		draft
+S:ms0036:0:1:14	{choice}Enter the station{choice}Go straight on{choice}Go back		draft
+S:ms0036:0:2:14	{choice}Enter the station{choice}Go back		draft
+S:ms0036:0:6:4	{alt}Gokokuji Station Platform{n}		draft
+S:ms0036:0:7:4	{alt}Higashi-Ikebukuro Station Platform{n}		draft
+S:ms0036:0:8:4	{alt}Iidabashi Station Platform{n}		draft
+S:ms0036:0:19:4	{alt}Ochanomizu Station Platform{n}		draft
+S:ms0036:0:20:4	{alt}Otemachi Station Platform{n}		draft
+S:ms0036:0:21:4	{alt}Kasumigaseki Station Platform{n}		draft
+S:ms0036:0:22:4	{alt}Meiji-Jingumae Station Platform{n}		draft
+S:ms0036:0:23:4	{alt}Sendagi Station Platform{n}		draft
+S:ms0036:0:24:4	{alt}Yoyogi-Koen Station Platform{n}		draft
+S:ms0036:0:31:4	{alt}Otemachi Station Platform{n}		draft
+S:ms0036:0:32:4	{alt}Tokyo Station Platform{n}		draft
+S:ms0036:0:33:4	{alt}Ginza Station Platform{n}		draft
+S:ms0036:0:34:4	{alt}Ochanomizu Station Platform{n}		draft
+S:ms0036:0:35:4	{alt}Kasumigaseki Station Platform{n}		draft
+S:ms0036:0:36:4	{alt}Shinbashi Station Platform{n}		draft
+S:ms0036:0:37:4	{alt}Ginza Station Platform{n}		draft
+S:ms0036:0:50:4	{alt}Roppongi Station Platform{n}		draft
+S:ms0036:0:51:4	{alt}Kasumigaseki Station Platform{n}		draft
+S:ms0036:0:52:4	{alt}Ginza Station Platform{n}		draft
+S:ms0036:0:53:4	{alt}Akihabara Station Platform{n}		draft
+S:ms0036:0:57:4	{alt}Minowa Station Platform{n}		draft
+S:ms0036:0:58:4	{alt}Ueno Station Platform{n}		draft
+S:ms0036:0:59:4	{alt}The tracks divide.{n}		draft
+S:ms0036:0:59:41	{choice}Go left{choice}Go right{choice}Go back		draft
+S:ms0036:0:59:106	{choice}Go left{choice}Go right{choice}Go back		draft
+S:ms0036:0:61:4	{alt}Shinbashi Station Platform{n}		draft
+S:ms0036:0:62:4	{alt}Shibaura Pier Station Platform{n}		draft
+S:ms0036:0:66:4	{alt}Ueno Station Platform{n}		draft
+S:ms0036:0:67:4	{alt}Asakusa Station Platform{n}		draft

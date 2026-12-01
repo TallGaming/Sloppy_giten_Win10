@@ -1,0 +1,243 @@
+id	english	fit	status
+S:ms0014:0:0:225	:{/fast} If the Goshiki Fudo are made to...{n}every barrier on the surface wi... ll...{n}		draft
+S:ms0014:0:0:284	:{/fast} ...Do tha... t, and... to Bael's Castle...{n}		draft
+S:ms0014:0:0:333	:{/fast} ...Hel... p me... the blood... it is... me...{n}		draft
+S:ms0014:0:0:408	{fast}Yoshino-hime:{/fast} ...It seems you have arrived...{n}		draft
+S:ms0014:0:0:443	{fast}Yoshino-hime:{/fast} ...Then...{n}		draft
+S:ms0014:0:0:468	let me call you... back to reality...{n}		draft
+S:ms0014:0:1:30	:{/fast} You know, 		draft
+S:ms0014:0:1:44	-kun.{n}I wish we had been born in a time long before this.{n}		draft
+S:ms0014:0:1:102	:{/fast} Then we... could have been happy...{n}		draft
+S:ms0014:0:2:22	{fast}Dad:{/fast} 		draft
+S:ms0014:0:2:47	I hear you told your mother{n}you're going to be a Devil Buster when you grow up.{n}		draft
+S:ms0014:0:2:109	{fast}Dad:{/fast} That made your dad a little happy, you know.{n}You were always the quiet one among the kids around you.{n}		draft
+S:ms0014:0:2:201	{fast}Dad:{/fast} I was sure you'd turn out a scholar or something like that.{n}		draft
+S:ms0014:0:3:22	{fast}Watanabe:{/fast} 		draft
+S:ms0014:0:3:38	-kun, is it? You have been doing good work for us.{n}You have my thanks.{n}		draft
+S:ms0014:0:3:82	{fast}Watanabe:{/fast} Only... there is something I want to say to you...{n}		draft
+S:ms0014:0:3:185	{fast}Baal Hadad:{/fast} Humans are frail things... insects of no account...{n}		draft
+S:ms0014:0:4:22	{fast}Nishino:{/fast} 		draft
+S:ms0014:0:4:36	-kun... the truth is... your father...{n}		draft
+S:ms0014:0:5:27	{fast}Harajuku Shelter:{/fast} This is Harajuku Shelter.{n}Requesting aid! Requesting aid!{n}		draft
+S:ms0014:0:5:81	{fast}Harajuku Shelter:{/fast} Demons have entered the shelter.{n}Point of entry unknown.{n}		draft
+S:ms0014:0:5:133	{fast}Harajuku Shelter:{/fast} No damage to the exterior,{n}		draft
+S:ms0014:0:5:168	and the barrier is working as it should...{n}		draft
+S:ms0014:0:6:22	{fast}Mika-chan:{/fast} Um, you know, Mika... Mika likes 		draft
+S:ms0014:0:6:60	-kun...{n}		draft
+S:ms0014:0:6:111	{fast}Mika-chan's Mom:{/fast} Just what kind of upbringing are you giving that boy!?{n}		draft
+S:ms0014:0:6:178	My Mika is only six years old!!{n}		draft
+S:ms0014:0:6:221	{fast}Mika-chan's Mom:{/fast} And yet, something so indecent...{n}		draft
+S:ms0014:0:6:302	{fast}Mom:{/fast} Please, ma'am, calm down.{n}It is only a sweet little promise between children...{n}		draft
+S:ms0014:0:6:410	{fast}Mika-chan's Mom:{/fast} No, this is how sex crimes start!{n}		draft
+S:ms0014:0:6:473	{fast}Mika-chan's Mom:{/fast} A child that forward!{n}		draft
+S:ms0014:0:6:518	Just thinking he's in the same shelter makes my skin crawl!!{n}		draft
+S:ms0014:0:6:565	{fast}Mika-chan's Mom:{/fast} I'm taking this to Administration!!{n}		draft
+S:ms0014:0:6:644	{fast}Mom:{/fast} ...		draft
+S:ms0014:0:6:664	, don't let it bother you.{n}		draft
+S:ms0014:0:6:691	{fast}Mom:{/fast} You did nothing wrong...{n}		draft
+S:ms0014:0:6:730	I'm sorry you had to go through that.{n}Mom has to be stronger than this, doesn't she.{n}		draft
+S:ms0014:0:7:4	{alt}A transmission seems to be coming in...{n}		draft
+S:ms0014:0:7:64	{fast}Bael:{/fast} My son...		draft
+S:ms0014:0:7:88	 Answer me...		draft
+S:ms0014:0:7:104	 Worship me...{n}		draft
+S:ms0014:0:7:129	{fast}Harajuku Shelter:{/fast} This is Harajuku Shelter.{n}		draft
+S:ms0014:0:7:156	{fast}Harajuku Shelter:{/fast} With the "Demon Repulsion Program" complete,{n}the battle has turned. The demons have been driven out.{n}		draft
+S:ms0014:0:7:228	{fast}Harajuku Shelter:{/fast} However, as for those infected with the{n}zombie virus, since there is no prospect of recovery...{n}		draft
+S:ms0014:0:7:308	{fast}Harajuku Shelter:{/fast} they have been disposed of internally.{n}		draft
+S:ms0014:0:7:347	{fast}Harajuku Shelter:{/fast} The residents' panic has subsided.{n}We are now interrogating prisoners.{n}		draft
+S:ms0014:0:7:417	{fast}Harajuku Shelter:{/fast} We are sending you this most useful program.{n}		draft
+S:ms0014:0:7:466	{fast}Harajuku Shelter:{/fast} It should prove effective on most demons.{n}		draft
+S:ms0014:0:7:517	{alt}Data type: compressed. Data size: 1.5 gigabytes.{n}		draft
+S:ms0014:0:7:571	Beginning data download.{n}		draft
+S:ms0014:0:7:639	{delay-on}Download complete{n}		draft
+S:ms0014:0:7:664	Downloaded the "Demon Repulsion Program".{n}		draft
+S:ms0014:0:7:701	{fast}Bael:{/fast} My son...		draft
+S:ms0014:0:7:725	 Answer me...		draft
+S:ms0014:0:7:741	 Worship me...{n}		draft
+S:ms0014:0:7:762	{alt}Decompressing data.{n}		draft
+S:ms0014:0:7:789	IST.BIN		draft
+S:ms0014:0:7:827	{delay-on}At the sight of the vast data filling the screen,{n}a sweet shiver welled up from the depths of the body...{n}		draft
+S:ms0014:0:7:913	{fast}Bael:{/fast} My son...		draft
+S:ms0014:0:7:937	 Answer me...		draft
+S:ms0014:0:7:953	 Worship me...{n}		draft
+S:ms0014:0:7:1028	{fast}Goddess:{/fast} My beloved hunter...		draft
+S:ms0014:0:7:1060	 if you mean to leave my side...{n}		draft
+S:ms0014:0:7:1095	{fast}Goddess:{/fast} ...then I... cannot... let you live...{n}		draft
+S:ms0014:0:8:22	{fast}Rui:{/fast} Do you love me?{n}Or am I a stand-in for 		draft
+S:ms0014:0:8:67	?{n}		draft
+S:ms0014:0:9:32	{alt}A broken cat robot has been left there...{n}		draft
+S:ms0014:0:9:79	{/alt}> Pick it up?{n}		draft
+S:ms0014:0:9:148	 reached down gently to pick the robot up.{n}		draft
+S:ms0014:0:9:189	In that instant!{n}The cat's eyes flew wide open, and it clawed at 		draft
+S:ms0014:0:9:228	's arm!!{n}		draft
+S:ms0014:0:9:253	Then the cat ran off somewhere.{n}		draft
+S:ms0014:0:9:316	{fast}Mom:{/fast} 		draft
+S:ms0014:0:9:340	 get... away...		draft
+S:ms0014:0:9:358	 Ruuun!!{n}		draft
+S:ms0014:0:9:402	{fast}Mom:{/fast} Aaaaaaaagh!!!{n}		draft
+S:ms0014:0:9:485	{alt}On the floor lies the body of a woman, cruelly torn apart by a demon...{n}		draft
+S:ms0014:0:9:567	{fast}Dad:{/fast} 		draft
+S:ms0014:0:9:597	!!{n}		draft
+S:ms0014:0:9:633	{fast}Nishino:{/fast} Captain 		draft
+S:ms0014:0:9:647	...{n}I'll take 		draft
+S:ms0014:0:9:664	-kun to the medical facility...{n}		draft
+S:ms0014:0:9:687	{fast}Dad:{/fast} ...Please...{n}		draft
+S:ms0014:0:9:746	{fast}Nishino:{/fast} 		draft
+S:ms0014:0:9:760	-kun... why don't you come along with me?{n}		draft
+S:ms0014:0:9:791	{fast}Nishino:{/fast} Your father... will see to everything here.{n}It'll be all right... okay?{n}		draft
+S:ms0014:0:9:895	{fast}Dad:{/fast} 		draft
+S:ms0014:0:9:919	 Mom is... gone now.{n}		draft
+S:ms0014:0:9:944	{fast}Dad:{/fast} ...Mom is... no longer...{n}		draft
+S:ms0014:0:9:982	{alt}A broken cat robot has been left there...{n}		draft
+S:ms0014:0:9:1029	{alt}It looked as though it had been ripped apart by a giant claw.{n}		draft
+S:ms0014:0:10:45	{alt}After an exchange that made no sense, the demons vanished in an instant,{n}just as they had appeared, as though nothing had happened.{n}		draft
+S:ms0014:0:10:166	{fast}Murmur:{/fast} Oh, but... we must not forget the precious head.{n}It has to be delivered to Bael-sama, you see.{n}		draft
+S:ms0014:0:11:33	{fast}Marduk:{/fast} That tablet was made by the secret arts of Mesopotamia.{n}A tablet of binding, its letters carved by Bael himself...{n}		draft
+S:ms0014:0:11:143	{fast}Marduk:{/fast} 		draft
+S:ms0014:0:11:167	... Break the seal of the Lapis Sigil and set me free.{n}		draft
+S:ms0014:0:11:218	{fast}Marduk:{/fast} There are things I have yet to do...{n}		draft
+S:ms0014:0:12:23	{fast}Demon:{/fast} ...My son...{n}		draft
+S:ms0014:0:13:32	{fast}Soma Sanshiro:{/fast} Ose is in Yomi...{n}		draft
+S:ms0014:0:13:67	{fast}Soma Sanshiro:{/fast} Together with the sacrificed students of Seijo Academy...{n}		draft
+S:ms0014:0:14:30	:{/fast} 		draft
+S:ms0014:0:14:40	-kun! 		draft
+S:ms0014:0:14:54	-kun!{n}		draft
+S:ms0014:0:14:67	My sister! My sister Miri!!!{n}		draft
+S:ms0014:0:14:110	:{/fast} My half-sister Miri, just now		draft
+S:ms0014:0:14:148	{delay-on}... 		draft
+S:ms0014:0:14:158	{delay-on}{n}in the Farm		draft
+S:ms0014:0:14:174	{delay-on}... 		draft
+S:ms0014:0:14:199	:{/fast} in the Farm's tree area		draft
+S:ms0014:0:14:229	{delay-on}... 		draft
+S:ms0014:0:14:239	{delay-on}she was killed		draft
+S:ms0014:0:14:251	{delay-on}...{n}		draft
+S:ms0014:0:14:278	:{/fast} She died in a very strange way		draft
+S:ms0014:0:14:318	... they say.{n}		draft
+S:ms0014:0:14:339	:{/fast} All the blood was drained from her body		draft
+S:ms0014:0:14:377	... and yet nowhere...{n}		draft
+S:ms0014:0:14:403	there wasn't a wound on her anywhere		draft
+S:ms0014:0:14:431	{delay-on}... 		draft
+S:ms0014:0:14:441	{delay-on}sniff		draft
+S:ms0014:0:14:459	{delay-on}sniff		draft
+S:ms0014:0:15:22	{fast}Nishino:{/fast} 		draft
+S:ms0014:0:15:36	-kun... the truth is... your father...{n}		draft
+S:ms0014:0:15:69	{fast}Nishino:{/fast} Your father...		draft
+S:ms0014:0:15:97	 has passed away.{n}		draft
+S:ms0014:0:15:114	{fast}Nishino:{/fast} ............{n}		draft
+S:ms0014:0:15:139	{fast}Nishino:{/fast} Shielding me... Captain 		draft
+S:ms0014:0:15:163	...!{n}		draft
+S:ms0014:0:16:22	{fast}Mom:{/fast} Oh, honestly, 		draft
+S:ms0014:0:16:50	!{n}No matter how big you get, you're still my little baby...{n}		draft
+S:ms0014:0:16:98	{fast}Mom:{/fast} You're a big boy now, 		draft
+S:ms0014:0:16:118	, so no more piggyback rides.{n}		draft
+S:ms0014:0:16:161	{fast}Mom:{/fast} Let's hold hands instead, okay?{n}		draft
+S:ms0014:0:17:0	{fast}Yoshino-hime:{/fast} This is the sea of your mind...{n}the floor of a deep, deep abyss...{n}		draft
+S:ms0014:0:17:57	{fast}Yoshino-hime:{/fast} Do not be afraid... go forward...{n}		draft
+S:ms0014:0:17:98	{fast}Yoshino-hime:{/fast} To the deepest part... to the very bottom of the id...{n}		draft
+S:ms0014:0:18:0	{fast}Mom:{/fast} 		draft
+S:ms0014:0:18:26	... you mustn't cry.{n}		draft
+S:ms0014:0:18:51	{fast}Mom:{/fast} You're a boy, after all...{n}You said you were going to be strong like Dad, didn't you?{n}		draft
+S:ms0014:0:18:129	{fast}Mom:{/fast} So you mustn't cry.{n}		draft
+S:ms0014:0:19:0	{fast}Zowy:{/fast} ...Meow... purr, purr...{n}		draft
+S:ms0014:0:20:0	{fast}Hayasaka:{/fast} ...The thing is...		draft
+S:ms0014:0:20:22	{n}Oh, and I'm only telling you this. Not a word to the others.{n}		draft
+S:ms0014:0:20:73	{fast}Hayasaka:{/fast} ...You see...		draft
+S:ms0014:0:20:95	 ...I...		draft
+S:ms0014:0:20:109	 there's a girl I... like...{n}		draft
+S:ms0014:0:20:140	{fast}Hayasaka:{/fast} Her name?		draft
+S:ms0014:0:20:158	 It's Kirishima Emi.{n}		draft
+S:ms0014:0:20:175	Talked to her?		draft
+S:ms0014:0:20:185	 Not a chance!! I can barely get two words out around her.{n}		draft
+S:ms0014:0:20:238	{fast}Hayasaka:{/fast} It's just... there's the gap in class. So I've given up.{n}A low-rank guy like me is no match for her.{n}		draft
+S:ms0014:0:22:0	{fast}Bloodied Head:{/fast} 		draft
+S:ms0014:0:22:24	-kun... 		draft
+S:ms0014:0:22:34	-kun...{n}		draft
+S:ms0014:0:22:45	{fast}Bloodied Head:{/fast} ...You loved me, didn't you?{n}		draft
+S:ms0014:0:22:96	{fast}Bloodied Head:{/fast} ...Why... do you look at me with such a face?{n}		draft
+S:ms0014:0:22:145	{fast}Bloodied Head:{/fast} ...Find me... I am here...{n}		draft
+S:ms0014:0:23:0	{fast}Alice:{/fast} I... only wanted to live.{n}		draft
+S:ms0014:0:23:39	I'm human... the same as any human...{n}		draft
+S:ms0014:0:23:70	{fast}Alice:{/fast} And yet, and yet... why?{n}Why did I have to die?{n}		draft
+S:ms0014:0:24:0	{fast}Sonoda:{/fast} I died... in the arena... Where is my heart?{n}		draft
+S:ms0014:0:24:53	{fast}Sonoda:{/fast} 		draft
+S:ms0014:0:24:67	! The one who killed me was......!!{n}		draft
+S:ms0014:0:24:98	{fast}Sonoda:{/fast} Be careful...		draft
+S:ms0014:0:24:122	 be careful...!!{n}		draft
+S:ms0014:0:25:0	{fast}Emi:{/fast} Tatsuya, you know, he bought me a ring.{n}He has no money, and he went and did it anyway...{n}		draft
+S:ms0014:0:25:72	{fast}Emi:{/fast} 		draft
+S:ms0014:0:25:86	-kun, when you get a sweetheart, you should buy her one too.{n}		draft
+S:ms0014:0:25:129	{fast}Emi:{/fast} That's the kind of thing that makes a woman happy.{n}The price doesn't matter... it's the feeling behind it...{n}		draft
+S:ms0014:0:26:110	{fast}Nishino:{/fast} Well done, both of you.{n}		draft
+S:ms0014:0:26:147	{fast}Hayasaka:{/fast} That was some pretty good fighting.{n}		draft
+S:ms0014:0:26:190	{fast}Yamase:{/fast} Me, I've got a whole new picture of 		draft
+S:ms0014:0:26:210	-chan.{n}		draft
+S:ms0014:0:26:245	{fast}Yamase:{/fast} Bright, ladylike and gifted, and on top of that{n}a fearless fighting woman, huh.{n}		draft
+S:ms0014:0:26:328	:{/fast} ...Oh, no, I...{n}		draft
+S:ms0014:0:26:347	{fast}Emi:{/fast} Don't mind every little thing Yamase says.{n}		draft
+S:ms0014:0:26:394	But you two really were something. I mean it!{n}		draft
+S:ms0014:0:26:439	{fast}Nishino:{/fast} While we're at it.{n}		draft
+S:ms0014:0:26:462	You two are future Devil Busters, so let us introduce ourselves.{n}		draft
+S:ms0014:0:26:517	{fast}Hayasaka:{/fast} I'm Hayasaka Tatsuya, DB Unit 2.{n}		draft
+S:ms0014:0:26:564	{fast}Hayasaka:{/fast} Close combat's my main strength.{n}Unlike Kirishima, I'm no good with computers.{n}		draft
+S:ms0014:0:26:628	{fast}Emi:{/fast} Kirishima Emi, also of DB Unit 2.{n}		draft
+S:ms0014:0:26:679	{fast}Emi:{/fast} Machines are what I'm best at, but these days it's mostly{n}upgrading the programs the Lab develops{n}and managing our unit's own demon data.{n}		draft
+S:ms0014:0:26:808	{fast}Emi:{/fast} In battle I mostly handle healing.{n}		draft
+S:ms0014:0:26:849	Nice to meet you!{n}		draft
+S:ms0014:0:26:868	{fast}Yamase:{/fast} The name's Yamase Isamu.{n}I play the cool, cynical one no hero squad show can do without.{n}		draft
+S:ms0014:0:26:942	{fast}Yamase:{/fast} For the record, no miniskirt, but Kirishima's our one girl.{n}And Hayasaka's the yellow one: a dimwit who loves curry.{n}		draft
+S:ms0014:0:26:1058	{fast}Hayasaka:{/fast} What's that supposed to mean!?{n}You've been watching weird movies from the old age again!!{n}		draft
+S:ms0014:0:26:1117	{fast}Yamase:{/fast} Joking aside, gunfights are my specialty.{n}When it comes to hitting the mark, nobody beats me!{n}		draft
+S:ms0014:0:26:1221	{fast}Yamase:{/fast} Aaand!{n}		draft
+S:ms0014:0:26:1244	My hobbies are modding Arm Terminals and the culture of the old age.{n}I've got my eye on upgrading the DDS system, too.{n}		draft
+S:ms0014:0:26:1346	{fast}Hayasaka:{/fast} A nerd, that's what he is,		draft
+S:ms0014:0:26:1376	{delay-on} a n-e-r-d!{n}		draft
+S:ms0014:0:26:1401	{delay-on}{fast}Yamase:{/fast} Butt out, curry-lover!{n}		draft
+S:ms0014:0:26:1446	{fast}Yamase:{/fast} Good to know you, fledglings... Heh.{n}		draft
+S:ms0014:0:26:1493	{fast}Nishino:{/fast} ...And the captain of Unit 2 is myself, Nishino Yoshio.{n}		draft
+S:ms0014:0:26:1548	{fast}Emi:{/fast} Oh, and this one's name is Newton!{n}		draft
+S:ms0014:0:26:1587	He's my precious combat companion animal.{n}		draft
+S:ms0014:0:26:1636	{fast}Newton:{/fast} Bow-wow!!{n}		draft
+S:ms0014:0:26:1663	{fast}Nishino:{/fast} Well, that should do for introductions...{n}		draft
+S:ms0014:0:27:22	{alt}Outside the room, small boxes, medicine bottles and the like{n}lay scattered all over the floor.{n}		draft
+S:ms0014:0:27:97	:{/fast} Oh, 		draft
+S:ms0014:0:27:111	-kun.{n}		draft
+S:ms0014:0:27:122	I'm sorry, I'll clear this up right away!{n}		draft
+S:ms0014:0:27:167	 is hurriedly picking up the disks, medical kits{n}and other things scattered on the floor.{n}		draft
+S:ms0014:0:27:244	{choice}Help{choice}Leave her to it		draft
+S:ms0014:0:27:286	 silently helped pick things up.{n}		draft
+S:ms0014:0:27:345	:{/fast} Thank you.{n}		draft
+S:ms0014:0:27:358	I'm such a klutz: I was carrying these to restock the supplies{n}and went and spilled them everywhere...{n}		draft
+S:ms0014:0:27:437	{alt}Between the two of them, the supplies were gathered up and repacked.{n}		draft
+S:ms0014:0:27:528	:{/fast} 		draft
+S:ms0014:0:27:538	-kun, you were a real help. Thank you.{n}		draft
+S:ms0014:0:27:571	On my own, I might not have finished until after dark...		draft
+S:ms0014:0:27:612	 Maybe.{n}Tee hee hee.{n}		draft
+S:ms0014:0:27:656	:{/fast} Right, this time I have to carry them properly!{n}		draft
+S:ms0014:0:27:701	{alt}So saying, 		draft
+S:ms0014:0:27:717	 lifted the load, but none too steadily.{n}To begin with, it was plainly far too much for her.{n}		draft
+S:ms0014:0:27:811	{choice}I'll carry them{choice}Leave her to it		draft
+S:ms0014:0:27:867	:{/fast} But I couldn't ask that. This is part of my job, after all.{n}		draft
+S:ms0014:0:27:928	{choice}I've got time... let me help{choice}Then suit yourself		draft
+S:ms0014:0:27:992	:{/fast} Oh...{n}		draft
+S:ms0014:0:27:1017	 easily lifted the bundle of luggage that 		draft
+S:ms0014:0:27:1025	 had been struggling to carry.{n}		draft
+S:ms0014:0:27:1074	{alt}Seeing that, 		draft
+S:ms0014:0:27:1092	 is staring, somehow at a loss.{n}		draft
+S:ms0014:0:27:1129	:{/fast} ...Amazing!		draft
+S:ms0014:0:27:1148	 Men really are strong, aren't they.{n}		draft
+S:ms0014:0:27:1193	:{/fast} I'm a little impressed.{n}		draft
+S:ms0014:0:27:1232	 ended up going to the squad room on B5F{n}to help carry the supplies.{n}		draft
+S:ms0014:0:27:1295	It was where a pass on the exam would have led.{n}		draft
+S:ms0014:0:27:1346	 pushed down the bitterness that came welling up{n}and followed after the worried-looking 		draft
+S:ms0014:0:27:1404	.{n}		draft
+S:ms0014:0:27:1431	{alt}Finding it a bother to help, 		draft
+S:ms0014:0:27:1461	 thought of just leaving 		draft
+S:ms0014:0:27:1473	 to it.{n}		draft
+S:ms0014:0:27:1502	But a man could hardly do that.{n}		draft
+S:ms0014:0:27:1543	And to be thought sore over failing the exam that 		draft
+S:ms0014:0:27:1571	 passed{n}would be galling.{n}		draft
+S:ms0014:0:27:1621	In the end, after a moment's hesitation, 		draft
+S:ms0014:0:27:1647	 decided to help.{n}		draft
+S:ms0014:0:27:1721	{alt}...is what one would like to say, but that would be childish.{n}		draft
+S:ms0014:0:27:1770	 swallowed the words and, brooking no argument,{n}took hold of 		draft
+S:ms0014:0:27:1804	's load.{n}		draft

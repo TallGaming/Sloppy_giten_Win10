@@ -1,0 +1,20 @@
+id	english	fit	status
+S:id012b:0:0:18	> Out of talking range.{n} Get closer to the one you want to talk to.{n}		draft
+S:id012b:0:0:141	{choice}Well, I don't know...{choice}Well, I guess so		draft
+S:id012b:0:0:224	{choice}Yes{choice}Think again		draft
+S:id012b:0:0:279	{choice}Get angry{choice}Say nothing		draft
+S:id012b:0:0:346	{choice}That's fine by me{choice}You've got to be joking		draft
+S:id012b:0:0:452	{choice}I want it{choice}No thanks		draft
+S:id012b:0:0:558	{delay-on}.....{n}{delay-off}		draft
+S:id012b:0:0:577	 passed on in peace{n}		draft
+S:id012b:0:0:614	{delay-on}.....{delay-off}Please stand by{delay-on}.....{n}{delay-off}		draft
+S:id012b:0:0:738	{choice}Oh, fine{choice}Not a chance		draft
+S:id012b:0:0:811	!!!{n}		draft
+S:id012b:0:0:825	...!{n}		draft
+S:id012b:4:0:0	So you're saying you don't trust me?{n}		draft
+S:id012b:4:1:0	Not enough MAG? Excuse me?!{n}		draft
+S:id012b:4:2:0	You're not even worth talking to!{n}		draft
+S:id012b:8:0:0	What a man! 		draft
+S:id012b:11:0:0	How cheeky!{n}		draft
+S:id012b:15:0:0	Up close, you're not all that, are you?{n}		draft
+S:id012b:15:1:0	I suppose I could let you be one of my hangers-on.{n}		draft

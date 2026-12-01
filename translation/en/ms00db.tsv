@@ -1,0 +1,88 @@
+id	english	fit	status
+S:ms00db:0:1:25	{d3:3} 		draft
+S:ms00db:0:1:208	is shielded by something,{n}		draft
+S:ms00db:0:1:233	obeyed the words of the possessor{n}		draft
+S:ms00db:0:1:253	rejected the words of the possessing demon{n}		draft
+S:ms00db:0:1:275	is entranced by the enemy{n}		draft
+S:ms00db:0:1:287	is charmed{n}		draft
+S:ms00db:0:1:305	overcame the temptation and 		draft
+S:ms00db:0:1:323	was freed from Charm{n}		draft
+S:ms00db:0:1:348	slipped free of the Charm for a moment{n}		draft
+S:ms00db:0:1:376	is resisting the temptation{n}		draft
+S:ms00db:0:1:390	is wavering before the temptation{n}		draft
+S:ms00db:0:1:408	is getting in the allies' way{n}		draft
+S:ms00db:0:1:426	is defenseless{n}		draft
+S:ms00db:0:1:442	is fighting half-heartedly{n}		draft
+S:ms00db:0:1:486	sat down{n}		draft
+S:ms00db:0:1:500	is singing a song{n}		draft
+S:ms00db:0:1:516	went "Bleaaargh!"{n}and threw something up{n}		draft
+S:ms00db:0:1:548	Thanks to that, 		draft
+S:ms00db:0:1:556	is rambling drunkenly{n}		draft
+S:ms00db:0:1:574	is roaring with laughter{n}		draft
+S:ms00db:0:1:588	has turned maudlin{n}		draft
+S:ms00db:0:1:606	is attacking thin air{n}		draft
+S:ms00db:0:1:626	fell over{n}		draft
+S:ms00db:0:1:666	is screaming{n}		draft
+S:ms00db:0:1:683	is frozen with fear{n}		draft
+S:ms00db:0:1:699	cannot move{n}		draft
+S:ms00db:0:1:715	is driven by fear and 		draft
+S:ms00db:0:1:730	can't tell friend from foe!{n}		draft
+S:ms00db:0:1:753	made a reckless attack!{n}		draft
+S:ms00db:0:1:785	Self-inflicted: 		draft
+S:ms00db:0:1:798	went Berserk!!{n}		draft
+S:ms00db:0:1:963	is wandering around{n}		draft
+S:ms00db:0:1:980	 got tossed away!{n}		draft
+S:ms00db:0:1:998	is hitting themself{n}		draft
+S:ms00db:0:1:1021	fell over and was knocked out!{n}		draft
+S:ms00db:0:1:1057	is babbling nonsense{n}		draft
+S:ms00db:0:1:1081	is spinning in circles{n}		draft
+S:ms00db:0:1:1097	can't decide what to attack with{n}		draft
+S:ms00db:0:1:1117	is laughing a strained laugh{n}		draft
+S:ms00db:0:1:1137	is clutching their head{n}		draft
+S:ms00db:0:1:1155	cast Megidolaon!{n}		draft
+S:ms00db:0:1:1181	{n}???... But nothing happened{n}		draft
+S:ms00db:0:1:1204	is chanting some kind of spell{n}		draft
+S:ms00db:0:1:1228	{n}??? It seems to be gibberish{n}		draft
+S:ms00db:0:1:1259	remembered something left behind{n}		draft
+S:ms00db:0:1:1277	is in a Panic{n}		draft
+S:ms00db:0:1:1285	Change!{n}		draft
+S:ms00db:0:1:1297	came to their senses for a moment{n}		draft
+S:ms00db:0:1:1311	seems to have suddenly come round{n}		draft
+S:ms00db:0:1:1329	shook off the Hallucination!{n}		draft
+S:ms00db:0:1:1394	is saying strange things{n}		draft
+S:ms00db:0:1:1416	is attacking a hallucination{n}		draft
+S:ms00db:0:1:1438	The phantom vanished!{n}		draft
+S:ms00db:0:1:1467	is talking with a phantom{n}		draft
+S:ms00db:0:1:1489	The phantom vanished!{n}		draft
+S:ms00db:0:1:1524	glimpsed what must never be seen,{n}		draft
+S:ms00db:0:1:1569	and was seized by visions of death!{n}		draft
+S:ms00db:0:1:1619	was cut to pieces in a vision!{n}		draft
+S:ms00db:0:1:1676	A being beyond human understanding attacks!!{n}		draft
+S:ms00db:0:1:1708	is caught in a terrible hallucination!{n}		draft
+S:ms00db:0:1:1758	is laughing loudly{n}		draft
+S:ms00db:0:1:1770	came down from the High{n}		draft
+S:ms00db:0:1:1799	is dancing blissfully{n}		draft
+S:ms00db:0:1:1819	is enjoying the battle{n}		draft
+S:ms00db:0:1:1837	got fired up{n}		draft
+S:ms00db:0:1:1851	stepped in to stop the fight{n}		draft
+S:ms00db:0:1:1869	reluctantly joined the battle{n}		draft
+S:ms00db:0:1:1891	gladly joined the battle{n}		draft
+S:ms00db:0:1:1911	is relaxing{n}		draft
+S:ms00db:0:1:1943	{d3:3={d3:236}}'s HP rose by 		draft
+S:ms00db:0:1:1955	.{n}		draft
+S:ms00db:0:1:1969	And MP rose by 		draft
+S:ms00db:0:1:1983	.{n}		draft
+S:ms00db:0:1:2021	is smiling happily{n}		draft
+S:ms00db:0:1:2043	is dancing happily{n}		draft
+S:ms00db:0:1:2082	is wrapped in bliss, and MP rose by 		draft
+S:ms00db:0:1:2110	.{n}		draft
+S:ms00db:0:1:2118	cracked a killer pun!{n}		draft
+S:ms00db:0:1:2144	.......{n}		draft
+S:ms00db:0:1:2155	The mood has gone utterly cold{n}for everyone but {d3:3={d3:236}}....{n}		draft
+S:ms00db:0:1:2198	is pleasantly Tipsy{n}		draft
+S:ms00db:0:1:2221	is attacking indiscriminately!{n}		draft
+S:ms00db:0:1:2246	made a reckless attack!{n}		draft
+S:ms00db:0:1:2266	launched a wild attack!{n}		draft
+S:ms00db:0:1:2295	Self-inflicted: 		draft
+S:ms00db:0:12:17	 HP of damage taken{n}		draft
+S:ms00db:0:13:17	 MP lost{n}		draft

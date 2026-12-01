@@ -1,0 +1,214 @@
+id	english	fit	status
+S:ms6000:0:0:18	> Out of talking range.{n} Get closer to the one you want to talk to.{n}		draft
+S:ms6000:0:0:77	> How will you start talking?{n}		draft
+S:ms6000:0:0:108	{choice}Friendly{choice}Intimidating		draft
+S:ms6000:0:3:14	{choice}Stop{choice}Ignore		draft
+S:ms6000:0:4:14	{choice}Say it{choice}Don't say it		draft
+S:ms6000:0:5:167	's condition was restored!{n}		draft
+S:ms6000:0:6:167	's condition was restored!{n}		draft
+S:ms6000:0:8:6	 can't be talked to!{n}		draft
+S:ms6000:0:8:23	The COMP seems to be acting up		draft
+S:ms6000:0:9:0	Fixed!{n}		draft
+S:ms6000:0:12:6	 seems to understand{n}		draft
+S:ms6000:0:13:6	 seems to have taken offense{n}		draft
+S:ms6000:0:14:0	Still not working		draft
+S:ms6000:0:14:31	{delay-on}> What will you do?{n}		draft
+S:ms6000:0:14:52	{choice}Body language{choice}Draw a picture{choice}Send thoughts{choice}Give up		draft
+S:ms6000:0:15:21	 is thinking		draft
+S:ms6000:0:15:46	{delay-on}> Keep going?{n}		draft
+S:ms6000:0:15:77	It doesn't seem to be getting through{n}		draft
+S:ms6000:0:15:92	> Keep going?{n}		draft
+S:ms6000:0:17:23	 seems to understand{n}		draft
+S:ms6000:0:17:68	 doesn't seem to understand{n}		draft
+S:ms6000:0:17:86	But 		draft
+S:ms6000:0:17:118	 seems to have taken offense{n}		draft
+S:ms6000:0:17:154	You have no paper!{n}		draft
+S:ms6000:0:18:8	 reached out with heart and soul{n}		draft
+S:ms6000:0:18:35	 was spoken to, mind to mind!{n}		draft
+S:ms6000:0:18:58	{delay-on}..........{n}		draft
+S:ms6000:0:18:94	It seems to have gotten through{n}		draft
+S:ms6000:0:18:124	 is hesitating		draft
+S:ms6000:0:18:138	{delay-on}.....{n}		draft
+S:ms6000:0:18:149	..........{n}		draft
+S:ms6000:0:18:173	It seems to have gotten through{n}		draft
+S:ms6000:0:18:224	 is dumbfounded{n}Wide open!{n}		draft
+S:ms6000:0:18:252	> Attack?{n}		draft
+S:ms6000:0:18:277	 kept sending thoughts		draft
+S:ms6000:0:18:291	{delay-on}.....{n}		draft
+S:ms6000:0:18:317	It seems to have gotten through{n}		draft
+S:ms6000:0:18:345	 seems exasperated{n}		draft
+S:ms6000:0:19:14	 kept sending thoughts		draft
+S:ms6000:0:19:28	{delay-on}.....{n}		draft
+S:ms6000:0:19:54	It seems to have gotten through{n}		draft
+S:ms6000:0:19:82	 seems exasperated{n}		draft
+S:ms6000:0:20:0	Wide open!{n}> Attack?{n}		draft
+S:ms6000:0:20:40	 kept sending thoughts		draft
+S:ms6000:0:20:54	{delay-on}.....{n}		draft
+S:ms6000:0:20:80	It seems to have gotten through{n}		draft
+S:ms6000:0:20:108	 seems exasperated{n}		draft
+S:ms6000:0:21:14	No good! This is hopeless!{n}		draft
+S:ms6000:0:22:329	's condition was restored!{n}		draft
+S:ms6000:0:25:11	 seems wary{n}		draft
+S:ms6000:0:25:40	{choice}Reassure{choice}Try for a laugh		draft
+S:ms6000:0:25:105	{choice}Great{choice}So-so		draft
+S:ms6000:0:26:26	{choice}I have enough{choice}Not enough		draft
+S:ms6000:0:32:9	{delay-on}.....{n}{delay-off}		draft
+S:ms6000:0:33:2	> How?{n}		draft
+S:ms6000:0:33:27	{choice}Put weapons down{choice}Approach{choice}Raise both hands		draft
+S:ms6000:0:34:6	No gun equipped!{n}		draft
+S:ms6000:0:34:89	 is wide open!{n}		draft
+S:ms6000:0:34:112	> Attack?{n}		draft
+S:ms6000:0:35:4	{delay-on}.....{n}{delay-off}		draft
+S:ms6000:0:42:106	> What will you do?{n}		draft
+S:ms6000:0:42:125	{choice}Approach{choice}Leave it be		draft
+S:ms6000:0:42:168	 tried to back away, but couldn't!{n}		draft
+S:ms6000:0:44:36	 made as if to approach{n}		draft
+S:ms6000:0:48:8	 went and 		draft
+S:ms6000:0:48:15	told a witty joke!{n}		draft
+S:ms6000:0:48:47	pulled a painfully corny gag!{n}		draft
+S:ms6000:0:104:100	 is ignoring you{n}		draft
+S:ms6000:0:104:123	{choice}Get angry{choice}Warning shots{choice}Attack		draft
+S:ms6000:0:106:10	But there's no gun equipped!{n}		draft
+S:ms6000:0:106:76	 cracked knuckles menacingly!{n}		draft
+S:ms6000:0:106:108	The shot skimmed past 		draft
+S:ms6000:0:106:118	, just over the head!{n}		draft
+S:ms6000:0:106:170	{choice}Threaten{choice}Attack		draft
+S:ms6000:0:152:2	> What will you do?{n}		draft
+S:ms6000:0:152:21	{choice}Gem{choice}Life Stone{choice}MAG{choice}Money{choice}Cancel		draft
+S:ms6000:0:155:2	> How much will you offer?{n}		draft
+S:ms6000:0:155:35	{choice}1 MAG{choice}10 MAG{choice}100 MAG{choice}1000 MAG		draft
+S:ms6000:0:158:2	> How much will you offer?{n}		draft
+S:ms6000:0:158:35	{choice}1 Macca{choice}10 Macca{choice}100 Macca{choice}1000 Macca		draft
+S:ms6000:1:0:42	{choice}Soothe{choice}Leave it be		draft
+S:ms6000:1:0:128	{choice}That's right{choice}That's not true		draft
+S:ms6000:1:0:275	{choice}Apologize{choice}Ignore		draft
+S:ms6000:2:0:25	 suddenly attacked!{n}		draft
+S:ms6000:2:0:53	 called out to you!{n}		draft
+S:ms6000:2:1:14	> What will you do?{n}		draft
+S:ms6000:2:1:33	{choice}Join me{choice}Give me something{choice}Go away		draft
+S:ms6000:2:1:102	 is hesitating{n}		draft
+S:ms6000:2:1:143	 held something out{n}		draft
+S:ms6000:3:1:6	No good! This is hopeless!{n}		draft
+S:ms6000:3:3:59	{choice}Say it{choice}Don't say it		draft
+S:ms6000:3:5:40	{choice}Are you all right?{choice}Oh, really		draft
+S:ms6000:8:0:23	{choice}Give my name{choice}I don't know{choice}A savior{choice}A Devil Buster{choice}Ignore		draft
+S:ms6000:8:10:17	{choice}Give my name{choice}Keep ignoring		draft
+S:ms6000:8:11:17	{choice}Yes{choice}Apologize{choice}Keep ignoring		draft
+S:ms6000:8:14:34	{choice}Apologize{choice}Keep ignoring		draft
+S:ms6000:11:0:23	{choice}Please join me{choice}Give me something{choice}Go away		draft
+S:ms6000:11:1:115	 is about to leave{n}		draft
+S:ms6000:11:1:142	{choice}Call out{choice}Leave it be{choice}Attack		draft
+S:ms6000:11:2:36	{choice}Item{choice}MAG{choice}Macca		draft
+S:ms6000:11:2:243	 is about to leave{n}		draft
+S:ms6000:11:2:270	{choice}Call out{choice}Leave it be		draft
+S:ms6000:11:2:325	 ignored you and left{n}		draft
+S:ms6000:12:2:17	 tried to flee, but couldn't!{n}		draft
+S:ms6000:12:32:6	 ignored you and left{n}		draft
+S:ms6000:12:45:0	Ow!! Bitten on the hand!!{n}		draft
+S:ms6000:12:46:25	{choice}Item{choice}Your life		draft
+S:ms6000:12:48:6	 is about to leave{n}		draft
+S:ms6000:12:48:25	> What will you do?{n}		draft
+S:ms6000:12:48:44	{choice}Stop{choice}Leave it be		draft
+S:ms6000:12:49:2	> How?{n}		draft
+S:ms6000:12:49:27	{choice}Cling on{choice}Grab an arm{choice}Call out		draft
+S:ms6000:12:50:10	Failed!{n}		draft
+S:ms6000:12:51:4	Clung on!{n}		draft
+S:ms6000:12:51:36	But got shaken off!{n}		draft
+S:ms6000:12:51:91	Got hold!{n}		draft
+S:ms6000:12:51:105	Snap!{n}		draft
+S:ms6000:12:54:10	Failed!{n}		draft
+S:ms6000:12:55:4	Got hold!{n}		draft
+S:ms6000:12:55:21	But got shaken off!{n}		draft
+S:ms6000:12:55:57	Got hold!{n}		draft
+S:ms6000:12:55:97	Failed!{n}		draft
+S:ms6000:12:66:11	 and you had a long talk{n}		draft
+S:ms6000:12:66:56	 seems satisfied{n}		draft
+S:ms6000:12:68:16	{delay-on}..........{n}		draft
+S:ms6000:12:68:103	{delay-on}..........{n}		draft
+S:ms6000:12:69:6	{delay-on}..........{n}		draft
+S:ms6000:12:70:20	{choice}Goodbye{choice}Wait a moment		draft
+S:ms6000:12:72:17	 went on a rampage!{n}		draft
+S:ms6000:12:72:34	> What will you do?{n}		draft
+S:ms6000:12:72:53	{choice}Leave it be{choice}Soothe{choice}Get angry{choice}Attack		draft
+S:ms6000:12:74:21	 calmed down{n}		draft
+S:ms6000:12:74:58	Out of control!{n}		draft
+S:ms6000:12:76:37	 fell over!{n}		draft
+S:ms6000:12:136:24	 is about to leave{n}		draft
+S:ms6000:12:136:51	{choice}Chase{choice}Call out{choice}Warning shots{choice}Leave it be		draft
+S:ms6000:12:137:14	Couldn't catch up{n}		draft
+S:ms6000:12:144:12	 opens fire!!{n}		draft
+S:ms6000:12:144:94	No gun equipped!{n}		draft
+S:ms6000:12:144:120	There's still time!{n}		draft
+S:ms6000:12:144:143	> Give chase?{n}		draft
+S:ms6000:12:148:29	{choice}Very well{choice}Never		draft
+S:ms6000:12:154:20	{choice}Entertain me{choice}Go away		draft
+S:ms6000:12:157:8	Couldn't catch up{n}		draft
+S:ms6000:12:158:14	 danced!{n}		draft
+S:ms6000:12:158:31	> What will you do?{n}		draft
+S:ms6000:12:158:50	{choice}Praise{choice}Jeer		draft
+S:ms6000:12:158:104	 is Happy{n}		draft
+S:ms6000:12:158:145	 was Charmed!{n}		draft
+S:ms6000:12:161:6	 sang!{n}		draft
+S:ms6000:12:161:18	> What will you do?{n}		draft
+S:ms6000:12:161:37	{choice}Praise{choice}Jeer		draft
+S:ms6000:12:161:84	 is horribly tone-deaf!!{n}		draft
+S:ms6000:12:161:110	> What will you do?{n}		draft
+S:ms6000:12:161:129	{choice}Praise{choice}Jeer		draft
+S:ms6000:12:161:183	 fell into a Panic!{n}		draft
+S:ms6000:12:165:16	{delay-on}..........{n}		draft
+S:ms6000:12:166:2	Things are getting awkward		draft
+S:ms6000:12:166:43	{choice}Try for a laugh{choice}Soothe{choice}Persuade{choice}Fight		draft
+S:ms6000:12:167:8	 pulled a painfully corny gag!{n}		draft
+S:ms6000:12:167:39	{delay-on}..........{n}		draft
+S:ms6000:12:167:139	> Keep going?{n}		draft
+S:ms6000:12:168:6	 pulled an even cornier gag!{n}		draft
+S:ms6000:12:168:43	{delay-on}..........{n}		draft
+S:ms6000:12:175:27	{choice}Apologize{choice}Get angry		draft
+S:ms6000:12:184:35	 fell over!{n}		draft
+S:ms6000:12:186:22	{choice}I'll make it worth it{choice}It won't come to that		draft
+S:ms6000:12:188:28	{delay-on}..........{n}		draft
+S:ms6000:12:195:8	 ran away!{n}		draft
+S:ms6000:12:195:33	{choice}Chase{choice}Give up{choice}Throw a stone{choice}Jeer		draft
+S:ms6000:12:196:21	Couldn't catch up{n}		draft
+S:ms6000:12:198:13	 threw a stone!{n}		draft
+S:ms6000:12:198:36	{delay-on}..........		draft
+S:ms6000:12:198:57	A hit!{n}		draft
+S:ms6000:12:198:85	 fell over!{n}Wide open!{n}		draft
+S:ms6000:12:198:117	> Attack?{n}		draft
+S:ms6000:12:198:185	But 		draft
+S:ms6000:12:198:195	 ignored you and left{n}		draft
+S:ms6000:12:198:215	It missed!{n}		draft
+S:ms6000:12:198:225	But...{n}		draft
+S:ms6000:12:198:239	There are no stones!{n}		draft
+S:ms6000:12:202:8	Couldn't catch up{n}		draft
+S:ms6000:12:203:0	There's still time!{n}> Give chase?{n}		draft
+S:ms6000:12:204:8	 is about to leave{n}		draft
+S:ms6000:12:204:35	{choice}Stop{choice}Leave it be		draft
+S:ms6000:12:205:2	> How?{n}		draft
+S:ms6000:12:205:39	{choice}Cling on{choice}Grab an arm{choice}Call out		draft
+S:ms6000:12:205:114	{choice}Leap at it{choice}Call out		draft
+S:ms6000:12:206:2	Hyah! 		draft
+S:ms6000:12:206:17	Failed!{n}		draft
+S:ms6000:12:206:30	 ended up falling flat!{n}		draft
+S:ms6000:12:206:62	Hop, 		draft
+S:ms6000:12:206:81	skip and 		draft
+S:ms6000:12:206:102	jump!{n}		draft
+S:ms6000:12:206:161	Failed!{n}		draft
+S:ms6000:12:206:174	 ended up falling flat!{n}		draft
+S:ms6000:12:206:220	Couldn't catch up{n}		draft
+S:ms6000:12:207:11	Got hold!{n}		draft
+S:ms6000:12:207:63	But got shaken off!{n}		draft
+S:ms6000:12:207:99	Got hold!{n}		draft
+S:ms6000:12:207:163	Failed!{n}		draft
+S:ms6000:12:207:176	 dodged!{n}		draft
+S:ms6000:12:208:0	Ow!! Bitten on the hand!!{n}		draft
+S:ms6000:12:210:11	Clung on!{n}		draft
+S:ms6000:12:210:58	But got shaken off!{n}		draft
+S:ms6000:12:210:119	Got hold!{n}		draft
+S:ms6000:12:210:155	Snap!{n}		draft
+S:ms6000:12:210:169	Oops...!{n}		draft
+S:ms6000:12:210:229	Failed!{n}		draft
+S:ms6000:12:210:242	 dodged at the last second!{n}		draft
+S:ms6000:12:212:34	 made as if to come closer,{n}then suddenly turned away{n}		draft
+S:ms6000:12:213:32	 made as if to come closer,{n}then suddenly turned away{n}		draft
+S:ms6000:12:214:32	 suddenly turned away{n}		draft

@@ -1,0 +1,42 @@
+id	english	fit	status
+S:ms0040:0:9:12	{fast}Bartender:{/fast} ... Welcome. What will you have?{n}		draft
+S:ms0040:0:9:73	{choice}Have a drink{choice}Listen to the talk{choice}Leave		draft
+S:ms0040:0:10:5	{fast}Bartender:{/fast} 		draft
+S:ms0040:0:10:27	If you are not drinking, please leave.{n}		draft
+S:ms0040:0:10:67	... What will you have?{n}		draft
+S:ms0040:0:10:104	{choice}Have a drink{choice}Listen to the talk{choice}Leave		draft
+S:ms0040:0:11:5	{fast}Bartender:{/fast} ...{n}		draft
+S:ms0040:0:11:38	{choice}Have a drink{choice}Listen to the talk{choice}Leave		draft
+S:ms0040:0:13:24	{fast}Bartender:{/fast} ... Perhaps you would like a breath of fresh air?{n}This way, please. Lean on my shoulder.{n}		draft
+S:ms0040:0:15:40	Menu                    Price		draft
+S:ms0040:0:15:155	Fakir Knock		draft
+S:ms0040:0:15:198	Tobios Pot		draft
+S:ms0040:0:15:239	Bloody Padma		draft
+S:ms0040:0:15:284	Transmule		draft
+S:ms0040:0:15:327	Third Eye		draft
+S:ms0040:0:15:364	Causal Cream		draft
+S:ms0040:0:15:407	Hypno Punch		draft
+S:ms0040:0:15:446	Esbat Yoni		draft
+S:ms0040:0:15:489	Notarikon Tree		draft
+S:ms0040:0:15:534	Orgone Fizz		draft
+S:ms0040:0:16:2	{alt}Who will you listen to?{n}{/alt}		draft
+S:ms0040:0:17:40	Person		draft
+S:ms0040:0:17:105	Never mind		draft
+S:ms0040:0:18:2	{fast}Bartender:{/fast} Who will be drinking?{n}		draft
+S:ms0040:0:19:40	Member		draft
+S:ms0040:0:20:18	 and the others were thrown out of the bar.{n}{/alt}		draft
+S:ms0040:0:20:46	{fast}Bartender:{/fast} ... Thank you. Please come again.{n}		draft
+S:ms0040:0:21:0	{fast}Bartender:{/fast} You do not seem to have enough money.{n}		draft
+S:ms0040:0:22:42	 cannot drink alcohol.{n}		draft
+S:ms0040:0:22:126	 got a little drunk.{n}{/alt}		draft
+S:ms0040:0:22:167	 got dead drunk.{n}{/alt}		draft
+S:ms0040:0:23:32	 drank a Fakir Knock.{n}		draft
+S:ms0040:0:24:32	 drank a Tobios Pot.{n}		draft
+S:ms0040:0:25:32	 drank a Bloody Padma.{n}		draft
+S:ms0040:0:26:32	 drank a Transmule.{n}		draft
+S:ms0040:0:27:32	 drank a Third Eye.{n}		draft
+S:ms0040:0:28:32	 drank a Causal Cream.{n}		draft
+S:ms0040:0:29:32	 drank a Hypno Punch.{n}		draft
+S:ms0040:0:30:32	 drank an Esbat Yoni.{n}		draft
+S:ms0040:0:31:32	 drank a Notarikon Tree.{n}		draft
+S:ms0040:0:32:32	 drank an Orgone Fizz.{n}		draft

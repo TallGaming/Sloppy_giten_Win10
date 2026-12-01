@@ -1,0 +1,576 @@
+id	english	fit	status
+S:ms0022:0:0:34	 went back to the room, glared at the computer{n}and waited for the notice of the exam results to come.{n}		draft
+S:ms0022:0:0:120	No notice yet...{n}		draft
+S:ms0022:0:0:141	Then 		draft
+S:ms0022:0:0:155	 came bursting into the room.{n}		draft
+S:ms0022:0:0:196	Her face is flushed and she is out of breath. She seems to have run here.{n}		draft
+S:ms0022:0:0:275	:{/fast} 		draft
+S:ms0022:0:0:285	-kun! I... I passed!!{n}		draft
+S:ms0022:0:0:330	:{/fast} 		draft
+S:ms0022:0:0:340	-kun, what about you?!{n}		draft
+S:ms0022:0:0:407	{alt}A transmission came in... Most likely the notice of the exam results.{n}		draft
+S:ms0022:0:0:452	At the keyboard, typing with trembling hands, sat 		draft
+S:ms0022:0:0:484	.{n}		draft
+S:ms0022:0:0:491	The results came up on the screen.{n}		draft
+S:ms0022:0:0:526	{fast}Administration:{/fast} Candidate No. 0916, 		draft
+S:ms0022:0:0:558	-dono.{n}		draft
+S:ms0022:0:0:596	{fast}Administration:{/fast} As of this moment you are approved{n}as a Devil Buster.{n}		draft
+S:ms0022:0:0:650	{fast}Administration:{/fast} Further, you have been assigned to Unit 2.{n}You will take up formal duties from tomorrow.{n}		draft
+S:ms0022:0:0:730	{fast}Administration:{/fast} By review, your combat type within the unit is{n}		draft
+S:ms0022:0:0:790	computer combat		draft
+S:ms0022:0:0:804	hand-to-hand combat		draft
+S:ms0022:0:0:818	firearms combat		draft
+S:ms0022:0:0:832	magic combat		draft
+S:ms0022:0:0:836	.{n}		draft
+S:ms0022:0:0:855	{fast}Administration:{/fast} Henceforth, hone this skill and show{n}your full ability as a Devil Buster.{n}That is all.{n}		draft
+S:ms0022:0:0:989	{fast}Administration:{/fast} After strict review, we regret that you{n}have failed this Devil Buster entrance exam.{n}		draft
+S:ms0022:0:0:1081	{fast}Administration:{/fast} If you wish to apply for a retest,{n}please reply to that effect.{n}		draft
+S:ms0022:0:0:1145	{fast}Administration:{/fast} Your conduct in the exam shows that you excel in{n}		draft
+S:ms0022:0:0:1195	computer combat		draft
+S:ms0022:0:0:1209	hand-to-hand combat		draft
+S:ms0022:0:0:1223	firearms combat		draft
+S:ms0022:0:0:1237	magic combat		draft
+S:ms0022:0:0:1241	.{n}		draft
+S:ms0022:0:0:1268	{fast}Administration:{/fast} Hone this skill and sit the exam again.{n}		draft
+S:ms0022:0:0:1325	{fast}Administration:{/fast} Do not neglect your daily training.{n}		draft
+S:ms0022:0:0:1364	{fast}Administration:{/fast} The date of the retest will be sent to you{n}in due course.{n}		draft
+S:ms0022:0:0:1420	That is all.{n}		draft
+S:ms0022:0:0:1471	 turned to the computer and, without a word,{n}typed out a message asking for the retest.{n}		draft
+S:ms0022:0:0:1535	Close by, 		draft
+S:ms0022:0:0:1549	 stands at a loss for what to do.{n}		draft
+S:ms0022:0:1:72	{alt}A transmission is coming in...{n}		draft
+S:ms0022:0:1:103	{fast}Harajuku Shelter:{/fast} This is Harajuku Shelter.{n}		draft
+S:ms0022:0:1:130	{fast}Harajuku Shelter:{/fast} With the "Demon Repulsion Program" complete,{n}the battle has turned. The demons have been driven out.{n}		draft
+S:ms0022:0:1:202	{fast}Harajuku Shelter:{/fast} However, as for those infected with the{n}zombie virus, since there is no prospect of recovery...{n}		draft
+S:ms0022:0:1:282	{fast}Harajuku Shelter:{/fast} they have been disposed of internally.{n}		draft
+S:ms0022:0:1:321	{fast}Harajuku Shelter:{/fast} The residents' panic has subsided.{n}We are now interrogating prisoners.{n}		draft
+S:ms0022:0:1:391	{fast}Harajuku Shelter:{/fast} We are sending you this most useful program.{n}		draft
+S:ms0022:0:1:442	{fast}Harajuku Shelter:{/fast} It should prove effective on most demons.{n}		draft
+S:ms0022:0:1:493	{alt}Data type: compressed. Data size: 1.5 gigabytes.{n}		draft
+S:ms0022:0:1:548	Beginning data download.{n}		draft
+S:ms0022:0:1:616	{delay-on}Download complete{n}		draft
+S:ms0022:0:1:641	Downloaded the "Demon Repulsion Program".{n}		draft
+S:ms0022:0:1:674	{/alt}> What will you do?{n}		draft
+S:ms0022:0:1:701	{choice}Report to Nishino{choice}Report to Administration{choice}Consult Hayasaka{choice}Analyze it alone		draft
+S:ms0022:0:1:777	 called Nishino on the radio...{n}		draft
+S:ms0022:0:1:847	{fast}Nishino:{/fast} Yes, Nishino here.{n}Ah, 		draft
+S:ms0022:0:1:878	. Is something the matter?{n}		draft
+S:ms0022:0:1:909	 told Nishino about the transmission from Harajuku...{n}and about the baffling data sent with it, the so-called{n}"Demon Repulsion Program": everything, in full detail.{n}		draft
+S:ms0022:0:1:1036	{fast}Nishino:{/fast} ...I see.{n}		draft
+S:ms0022:0:1:1063	{fast}Nishino:{/fast} I will report this to Administration at once.{n}		draft
+S:ms0022:0:1:1108	, I am sorry, but wait a little while.{n}		draft
+S:ms0022:0:1:1153	 waited for word from Nishino...{n}		draft
+S:ms0022:0:1:1222	{fast}Nishino:{/fast} 		draft
+S:ms0022:0:1:1236	, listen well to what I am about to say{n}and deal with it properly.{n}		draft
+S:ms0022:0:1:1292	{fast}Nishino:{/fast} As it happens, the Lab is now pouring all it{n}has into improving DDS.{n}		draft
+S:ms0022:0:1:1360	{fast}Nishino:{/fast} So it seems not one of the Lab's researchers{n}has a hand to spare.{n}Which brings us... to this.{n}		draft
+S:ms0022:0:1:1439	{fast}Nishino:{/fast} Administration's wish is that you analyze it{n}yourself and confirm what it holds, or else{n}have Kirishima-kun analyze it.{n}		draft
+S:ms0022:0:1:1540	{fast}Nishino:{/fast} Which of you is better suited{n}is left to your own judgment.{n}		draft
+S:ms0022:0:1:1596	{fast}Nishino:{/fast} Report to me the moment you know what it holds.{n}		draft
+S:ms0022:0:1:1659	{fast}Nishino:{/fast} The Lab and Administration do take an interest in it.{n}I am sorry to ask, but I am counting on you.{n}		draft
+S:ms0022:0:1:1735	{/alt}> What will you do?{n}		draft
+S:ms0022:0:1:1762	{choice}Analyze it alone{choice}Have Emi analyze it		draft
+S:ms0022:0:1:1812	 put a call through to Administration at once.{n}		draft
+S:ms0022:0:1:1878	{fast}Operator:{/fast} Yes, this is Administration.{n}		draft
+S:ms0022:0:1:1923	 reported the whole course of events.{n}		draft
+S:ms0022:0:1:1962	{fast}Operator:{/fast} ...Understood.{n}I will inform the Lab and my superiors at once and seek orders.{n}		draft
+S:ms0022:0:1:2044	{fast}Operator:{/fast} Please stay on the line.{n}		draft
+S:ms0022:0:1:2099	 waited for Administration's reply...{n}		draft
+S:ms0022:0:1:2170	{fast}Operator:{/fast} A large-scale project is now under way{n}in the Lab...{n}		draft
+S:ms0022:0:1:2246	{fast}Operator:{/fast} and I am told no staff can be spared{n}to analyze the program.{n}		draft
+S:ms0022:0:1:2324	{fast}Operator:{/fast} Further, my superiors wish you either to{n}carry out the analysis yourself and confirm the contents...{n}		draft
+S:ms0022:0:1:2420	{fast}Operator:{/fast} or to hand the data to Kirishima Emi{n}and have her analyze it, proceeding by one of the two...{n}		draft
+S:ms0022:0:1:2510	{fast}Operator:{/fast} and to report the result to Administration.{n}		draft
+S:ms0022:0:1:2565	{fast}Operator:{/fast} Which of you is better suited is left to you,{n}so please decide and act accordingly.{n}		draft
+S:ms0022:0:1:2667	{fast}Operator:{/fast} That is all. Ending transmission.{n}		draft
+S:ms0022:0:1:2740	 decided to take the downloaded data to Hayasaka...{n}		draft
+S:ms0022:0:1:2822	 decided to take the downloaded data to Emi...{n}		draft
+S:ms0022:0:1:2921	 decided to decompress and analyze the data alone.{n}		draft
+S:ms0022:0:1:2968	MURMUR.BIN		draft
+S:ms0022:0:1:3013	{alt}At the sight of the vast data filling the screen,{n}an indescribable chill ran through the whole body...{n}		draft
+S:ms0022:0:1:3184	...Uploading mail.{n}		draft
+S:ms0022:0:1:3217	AIM.BIN 1.2 gigabytes		draft
+S:ms0022:0:1:3266	Upload complete.{n}Specify a destination.{n}		draft
+S:ms0022:0:1:3323	Ochanomizu Shelter{n}		draft
+S:ms0022:0:1:3357	Transmission complete{n}Press any key. The connection will be closed.{n}		draft
+S:ms0022:0:1:3452	{alt}...The feel of a cold floor against the cheek...{n}		draft
+S:ms0022:0:1:3497	Slowly the eyes opened: 		draft
+S:ms0022:0:1:3525	 was lying flat on the bare floor.{n}		draft
+S:ms0022:0:1:3556	At some point consciousness must have slipped away.{n}		draft
+S:ms0022:0:1:3593	The stomach... no, every organ felt hot, as if it were rotting,{n}		draft
+S:ms0022:0:1:3650	and heavy, and nausea sat in the throat without letting up.{n}		draft
+S:ms0022:0:1:3711	The mind, too, like a lens that would not focus,{n}kept almost catching hold of something, then drifting away...{n}		draft
+S:ms0022:0:1:3797	In that state, on somehow getting up, the eye was drawn{n}to the computer screen, glowing bright.{n}		draft
+S:ms0022:0:1:3890	Reading the text on the screen made it plain: though no memory{n}of it remained, some unknown data had been sent to Ochanomizu Shelter.{n}		draft
+S:ms0022:0:1:4008	Straining to remember, eyes fixed on the screen, 		draft
+S:ms0022:0:1:4050	...{n}But the harder the effort to remember, the fiercer the pain in the head.{n}		draft
+S:ms0022:0:1:4124	 staggered over to the bed and collapsed onto it.{n}		draft
+S:ms0022:0:1:4218	The will to think about anything at all was gone.{n}Peaceful sleep was the one thing 		draft
+S:ms0022:0:1:4297	 wanted now.{n}		draft
+S:ms0022:0:1:4326	 sank into a deep sleep...{n}		draft
+S:ms0022:0:2:65	{alt}Lying in bed without a stir, 		draft
+S:ms0022:0:2:101	, the whole body sunk in an{n}abnormal lethargy, slowly opened both eyes.{n}		draft
+S:ms0022:0:2:167	A sudden dizziness warped the ceiling like something out of a nightmare...{n}		draft
+S:ms0022:0:2:224	 no longer cared about moving, or thinking...{n}or even, for that matter, about breathing.{n}		draft
+S:ms0022:0:2:308	A long, unblinking stare into space; then the eyes slowly closed again...{n}		draft
+S:ms0022:0:2:369	Once more drowsiness drew 		draft
+S:ms0022:0:2:385	 toward the edge of the abyss...{n}		draft
+S:ms0022:0:2:473	{alt}The phone is ringing.{n}		draft
+S:ms0022:0:2:544	With no one to answer, the ringing only echoed through the room{n}like a hollow scream...{n}		draft
+S:ms0022:0:2:663	{fast}Hayasaka:{/fast} 		draft
+S:ms0022:0:2:677	!{n}You're in there, aren't you, 		draft
+S:ms0022:0:2:700	!!{n}		draft
+S:ms0022:0:2:721	{choice}Try to answer{choice}Leave it be		draft
+S:ms0022:0:2:784	 forced open heavy eyelids and tried to answer Hayasaka's call.{n}		draft
+S:ms0022:0:2:872	But 		draft
+S:ms0022:0:2:880	's body would not obey; arms and legs were as heavy as stone.{n}		draft
+S:ms0022:0:2:935	For all the effort to answer, not a sound came from the mouth.{n}		draft
+S:ms0022:0:2:994	Hayasaka's voice comes from the speaker...{n}		draft
+S:ms0022:0:2:1050	{fast}Hayasaka:{/fast} Not one word from you!{n}Just what are you doing in there?!{n}		draft
+S:ms0022:0:2:1116	{fast}Hayasaka:{/fast} You're a full-fledged Devil Buster now!{n}		draft
+S:ms0022:0:2:1163	{fast}Hayasaka:{/fast} You're not a student anymore. Get out here, now!{n}		draft
+S:ms0022:0:2:1209	{fast}Hayasaka:{/fast} Hey, what's happened to you?{n}They say you haven't even been coming to meals.{n}		draft
+S:ms0022:0:2:1281	{fast}Hayasaka:{/fast} If something's eating you, talk to me.{n}		draft
+S:ms0022:0:2:1326	If you're sick, just call{n}and I'll come to your room for you right away.{n}		draft
+S:ms0022:0:2:1400	{fast}Hayasaka:{/fast} 		draft
+S:ms0022:0:2:1414	-san and the Captain are worried too.{n}Anyway, call me. I'll be waiting...{n}		draft
+S:ms0022:0:2:1488	{alt}Having heard that much, 		draft
+S:ms0022:0:2:1510	 was hit by another wave of{n}overpowering drowsiness, and consciousness slipped away...{n}		draft
+S:ms0022:0:2:1615	{fast}Nishino:{/fast} 		draft
+S:ms0022:0:2:1634	, if you do not wish to answer,{n}you need not pick up.{n}		draft
+S:ms0022:0:2:1680	{fast}Nishino:{/fast} But... listen well.{n}		draft
+S:ms0022:0:2:1715	{fast}Nishino:{/fast} I do not know what has happened to you.{n}		draft
+S:ms0022:0:2:1752	{fast}Nishino:{/fast} But whatever the circumstances,{n}a Devil Buster is not permitted to abandon duty.{n}		draft
+S:ms0022:0:2:1839	... what has happened to you?{n}Everyone is worried about you, myself included.{n}At the very least, get in touch.{n}		draft
+S:ms0022:0:2:1938	{alt}...A dear, familiar voice echoes inside the head...{n}		draft
+S:ms0022:0:2:1985	But 		draft
+S:ms0022:0:2:1993	 has no strength left to think about anything.{n}		draft
+S:ms0022:0:2:2071	{fast}Emi:{/fast} 		draft
+S:ms0022:0:2:2085	-kun!{n}Hey, you're in there, aren't you?!{n}		draft
+S:ms0022:0:2:2127	{choice}Try to answer{choice}Leave it be		draft
+S:ms0022:0:2:2228	 opened both eyes with an effort.{n}		draft
+S:ms0022:0:2:2284	But even moving an eyeball was a labor; trying to answer{n}only made it clear how impossible that was.{n}		draft
+S:ms0022:0:2:2364	Emi's worried voice comes from the speaker...{n}		draft
+S:ms0022:0:2:2418	The will to answer was there, but 		draft
+S:ms0022:0:2:2442	's body would not{n}obey a single order from its master.{n}		draft
+S:ms0022:0:2:2492	From the speaker, Emi's voice fills the room...{n}		draft
+S:ms0022:0:2:2548	{fast}Emi:{/fast} 		draft
+S:ms0022:0:2:2562	-kun.{n}Not a word from you... what on earth are you doing?{n}		draft
+S:ms0022:0:2:2600	{fast}Emi:{/fast} Everyone's worried about you, you know.{n}		draft
+S:ms0022:0:2:2631	{fast}Emi:{/fast} However often we come by, however often we call,{n}you pretend you're not in. Isn't that a bit much?{n}		draft
+S:ms0022:0:2:2713	{fast}Emi:{/fast} Just get in touch, at least. Please, okay?{n}		draft
+S:ms0022:0:2:2761	{fast}Emi:{/fast} 		draft
+S:ms0022:0:2:2775	-kun.{n}I asked the lady at the dining hall, and she says{n}you haven't been coming there either...{n}		draft
+S:ms0022:0:2:2834	{fast}Emi:{/fast} Hey, what's really happened to you?{n}		draft
+S:ms0022:0:2:2875	{fast}Emi:{/fast} However often we come by, however often we call,{n}you pretend you're not in. Isn't that a bit much?{n}		draft
+S:ms0022:0:2:2957	{fast}Emi:{/fast} Just get in touch, at least. Please, okay?{n}		draft
+S:ms0022:0:2:3026	's consciousness was swallowed by the abyss once more...{n}		draft
+S:ms0022:0:2:3133	{alt}The phone is ringing.{n}		draft
+S:ms0022:0:2:3204	After ringing on for a while, the phone abruptly stopped,{n}and silence wrapped the room once more...{n}		draft
+S:ms0022:0:2:3289	Someone is shaking 		draft
+S:ms0022:0:2:3303	...{n}		draft
+S:ms0022:0:2:3398	:{/fast} 		draft
+S:ms0022:0:2:3408	-kun! 		draft
+S:ms0022:0:2:3422	-kun!{n}		draft
+S:ms0022:0:2:3435	{alt}That voice seems to have driven even the lethargy away for a moment...{n}		draft
+S:ms0022:0:2:3492	 somehow managed to open both eyes.{n}		draft
+S:ms0022:0:2:3527	:{/fast} ...Thank goodness. You were hardly even breathing.{n}I thought you'd taken sleeping pills or something and were in a coma.{n}		draft
+S:ms0022:0:2:3621	:{/fast} 		draft
+S:ms0022:0:2:3631	...-kun?{n}		draft
+S:ms0022:0:2:3644	Hey... are you all right? Do you know who I am?{n}		draft
+S:ms0022:0:2:3689	 laid her hand on 		draft
+S:ms0022:0:2:3697	's, and tried to draw that hand toward her.{n}		draft
+S:ms0022:0:2:3754	:{/fast} Eek!!{n}		draft
+S:ms0022:0:2:3785	's hands were caked with dried blood, and dark stains of blood{n}had soaked into the sheets around them.{n}		draft
+S:ms0022:0:2:3879	:{/fast} 		draft
+S:ms0022:0:2:3889	-kun... your nails are torn.{n}How did they get this bad?{n}		draft
+S:ms0022:0:2:3945	:{/fast} Never mind why. What matters is treating them right away.{n}		draft
+S:ms0022:0:2:4002	-kun, I'll go get a medical kit, so don't you move from here.{n}		draft
+S:ms0022:0:2:4102	 hurried out of 		draft
+S:ms0022:0:2:4118	's room.{n}		draft
+S:ms0022:0:2:4141	After a while spent only staring into space, 		draft
+S:ms0022:0:2:4173	 became aware{n}of a terrible hunger.{n}		draft
+S:ms0022:0:2:4247	's feet began, of their own accord, to walk out of the room.{n}		draft
+S:ms0022:0:2:4353	 sits on the bare floor,{n}devouring like a starved animal the heap of DB meals brought back.{n}		draft
+S:ms0022:0:2:4431	Nothing was left there of the old 		draft
+S:ms0022:0:2:4459	: only a lunatic{n}with clouded eyes and hollow cheeks.{n}		draft
+S:ms0022:0:2:4521	:{/fast} 		draft
+S:ms0022:0:2:4531	...-kun...{n}		draft
+S:ms0022:0:2:4618	, tears welling in her eyes, tends the wounds in silence.{n}Gently and with care she wipes away the caked blood that clings on.{n}		draft
+S:ms0022:0:2:4726	As she bends forward, the soft-looking chestnut hair that flows{n}from her neck to her shoulder slips off, baring her neck...{n}		draft
+S:ms0022:0:2:4826	That instant, 		draft
+S:ms0022:0:2:4840	 felt something burst within the mind!{n}		draft
+S:ms0022:0:2:4873	It was a maddening desire, a base urge...{n}no, something like them: a fierce hunger for blood, a craving for blood.{n}		draft
+S:ms0022:0:2:5001	:{/fast} 		draft
+S:ms0022:0:2:5011	-kun, what are you looking at?{n}		draft
+S:ms0022:0:2:5044	:{/fast} 		draft
+S:ms0022:0:2:5054	-kun? ...N-no!!!{n}		draft
+S:ms0022:0:2:5091	 was loved and trusted with all her heart, yet even 		draft
+S:ms0022:0:2:5117	{n}seems, without knowing it, to have sensed the evil craving in that gaze.{n}		draft
+S:ms0022:0:2:5193	:{/fast} You... you're not 		draft
+S:ms0022:0:2:5217	-kun!{n}		draft
+S:ms0022:0:2:5252	 fled in terror...{n}		draft
+S:ms0022:0:2:5277	A heavy silence closed over the room...{n}		draft
+S:ms0022:0:2:5324	 was overcome again by a drowsiness that could not be fought.{n}		draft
+S:ms0022:0:2:5390	 fell once more into a deep sleep...{n}		draft
+S:ms0022:0:2:5442	{alt}And the next day...{n}		draft
+S:ms0022:0:2:5463	Waking in bed, 		draft
+S:ms0022:0:2:5485	 felt, for the first time in a long while,{n}normal senses and normal feelings returning.{n}		draft
+S:ms0022:0:2:5557	A slow, deep breath in bed, then a look back at the days just past...{n}		draft
+S:ms0022:0:2:5622	The abnormal behavior.{n}That it began when the "Demon Repulsion Program" was decompressed.{n}		draft
+S:ms0022:0:2:5692	Putting these in order brought one incident to mind:{n}on the very night the strangeness began, left on the computer screen,{n}that odd record of a data transmission...{n}		draft
+S:ms0022:0:2:5837	 hurried to the computer.{n}		draft
+S:ms0022:0:2:5903	{alt}The computer is kept locked at all times.{n}Until it is unlocked, nothing at all can be done with it.{n}And to unlock it, a password must be entered.{n}		draft
+S:ms0022:0:2:6018	The password is "ZOWY-THE-KITTY".{n}		draft
+S:ms0022:0:2:6063	 alone knows it.{n}		draft
+S:ms0022:0:2:6094	It was the name that 		draft
+S:ms0022:0:2:6108	, as a small child, had given{n}to a little robot cat, a present from both parents.{n}		draft
+S:ms0022:0:2:6172	Entering the password as usual and releasing the lock, 		draft
+S:ms0022:0:2:6210	 opened{n}the TEMP folder of the data link and searched for that night's record...{n}		draft
+S:ms0022:0:2:6278	...Uploading mail{n}		draft
+S:ms0022:0:2:6307	AIM.BIN 1.2 gigabytes............{n}		draft
+S:ms0022:0:2:6345	Upload complete{n}		draft
+S:ms0022:0:2:6364	Specify a destination{n}............Ochanomizu Shelter{n}		draft
+S:ms0022:0:2:6404	............Transmission complete{n}		draft
+S:ms0022:0:2:6425	Press any key. The connection will be closed.{n}		draft
+S:ms0022:0:2:6464	{alt}A file with what looks like a demon's name was sent to Ochanomizu Shelter.{n}		draft
+S:ms0022:0:2:6527	From what came before and after, there is no doubt this data{n}was compressed inside the "Demon Repulsion Program".{n}		draft
+S:ms0022:0:2:6607	Staring at the screen, 		draft
+S:ms0022:0:2:6625	 noticed something odd.{n}		draft
+S:ms0022:0:2:6654	And that program		draft
+S:ms0022:0:2:6676	{delay-on}?{n}The file named MURMUR.BIN, with its enormous mass of data, seen just{n}before memory went wrong, was nowhere to be found, as if it had vanished.{n}		draft
+S:ms0022:0:2:6797	...D.D.M., Digital Devil Mail...{n}		draft
+S:ms0022:0:2:6850	 recalled the name of the software Yamase had once shown off,{n}which could send a demon as data to a target over a computer network.{n}		draft
+S:ms0022:0:2:6970	...Demons entering by an unknown route...{n}a strange rise in the spiritual magnetic field...{n}		draft
+S:ms0022:0:2:7019	...A bodiless demon turned into data... demonic possession...{n}		draft
+S:ms0022:0:2:7064	's mind began to give shape to one hopeless conjecture.{n}		draft
+S:ms0022:0:2:7115	Just then, 		draft
+S:ms0022:0:2:7125	the door could be heard opening behind.{n}		draft
+S:ms0022:0:2:7196	:{/fast} 		draft
+S:ms0022:0:2:7206	-kun, something terrible! My sister... my sister!!{n}		draft
+S:ms0022:0:2:7253	's eyes are wet with tears and red.{n}		draft
+S:ms0022:0:2:7290	Has something happened... again...?{n}		draft
+S:ms0022:0:2:7373	{fast}Hayasaka:{/fast} Oh, 		draft
+S:ms0022:0:2:7391	-san, you're here too.{n}Did you explain already?{n}		draft
+S:ms0022:0:2:7433	 shakes her head without a word.{n}		draft
+S:ms0022:0:2:7464	{fast}Hayasaka:{/fast} I see...{n}		draft
+S:ms0022:0:2:7489	{fast}Hayasaka:{/fast} The thing is, 		draft
+S:ms0022:0:2:7509	, a body was found today in the Farm's{n}tree area. Not a natural death.{n}		draft
+S:ms0022:0:2:7566	The victim is		draft
+S:ms0022:0:2:7595	-san's half-sister, 		draft
+S:ms0022:0:2:7627	 Miri-chan.{n}		draft
+S:ms0022:0:2:7646	{fast}Hayasaka:{/fast} Time of death: late last night or before dawn today.{n}		draft
+S:ms0022:0:2:7699	{delay-on} Every last drop of blood had been sucked out of the body.{n}		draft
+S:ms0022:0:2:7748	{fast}Hayasaka:{/fast} But no bloodstains nearby, and not one wound on the body.{n}		draft
+S:ms0022:0:2:7819	:{/fast} ...Sniff... sniff...{n}		draft
+S:ms0022:0:2:7844	{alt}Brave until now, 		draft
+S:ms0022:0:2:7868	 at last began to sob, her shoulders shaking.{n}		draft
+S:ms0022:0:2:7911	{fast}Hayasaka:{/fast} 		draft
+S:ms0022:0:2:7925	-san...		draft
+S:ms0022:0:2:7935	 I'm sorry.{n}		draft
+S:ms0022:0:2:7958	:{/fast} ...It's all right...		draft
+S:ms0022:0:2:7974	 Go on...{n}		draft
+S:ms0022:0:2:7989	{fast}Hayasaka:{/fast} 		draft
+S:ms0022:0:2:8009	{delay-on} They haven't identified who did it yet.{n}Going by the body, a demon has almost surely gotten into the shelter.{n}		draft
+S:ms0022:0:2:8107	's heart pounds.{n}It seemed the sound must be echoing through the hushed room.{n}		draft
+S:ms0022:0:2:8183	{fast}Hayasaka:{/fast} And we of Unit 2, confined to quarters,{n}can't do a thing about it. It's galling, but...{n}		draft
+S:ms0022:0:2:8257	{alt}Head down, still sobbing, 		draft
+S:ms0022:0:2:8283	 then let out a small cry of shock.{n}		draft
+S:ms0022:0:2:8330	:{/fast} It... can't be... no!!{n}		draft
+S:ms0022:0:2:8357	{fast}Hayasaka:{/fast} What is it?!{n}		draft
+S:ms0022:0:2:8388	's stare drew Hayasaka's eyes after it, and he too went rigid.{n}		draft
+S:ms0022:0:2:8447	Both pairs of eyes were fixed on 		draft
+S:ms0022:0:2:8467	's feet.{n}		draft
+S:ms0022:0:2:8502	:{/fast} 		draft
+S:ms0022:0:2:8512	-kun, your feet...		draft
+S:ms0022:0:2:8528	 Why?{n}		draft
+S:ms0022:0:2:8549	's shoes were dirty with soil, as if from tramping on soft earth.{n}		draft
+S:ms0022:0:2:8618	In a shelter where all is man-made, there is only one place{n}to pick up soil: the Farm.{n}		draft
+S:ms0022:0:2:8696	It has been sealed off for the investigation since the body was found,{n}so the soil can only date from the time of the crime.{n}		draft
+S:ms0022:0:2:8800	{fast}Hayasaka:{/fast} 		draft
+S:ms0022:0:2:8814	... it wasn't you, was it?{n}		draft
+S:ms0022:0:2:8837	{fast}Hayasaka:{/fast} Answer me		draft
+S:ms0022:0:2:8857	... Say it straight out!!{n}		draft
+S:ms0022:0:2:8904	{choice}I don't know{choice}I think it was me		draft
+S:ms0022:0:2:8948	 looked at Hayasaka with eyes full of despair{n}and gave that answer in a dry voice.{n}		draft
+S:ms0022:0:2:9005	{fast}Hayasaka:{/fast} What?! What do you mean, you don't know?!{n}You're telling me you don't know whether you killed someone?!{n}		draft
+S:ms0022:0:2:9106	 looked at Hayasaka with eyes full of despair{n}and gave that answer with a sorrowful smile.{n}		draft
+S:ms0022:0:2:9183	:{/fast} Stop it!! It's a lie. It can't be true!{n}		draft
+S:ms0022:0:2:9236	:{/fast} Because 		draft
+S:ms0022:0:2:9252	-kun has no reason to kill Miri!{n}		draft
+S:ms0022:0:2:9307	{choice}There is a reason{choice}That has nothing to do with it		draft
+S:ms0022:0:2:9361	:{/fast} What?{n}		draft
+S:ms0022:0:2:9390	{choice}Blood...		draft
+S:ms0022:0:2:9422	:{/fast} What?{n}		draft
+S:ms0022:0:2:9448	 felt the sickening crawl of something moving inside the body.{n}		draft
+S:ms0022:0:2:9501	{fast}Hayasaka:{/fast} ...		draft
+S:ms0022:0:2:9519	, what are you...{n}		draft
+S:ms0022:0:2:9546	, feeling as though the mouth were moving on its own,{n}gave the least wished-for of conclusions to 		draft
+S:ms0022:0:2:9645	 and Hayasaka.{n}		draft
+S:ms0022:0:2:9664	At each word that touched on the truth, 		draft
+S:ms0022:0:2:9694	's insides were racked by{n}unbearable pain and crawling		draft
+S:ms0022:0:2:9755	{delay-on} Even so, 		draft
+S:ms0022:0:2:9767	 did not stop talking.{n}		draft
+S:ms0022:0:2:9792	{fast}Hayasaka:{/fast} 		draft
+S:ms0022:0:2:9804	{delay-on}Enough...		draft
+S:ms0022:0:2:9820	{delay-on} Don't say any more.{n}		draft
+S:ms0022:0:2:9855	:{/fast} 		draft
+S:ms0022:0:2:9865	-kun did...?{n}		draft
+S:ms0022:0:2:9886	-kun, unknowing, did that to Miri		draft
+S:ms0022:0:2:9912	{delay-on}... No...		draft
+S:ms0022:0:2:9928	{delay-on} I don't believe it...{n}		draft
+S:ms0022:0:2:9955	...I'll never believe it...{n}		draft
+S:ms0022:0:2:9981	{fast}Hayasaka:{/fast} 		draft
+S:ms0022:0:2:9995	, 		draft
+S:ms0022:0:2:10001	don't set one foot outside this room.{n}		draft
+S:ms0022:0:2:10032	{fast}Hayasaka:{/fast} And don't see anyone.{n}		draft
+S:ms0022:0:2:10067	{fast}Hayasaka:{/fast} I'm going to talk this over with the Captain.{n}		draft
+S:ms0022:0:2:10104	I'll call you again in a little while... so trust me and wait until then.{n}		draft
+S:ms0022:0:2:10173	{alt}Hayasaka, his face that of a man bearing pain, hurried out of the room.{n}		draft
+S:ms0022:0:2:10238	's mind raced with one thought after another.{n}		draft
+S:ms0022:0:2:10275	The one who had looked up to Father, and to the Devil Busters...		draft
+S:ms0022:0:2:10305	{n}Bitter memories... happy days...{n}		draft
+S:ms0022:0:2:10332	...the wreckage of a life that had seemed set to flow on evenly...{n}		draft
+S:ms0022:0:2:10395	:{/fast} 		draft
+S:ms0022:0:2:10405	-kun.{n}		draft
+S:ms0022:0:2:10418	{alt}Just then, 		draft
+S:ms0022:0:2:10432	 spoke.{n}		draft
+S:ms0022:0:2:10457	Certain that fear of a murderer and a look of hatred{n}would be waiting there, 		draft
+S:ms0022:0:2:10540	 looked at 		draft
+S:ms0022:0:2:10548	.{n}		draft
+S:ms0022:0:2:10563	But what was there, though rimmed with deep sorrow,{n}were gentle eyes full of love, as if for a sweetheart or her own child.{n}		draft
+S:ms0022:0:2:10687	{choice}Try to say something{choice}Look at her in silence		draft
+S:ms0022:0:2:10741	:{/fast} Yes, 		draft
+S:ms0022:0:2:10757	-kun, I know... I know.{n}		draft
+S:ms0022:0:2:10796	:{/fast} You see, I've only just realized.{n}		draft
+S:ms0022:0:2:10837	:{/fast} Ever since... I met you at the entrance exam,		draft
+S:ms0022:0:2:10873	{n}no... since long before that...{n}		draft
+S:ms0022:0:2:10896	I've been in love with you. It's true.{n}		draft
+S:ms0022:0:2:10947	{choice}Even though I'm a murderer?{choice}Me too...		draft
+S:ms0022:0:2:10987	{alt}In spoken words, that answer was the most that could be managed.{n}Stiff as the mouth was, 		draft
+S:ms0022:0:2:11050	's mind{n}raced with strong feeling for 		draft
+S:ms0022:0:2:11068	.{n}		draft
+S:ms0022:0:2:11099	That was how it had been...{n}		draft
+S:ms0022:0:2:11110	Nothing was known of her, and yet from the very first...{n}as if by fate, there was the pull toward her, the longing for her.{n}		draft
+S:ms0022:0:2:11198	But		draft
+S:ms0022:0:2:11204	{delay-on}...{n}		draft
+S:ms0022:0:2:11221	{delay-on}Even if a demon was to blame, her sister had been killed all the same.{n}		draft
+S:ms0022:0:2:11294	... every feeling for her ran up against that freezing reality.{n}		draft
+S:ms0022:0:2:11359	 went rigid, struck by a still deeper despair.{n}		draft
+S:ms0022:0:2:11392	If only it were all a dream...{n}		draft
+S:ms0022:0:2:11411	If waking in a cold sweat would bring the usual morning,{n}the same everyday life as ever...{n}		draft
+S:ms0022:0:2:11489	What thanks would go up to God then...{n}		draft
+S:ms0022:0:2:11532	But that itself was the illusion, that itself the dream that could not be.{n}		draft
+S:ms0022:0:2:11587	:{/fast} 		draft
+S:ms0022:0:2:11597	-kun.{n}		draft
+S:ms0022:0:2:11621	:{/fast} Maybe I'm a terrible person.{n}Miri is dead and I should be grieving,		draft
+S:ms0022:0:2:11680	 I ought to hate you,{n}		draft
+S:ms0022:0:2:11711	yet it wells up and I can't stop it: this feeling that I love you...{n}		draft
+S:ms0022:0:2:11820	{alt}The two went on gazing at each other... and said nothing more.{n}		draft
+S:ms0022:0:2:11867	As if everything had ceased to move...{n}		draft
+S:ms0022:0:2:11908	As if that one moment were a myth that would go on forever...{n}		draft
+S:ms0022:0:2:11953	Words no longer meant anything at all.{n}		draft
+S:ms0022:0:2:12040	How long had it been like that?{n}		draft
+S:ms0022:0:2:12071	The tone of an incoming call set time moving again between the two.{n}		draft
+S:ms0022:0:2:12166	{fast}Hayasaka:{/fast} Tomorrow we meet in the B5 squad room, the Captain too.{n}		draft
+S:ms0022:0:2:12229	{fast}Hayasaka:{/fast} I'd rather we talked right now, but...{n}the Captain's in a top-level meeting at Administration.{n}		draft
+S:ms0022:0:2:12315	{fast}Hayasaka:{/fast} Sounds like he can't get out of it{n}all day today.{n}		draft
+S:ms0022:0:2:12381	{fast}Hayasaka:{/fast} One more thing...{n}		draft
+S:ms0022:0:2:12406	, come alone tomorrow.{n}		draft
+S:ms0022:0:2:12439	{fast}Hayasaka:{/fast} 		draft
+S:ms0022:0:2:12453	-san.{n}		draft
+S:ms0022:0:2:12464	I think you can hear this too.{n}That's how it's been settled.{n}		draft
+S:ms0022:0:2:12512	{fast}Hayasaka:{/fast} ...I'm leaving things with you.{n}		draft
+S:ms0022:0:2:12541	{fast}Hayasaka:{/fast} Right, I'll come get you tomorrow.{n}		draft
+S:ms0022:0:2:12582	That's all.{n}		draft
+S:ms0022:0:2:12603	{alt}The call from Hayasaka cut off...{n}		draft
+S:ms0022:0:2:12638	:{/fast} I can stay here until tomorrow, can't I?{n}		draft
+S:ms0022:0:2:12685	:{/fast} ...I don't want to leave you.{n}		draft
+S:ms0022:0:2:12718	:{/fast} If I left now, I feel I would never see you again		draft
+S:ms0022:0:2:12762	{delay-on}...{n}		draft
+S:ms0022:0:2:12779	{delay-on}{alt}With those words, 		draft
+S:ms0022:0:2:12799	 clung to 		draft
+S:ms0022:0:2:12807	.{n}		draft
+S:ms0022:0:2:12834	 gently stroked the hair of 		draft
+S:ms0022:0:2:12874	,{n}who clung close with her shoulders shaking, and held her...{n}		draft
+S:ms0022:0:2:12952	:{/fast} 		draft
+S:ms0022:0:2:12962	-kun..		draft
+S:ms0022:0:2:12978	{delay-on}I love you		draft
+S:ms0022:0:2:13013	:{/fast} 		draft
+S:ms0022:0:2:13023	-kun..		draft
+S:ms0022:0:2:13033	Hold me tighter.. don't let go...{n}		draft
+S:ms0022:0:2:13078	:{/fast} And..		draft
+S:ms0022:0:2:13092	Kiss me...		draft
+S:ms0022:0:2:13104	I love you...{n}		draft
+S:ms0022:0:2:13151	's heartbeat, carried through their pressed bodies{n}as a sweet pulse, reached{n}		draft
+S:ms0022:0:2:13206	 deep within..{n}		draft
+S:ms0022:0:2:13237	Her moist eyes were tightly shut, and her long lashes,{n}still wet with tears, trembled with shyness and tension...{n}		draft
+S:ms0022:0:2:13323	 was struck by a sweet shock, as though the brain itself were searing.{n}		draft
+S:ms0022:0:2:13362	{/alt}> What will you do?{n}		draft
+S:ms0022:0:2:13389	{choice}Kiss her gently{choice}Hesitate, uncertain{choice}Push her down then and there		draft
+S:ms0022:0:2:13461	 gently sealed 		draft
+S:ms0022:0:2:13469	's lips...{n}		draft
+S:ms0022:0:2:13506	:{/fast} Mm...{n}		draft
+S:ms0022:0:2:13529	's lips were moist and soft, and the breath that slipped{n}from those slender lips was like a goddess who heals and enfolds all things..{n}		draft
+S:ms0022:0:2:13631	:{/fast} 		draft
+S:ms0022:0:2:13647	-kun...{n}		draft
+S:ms0022:0:2:13674	, face flushed, whispered those words as if breathing them.{n}		draft
+S:ms0022:0:2:13713	{/alt}> What will you do?{n}		draft
+S:ms0022:0:2:13740	{choice}Kiss her once more{choice}Touch her hair gently{choice}Push her down then and there		draft
+S:ms0022:0:2:13838	:{/fast} Do you...		draft
+S:ms0022:0:2:13856	hate me?{n}		draft
+S:ms0022:0:2:13885	{choice}Of course not!{choice}Stay silent..{choice}Push her down then and there		draft
+S:ms0022:0:2:13941	{alt}Before such a 		draft
+S:ms0022:0:2:13951	, 		draft
+S:ms0022:0:2:13965	's reason was blown away.{n}		draft
+S:ms0022:0:2:13990	Come what may, it did not matter.{n}		draft
+S:ms0022:0:2:14009	All that mattered now was every last part of 		draft
+S:ms0022:0:2:14023	.{n}		draft
+S:ms0022:0:2:14052	 seized 		draft
+S:ms0022:0:2:14060	 and tried to push her onto the bed..{n}		draft
+S:ms0022:0:2:14137	:{/fast} No...		draft
+S:ms0022:0:2:14151	That's cruel..		draft
+S:ms0022:0:2:14169	-kun, do you really love me?{n}		draft
+S:ms0022:0:2:14212	 stiffened and pulled away from 		draft
+S:ms0022:0:2:14236	.{n}		draft
+S:ms0022:0:2:14257	{/alt}> What will you do?{n}		draft
+S:ms0022:0:2:14284	{choice}Whisper 'I love you'{choice}Get angry{choice}Stay silent		draft
+S:ms0022:0:2:14332	{alt}This time, a little more forcefully, 		draft
+S:ms0022:0:2:14358	 seized 		draft
+S:ms0022:0:2:14366	's lips.{n}		draft
+S:ms0022:0:2:14393	:{/fast} Ah..!{n}		draft
+S:ms0022:0:2:14432	{alt}Into those faintly parted lips, 		draft
+S:ms0022:0:2:14462	 slipped his tongue.{n}		draft
+S:ms0022:0:2:14499	 faltered and tried to resist, but caught herself at once{n}and awkwardly began to meet his tongue..{n}		draft
+S:ms0022:0:2:14581	{/alt}> What will you do?{n}		draft
+S:ms0022:0:2:14608	{choice}Whisper 'I love you'{choice}Push her down then and there{choice}Stop now		draft
+S:ms0022:0:2:14666	{alt}At that moment... 		draft
+S:ms0022:0:2:14680	 came to his senses.{n}		draft
+S:ms0022:0:2:14705	This must not go on...{n}Driven by a fleeting desire -- to do this was wrong.{n}		draft
+S:ms0022:0:2:14777	, with gentle, faintly sad eyes, looked at 		draft
+S:ms0022:0:2:14813	,{n}and softly drew her body away.{n}		draft
+S:ms0022:0:2:14870	:{/fast} 		draft
+S:ms0022:0:2:14880	-kun..		draft
+S:ms0022:0:2:14890	Something feels strange...		draft
+S:ms0022:0:2:14906	I could die of embarrassment, and yet..		draft
+S:ms0022:0:2:14942	{delay-on}I....{n}		draft
+S:ms0022:0:2:14961	{delay-on}{alt}Breathing hot sighs, with a look of yearning, 		draft
+S:ms0022:0:2:15003	 said those words.{n}		draft
+S:ms0022:0:2:15022	{/alt}> What will you do?{n}		draft
+S:ms0022:0:2:15049	{choice}I want you...{choice}Kiss her once more{choice}Push her down then and there		draft
+S:ms0022:0:2:15113	{alt}Before such a 		draft
+S:ms0022:0:2:15123	, 		draft
+S:ms0022:0:2:15137	's reason was blown away.{n}		draft
+S:ms0022:0:2:15162	Come what may, it did not matter.{n}		draft
+S:ms0022:0:2:15181	All that mattered now was every last part of 		draft
+S:ms0022:0:2:15195	.{n}		draft
+S:ms0022:0:2:15224	 seized 		draft
+S:ms0022:0:2:15232	 and tried to push her onto the bed..{n}		draft
+S:ms0022:0:2:15305	:{/fast} No....		draft
+S:ms0022:0:2:15327	-kun.. I'm scared..{n}		draft
+S:ms0022:0:2:15354	 went rigid.{n}		draft
+S:ms0022:0:2:15379	{/alt}> What will you do?{n}		draft
+S:ms0022:0:2:15406	{choice}Apologize{choice}Whisper 'I love you'{choice}Stop now		draft
+S:ms0022:0:2:15468	:{/fast} 		draft
+S:ms0022:0:2:15476	{delay-on}.......		draft
+S:ms0022:0:2:15488	{delay-on}Really?{n}		draft
+S:ms0022:0:2:15519	{choice}Hold her close{choice}Stay silent..{choice}Push her down then and there		draft
+S:ms0022:0:2:15583	:{/fast} 		draft
+S:ms0022:0:2:15593	-kun... I....{n}		draft
+S:ms0022:0:2:15612	{/alt}> What will you do?{n}		draft
+S:ms0022:0:2:15639	{choice}It'd be too much for her..{choice}Push her down then and there		draft
+S:ms0022:0:2:15693	 held 		draft
+S:ms0022:0:2:15701	 tight.{n}		draft
+S:ms0022:0:2:15738	:{/fast} Ah..		draft
+S:ms0022:0:2:15752	-kun...{n}		draft
+S:ms0022:0:2:15787	{alt}And then,		draft
+S:ms0022:0:2:15819	:{/fast} I'm sorry...{n}		draft
+S:ms0022:0:2:15850	:{/fast} Silly me, not even thinking of 		draft
+S:ms0022:0:2:15868	-kun's feelings...		draft
+S:ms0022:0:2:15896	I wasn't myself.{n}		draft
+S:ms0022:0:2:15931	:{/fast} I'm sorry...{n}		draft
+S:ms0022:0:2:15962	:{/fast} I..		draft
+S:ms0022:0:2:15974	I was a little out of my mind...		draft
+S:ms0022:0:2:15996	I'm sorry...{n}		draft
+S:ms0022:0:2:16029	{choice}I'm the one who should be..{choice}Whisper 'I love you'{choice}Stop now		draft
+S:ms0022:0:2:16114	:{/fast} No!!{n}		draft
+S:ms0022:0:2:16143	 shook off 		draft
+S:ms0022:0:2:16151	's arm and stepped away.{n}		draft
+S:ms0022:0:2:16186	She was utterly terrified...{n}		draft
+S:ms0022:0:2:16237	:{/fast} I'm sorry...{n}		draft
+S:ms0022:0:2:16268	:{/fast} I..		draft
+S:ms0022:0:2:16280	I was a little out of my mind...		draft
+S:ms0022:0:2:16302	I'm sorry...{n}		draft
+S:ms0022:0:2:16339	{alt}The mood of a moment before vanished as if it had never been,{n}and an awkward air filled the room.{n}		draft
+S:ms0022:0:2:16436	:{/fast} 		draft
+S:ms0022:0:2:16446	-kun.{n}Ah... with tomorrow ahead of us, I think you should rest now.{n}		draft
+S:ms0022:0:2:16514	:{/fast} Um... I'll tidy up over there.{n}Don't mind me. 		draft
+S:ms0022:0:2:16573	-kun, you go to sleep.{n}		draft
+S:ms0022:0:2:16602	{alt}With that, 		draft
+S:ms0022:0:2:16620	, as if to avoid 		draft
+S:ms0022:0:2:16628	, went into the back room.{n}		draft
+S:ms0022:0:2:16661	Nothing said now would do any good...{n}		draft
+S:ms0022:0:2:16698	 had no sooner gone than a nameless dread{n}took hold of 		draft
+S:ms0022:0:2:16720	's heart.{n}		draft
+S:ms0022:0:2:16755	Tomorrow...		draft
+S:ms0022:0:2:16765	 what fate lay in wait in the squad room...{n}		draft
+S:ms0022:0:2:16802	A mocking laugh from somewhere seemed almost audible, and 		draft
+S:ms0022:0:2:16844	{n}could bear it no longer and burrowed into the bed.{n}		draft
+S:ms0022:0:2:16888	From the back room came the sound of dishes being put away;{n}before long that too faded, and{n}		draft
+S:ms0022:0:2:16951	, on the brink of despair, sank into a deep sleep...{n}		draft
+S:ms0022:0:2:17005	, saying that, gazed at 		draft
+S:ms0022:0:2:17025	.{n}		draft
+S:ms0022:0:2:17056	:{/fast} 		draft
+S:ms0022:0:2:17070	-kun...{n}		draft
+S:ms0022:0:2:17088	{/alt}> What will you do?{n}		draft
+S:ms0022:0:2:17115	{choice}Push her down!{choice}Stop now{choice}Whisper 'I love you'		draft
+S:ms0022:0:2:17179	 pushed 		draft
+S:ms0022:0:2:17187	 down onto the bed.{n}		draft
+S:ms0022:0:2:17218	 		draft
+S:ms0022:0:2:17225	did not resist...{n}		draft
+S:ms0022:0:2:17250	:{/fast} I love you..		draft
+S:ms0022:0:2:17270	-kun...{n}		draft
+S:ms0022:0:2:17291	 reached for 		draft
+S:ms0022:0:2:17299	's clothes.{n}		draft
+S:ms0022:0:2:17417	To that skin, smooth as pearl and now laid bare, 		draft
+S:ms0022:0:2:17455	 pressed his lips.{n}		draft
+S:ms0022:0:2:17499	Small moans and the rustle of cloth....{n}		draft
+S:ms0022:0:2:17530	The two, confirming each other's love, sank together{n}into a silent abyss.{n}		draft
+S:ms0022:0:2:17650	 moving about nearby was the sound that woke 		draft
+S:ms0022:0:2:17680	.{n}		draft
+S:ms0022:0:2:17715	{alt}The smell of coffee drifted in from the back room.{n}		draft
+S:ms0022:0:2:17754	A moment of happiness...{n}		draft
+S:ms0022:0:2:17770	The next morning, 		draft
+S:ms0022:0:2:17790	 woke...{n}		draft
+S:ms0022:0:2:17815	{alt}Still drowsy, a look around the room: the same as always.{n}		draft
+S:ms0022:0:2:17872	...		draft
+S:ms0022:0:2:17881	 was there...{n}She seems to be dozing at the table nearby...{n}		draft
+S:ms0022:0:2:17933	...The room is wrapped in silence...{n}		draft
+S:ms0022:0:2:17965	It almost seemed that all of it had been a dream...{n}		draft
+S:ms0022:0:2:18004	But merciless reality came calling,{n}and smashed any such thought to pieces.{n}		draft
+S:ms0022:0:2:18071	Hayasaka had come, as he said he would...{n}		draft
+S:ms0022:0:2:18133	{fast}Hayasaka:{/fast} The Captain and everyone else are there...		draft
+S:ms0022:0:2:18170	{n}Come on, let's go to the squad room together.{n}		draft
+S:ms0022:0:2:18210	Behind, 		draft
+S:ms0022:0:2:18224	 could be sensed coming out from the back.{n}		draft
+S:ms0022:0:2:18252	Out of the room, with Hayasaka as escort, went 		draft
+S:ms0022:0:2:18291	Behind, 		draft
+S:ms0022:0:2:18305	 can be sensed waking.{n}		draft
+S:ms0022:0:2:18324	But 		draft
+S:ms0022:0:2:18334	 did not have the courage to look back...{n}		draft
+S:ms0022:0:2:18390	> What will you do?{n}		draft
+S:ms0022:0:2:18415	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0022:0:2:18463	{fast}Emi:{/fast} Hey, I know I'm the one who asked you to come along, but...{n}		draft
+S:ms0022:0:2:18512	{fast}Emi:{/fast} Before you rest, let's go to Tatsuya's room.{n}Okay? Please.{n}		draft
+S:ms0022:0:2:18567	{alt}Emi had said there was something to talk over.{n}Since she has not taken it to Nishino either, it must be serious.{n}		draft
+S:ms0022:0:2:18639	The thing to do here is to hear her out.{n}		draft
+S:ms0022:0:2:18678	{fast}Emi:{/fast} Hey, this is no time to be resting.{n}Let's hurry and find Tatsuya!{n}		draft
+S:ms0022:0:2:18815	> What will you do?{n}		draft
+S:ms0022:0:2:18840	{choice}Use the radio{choice}Rest{choice}Go out		draft
+S:ms0022:0:2:18888	{fast}Hayasaka:{/fast} Hey, 		draft
+S:ms0022:0:2:18908	.{n}I know it's rich coming from me, when I'm the one who asked you along.{n}		draft
+S:ms0022:0:2:18972	{fast}Hayasaka:{/fast} Before you rest, let's stop by Emi's room.{n}Come on, please...{n}		draft
+S:ms0022:0:2:19027	{alt}Hayasaka had said there was something to talk over...{n}Since he has not taken it to Nishino either, it must be serious.{n}		draft
+S:ms0022:0:2:19101	Besides, it is a best friend asking.{n}Hearing him out is the only thing to do.{n}		draft
+S:ms0022:0:2:19157	{fast}Hayasaka:{/fast} 		draft
+S:ms0022:0:2:19171	, this is no time to be resting.{n}We've got to find Emi, fast...{n}		draft

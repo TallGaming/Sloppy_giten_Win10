@@ -1,0 +1,36 @@
+id	english	fit	status
+S:ms0115:0:0:0	{fast}Doctor:{/fast} Is there more?{n}		draft
+S:ms0115:0:1:0	{fast}Doctor:{/fast} This is a place of healing. What is your business?{n}		draft
+S:ms0115:0:2:0	{fast}Doctor:{/fast} There seem to be no wounded here.{n}		draft
+S:ms0115:0:3:0	{fast}Doctor:{/fast} No one here appears unwell.{n}		draft
+S:ms0115:0:4:0	{fast}Doctor:{/fast} Here is the list. Is there anything you wish for?{n}		draft
+S:ms0115:0:5:0	{fast}Doctor:{/fast} You cannot carry so much.{n}		draft
+S:ms0115:0:6:0	{fast}Doctor:{/fast} Is this what you want?{n}		draft
+S:ms0115:0:7:0	{fast}Doctor:{/fast} ...You lack the Macca.{n}		draft
+S:ms0115:0:8:0	{fast}Doctor:{/fast} You haggle too hard. I cannot sell.{n}		draft
+S:ms0115:0:9:0	{fast}Doctor:{/fast} Very well, that will do.{n}		draft
+S:ms0115:0:10:0	{fast}Doctor:{/fast} Handle it with care.{n}		draft
+S:ms0115:0:11:0	{fast}Doctor:{/fast} Hm, that is... How about this?{n}		draft
+S:ms0115:0:12:0	{fast}Doctor:{/fast} Heh. If this MSG appears, something has gone wrong.{n}		draft
+S:ms0115:0:13:0	{fast}Doctor:{/fast} ...Leave it be, and you may come to regret it.{n}		draft
+S:ms0115:0:14:0	{fast}Doctor:{/fast} Go carefully.{n}		draft
+S:ms0115:0:15:0	{fast}Doctor:{/fast} I would have you use it with care.{n}		draft
+S:ms0115:0:16:0	{fast}Doctor:{/fast} Hmph. Come again, then.{n}		draft
+S:ms0115:0:17:0	{fast}Doctor:{/fast} ...Now that I think of it...{n}		draft
+S:ms0115:0:18:0	{fast}Doctor:{/fast} There are no wounded left.{n}		draft
+S:ms0115:0:19:0	{fast}Doctor:{/fast} Whom am I to examine?{n}		draft
+S:ms0115:0:20:0	{fast}Doctor:{/fast} No one is unwell any longer.{n}		draft
+S:ms0115:0:21:0	{fast}Doctor:{/fast} Is this what you want?{n}		draft
+S:ms0115:0:22:0	{fast}Doctor:{/fast} Is this what you want?{n}		draft
+S:ms0115:0:23:0	{fast}Doctor:{/fast} ...You are short of Macca.{n}		draft
+S:ms0115:0:24:0	{fast}Doctor:{/fast} You haggle too hard. I cannot treat you for that.{n}		draft
+S:ms0115:0:25:0	{fast}Doctor:{/fast} Very well, that will do.{n}		draft
+S:ms0115:0:26:0	{fast}Doctor:{/fast} Well, let us have a look...{n}		draft
+S:ms0115:0:27:0	{fast}Doctor:{/fast} Hm, that is... How about this?{n}		draft
+S:ms0115:0:28:0	{fast}Doctor:{/fast} ...Now that I think of it...{n}		draft
+S:ms0115:0:29:0	Note: info MSG goes here.{n}		draft
+S:ms0115:0:30:0	No one here seems to need treatment.{n}		draft
+S:ms0115:0:31:0	Is there anything else?{n}		draft
+S:ms0115:0:32:0	What seems to be the trouble?{n}		draft
+S:ms0115:0:33:0	Are you sure you don't want those injuries looked at?{n}		draft
+S:ms0115:0:34:0	Are you sure you don't want to be examined?{n}		draft

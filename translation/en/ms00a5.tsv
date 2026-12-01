@@ -1,0 +1,5 @@
+id	english	fit	status
+S:ms00a5:0:1:0	> Welcome to Ginza Terminal{n}		draft
+S:ms00a5:0:3:0	Please wait		draft
+S:ms00a5:0:3:14	{delay-on}...{n}{delay-off}		draft
+S:ms00a5:0:3:27	> No AMS map data is registered here.{n}		draft

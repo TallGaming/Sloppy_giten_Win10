@@ -1,0 +1,309 @@
+id	english	fit	status
+S:ms0020:0:0:0	{alt}There is no one here...{n}{/alt}		draft
+S:ms0020:0:1:35	{alt}As the party stepped into the room, Balberith gave a fearless smile...{n}		draft
+S:ms0020:0:1:102	{fast}Balberith:{/fast} Ho... So you came through the labyrinth.{n}The rumors were not mere show, then...{n}		draft
+S:ms0020:0:1:182	{fast}Balberith:{/fast} Not that one who could not pass that labyrinth{n}would amount to much...{n}		draft
+S:ms0020:0:1:263	{fast}Balberith:{/fast} Anything less would be no sport for me either.{n}		draft
+S:ms0020:0:1:314	{fast}Balberith:{/fast} But what a pity for you...{n}		draft
+S:ms0020:0:1:351	Bael-sama has already removed to Shinjuku.{n}		draft
+S:ms0020:0:1:517	{fast}Newton:{/fast} Rrrr... Grrrrr...{n}		draft
+S:ms0020:0:1:554	{alt}Newton braced himself and growled at Balberith.{n}		draft
+S:ms0020:0:1:607	{fast}Balberith:{/fast} Hmph... What loyalty...{n}To come this far when your master cannot even fight.{n}		draft
+S:ms0020:0:1:693	{fast}Balberith:{/fast} Yet to come this far so recklessly...{n}a beast is only a beast, after all.{n}		draft
+S:ms0020:0:1:764	{fast}Balberith:{/fast} I have no business with a dog like you.{n}Leave now, and I will let you go...		draft
+S:ms0020:0:1:843	 Go where you please...{n}		draft
+S:ms0020:0:1:874	Your master's body, however, stays here.{n}		draft
+S:ms0020:0:1:927	{fast}Newton:{/fast} Grrrrr...{n}		draft
+S:ms0020:0:1:958	{alt}But Newton does not back down from Balberith.{n}		draft
+S:ms0020:0:1:1003	{fast}Balberith:{/fast} Hmph...{n}		draft
+S:ms0020:0:1:1032	Then depart for the underworld together with your master!!{n}		draft
+S:ms0020:0:1:1076	{fast}Sanshiro:{/fast} ............{n}		draft
+S:ms0020:0:1:1112	{choice}I know{choice}Stay silent		draft
+S:ms0020:0:1:1148	{fast}Balberith:{/fast} Oh? Then you have come to defeat me, perhaps?{n}		draft
+S:ms0020:0:1:1237	{fast}Balberith:{/fast} Heh heh heh... How very bold...{n}I too have been wishing to fight someone with a little backbone.{n}		draft
+S:ms0020:0:1:1321	{fast}Balberith:{/fast} I have grown a little tired of watching{n}helpless sacrifices struggle.{n}		draft
+S:ms0020:0:1:1394	{fast}Balberith:{/fast} Your death cry ringing out at the end of the fight,{n}your blood and flesh flying, will satisfy me greatly...{n}		draft
+S:ms0020:0:1:1490	{fast}Balberith:{/fast} There is no turning back now... Here I come!!{n}		draft
+S:ms0020:0:1:1542	{fast}Balberith:{/fast} Then do you mean to propose an alliance with me?{n}		draft
+S:ms0020:0:1:1595	{fast}Balberith:{/fast} ...Spare me the answer.{n}I have not the slightest such intention myself!!{n}		draft
+S:ms0020:0:1:1665	{fast}Balberith:{/fast} ...I have grown a little tired of watching{n}helpless sacrifices struggle.{n}You shall be my opponent...{n}		draft
+S:ms0020:0:1:1773	{fast}Balberith:{/fast} A death cry at the end of battle{n}will satisfy me without fail.{n}		draft
+S:ms0020:0:1:1842	{fast}Balberith:{/fast} Be at ease. Even when you breathe your last,{n}your blood and flesh will become my strength{n}and live forever with me!!{n}		draft
+S:ms0020:0:1:1949	{fast}Balberith:{/fast} You came all this way, and the one you sought{n}was not here... What a wasted journey!{n}		draft
+S:ms0020:0:1:2035	{fast}Balberith:{/fast} Since you have come so far, I think I should offer you{n}some hospitality. What do you say?{n}		draft
+S:ms0020:0:1:2109	{fast}Sanshiro:{/fast} ...Hospitality... huh.{n}...Whatever it is, I doubt it's anything good...{n}		draft
+S:ms0020:0:1:2184	{choice}What would that be?{choice}No, thank you		draft
+S:ms0020:0:1:2224	{fast}Balberith:{/fast} In honor of your passing the labyrinth and reaching me,{n}I myself shall be your opponent.{n}		draft
+S:ms0020:0:1:2313	{fast}Balberith:{/fast} To be frank, your coming through this labyrinth means{n}my servants would be no match for you!{n}		draft
+S:ms0020:0:1:2409	{fast}Balberith:{/fast} Now... here I come!!{n}		draft
+S:ms0020:0:1:2449	{fast}Balberith:{/fast} And yet I cannot simply let you go.{n}		draft
+S:ms0020:0:1:2502	{fast}Balberith:{/fast} In honor of your reaching me...		draft
+S:ms0020:0:1:2550	 I myself shall be your opponent.{n}		draft
+S:ms0020:0:1:2591	{fast}Balberith:{/fast} I must insist that you accept... Here I come!!{n}		draft
+S:ms0020:0:1:2712	{fast}Balberith:{/fast} ...Ohh... im... possible... I... beaten... by a child of man...{n}		draft
+S:ms0020:0:1:2781	{fast}Balberith:{/fast} But... this... shall not... end here...{n}It shall... not... end... like this...!!{n}		draft
+S:ms0020:0:1:2879	{fast}Balberith:{/fast} Rot... in the depths of the earth...!!{n}		draft
+S:ms0020:0:1:2930	{alt}Balberith chanted some spell!{n}		draft
+S:ms0020:0:1:2977	 and the others felt their bodies lifted, as if into the air.{n}But only for an instant: then came a feeling of plunging into an abyss,{n}		draft
+S:ms0020:0:1:3079	 and the others slipped out of consciousness...{n}		draft
+S:ms0020:0:2:79	{fast}Man:{/fast} Help me!!{n}I am a Superior of Millennium!!{n}Do you think you can get away with this!!{n}		draft
+S:ms0020:0:2:176	{/alt}> Will you help?{n}		draft
+S:ms0020:0:2:241	{fast}Man:{/fast} Thank you!{n}I was in my own room at Millennium when demons suddenly attacked,{n}and the next thing I knew, I was here.{n}		draft
+S:ms0020:0:2:327	{fast}Man:{/fast} Really, thank you.{n}		draft
+S:ms0020:0:2:364	{fast}Man:{/fast} Maitreya-sama must have sent this person to me!{n}Maitreya-sama... I give you thanks.{n}		draft
+S:ms0020:0:2:456	{fast}Man:{/fast} But for one so great as Maitreya-sama{n}to let demons into Millennium...{n}		draft
+S:ms0020:0:2:536	{fast}Man:{/fast} No... And you call yourself a fellow human, you bastard!!{n}		draft
+S:ms0020:0:3:79	{fast}Woman:{/fast} Help meee! What did I ever do?{n}		draft
+S:ms0020:0:3:132	{/alt}> Will you help?{n}		draft
+S:ms0020:0:3:197	{fast}Woman:{/fast} Thank you so much!{n}If you had not appeared, who knows what would have become of me...!{n}		draft
+S:ms0020:0:3:259	{fast}Woman:{/fast} I am a believer of Millennium, in Otemachi.{n}One of the chosen among them, in fact: a Superior...{n}		draft
+S:ms0020:0:3:345	{fast}Woman:{/fast} Demons got inside Millennium and I was captured...{n}and when I came to, I was here...{n}		draft
+S:ms0020:0:3:427	{fast}Woman:{/fast} Oh! Is Millennium safe!?{n}I cannot believe Maitreya-sama would be defeated so easily, but...{n}		draft
+S:ms0020:0:3:542	{fast}Woman:{/fast} How cruel!! I don't want to die in a place like thiiis!!{n}		draft
+S:ms0020:0:4:79	{fast}Man:{/fast} What do you mean to do with me!?{n}Treat a believer of Millennium like this, and Maitreya-sama{n}will not stand for it!!{n}		draft
+S:ms0020:0:4:196	{/alt}> Will you help?{n}		draft
+S:ms0020:0:4:261	{fast}Man:{/fast} I am saved...{n}		draft
+S:ms0020:0:4:284	{fast}Man:{/fast} But how could demons and Baal Soldiers get into Millennium,{n}of all places, where there should be peace!?{n}		draft
+S:ms0020:0:4:366	{fast}Man:{/fast} Heyyy!! Let me out!!{n}I must report this to Maitreya-sama at once...!{n}		draft
+S:ms0020:0:5:22	{fast}Baal Soldier:{/fast} This is no place for the likes of you!{n}Begone, and quickly!!{n}		draft
+S:ms0020:0:6:22	{fast}Baal Soldier:{/fast} Strolling in all the way here, bold as you please...!{n}		draft
+S:ms0020:0:7:22	{fast}Baal Soldier:{/fast} If not for Bael-sama's express command, the likes of you...!{n}		draft
+S:ms0020:0:8:30	{fast}Baal Soldier:{/fast} This is the very heart of enemy ground for you,{n}and yet you come strolling all the way in.{n}		draft
+S:ms0020:0:8:120	{fast}Baal Soldier:{/fast} A wasted journey, at that...{n}		draft
+S:ms0020:0:9:22	{fast}Baal Soldier:{/fast} 		draft
+S:ms0020:0:9:41	Go on, struggle in vain for all you are worth...{n}		draft
+S:ms0020:0:9:81	Come here now, and you will not find Bael-sama.{n}		draft
+S:ms0020:0:9:118	{fast}Baal Soldier:{/fast} Bael-sama has already moved to Shinjuku.{n}The likes of you could not even get near. Heh heh heh heh...{n}		draft
+S:ms0020:0:10:30	{fast}Baal Soldier:{/fast} ............{n}		draft
+S:ms0020:0:10:59	{alt}The Baal Soldier is ignoring 		draft
+S:ms0020:0:10:77	...{n}		draft
+S:ms0020:0:11:22	{fast}Baal Soldier:{/fast} 		draft
+S:ms0020:0:11:41	Defeating Balberith-sama gains you nothing at all...{n}		draft
+S:ms0020:0:11:98	{fast}Baal Soldier:{/fast} If anything, you may be tightening your own noose...{n}Heh heh heh heh...{n}		draft
+S:ms0020:0:11:160	So you are 		draft
+S:ms0020:0:11:172	...?{n}Why, you are nothing but a brat...{n}		draft
+S:ms0020:0:13:30	{fast}Baal Soldier:{/fast} You... are you really what the rumors say...?{n}		draft
+S:ms0020:0:13:75	{fast}Baal Soldier:{/fast} You hardly look it...{n}		draft
+S:ms0020:0:14:22	{fast}Baal Soldier:{/fast} What can Bael-sama be thinking...?{n}One brat like this...{n}		draft
+S:ms0020:0:15:30	{fast}Baal Soldier:{/fast} Gather the body of Ishtar reborn all you like:{n}the head is in Bael-sama's hands.{n}		draft
+S:ms0020:0:15:119	{fast}Baal Soldier:{/fast} How do you mean to get hold of that?{n}		draft
+S:ms0020:0:17:30	{fast}Baal Soldier:{/fast} Go on, struggle in vain for all you are worth...{n}		draft
+S:ms0020:0:18:22	{fast}Baal Soldier:{/fast} 		draft
+S:ms0020:0:18:41	So you defeated the great Balberith-sama...{n}		draft
+S:ms0020:0:18:77	If not for Bael-sama's word, I would tear you to pieces{n}this instant...!{n}		draft
+S:ms0020:0:19:22	{fast}Baal Soldier:{/fast} Hmph...{n}I have nothing to say to the likes of you! Get out, now!!{n}		draft
+S:ms0020:0:20:30	{fast}Baal Soldier:{/fast} Gather the flesh of Ishtar reborn if you will:{n}there is no saying it can ever be made whole again...{n}		draft
+S:ms0020:0:21:30	{fast}Baal Soldier:{/fast} You? You are 		draft
+S:ms0020:0:21:60	...!{n}		draft
+S:ms0020:0:21:77	{fast}Baal Soldier:{/fast} I took you for some stray brat who had wandered in!!{n}		draft
+S:ms0020:0:22:30	{fast}Baal Soldier:{/fast} Struggle as you may, you are no match for{n}Balberith-sama, let alone Bael-sama... Heh heh heh heh!{n}		draft
+S:ms0020:0:23:22	{fast}Baal Soldier:{/fast} What is Bael-sama thinking?{n}Letting a brat like this run loose...{n}		draft
+S:ms0020:0:25:22	{fast}Baal Soldier:{/fast} Ishtar... is it...{n}Bael-sama's wife in ages past, they say...{n}		draft
+S:ms0020:0:26:30	{fast}Baal Soldier:{/fast} I have nothing to say to you... Get lost!!{n}		draft
+S:ms0020:0:28:22	{fast}Baal Soldier:{/fast} 		draft
+S:ms0020:0:28:41	Go on with your useless struggling...{n}		draft
+S:ms0020:0:28:74	{fast}Baal Soldier:{/fast} You will die in the end, whatever you do...{n}		draft
+S:ms0020:0:28:126	The likes of you do not come anywhere near Bael-sama...{n}		draft
+S:ms0020:0:28:171	{fast}Baal Soldier:{/fast} Hah, do your pitiful best...{n}		draft
+S:ms0020:0:29:30	{fast}Baal Soldier:{/fast} Ahh... I cannot fathom Bael-sama's mind...!!{n}		draft
+S:ms0020:0:29:81	To stand by and let that one...!{n}		draft
+S:ms0020:0:29:106	{fast}Baal Soldier:{/fast} Hah!? What, you!! Get out!!{n}		draft
+S:ms0020:0:30:30	{fast}Baal Soldier:{/fast} Ngh...!!{n}By rights I would tear you to pieces here and now...!{n}		draft
+S:ms0020:0:31:30	{fast}Baal Soldier:{/fast} You are a stubborn one indeed...!{n}But your luck will run out before long!{n}		draft
+S:ms0020:0:32:30	{fast}Baal Soldier:{/fast} You! So you are 		draft
+S:ms0020:0:32:56	!!{n}		draft
+S:ms0020:0:32:69	{fast}Baal Soldier:{/fast} ...Bael-sama is certainly showing how little{n}this troubles him...{n}		draft
+S:ms0020:0:33:22	{fast}Baal Soldier:{/fast} Why does Bael-sama concern himself with this one?{n}		draft
+S:ms0020:0:33:75	{fast}Baal Soldier:{/fast} Gathering Ishtar's body or not,{n}to forbid us to lay a hand on him...{n}		draft
+S:ms0020:0:35:30	{fast}Baal Soldier:{/fast} May you rot in the labyrinth!!{n}		draft
+S:ms0020:0:35:83	{fast}Baal Soldier:{/fast} Do not think you will come before Bael-sama alive!!{n}		draft
+S:ms0020:0:38:30	{fast}Baal Soldier:{/fast} You... get out of here, now...		draft
+S:ms0020:0:38:74	 You are an eyesore!!{n}		draft
+S:ms0020:0:40:22	{fast}Baal Soldier:{/fast} 		draft
+S:ms0020:0:40:41	In the end you do not come anywhere{n}near Bael-sama... Heh heh heh.{n}		draft
+S:ms0020:0:40:89	You... have you come to be an offering to Balberith-sama?{n}Heh heh heh heh heh!!{n}		draft
+S:ms0020:0:41:30	{fast}Baal Soldier:{/fast} Oho... A fine sacrifice has fallen into our hands...{n}Heh heh heh...{n}		draft
+S:ms0020:0:42:22	{fast}Baal Soldier:{/fast} I do not see it...{n}Where in you is any power supposed to be hidden?{n}		draft
+S:ms0020:0:42:95	{fast}Baal Soldier:{/fast} Power enough to strike down even Balberith-sama...{n}		draft
+S:ms0020:0:44:22	{fast}Baal Soldier:{/fast} You... can you do anything at all{n}without borrowing the power of demons?{n}		draft
+S:ms0020:0:44:89	{fast}Baal Soldier:{/fast} ...Coward...!!{n}		draft
+S:ms0020:0:45:22	{fast}Young Man:{/fast} 		draft
+S:ms0020:0:45:37	If only Bael could be beaten, there's no other demon{n}on the rise in Tokyo right now.{n}		draft
+S:ms0020:0:45:92	{fast}Young Man:{/fast} With him gone, peace of a sort comes back to Tokyo!{n}		draft
+S:ms0020:0:45:155	{fast}Young Man:{/fast} If only he were gone...{n}		draft
+S:ms0020:0:45:192	I'm really glad the Baal cultists have quieted down.{n}But there are still demons all over the place, more than enough.{n}		draft
+S:ms0020:0:45:278	{fast}Young Man:{/fast} Seriously, peace is a long way off!{n}		draft
+S:ms0020:0:45:316	The sacrificial rites only started recently.{n}Until then they never said a word about it...{n}		draft
+S:ms0020:0:46:22	{fast}Man:{/fast} 		draft
+S:ms0020:0:46:37	Until the root of all the evil falls, there's no real peace...{n}		draft
+S:ms0020:0:46:94	"He slew the demon that demanded sacrifices and brought peace{n}back to the town"... It's like a fairy tale! Ha ha ha!{n}		draft
+S:ms0020:0:46:179	They say the Baal cultists are holding sacrificial rites.{n}So far nobody from around here has been taken, but...{n}we're scared stiff we'll be the sacrifices next!{n}		draft
+S:ms0020:0:47:22	{fast}Man:{/fast} 		draft
+S:ms0020:0:47:37	With nearly all his trusted lieutenants beaten,{n}Bael's being backed into a corner bit by bit.{n}		draft
+S:ms0020:0:47:102	{fast}Man:{/fast} Not that there's anything we can do about it, cornered or not...{n}		draft
+S:ms0020:0:47:169	The Baal Cult has gone quiet, but it's not as if they're gone.{n}		draft
+S:ms0020:0:47:234	{fast}Man:{/fast} Bael's Castle keeps going up on top of the Tocho,{n}so this can't be the end of it.{n}		draft
+S:ms0020:0:47:306	Ueno's been taken over by the Baal cultists.{n}Nobody can stand up to them.{n}		draft
+S:ms0020:0:47:378	{fast}Man:{/fast} Cross them, and you could end up the sacrifice yourself.{n}		draft
+S:ms0020:0:48:22	{fast}Woman:{/fast} 		draft
+S:ms0020:0:48:37	Bael... what a monster...{n}		draft
+S:ms0020:0:48:60	Maybe the Baal cultists weren't so tough after all...{n}If we'd all gone at them together, we might have managed.{n}		draft
+S:ms0020:0:48:141	Hey, you! You're not from around here, are you?{n}		draft
+S:ms0020:0:48:176	{fast}Woman:{/fast} I'm saying this for your own good. Get away from here, fast!{n}		draft
+S:ms0020:0:49:22	{fast}Boy:{/fast} 		draft
+S:ms0020:0:49:39	There are still lots of demons, so I can't play outside. It's no fun!{n}		draft
+S:ms0020:0:49:87	There are lots of Baal cultists outside,{n}and if they catch a kid, they eat you, right?{n}		draft
+S:ms0020:0:49:160	{fast}Boy:{/fast} I wish I could go out and play soon...{n}		draft
+S:ms0020:0:50:22	{fast}Woman:{/fast} 		draft
+S:ms0020:0:50:37	Looking back, when the Baal Cult suddenly began those rites...{n}the real Bael had already moved to Shinjuku by then...{n}		draft
+S:ms0020:0:50:139	Oh, that's right.{n}Once, walking around Asakusa, I got water thrown all over me out of nowhere!{n}		draft
+S:ms0020:0:50:221	{fast}Woman:{/fast} I looked around and nobody was there. What a nasty prank!{n}I caught a cold because of it!{n}		draft
+S:ms0020:0:50:302	I'm getting sick of this life!{n}Having to live in fear of the Baal cultists...{n}		draft
+S:ms0020:0:50:380	{fast}Woman:{/fast} But even without the cultists we'd be living in fear{n}of demons anyway, so maybe it makes little difference.{n}		draft
+S:ms0020:0:50:488	{fast}Woman:{/fast} A world without demons isn't coming anytime soon, after all.{n}		draft
+S:ms0020:0:51:22	{fast}Man:{/fast} 		draft
+S:ms0020:0:51:37	That Bael, hiding away, sitting tight in his castle...!{n}Let him come out himself for once!{n}		draft
+S:ms0020:0:51:123	So Bael's no longer in Ueno...{n}In that case... there's only one place he can be!{n}		draft
+S:ms0020:0:51:186	Keep your head down around Ueno.{n}Stand out, and the Baal cultists will mark you.{n}		draft
+S:ms0020:0:52:22	{fast}Woman:{/fast} 		draft
+S:ms0020:0:52:37	Is there nothing for us but to go on doing as Bael says...?{n}		draft
+S:ms0020:0:52:86	The Baal Cult is really gone!{n}		draft
+S:ms0020:0:52:125	{fast}Woman:{/fast} But now they seem to be gathering over in Shinjuku...{n}		draft
+S:ms0020:0:52:173	They say the Baal Cult is holding sacrificial rites.{n}		draft
+S:ms0020:0:52:220	{fast}Woman:{/fast} They can fight, sure, but how do they manage{n}to bring in sacrifices every single time?{n}		draft
+S:ms0020:0:52:301	{fast}Woman:{/fast} Do they keep humans penned up somewhere for the purpose?{n}		draft
+S:ms0020:0:53:0	{fast}Woman Warrior:{/fast} 		draft
+S:ms0020:0:53:17	Bael seems to have lost a lot of his pieces...{n}His inner circle must be getting thin, too.{n}		draft
+S:ms0020:0:53:82	So the Baal Cult's gone off somewhere!{n}		draft
+S:ms0020:0:53:123	{fast}Woman Warrior:{/fast} But they've got to be lying low somewhere!{n}We can't let our guard down for a second!{n}		draft
+S:ms0020:0:54:0	{fast}Man:{/fast} 		draft
+S:ms0020:0:54:15	If there really is a God in this world, don't you think{n}he could do something about Bael!?{n}		draft
+S:ms0020:0:54:86	Sure, the outside's still crawling with demons, but at least{n}we don't have to live in dread of being sacrificed. That's something.{n}		draft
+S:ms0020:0:55:0	{fast}Shady Man:{/fast} 		draft
+S:ms0020:0:55:19	Maybe... it's all over...{n}In the end, it all went just the way Bael wanted...{n}		draft
+S:ms0020:0:55:82	So the sacrificial rites are finished, huh...{n}		draft
+S:ms0020:0:55:119	{fast}Shady Man:{/fast} And here I'd brought in the makings of some business.{n}		draft
+S:ms0020:0:56:0	{fast}Man:{/fast} 		draft
+S:ms0020:0:56:15	Somebody like the one who freed this place,{n}to beat Bael and save Tokyo...{n}		draft
+S:ms0020:0:56:70	{fast}Man:{/fast} Won't some big-hearted hero like that turn up...?{n}Hahh... Tokyo may be finished already...{n}		draft
+S:ms0020:0:56:155	Who'd have thought we'd get out from under the Baal Cult!{n}		draft
+S:ms0020:0:56:198	{fast}Man:{/fast} Now if only Bael had perished along with it.{n}		draft
+S:ms0020:0:57:0	{fast}Woman:{/fast} 		draft
+S:ms0020:0:57:15	Any day now the angels of Shibuya will come to put down the demons!{n}They will! They must!!{n}		draft
+S:ms0020:0:57:96	So now there's no more fear of being sacrificed!{n}		draft
+S:ms0020:0:57:137	{fast}Woman:{/fast} But the demons are as strong as ever.{n}When will we ever be able to live in peace...?{n}		draft
+S:ms0020:0:58:0	{fast}Young Man:{/fast} At a time like this, the angels of Shibuya do nothing for us!{n}		draft
+S:ms0020:0:58:63	{fast}Young Man:{/fast} That bunch... what do you call it, a chosen-people complex?{n}They've got way too much of it!{n}		draft
+S:ms0020:0:59:52	Corpses drained of blood are piled up here in appalling numbers...{n}		draft
+S:ms0020:0:59:111	This seems to be something like an altar where sacrifices are offered...{n}		draft
+S:ms0020:0:59:155	From the ashen, bloodless corpses rises an unbearable stench of death.{n}		draft
+S:ms0020:0:60:29	{alt}A man lies sprawled here, barely breathing...{n}		draft
+S:ms0020:0:60:68	From beyond him, another man came in.{n}		draft
+S:ms0020:0:60:130	{fast}Sanshiro:{/fast} 		draft
+S:ms0020:0:60:144	!! Thank goodness...!{n}I didn't know what I'd do if I couldn't find you!{n}		draft
+S:ms0020:0:60:196	{fast}Sanshiro:{/fast} ...This man...{n}...How horrible...{n}		draft
+S:ms0020:0:60:236	{fast}Sanshiro:{/fast} Hang on, I'll patch you up right now.{n}		draft
+S:ms0020:0:60:279	{alt}Sanshiro tends to the man...{n}A little eased, perhaps, the man managed to turn his eyes{n}toward 		draft
+S:ms0020:0:60:356	 and Sanshiro.{n}		draft
+S:ms0020:0:60:375	{fast}Man:{/fast} Y... you... hear... this much... at least...{n}		draft
+S:ms0020:0:60:424	{fast}Man:{/fast} Be... care... ful... of Mil... len... nium...{n}		draft
+S:ms0020:0:60:477	{delay-on}4... 9... 7... 0... 2...{n}		draft
+S:ms0020:0:60:510	{delay-on}{alt}So the man said, between labored breaths.{n}		draft
+S:ms0020:0:60:549	{fast}Sanshiro:{/fast} 		draft
+S:ms0020:0:60:563	. I'll go check around here. Look after him for me!{n}		draft
+S:ms0020:0:60:616	{alt}With that, Sanshiro ran off.{n}		draft
+S:ms0020:0:60:651	The fallen man looks ready to breathe his last at any moment.{n}		draft
+S:ms0020:0:60:690	{/alt}> What will you do?{n}		draft
+S:ms0020:0:60:711	{choice}Tend to him{choice}Leave him be		draft
+S:ms0020:0:60:761	 went closer to tend to the man.{n}		draft
+S:ms0020:0:60:792	{fast}Man:{/fast} Mil... len... nium... a demon... is...{n}That one... the mirror...{n}		draft
+S:ms0020:0:60:875	 left the man where he lay.{n}		draft
+S:ms0020:0:60:900	But the man spoke, in a thread of a voice.{n}		draft
+S:ms0020:0:60:936	With only that said, the man breathed his last...{n}		draft
+S:ms0020:0:60:994	{alt}After a while, Sanshiro came back.{n}		draft
+S:ms0020:0:60:1043	{fast}Sanshiro:{/fast} ...No good... There were no other survivors...{n}		draft
+S:ms0020:0:60:1090	{alt}Then he saw the man's body lying at his feet.{n}		draft
+S:ms0020:0:60:1140	{fast}Sanshiro:{/fast} ...So he didn't make it...{n}		draft
+S:ms0020:0:60:1173	{fast}Sanshiro:{/fast} ...		draft
+S:ms0020:0:60:1191	... the truth is...{n}		draft
+S:ms0020:0:60:1208	No, never mind.{n}		draft
+S:ms0020:0:60:1229	{fast}Sanshiro:{/fast} Here, take this...{n}It was lying in the room with the altar over there.{n}		draft
+S:ms0020:0:60:1289	{alt}Sanshiro held up a Bead.{n}Light poured from the Bead and wrapped around 		draft
+S:ms0020:0:60:1330	,{n}and 		draft
+S:ms0020:0:60:1350	's wounds began to heal...{n}		draft
+S:ms0020:0:60:1403	{fast}Sanshiro:{/fast} Come on. Let's get out of this place, fast.{n}		draft
+S:ms0020:0:61:49	{alt}Beyond the door is a set of sturdy-looking iron bars,{n}and behind the bars a ferocious-looking dragon...{n}		draft
+S:ms0020:0:61:151	Beside the bars is a switch, apparently for opening and closing them.{n}		draft
+S:ms0020:0:61:210	> Open the bars?{n}		draft
+S:ms0020:0:61:248	{alt}It may be too much to take on as things stand...{n}The party turned back without opening the bars...{n}		draft
+S:ms0020:0:62:25	{alt}The exit most likely lies beyond this...{n}		draft
+S:ms0020:0:62:66	The party opened the bars.{n}		draft
+S:ms0020:0:63:139	{fast}Sanshiro:{/fast} Ugh... Newton... please...{n}		draft
+S:ms0020:0:63:166	From inside... my coat... the orb... then... hold it to my forehead...{n}		draft
+S:ms0020:0:63:209	{alt}Sanshiro got the words out in pain.{n}		draft
+S:ms0020:0:63:240	Newton nosed deftly inside Sanshiro's coat and found the orb{n}in a small pouch.{n}		draft
+S:ms0020:0:63:305	Then, as told, he held it to Sanshiro's forehead.{n}		draft
+S:ms0020:0:63:380	A few moments later, all the wounds were healed:{n}not only Sanshiro's, but 		draft
+S:ms0020:0:63:408	's as well...{n}		draft
+S:ms0020:0:63:441	{fast}Sanshiro:{/fast} Thanks, Newton. You really saved us.{n}I owe you my life!{n}		draft
+S:ms0020:0:63:501	{fast}Sanshiro:{/fast} Look, there's the exit. We can finally get out.{n}		draft
+S:ms0020:0:63:559	{fast}Sanshiro:{/fast} 		draft
+S:ms0020:0:63:573	!! 		draft
+S:ms0020:0:63:585	, hold on!{n}The exit's right there!{n}		draft
+S:ms0020:0:63:632	{fast}Sanshiro:{/fast} ...No help for it.		draft
+S:ms0020:0:63:654	 I'll use this...{n}		draft
+S:ms0020:0:63:667	{alt}Sanshiro took a small pouch from inside his coat. The orb in it he held to{n}		draft
+S:ms0020:0:63:720	's forehead...{n}		draft
+S:ms0020:0:63:771	A few moments later, all of 		draft
+S:ms0020:0:63:787	's wounds had healed...{n}		draft
+S:ms0020:0:63:820	{fast}Sanshiro:{/fast} You all right, 		draft
+S:ms0020:0:63:842	?{n}Look, there's the exit. We can finally get out.{n}		draft
+S:ms0020:0:63:952	{fast}Sanshiro:{/fast} Ugh... 		draft
+S:ms0020:0:63:977	From inside... my coat... the orb... then... hold it to my forehead...{n}		draft
+S:ms0020:0:63:1020	{alt}Sanshiro got the words out in pain.{n}		draft
+S:ms0020:0:63:1057	 searched inside Sanshiro's coat, found the orb in a small pouch,{n}and held it to Sanshiro's forehead...{n}		draft
+S:ms0020:0:63:1157	A few moments later, all of Sanshiro's wounds had healed...{n}		draft
+S:ms0020:0:63:1202	The orb turned to something like sand{n}and trickled away between 		draft
+S:ms0020:0:63:1228	's fingers.{n}		draft
+S:ms0020:0:63:1259	{fast}Sanshiro:{/fast} ...Sorry about that... 		draft
+S:ms0020:0:63:1285	...{n}		draft
+S:ms0020:0:63:1294	I'd actually meant to give that to you, you know.{n}		draft
+S:ms0020:0:63:1342	{fast}Sanshiro:{/fast} Hey, there's the exit!{n}We finally made it out, 		draft
+S:ms0020:0:63:1395	.{n}		draft
+S:ms0020:0:63:1408	{alt}Having said that much, Sanshiro suddenly turned serious.{n}		draft
+S:ms0020:0:63:1457	{fast}Sanshiro:{/fast} Hey, 		draft
+S:ms0020:0:63:1488	{alt}Sanshiro seems to want to say something, but falters.{n}		draft
+S:ms0020:0:63:1535	{choice}Go on, just say it{choice}Ignore him		draft
+S:ms0020:0:63:1583	{fast}Sanshiro:{/fast} The thing is... 		draft
+S:ms0020:0:63:1605	.{n}		draft
+S:ms0020:0:63:1614	{fast}Sanshiro:{/fast} Back there, when I went to look for other captives...{n}I found something. A lead on Kyoko, who I got separated from{n}long ago... no, I mean, on my companions.{n}		draft
+S:ms0020:0:63:1747	{fast}Sanshiro:{/fast} So... I... I have to go now...{n}If I don't go soon, the search will only get harder...{n}		draft
+S:ms0020:0:63:1833	{fast}Sanshiro:{/fast} So... I'm sorry, 		draft
+S:ms0020:0:63:1863	!{n}		draft
+S:ms0020:0:63:1872	{fast}Sanshiro:{/fast} I know the hard part is only beginning.{n}But I... if I don't go now, I don't think I'll ever see them again.{n}		draft
+S:ms0020:0:63:1962	{fast}Sanshiro:{/fast} I have to go...{n}		draft
+S:ms0020:0:63:2003	{choice}Oh, come on...{choice}Then it can't be helped		draft
+S:ms0020:0:63:2041	{fast}Sanshiro:{/fast} I'm sorry!{n}Believe me, 		draft
+S:ms0020:0:63:2070	, I'd give anything to help you, but...{n}		draft
+S:ms0020:0:63:2111	 objected to Sanshiro's leaving the party.{n}		draft
+S:ms0020:0:63:2160	But he, too, is a traveler through Tokyo, with a purpose{n}other than 		draft
+S:ms0020:0:63:2176	's own.{n}He has already helped more than enough.{n}		draft
+S:ms0020:0:63:2260	Now that he has found a lead toward his own goal,{n}he cannot be kept tied here forever...{n}		draft
+S:ms0020:0:63:2362	 thought better of it: go, for the sake of your own goal.{n}And said as much to Sanshiro.{n}		draft
+S:ms0020:0:63:2426	{fast}Sanshiro:{/fast} ...Thank you, 		draft
+S:ms0020:0:63:2446	.{n}		draft
+S:ms0020:0:63:2455	{fast}Sanshiro:{/fast} If we meet again someday and your journey isn't over,{n}I'll help you then, no matter what. I promise!{n}		draft
+S:ms0020:0:63:2549	{fast}Sanshiro:{/fast} Well, I've got to get going.{n}............I'm sorry, 		draft
+S:ms0020:0:63:2608	.{n}		draft
+S:ms0020:0:63:2621	{alt}Sanshiro went on his way...{n}		draft
+S:ms0020:0:63:2677	No sooner had Sanshiro gone than a woman came in, as if in his place...{n}		draft
+S:ms0020:0:63:2726	It was... 		draft
+S:ms0020:0:63:2736	Rui...{n}		draft
+S:ms0020:0:63:2775	{fast}Rui:{/fast} Tell me, 		draft
+S:ms0020:0:63:2795	... do you love me?{n}		draft
+S:ms0020:0:63:2854	{fast}Rui:{/fast} Then could you kill me?{n}		draft
+S:ms0020:0:63:2993	{fast}Rui:{/fast} I see...{n}		draft
+S:ms0020:0:63:3013	{fast}Rui:{/fast} Then could you die for me?{n}		draft
+S:ms0020:0:63:3120	{fast}Rui:{/fast} I see...{n}		draft
+S:ms0020:0:63:3149	{choice}Why do you ask such a thing?{choice}Where did that come from?		draft
+S:ms0020:0:63:3203	{fast}Rui:{/fast} ...Never mind. Goodbye, then.{n}		draft

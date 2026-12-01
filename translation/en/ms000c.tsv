@@ -1,0 +1,409 @@
+id	english	fit	status
+S:ms000c:0:0:0	{alt}A little while after the call ended, 		draft
+S:ms000c:0:0:26	 came in.{n}		draft
+S:ms000c:0:0:67	:{/fast} Good morning, 		draft
+S:ms000c:0:0:85	-kun.{n}		draft
+S:ms000c:0:0:106	{choice}Is it that late already?{choice}Mmm, five more minutes		draft
+S:ms000c:0:0:164	:{/fast} It is.{n}If we don't go soon, we'll be late.{n}		draft
+S:ms000c:0:0:218	:{/fast} We can't be late on our very first day, can we?{n}		draft
+S:ms000c:0:0:261	{choice}We'd better hurry{choice}It'll be fine		draft
+S:ms000c:0:0:313	:{/fast} Yes, let's.{n}		draft
+S:ms000c:0:0:344	 hurried to get ready.{n}		draft
+S:ms000c:0:0:379	:{/fast} 		draft
+S:ms000c:0:0:389	-kun, you haven't forgotten anything?{n}		draft
+S:ms000c:0:0:426	{choice}No, nothing{choice}I'm not a child		draft
+S:ms000c:0:0:482	:{/fast} Hee hee... I'm sorry.{n}I seem to have treated you like a child...{n}		draft
+S:ms000c:0:0:548	:{/fast} Well then, let's go.{n}		draft
+S:ms000c:0:0:595	:{/fast} ...I'm sorry... I only meant it as a joke.{n}		draft
+S:ms000c:0:0:646	{choice}I know{choice}Oh, was it?		draft
+S:ms000c:0:0:696	:{/fast} I'm glad you understand.{n}		draft
+S:ms000c:0:0:740	:{/fast} I'm sorry... Let's go.{n}		draft
+S:ms000c:0:0:782	:{/fast} No!{n}They'd think we're taking it easy because we know everyone there.{n}		draft
+S:ms000c:0:0:852	:{/fast} Come on, let's hurry.{n}		draft
+S:ms000c:0:0:887	{choice}All right, let's go{choice}You go on ahead		draft
+S:ms000c:0:0:939	:{/fast} What? But...{n}		draft
+S:ms000c:0:0:974	's face clouded over with sadness in an instant.{n}		draft
+S:ms000c:0:0:1025	 gave in and agreed to go to the squad room together,{n}then hurried to get ready.{n}		draft
+S:ms000c:0:0:1094	:{/fast} Well then... let's go...{n}		draft
+S:ms000c:0:0:1176	:{/fast} Oh! 		draft
+S:ms000c:0:0:1192	-kun, honestly!{n}Get up! We're going to be late!{n}		draft
+S:ms000c:0:0:1246	{choice}Mmm, just a bit longer{choice}Uh-oh, that's bad		draft
+S:ms000c:0:0:1302	{alt}With that, 		draft
+S:ms000c:0:0:1332	 dived under the covers,{n}and 		draft
+S:ms000c:0:0:1342	 gave the bundle a shake.{n}Her soft hair swayed...{n}		draft
+S:ms000c:0:0:1394	:{/fast} We really will be late.{n}It's our first day as Devil Busters, the day we longed for!{n}		draft
+S:ms000c:0:0:1453	{choice}Get up properly{choice}Suddenly pull her close		draft
+S:ms000c:0:0:1507	{alt}Being late on the very first day was out of the question.{n}		draft
+S:ms000c:0:0:1542	 got up properly and got dressed.{n}		draft
+S:ms000c:0:0:1600	 thought of suddenly catching 		draft
+S:ms000c:0:0:1624	 in a hug{n}as she shook away, just to startle her.{n}		draft
+S:ms000c:0:0:1678	{/alt}> Really do it?{n}		draft
+S:ms000c:0:0:1709	{choice}Do it{choice}Don't		draft
+S:ms000c:0:0:1757	 suddenly pulled 		draft
+S:ms000c:0:0:1765	 into a hug!{n}		draft
+S:ms000c:0:0:1812	:{/fast} Eek!{n}		draft
+S:ms000c:0:0:1841	's unexpected move caught 		draft
+S:ms000c:0:0:1865	 off guard,{n}and pulling her close was easy.{n}		draft
+S:ms000c:0:0:1921	A sweet scent came from 		draft
+S:ms000c:0:0:1937	's hair where it brushed the cheek...{n}		draft
+S:ms000c:0:0:1974	:{/fast} No!! Stop it!!!{n}		draft
+S:ms000c:0:0:2015	Smaaack!{n}		draft
+S:ms000c:0:0:2036	{alt}At that instant, a sharp pain shot across 		draft
+S:ms000c:0:0:2052	's cheek.{n}		draft
+S:ms000c:0:0:2087	's open hand had landed.{n}		draft
+S:ms000c:0:0:2122	:{/fast} Oh! 		draft
+S:ms000c:0:0:2138	-kun!!{n}		draft
+S:ms000c:0:0:2197	 slipped out of 		draft
+S:ms000c:0:0:2235	's arms, slack from the slap,{n}and turned away, her face bright red...{n}		draft
+S:ms000c:0:0:2295	's eye fell on the clock: there was not much time left.{n}		draft
+S:ms000c:0:0:2361	But do a thing like that out of the blue{n}and 		draft
+S:ms000c:0:0:2389	 might well take offense.{n}Besides, strange rumors from the very first day would be no fun.{n}		draft
+S:ms000c:0:0:2470	 saw that this was no joke, and got up.{n}		draft
+S:ms000c:0:0:2529	:{/fast} 		draft
+S:ms000c:0:0:2539	-kun, are you awake now?{n}		draft
+S:ms000c:0:0:2572	:{/fast} If you don't hurry, we really will be late.{n}		draft
+S:ms000c:0:0:2615	{choice}Get dressed fast{choice}But I'm still sleepy		draft
+S:ms000c:0:0:2667	 hurried to get dressed.{n}		draft
+S:ms000c:0:0:2704	:{/fast} Well then, 		draft
+S:ms000c:0:0:2722	-kun, let's go together.{n}		draft
+S:ms000c:0:0:2748	{alt}Sitting up was one thing, but sleep still fogged 		draft
+S:ms000c:0:0:2778	's head.{n}		draft
+S:ms000c:0:0:2809	But the clock at the edge of sight showed little time was left to doze.{n}		draft
+S:ms000c:0:0:2876	Up jumped 		draft
+S:ms000c:0:0:2892	.{n}		draft
+S:ms000c:0:1:39	{alt}In the morning, 		draft
+S:ms000c:0:1:59	 woke to find 		draft
+S:ms000c:0:1:73	 standing there.{n}		draft
+S:ms000c:0:1:98	{choice}Is this... a dream?{choice}Good morning		draft
+S:ms000c:0:1:146	 thought so, and tried a pinch on the cheek.{n}		draft
+S:ms000c:0:1:182	It hurt.{n}		draft
+S:ms000c:0:1:251	:{/fast} Hee hee... 		draft
+S:ms000c:0:1:271	-kun.{n}This is no dream.{n}		draft
+S:ms000c:0:1:309	{choice}Why are you here?{choice}No, this is a dream		draft
+S:ms000c:0:1:369	:{/fast} Well... it's just, somehow...{n}Somehow, 		draft
+S:ms000c:0:1:412	-kun, you were on my mind...{n}		draft
+S:ms000c:0:1:445	{choice}Are you worried about me?{choice}Won't you be late for work?		draft
+S:ms000c:0:1:503	:{/fast} It's not a dream. I'm really here.{n}		draft
+S:ms000c:0:1:548	{alt}With that, 		draft
+S:ms000c:0:1:566	 took 		draft
+S:ms000c:0:1:574	's hand.{n}		draft
+S:ms000c:0:1:593	The softness of 		draft
+S:ms000c:0:1:607	's hand said plainly that this was real.{n}		draft
+S:ms000c:0:1:660	:{/fast} Hey, are you all right?{n}You don't have a fever or anything?{n}		draft
+S:ms000c:0:1:706	{choice}I'm fine{choice}Maybe I do		draft
+S:ms000c:0:1:748	:{/fast} I see... That's all right, then.{n}		draft
+S:ms000c:0:1:783	:{/fast} Well, I'm due on duty now, so...{n}		draft
+S:ms000c:0:1:828	:{/fast} Um... if you like, would you train with me{n}on the Virtual Trainer later?{n}		draft
+S:ms000c:0:1:911	:{/fast} I need some training myself,{n}and it's more fun with two than alone.{n}		draft
+S:ms000c:0:1:978	See you later, then!{n}		draft
+S:ms000c:0:1:1032	 pattered out of the room.{n}		draft
+S:ms000c:0:1:1094	:{/fast} Oh no!{n}		draft
+S:ms000c:0:1:1119	 put a hand to 		draft
+S:ms000c:0:1:1127	's forehead.{n}		draft
+S:ms000c:0:1:1189	:{/fast} Thank goodness. It doesn't seem serious.{n}But do take care of yourself.{n}		draft
+S:ms000c:0:1:1251	:{/fast} Well, I have to go...{n}		draft
+S:ms000c:0:1:1294	:{/fast} 		draft
+S:ms000c:0:1:1304	-kun, don't push yourself either.{n}And... if you like, let's train together on the Virtual Trainer{n}sometime. It's more fun with two than alone...{n}		draft
+S:ms000c:0:1:1450	:{/fast} Yes. I left my room a little early, so...{n}I still have a little time.{n}		draft
+S:ms000c:0:1:1516	:{/fast} 		draft
+S:ms000c:0:1:1520	But I'm glad you look well.{n}		draft
+S:ms000c:0:1:1555	:{/fast} Say, won't you train with me on the Virtual Trainer{n}sometime? It's more fun with two than alone...{n}		draft
+S:ms000c:0:1:1671	:{/fast} Oh! Oh no! Look at the time!{n}		draft
+S:ms000c:0:1:1716	:{/fast} I'm sorry, 		draft
+S:ms000c:0:1:1734	-kun, to rush off like this...{n}		draft
+S:ms000c:0:1:1814	:{/fast} Good morning, 		draft
+S:ms000c:0:1:1832	-kun.{n}		draft
+S:ms000c:0:1:1853	{choice}What's the matter?{choice}What about work...?		draft
+S:ms000c:0:1:1907	:{/fast} Nothing... in particular, really...{n}It's just... you were on my mind, somehow...{n}		draft
+S:ms000c:0:1:1981	{choice}Are you worried about me?{choice}Hmm		draft
+S:ms000c:0:1:2035	:{/fast} Yes.{n}		draft
+S:ms000c:0:1:2060	{choice}No need to worry{choice}Thank you		draft
+S:ms000c:0:1:2126	:{/fast} But really, don't push yourself.{n}If anything comes up, tell me, whatever it is...{n}		draft
+S:ms000c:0:1:2203	:{/fast} I'm sorry for dropping in so suddenly.{n}		draft
+S:ms000c:0:1:2271	:{/fast} I still have time. I left my room a little early...{n}		draft
+S:ms000c:0:1:2320	:{/fast} More to the point, 		draft
+S:ms000c:0:1:2336	-kun, how do you feel?{n}No headache? No fever?{n}		draft
+S:ms000c:0:1:2396	{choice}I'm fine{choice}A bit feverish{choice}My head hurts		draft
+S:ms000c:0:1:2476	:{/fast} Oh no!{n}		draft
+S:ms000c:0:1:2501	 put a hand to 		draft
+S:ms000c:0:1:2509	's forehead.{n}		draft
+S:ms000c:0:1:2551	:{/fast} ...No fever, it seems. Thank goodness.{n}		draft
+S:ms000c:0:1:2596	:{/fast} Let's see... Oh, look at the time.{n}There's no time to fetch medicine from the pharmacy...{n}		draft
+S:ms000c:0:1:2676	{alt}With that, 		draft
+S:ms000c:0:1:2694	 searched her own pouch.{n}		draft
+S:ms000c:0:1:2751	:{/fast} Here, take this! It won't do much, but it's a painkiller.{n}		draft
+S:ms000c:0:1:2806	 took out a white tablet.{n}		draft
+S:ms000c:0:1:2843	:{/fast} Now... water, water...{n}		draft
+S:ms000c:0:1:2870	Sorry, I'll just use your sink!{n}		draft
+S:ms000c:0:1:2927	 vanished toward the sink.{n}Before long, 		draft
+S:ms000c:0:1:2962	 came back with a glass of water in hand.{n}		draft
+S:ms000c:0:1:3029	:{/fast} Here you are!{n}		draft
+S:ms000c:0:1:3056	 held out the glass.{n}		draft
+S:ms000c:0:1:3083	 accepted the kindness and washed the tablet down.{n}		draft
+S:ms000c:0:1:3128	:{/fast} Oh! I really must hurry!{n}		draft
+S:ms000c:0:1:3169	:{/fast} Well then, 		draft
+S:ms000c:0:1:3187	-kun.{n}Don't push yourself, and do have a doctor look at you.{n}		draft
+S:ms000c:0:1:3251	:{/fast} When you're better, let's train together{n}on the Virtual Trainer!{n}		draft
+S:ms000c:0:2:0	{alt}The two arrived at the Devil Buster squad room...{n}But no one was there except the two of them...{n}		draft
+S:ms000c:0:2:96	:{/fast} I wonder what's wrong?{n}Because it's still five minutes early...?{n}Everyone's rather late, aren't they?{n}		draft
+S:ms000c:0:2:162	{alt}The room was utterly still, and that made it impossible{n}not to feel that the two of them were alone here.{n}		draft
+S:ms000c:0:2:254	:{/fast} 		draft
+S:ms000c:0:2:264	-kun, I'm sorry.{n}It's because I rushed you, saying we should go early...{n}		draft
+S:ms000c:0:2:326	{choice}Ah... yeah{choice}No, it's fine		draft
+S:ms000c:0:2:424	:{/fast} But I'm a little happy.{n}		draft
+S:ms000c:0:2:463	:{/fast} To be here like this, just the two... no,{n}to have become Devil Busters, the two of us.{n}		draft
+S:ms000c:0:2:524	{choice}I'd rather it were just us{choice}Is that what you really think?{choice}Yeah, me too		draft
+S:ms000c:0:2:610	:{/fast} Oh...{n}		draft
+S:ms000c:0:2:641	, with a look of surprise, gazed into 		draft
+S:ms000c:0:2:659	's eyes.{n}		draft
+S:ms000c:0:2:690	{choice}Gaze back{choice}Smile		draft
+S:ms000c:0:2:738	 gazed back into 		draft
+S:ms000c:0:2:746	's eyes,{n}and 		draft
+S:ms000c:0:2:772	's cheeks flushed cherry pink{n}in a look of disbelief.{n}		draft
+S:ms000c:0:2:832	{choice}Keep gazing tenderly{choice}Take her hand		draft
+S:ms000c:0:2:910	 kept gazing into 		draft
+S:ms000c:0:2:918	's eyes, tenderly, a while longer...{n}		draft
+S:ms000c:0:2:945	, looking happy, gazed back at 		draft
+S:ms000c:0:2:971	...{n}		draft
+S:ms000c:0:2:998	:{/fast} 		draft
+S:ms000c:0:2:1008	-kun...{n}		draft
+S:ms000c:0:2:1033	{alt}Just then.{n}A noise came from behind; they spun around, and there in the doorway,{n}for who knows how long, stood Yamase.{n}		draft
+S:ms000c:0:2:1137	{fast}Yamase:{/fast} Weeell now. Hello, hello.{n}Sooo sorry to interrupt.{n}		draft
+S:ms000c:0:2:1207	{fast}Yamase:{/fast} No, really. I didn't mean to interrupt, you know.{n}I just went and made a noise, that's all...{n}		draft
+S:ms000c:0:2:1283	{fast}Yamase:{/fast} Well, I'll keep this locked deeeep down in my heart for you.{n}One upgrade part for my Arm Terminal and we'll call it a deal. Okay?{n}		draft
+S:ms000c:0:2:1407	{fast}Yamase:{/fast} Oh! Sounds like the others are coming.{n}		draft
+S:ms000c:0:2:1452	, don't forget my part!{n}		draft
+S:ms000c:0:2:1494	 took 		draft
+S:ms000c:0:2:1502	's hand.{n}Soft as it was, 		draft
+S:ms000c:0:2:1529	's hand lay wrapped in 		draft
+S:ms000c:0:2:1541	's...{n}		draft
+S:ms000c:0:2:1566	 did not pull away,{n}and seemed to take in the warmth of 		draft
+S:ms000c:0:2:1586	's hand...{n}		draft
+S:ms000c:0:2:1635	:{/fast} 		draft
+S:ms000c:0:2:1645	-kun... I...{n}		draft
+S:ms000c:0:2:1671	 gave her a gentle smile.{n}		draft
+S:ms000c:0:2:1704	 answered it with a smile from the bottom of her heart.{n}		draft
+S:ms000c:0:2:1771	:{/fast} 		draft
+S:ms000c:0:2:1781	-kun... I...{n}		draft
+S:ms000c:0:2:1857	:{/fast} I'm... happy, right now.{n}		draft
+S:ms000c:0:2:1894	{choice}Why?{choice}Because you became a DB?		draft
+S:ms000c:0:2:1946	:{/fast} Because... like this, the two of us...{n}became Devil Busters...{n}		draft
+S:ms000c:0:2:1997	{choice}Yeah, me too{choice}Is that what you really think?		draft
+S:ms000c:0:2:2061	:{/fast} 		draft
+S:ms000c:0:2:2071	-kun... you see... I... more than that...{n}		draft
+S:ms000c:0:2:2116	:{/fast} 		draft
+S:ms000c:0:2:2126	-kun... with you...{n}		draft
+S:ms000c:0:2:2150	:{/fast} Yes. That too, but...{n}		draft
+S:ms000c:0:2:2200	:{/fast} It's nothing.{n}		draft
+S:ms000c:0:2:2229	{choice}Is it really nothing?{choice}Oh, okay		draft
+S:ms000c:0:2:2289	:{/fast} ...No... the truth is...{n}		draft
+S:ms000c:0:2:2319	The truth is, 		draft
+S:ms000c:0:2:2331	-kun, I'm happy that I can be here with you...{n}		draft
+S:ms000c:0:2:2378	 blushed and looked down.{n}		draft
+S:ms000c:0:2:2441	{choice}Take her hand{choice}Lift her face		draft
+S:ms000c:0:2:2497	 put a forefinger under 		draft
+S:ms000c:0:2:2515	's chin{n}and raised 		draft
+S:ms000c:0:2:2545	's lowered face.{n}		draft
+S:ms000c:0:2:2577	, cheeks flushed, gazed at 		draft
+S:ms000c:0:2:2599	...{n}		draft
+S:ms000c:0:2:2680	's words made 		draft
+S:ms000c:0:2:2702	's face stiffen.{n}But at once, as if she had made up her mind, she began to speak.{n}		draft
+S:ms000c:0:2:2764	:{/fast} U-um! I... the truth is... the truth is...{n}		draft
+S:ms000c:0:3:25	{alt}A call is coming in...{n}		draft
+S:ms000c:0:3:54	{choice}Answer{choice}Don't answer		draft
+S:ms000c:0:3:108	:{/fast} Oh, 		draft
+S:ms000c:0:3:122	-kun!{n}		draft
+S:ms000c:0:3:143	:{/fast} Um...{n}I'm thinking of going to the Virtual Trainer now.{n}		draft
+S:ms000c:0:3:217	:{/fast} It lifts my spirits more than staying in my room...{n}		draft
+S:ms000c:0:3:266	:{/fast} So, 		draft
+S:ms000c:0:3:282	-kun, I wondered if you'd come too.{n}		draft
+S:ms000c:0:3:315	{choice}I'm in{choice}Hmm...		draft
+S:ms000c:0:3:364	:{/fast} Really?! Then I'll wait at the Virtual Trainer.{n}See you!{n}		draft
+S:ms000c:0:3:446	's happy voice lingered in 		draft
+S:ms000c:0:3:470	's ears...{n}		draft
+S:ms000c:0:3:500	:{/fast} Oh... no, um, I'm not trying to press you...{n}		draft
+S:ms000c:0:3:555	:{/fast} I'm sorry. When you're busy...{n}		draft
+S:ms000c:0:3:600	:{/fast} Well, then.{n}Come if you feel like it.{n}		draft
+S:ms000c:0:3:646	{alt}And the call was over...{n}		draft
+S:ms000c:0:3:678	The call switched to recording mode.{n}		draft
+S:ms000c:0:3:721	:{/fast} ...Oh... 		draft
+S:ms000c:0:3:737	-kun isn't in...{n}		draft
+S:ms000c:0:3:764	:{/fast} Um, this is 		draft
+S:ms000c:0:3:780	.{n}		draft
+S:ms000c:0:3:799	:{/fast} I'm going over to the Virtual Trainer now.{n}		draft
+S:ms000c:0:3:865	:{/fast} It lifts my spirits, so...{n}If you'd like, won't you join me?{n}		draft
+S:ms000c:0:3:927	:{/fast} Well, then...{n}		draft
+S:ms000c:0:3:952	{alt}The call ended...{n}		draft
+S:ms000c:0:4:34	:{/fast} 		draft
+S:ms000c:0:4:44	-kun..		draft
+S:ms000c:0:4:60	{delay-on}I love you		draft
+S:ms000c:0:4:95	:{/fast} 		draft
+S:ms000c:0:4:105	-kun..		draft
+S:ms000c:0:4:115	Hold me tighter.. don't let go...{n}		draft
+S:ms000c:0:4:160	:{/fast} And..		draft
+S:ms000c:0:4:174	Kiss me...		draft
+S:ms000c:0:4:186	I love you...{n}		draft
+S:ms000c:0:4:233	's heartbeat, carried through their pressed bodies{n}as a sweet pulse, reached 		draft
+S:ms000c:0:4:285	 deep within..{n}		draft
+S:ms000c:0:4:317	Her moist eyes were tightly shut, and her long lashes,{n}still wet with tears, trembled with shyness and tension.{n}		draft
+S:ms000c:0:4:401	 was struck by a sweet shock, as though the brain itself were searing.{n}		draft
+S:ms000c:0:4:440	{/alt}> What will you do?{n}		draft
+S:ms000c:0:4:467	{choice}Kiss her gently{choice}Hesitate, uncertain{choice}Push her down then and there		draft
+S:ms000c:0:4:539	 gently sealed 		draft
+S:ms000c:0:4:547	's lips...{n}		draft
+S:ms000c:0:4:584	:{/fast} Mm...{n}		draft
+S:ms000c:0:4:607	's lips were moist and soft, and the breath that slipped{n}from those slender lips was like a goddess who heals and enfolds all things..{n}		draft
+S:ms000c:0:4:709	:{/fast} 		draft
+S:ms000c:0:4:725	-kun...{n}		draft
+S:ms000c:0:4:752	, face flushed, whispered those words as if breathing them.{n}		draft
+S:ms000c:0:4:791	{/alt}> What will you do?{n}		draft
+S:ms000c:0:4:818	{choice}Kiss her once more{choice}Touch her hair gently{choice}Push her down then and there		draft
+S:ms000c:0:4:916	:{/fast} Do you...		draft
+S:ms000c:0:4:934	hate me?{n}		draft
+S:ms000c:0:4:963	{choice}Of course not!{choice}Stay silent..{choice}Push her down then and there		draft
+S:ms000c:0:4:1019	{alt}Before such a 		draft
+S:ms000c:0:4:1029	, 		draft
+S:ms000c:0:4:1043	's reason was blown away.{n}		draft
+S:ms000c:0:4:1068	Come what may, it did not matter.{n}		draft
+S:ms000c:0:4:1087	All that mattered now was every last part of 		draft
+S:ms000c:0:4:1101	.{n}		draft
+S:ms000c:0:4:1130	 seized 		draft
+S:ms000c:0:4:1138	 and tried to push her onto the bed..{n}		draft
+S:ms000c:0:4:1215	:{/fast} No...		draft
+S:ms000c:0:4:1229	That's cruel..		draft
+S:ms000c:0:4:1247	-kun, do you really love me?{n}		draft
+S:ms000c:0:4:1290	 stiffened and pulled away from 		draft
+S:ms000c:0:4:1314	.{n}		draft
+S:ms000c:0:4:1335	{/alt}> What will you do?{n}		draft
+S:ms000c:0:4:1362	{choice}Whisper 'I love you'{choice}Get angry{choice}Stay silent		draft
+S:ms000c:0:4:1410	{alt}This time, a little more forcefully, 		draft
+S:ms000c:0:4:1436	 seized 		draft
+S:ms000c:0:4:1444	's lips.{n}		draft
+S:ms000c:0:4:1471	:{/fast} Ah..!{n}		draft
+S:ms000c:0:4:1510	{alt}Into those faintly parted lips, 		draft
+S:ms000c:0:4:1540	 slipped his tongue.{n}		draft
+S:ms000c:0:4:1577	 faltered and tried to resist, but caught herself at once{n}and awkwardly began to meet his tongue..{n}		draft
+S:ms000c:0:4:1659	{/alt}> What will you do?{n}		draft
+S:ms000c:0:4:1686	{choice}Whisper 'I love you'{choice}Push her down then and there{choice}Stop now		draft
+S:ms000c:0:4:1744	{alt}At that moment... 		draft
+S:ms000c:0:4:1758	 came to his senses.{n}		draft
+S:ms000c:0:4:1783	This must not go on...{n}Driven by a fleeting desire -- to do this was wrong.{n}		draft
+S:ms000c:0:4:1855	, with gentle, faintly sad eyes, looked at 		draft
+S:ms000c:0:4:1891	{n}and softly drew her body away.{n}		draft
+S:ms000c:0:4:1946	:{/fast} 		draft
+S:ms000c:0:4:1956	-kun..		draft
+S:ms000c:0:4:1966	Something feels strange...		draft
+S:ms000c:0:4:1982	I could die of embarrassment, and yet..		draft
+S:ms000c:0:4:2018	{delay-on}I....{n}		draft
+S:ms000c:0:4:2037	{delay-on}{alt}Breathing hot sighs, with a look of yearning, 		draft
+S:ms000c:0:4:2079	 said those words.{n}		draft
+S:ms000c:0:4:2098	{/alt}> What will you do?{n}		draft
+S:ms000c:0:4:2125	{choice}I want you...{choice}Kiss her once more{choice}Push her down then and there		draft
+S:ms000c:0:4:2189	{alt}Before such a 		draft
+S:ms000c:0:4:2199	, 		draft
+S:ms000c:0:4:2213	's reason was blown away.{n}		draft
+S:ms000c:0:4:2238	Come what may, it did not matter.{n}		draft
+S:ms000c:0:4:2257	All that mattered now was every last part of 		draft
+S:ms000c:0:4:2271	.{n}		draft
+S:ms000c:0:4:2300	 seized 		draft
+S:ms000c:0:4:2308	 and tried to push her onto the bed..{n}		draft
+S:ms000c:0:4:2381	:{/fast} No....		draft
+S:ms000c:0:4:2403	-kun.. I'm scared..{n}		draft
+S:ms000c:0:4:2430	 went rigid.{n}		draft
+S:ms000c:0:4:2455	{/alt}> What will you do?{n}		draft
+S:ms000c:0:4:2482	{choice}Apologize{choice}Whisper 'I love you'{choice}Stop now		draft
+S:ms000c:0:4:2544	:{/fast} 		draft
+S:ms000c:0:4:2552	{delay-on}.......		draft
+S:ms000c:0:4:2564	{delay-on}Really?{n}		draft
+S:ms000c:0:4:2595	{choice}Hold her close{choice}Stay silent..{choice}Push her down then and there		draft
+S:ms000c:0:4:2659	:{/fast} 		draft
+S:ms000c:0:4:2669	-kun... I....{n}		draft
+S:ms000c:0:4:2688	{/alt}> What will you do?{n}		draft
+S:ms000c:0:4:2715	{choice}It'd be too much for her..{choice}Push her down then and there		draft
+S:ms000c:0:4:2769	 held 		draft
+S:ms000c:0:4:2777	 tight.{n}		draft
+S:ms000c:0:4:2814	:{/fast} Ah..		draft
+S:ms000c:0:4:2828	-kun...{n}		draft
+S:ms000c:0:4:2863	{alt}And then,		draft
+S:ms000c:0:4:2895	:{/fast} I'm sorry...{n}		draft
+S:ms000c:0:4:2926	:{/fast} Silly me, not even thinking of 		draft
+S:ms000c:0:4:2944	-kun's feelings...		draft
+S:ms000c:0:4:2972	I wasn't myself.{n}		draft
+S:ms000c:0:4:3007	:{/fast} I'm sorry...{n}		draft
+S:ms000c:0:4:3038	:{/fast} I..		draft
+S:ms000c:0:4:3050	I was a little out of my mind...		draft
+S:ms000c:0:4:3072	I'm sorry...{n}		draft
+S:ms000c:0:4:3105	{choice}I'm the one who should be..{choice}Whisper 'I love you'{choice}Stop now		draft
+S:ms000c:0:4:3179	:{/fast} No!!{n}		draft
+S:ms000c:0:4:3208	 shook off 		draft
+S:ms000c:0:4:3216	's arm and stepped away.{n}		draft
+S:ms000c:0:4:3251	She was utterly terrified...{n}		draft
+S:ms000c:0:4:3302	:{/fast} I'm sorry...{n}		draft
+S:ms000c:0:4:3333	:{/fast} I..		draft
+S:ms000c:0:4:3345	I was a little out of my mind...		draft
+S:ms000c:0:4:3367	I'm sorry...{n}		draft
+S:ms000c:0:4:3412	{alt}The mood of a moment before vanished as if it had never been,{n}and an awkward air filled the room.{n}		draft
+S:ms000c:0:4:3509	:{/fast} 		draft
+S:ms000c:0:4:3519	-kun.{n}Ah... with tomorrow ahead of us, I think you should rest now.{n}		draft
+S:ms000c:0:4:3587	:{/fast} I'll... tidy up a little before I rest.{n}Don't mind me. 		draft
+S:ms000c:0:4:3648	-kun, you go to sleep.{n}		draft
+S:ms000c:0:4:3677	{alt}With that, 		draft
+S:ms000c:0:4:3695	, as if to avoid 		draft
+S:ms000c:0:4:3703	, went into the back room.{n}		draft
+S:ms000c:0:4:3736	Nothing said now would do any good...{n}		draft
+S:ms000c:0:4:3773	 had no sooner gone than a nameless dread{n}took hold of 		draft
+S:ms000c:0:4:3795	's heart.{n}		draft
+S:ms000c:0:4:3830	Tomorrow...		draft
+S:ms000c:0:4:3840	 it might be necessary to kill a friend...{n}		draft
+S:ms000c:0:4:3881	At that thought, 		draft
+S:ms000c:0:4:3899	 could bear it no longer,{n}and tried to force sleep to come.{n}		draft
+S:ms000c:0:4:3944	From the back room came the sound of dishes being put away;{n}before long that too faded, and{n}		draft
+S:ms000c:0:4:4007	, still uneasy, sank into a deep sleep...{n}		draft
+S:ms000c:0:4:4064	, saying that, gazed at 		draft
+S:ms000c:0:4:4084	.{n}		draft
+S:ms000c:0:4:4115	:{/fast} 		draft
+S:ms000c:0:4:4129	-kun...{n}		draft
+S:ms000c:0:4:4147	{/alt}> What will you do?{n}		draft
+S:ms000c:0:4:4174	{choice}Push her down!{choice}Stop now{choice}Whisper 'I love you'		draft
+S:ms000c:0:4:4238	 pushed 		draft
+S:ms000c:0:4:4246	 down onto the bed.{n}		draft
+S:ms000c:0:4:4277	 		draft
+S:ms000c:0:4:4284	did not resist...{n}		draft
+S:ms000c:0:4:4309	:{/fast} I love you..		draft
+S:ms000c:0:4:4329	-kun...{n}		draft
+S:ms000c:0:4:4350	 reached for 		draft
+S:ms000c:0:4:4358	's clothes.{n}		draft
+S:ms000c:0:4:4437	To that skin, smooth as pearl and now laid bare, 		draft
+S:ms000c:0:4:4475	 pressed his lips.{n}		draft
+S:ms000c:0:4:4513	{delay-on}Small moans and the rustle of cloth....{n}		draft
+S:ms000c:0:4:4546	The two, confirming each other's love, sank together{n}into a silent abyss.{n}		draft
+S:ms000c:0:4:4669	 moving about nearby was the sound that woke 		draft
+S:ms000c:0:4:4699	.{n}		draft
+S:ms000c:0:4:4734	{alt}The smell of coffee drifted in from the back room.{n}		draft
+S:ms000c:0:4:4773	A moment of happiness...{n}		draft
+S:ms000c:0:4:4789	The next morning, 		draft
+S:ms000c:0:4:4809	 woke and,{n}head still heavy with sleep, looked around the room.{n}		draft
+S:ms000c:0:4:4860	{alt}...Not the usual room...{n}		draft
+S:ms000c:0:4:4883	A glance to one side: 		draft
+S:ms000c:0:4:4907	 was dozing, elbows on the table...{n}		draft
+S:ms000c:0:4:4953	It almost seemed that all of it had been a dream...{n}		draft
+S:ms000c:0:4:4992	But merciless reality came calling,{n}and smashed any such thought to pieces.{n}		draft
+S:ms000c:0:4:5099	{fast}Emi:{/fast} 		draft
+S:ms000c:0:4:5113	-kun, we're starting the operation.{n}		draft
+S:ms000c:0:4:5140	Come to the squad room... Hurry!!{n}		draft
+S:ms000c:0:4:5177	{fast}Hayasaka:{/fast} 		draft
+S:ms000c:0:4:5191	, it's time. We're starting the operation.{n}		draft
+S:ms000c:0:4:5220	Get to the squad room!{n}		draft
+S:ms000c:0:4:5262	 sprang out of bed and began to dress in a rush.{n}		draft
+S:ms000c:0:4:5314	 sprang out of bed and got ready to leave the room.{n}		draft
+S:ms000c:0:4:5371	:{/fast} 		draft
+S:ms000c:0:4:5381	-kun, be careful...{n}		draft
+S:ms000c:0:4:5413	Out from the back came 		draft
+S:ms000c:0:4:5429	, her face full of worry...{n}		draft
+S:ms000c:0:4:5455	Roused from her doze by the call, 		draft
+S:ms000c:0:4:5475	 sprang up at once.{n}		draft
+S:ms000c:0:4:5520	 was held in her worried gaze...{n}		draft
+S:ms000c:0:4:5545	 turned to 		draft
+S:ms000c:0:4:5553	 and gave a firm nod.{n}		draft
+S:ms000c:0:4:5590	 left 		draft
+S:ms000c:0:4:5598	's room for the squad room on B5F.{n}		draft

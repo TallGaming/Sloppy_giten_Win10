@@ -1,0 +1,3474 @@
+[
+{
+"value": 0,
+"name": "END",
+"grammar": "",
+"handler": "inline return SCRIPT_END (src/Script/scriptvm.c:1198)",
+"jumps": ""
+},
+{
+"value": 1,
+"name": "CALL_BANK_SCRIPT_1",
+"grammar": "b",
+"handler": "ExecScriptOpcode inline + CallScript (src/Script/scriptvm.c:72, src/Script/scriptactor.c:842)",
+"jumps": "b = entry; CallScript(file 0x7F00, entry): call into another script, returns after the b"
+},
+{
+"value": 2,
+"name": "CALL_BANK_SCRIPT_2",
+"grammar": "b",
+"handler": "ExecScriptOpcode inline + CallScript (src/Script/scriptvm.c:72, src/Script/scriptactor.c:842)",
+"jumps": "b = entry; CallScript(file 0x7F01, entry): call into another script, returns after the b"
+},
+{
+"value": 3,
+"name": "CALL_BANK_SCRIPT_3",
+"grammar": "b",
+"handler": "ExecScriptOpcode inline + CallScript (src/Script/scriptvm.c:72, src/Script/scriptactor.c:842)",
+"jumps": "b = entry; CallScript(file 0x7F02, entry): call into another script, returns after the b"
+},
+{
+"value": 4,
+"name": "CALL_BANK_SCRIPT_4",
+"grammar": "b",
+"handler": "ExecScriptOpcode inline + CallScript (src/Script/scriptvm.c:72, src/Script/scriptactor.c:842)",
+"jumps": "b = entry; CallScript(file 0x7F03, entry): call into another script, returns after the b"
+},
+{
+"value": 5,
+"name": "CALL_BANK_SCRIPT_5",
+"grammar": "b",
+"handler": "ExecScriptOpcode inline + CallScript (src/Script/scriptvm.c:72, src/Script/scriptactor.c:842)",
+"jumps": "b = entry; CallScript(file 0x7F04, entry): call into another script, returns after the b"
+},
+{
+"value": 6,
+"name": "CALL_BANK_SCRIPT_6",
+"grammar": "b",
+"handler": "ExecScriptOpcode inline + CallScript (src/Script/scriptvm.c:72, src/Script/scriptactor.c:842)",
+"jumps": "b = entry; CallScript(file 0x7F05, entry): call into another script, returns after the b"
+},
+{
+"value": 7,
+"name": "CALL_BANK_SCRIPT_7",
+"grammar": "b",
+"handler": "ExecScriptOpcode inline + CallScript (src/Script/scriptvm.c:72, src/Script/scriptactor.c:842)",
+"jumps": "b = entry; CallScript(file 0x7F06, entry): call into another script, returns after the b"
+},
+{
+"value": 8,
+"name": "CALL_BANK_SCRIPT_8",
+"grammar": "b",
+"handler": "ExecScriptOpcode inline + CallScript (src/Script/scriptvm.c:72, src/Script/scriptactor.c:842)",
+"jumps": "b = entry; CallScript(file 0x7F07, entry): call into another script, returns after the b"
+},
+{
+"value": 9,
+"name": "JUMP_UNLESS_FLAG_TEST_RESULT_CLEAR",
+"grammar": "j b b",
+"handler": "OpJumpUnlessEventFlag (src/Script/scriptactor.c:1284)",
+"jumps": "j: conditional local jump (taken unless TestEventFlag == false)"
+},
+{
+"value": 10,
+"name": "ADVANCE_WINDOW_LINE",
+"grammar": "",
+"handler": "AdvanceWindowLine (src/Text/font.cpp:1028)",
+"jumps": ""
+},
+{
+"value": 11,
+"name": "JUMP_UNLESS_FLAG_TEST_RESULT_SET",
+"grammar": "j b b",
+"handler": "OpJumpUnlessEventFlag (src/Script/scriptactor.c:1284)",
+"jumps": "j: conditional local jump (taken unless TestEventFlag == true)"
+},
+{
+"value": 12,
+"name": "GOTO_SCRIPT",
+"grammar": "b b",
+"handler": "OpJumpScript (src/Script/scriptactor.c:847)",
+"jumps": "b b = file, entry: GotoScript (leaves this entry, no return)"
+},
+{
+"value": 13,
+"name": "CALL_SCRIPT",
+"grammar": "b b",
+"handler": "OpJumpScript (src/Script/scriptactor.c:847)",
+"jumps": "b b = file, entry: CallScript (pushes frame, returns to the pc after the 2 bytes)"
+},
+{
+"value": 14,
+"name": "SWITCH_ON_RANDOM_JUMP",
+"grammar": "S",
+"handler": "OpSwitchOnRandom -> SwitchOnValue/ReadScriptSwitch (src/Script/scriptswitch.c:74,12,29)",
+"jumps": "S entries: local j = jump inside this code; file/entry pair = GotoScript (leave entry). If a key matches execution goes there (no fall-through); if none matches, falls through after the table."
+},
+{
+"value": 15,
+"name": "SWITCH_ON_SELECTION_JUMP",
+"grammar": "S",
+"handler": "OpSwitchOnSelection -> SwitchOnValue/ReadScriptSwitch (src/Script/scriptswitch.c:78,12,29)",
+"jumps": "S entries: local j = jump inside this code; file/entry pair = GotoScript (leave entry). If a key matches execution goes there (no fall-through); if none matches, falls through after the table."
+},
+{
+"value": 16,
+"name": "JUMP_UNLESS_CONTEST_LEVEL_0_NORMAL",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 17,
+"name": "JUMP_UNLESS_CONTEST_LEVEL_0_INVERTED",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 18,
+"name": "JUMP_UNLESS_CONTEST_LEVEL_1_NORMAL",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 19,
+"name": "JUMP_UNLESS_CONTEST_LEVEL_1_INVERTED",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 20,
+"name": "JUMP_UNLESS_CONTEST_LEVEL_2_NORMAL",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 21,
+"name": "JUMP_UNLESS_CONTEST_LEVEL_2_INVERTED",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 22,
+"name": "JUMP_UNLESS_CONTEST_LEVEL_3_NORMAL",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 23,
+"name": "JUMP_UNLESS_CONTEST_LEVEL_3_INVERTED",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 24,
+"name": "JUMP",
+"grammar": "j",
+"handler": "OpJump (src/Script/scriptactor.c:863)",
+"jumps": "j: unconditional local jump; no fall-through"
+},
+{
+"value": 25,
+"name": "SET_EVENT_FLAG",
+"grammar": "b b",
+"handler": "OpApplyEventFlag (src/Script/scriptactor.c:1261)",
+"jumps": ""
+},
+{
+"value": 26,
+"name": "CLEAR_EVENT_FLAG",
+"grammar": "b b",
+"handler": "OpApplyEventFlag (src/Script/scriptactor.c:1261)",
+"jumps": ""
+},
+{
+"value": 27,
+"name": "BEGIN_TEXT_CAPTURE",
+"grammar": "",
+"handler": "SetTextCapture (src/Script/scripttext.c:360)",
+"jumps": ""
+},
+{
+"value": 28,
+"name": "END_TEXT_CAPTURE",
+"grammar": "",
+"handler": "SetTextCapture (src/Script/scripttext.c:360)",
+"jumps": ""
+},
+{
+"value": 257,
+"name": "PRINT_OPERAND_TEXT",
+"grammar": "P",
+"handler": "OpPrintOperandText -> ReadTextToken (src/Script/scriptvars.c:1425, src/Script/scriptactor.c:2493)",
+"jumps": ""
+},
+{
+"value": 258,
+"name": "PRINT_NUMBER",
+"grammar": "v",
+"handler": "OpPrintNumber (src/Script/scriptvars.c:1429)",
+"jumps": ""
+},
+{
+"value": 259,
+"name": "IF_ANY_FLAGS",
+"grammar": "j F",
+"handler": "OpIfFlags (src/Script/scriptop.c:79)",
+"jumps": "j: conditional local jump (taken unless any flag matches)"
+},
+{
+"value": 260,
+"name": "IF_ALL_FLAGS",
+"grammar": "j F",
+"handler": "OpIfFlags (src/Script/scriptop.c:79)",
+"jumps": "j: conditional local jump (taken unless all flags match)"
+},
+{
+"value": 261,
+"name": "JUMP_UNLESS_SWAPPED_CONTEST_LEVEL_0_NORMAL",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 262,
+"name": "JUMP_UNLESS_SWAPPED_CONTEST_LEVEL_0_INVERTED",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 263,
+"name": "JUMP_UNLESS_SWAPPED_CONTEST_LEVEL_1_NORMAL",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 264,
+"name": "JUMP_UNLESS_SWAPPED_CONTEST_LEVEL_1_INVERTED",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 265,
+"name": "JUMP_UNLESS_SWAPPED_CONTEST_LEVEL_2_NORMAL",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 266,
+"name": "JUMP_UNLESS_SWAPPED_CONTEST_LEVEL_2_INVERTED",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 267,
+"name": "JUMP_UNLESS_SWAPPED_CONTEST_LEVEL_3_NORMAL",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 268,
+"name": "JUMP_UNLESS_SWAPPED_CONTEST_LEVEL_3_INVERTED",
+"grammar": "j v",
+"handler": "OpJumpUnlessStatContest (src/Script/scriptactor.c:1332)",
+"jumps": "j: conditional local jump (taken unless the contest is won)"
+},
+{
+"value": 269,
+"name": "ALERT_ACTOR",
+"grammar": "v",
+"handler": "OpSetActorAlert (src/Script/scriptactor.c:485)",
+"jumps": ""
+},
+{
+"value": 270,
+"name": "ALERT_ACTOR_IMMEDIATELY",
+"grammar": "v",
+"handler": "OpSetActorAlert (src/Script/scriptactor.c:485)",
+"jumps": ""
+},
+{
+"value": 271,
+"name": "DELAY_ACTOR",
+"grammar": "v",
+"handler": "OpSetActorAlert (src/Script/scriptactor.c:485)",
+"jumps": ""
+},
+{
+"value": 272,
+"name": "END_ALIAS_1",
+"grammar": "",
+"handler": "inline return SCRIPT_END (src/Script/scriptvm.c:1198)",
+"jumps": ""
+},
+{
+"value": 273,
+"name": "SWITCH_ON_RANDOM_CALL",
+"grammar": "S",
+"handler": "OpSwitchOnRandom -> SwitchOnValue/ReadScriptSwitch (src/Script/scriptswitch.c:74,12,29)",
+"jumps": "S entries: local j = call (PushCallFrame with return pc = after the table, then jump); file/entry pair = CallScript (returns after the table). No match: falls through after the table."
+},
+{
+"value": 274,
+"name": "SWITCH_ON_SELECTION_CALL",
+"grammar": "S",
+"handler": "OpSwitchOnSelection -> SwitchOnValue/ReadScriptSwitch (src/Script/scriptswitch.c:78,12,29)",
+"jumps": "S entries: local j = call (PushCallFrame with return pc = after the table, then jump); file/entry pair = CallScript (returns after the table). No match: falls through after the table."
+},
+{
+"value": 275,
+"name": "SWITCH_ON_ALIGNMENT_A_JUMP",
+"grammar": "o S",
+"handler": "OpSwitchOnAlignmentA (src/Script/scriptswitch.c:82)",
+"jumps": "S entries: local j = jump inside this code; file/entry pair = GotoScript (leave entry). If a key matches execution goes there (no fall-through); if none matches, falls through after the table."
+},
+{
+"value": 276,
+"name": "SWITCH_ON_ALIGNMENT_A_CALL",
+"grammar": "o S",
+"handler": "OpSwitchOnAlignmentA (src/Script/scriptswitch.c:82)",
+"jumps": "S entries: local j = call (PushCallFrame with return pc = after the table, then jump); file/entry pair = CallScript (returns after the table). No match: falls through after the table."
+},
+{
+"value": 277,
+"name": "SWITCH_ON_ALIGNMENT_B_JUMP",
+"grammar": "o S",
+"handler": "OpSwitchOnAlignmentB (src/Script/scriptswitch.c:88)",
+"jumps": "S entries: local j = jump inside this code; file/entry pair = GotoScript (leave entry). If a key matches execution goes there (no fall-through); if none matches, falls through after the table."
+},
+{
+"value": 278,
+"name": "SWITCH_ON_ALIGNMENT_B_CALL",
+"grammar": "o S",
+"handler": "OpSwitchOnAlignmentB (src/Script/scriptswitch.c:88)",
+"jumps": "S entries: local j = call (PushCallFrame with return pc = after the table, then jump); file/entry pair = CallScript (returns after the table). No match: falls through after the table."
+},
+{
+"value": 279,
+"name": "SWITCH_ON_MOON_PHASE_JUMP",
+"grammar": "S",
+"handler": "OpSwitchOnMoonPhase (src/Script/scriptactor.c:2357)",
+"jumps": "S entries: local j = jump inside this code; file/entry pair = GotoScript (leave entry). If a key matches execution goes there (no fall-through); if none matches, falls through after the table."
+},
+{
+"value": 280,
+"name": "SWITCH_ON_MOON_PHASE_CALL",
+"grammar": "S",
+"handler": "OpSwitchOnMoonPhase (src/Script/scriptactor.c:2357)",
+"jumps": "S entries: local j = call (PushCallFrame with return pc = after the table, then jump); file/entry pair = CallScript (returns after the table). No match: falls through after the table."
+},
+{
+"value": 281,
+"name": "SWITCH_ON_RANGE_JUMP",
+"grammar": "v S",
+"handler": "OpSwitchOnRange (src/Script/scriptswitch.c:94)",
+"jumps": "S entries: local j = jump inside this code; file/entry pair = GotoScript (leave entry). If a key matches execution goes there (no fall-through); if none matches, falls through after the table."
+},
+{
+"value": 282,
+"name": "SWITCH_ON_RANGE_CALL",
+"grammar": "v S",
+"handler": "OpSwitchOnRange (src/Script/scriptswitch.c:94)",
+"jumps": "S entries: local j = call (PushCallFrame with return pc = after the table, then jump); file/entry pair = CallScript (returns after the table). No match: falls through after the table."
+},
+{
+"value": 283,
+"name": "SWITCH_ON_ACTOR_ATTR_A_JUMP",
+"grammar": "S",
+"handler": "OpSwitchOnActorAttrA (src/Script/scriptswitch.c:98)",
+"jumps": "S entries: local j = jump inside this code; file/entry pair = GotoScript (leave entry). If a key matches execution goes there (no fall-through); if none matches, falls through after the table."
+},
+{
+"value": 284,
+"name": "SWITCH_ON_ACTOR_ATTR_A_CALL",
+"grammar": "S",
+"handler": "OpSwitchOnActorAttrA (src/Script/scriptswitch.c:98)",
+"jumps": "S entries: local j = call (PushCallFrame with return pc = after the table, then jump); file/entry pair = CallScript (returns after the table). No match: falls through after the table."
+},
+{
+"value": 285,
+"name": "SWITCH_ON_ACTOR_ATTR_B_JUMP",
+"grammar": "S",
+"handler": "OpSwitchOnActorAttrB (src/Script/scriptswitch.c:102)",
+"jumps": "S entries: local j = jump inside this code; file/entry pair = GotoScript (leave entry). If a key matches execution goes there (no fall-through); if none matches, falls through after the table."
+},
+{
+"value": 286,
+"name": "SWITCH_ON_ACTOR_ATTR_B_CALL",
+"grammar": "S",
+"handler": "OpSwitchOnActorAttrB (src/Script/scriptswitch.c:102)",
+"jumps": "S entries: local j = call (PushCallFrame with return pc = after the table, then jump); file/entry pair = CallScript (returns after the table). No match: falls through after the table."
+},
+{
+"value": 287,
+"name": "SET_ACTOR_ATTITUDE",
+"grammar": "v",
+"handler": "OpSetActorAttitude (src/Script/scriptactor.c:3531)",
+"jumps": ""
+},
+{
+"value": 288,
+"name": "SET_ACTOR_FIELD_STATE",
+"grammar": "v",
+"handler": "OpSetActorFieldState (src/Script/scriptactor.c:3535)",
+"jumps": ""
+},
+{
+"value": 289,
+"name": "SET_ACTOR_MODE_ATTACK",
+"grammar": "",
+"handler": "SetActorMode (src/Script/scriptop.c:70)",
+"jumps": ""
+},
+{
+"value": 290,
+"name": "SET_ACTOR_MODE_FLEE",
+"grammar": "",
+"handler": "SetActorMode (src/Script/scriptop.c:70)",
+"jumps": ""
+},
+{
+"value": 291,
+"name": "SET_ACTOR_MODE_DEFEND",
+"grammar": "",
+"handler": "SetActorMode (src/Script/scriptop.c:70)",
+"jumps": ""
+},
+{
+"value": 292,
+"name": "SET_ACTOR_MODE_APPROACH",
+"grammar": "",
+"handler": "SetActorMode (src/Script/scriptop.c:70)",
+"jumps": ""
+},
+{
+"value": 293,
+"name": "SET_ACTOR_MODE_STEP_INTO_RANGE",
+"grammar": "",
+"handler": "SetActorMode (src/Script/scriptop.c:70)",
+"jumps": ""
+},
+{
+"value": 294,
+"name": "SET_ACTOR_MODE_STEP_CLOSER",
+"grammar": "",
+"handler": "SetActorMode (src/Script/scriptop.c:70)",
+"jumps": ""
+},
+{
+"value": 295,
+"name": "SET_ACTOR_MODE_CIRCLE_AROUND",
+"grammar": "",
+"handler": "SetActorMode (src/Script/scriptop.c:70)",
+"jumps": ""
+},
+{
+"value": 296,
+"name": "SET_ACTOR_MODE_RECOVER",
+"grammar": "",
+"handler": "SetActorMode (src/Script/scriptop.c:70)",
+"jumps": ""
+},
+{
+"value": 297,
+"name": "SET_ACTOR_MODE_WANDER",
+"grammar": "",
+"handler": "SetActorMode (src/Script/scriptop.c:70)",
+"jumps": ""
+},
+{
+"value": 298,
+"name": "SET_ACTOR_MODE_IDLE",
+"grammar": "",
+"handler": "SetActorMode (src/Script/scriptop.c:70)",
+"jumps": ""
+},
+{
+"value": 299,
+"name": "SET_ACTOR_MODE_TALK",
+"grammar": "",
+"handler": "SetActorMode (src/Script/scriptop.c:70)",
+"jumps": ""
+},
+{
+"value": 300,
+"name": "RESET_AND_REVERSE_WINDOW_ATTR",
+"grammar": "",
+"handler": "SetWindowReverse (src/Script/windowcolor.c:10)",
+"jumps": ""
+},
+{
+"value": 301,
+"name": "RESET_WINDOW_ATTR",
+"grammar": "",
+"handler": "SetWindowReverse (src/Script/windowcolor.c:10)",
+"jumps": ""
+},
+{
+"value": 302,
+"name": "REVERSE_WINDOW_ATTR",
+"grammar": "",
+"handler": "SetWindowReverse (src/Script/windowcolor.c:10)",
+"jumps": ""
+},
+{
+"value": 303,
+"name": "SET_WINDOW_GLYPH_COLOR",
+"grammar": "v",
+"handler": "OpSetWindowColor (src/Script/windowcolor.c:23)",
+"jumps": ""
+},
+{
+"value": 304,
+"name": "SET_WINDOW_BACKGROUND_COLOR",
+"grammar": "v",
+"handler": "OpSetWindowColor (src/Script/windowcolor.c:23)",
+"jumps": ""
+},
+{
+"value": 305,
+"name": "SET_WINDOW_DIM_COLOR",
+"grammar": "v",
+"handler": "OpSetWindowColor (src/Script/windowcolor.c:23)",
+"jumps": ""
+},
+{
+"value": 306,
+"name": "ENABLE_WINDOW_OPAQUE_BACKGROUND",
+"grammar": "",
+"handler": "SetWindowOpaqueBg (src/Text/font.cpp:336)",
+"jumps": ""
+},
+{
+"value": 307,
+"name": "DISABLE_WINDOW_OPAQUE_BACKGROUND",
+"grammar": "",
+"handler": "SetWindowOpaqueBg (src/Text/font.cpp:336)",
+"jumps": ""
+},
+{
+"value": 308,
+"name": "SET_WINDOW_ATTR_FLAG1",
+"grammar": "",
+"handler": "SetWindowAttrFlag1 (src/Text/font.cpp:343)",
+"jumps": ""
+},
+{
+"value": 309,
+"name": "CLEAR_WINDOW_ATTR_FLAG1",
+"grammar": "",
+"handler": "SetWindowAttrFlag1 (src/Text/font.cpp:343)",
+"jumps": ""
+},
+{
+"value": 310,
+"name": "DISABLE_WINDOW_HALF_WIDTH",
+"grammar": "",
+"handler": "SetWindowHalfWidth (src/Text/font.cpp:350)",
+"jumps": ""
+},
+{
+"value": 311,
+"name": "ENABLE_WINDOW_HALF_WIDTH",
+"grammar": "",
+"handler": "SetWindowHalfWidth (src/Text/font.cpp:350)",
+"jumps": ""
+},
+{
+"value": 312,
+"name": "CLEAR_WINDOW_ATTR_FLAG2",
+"grammar": "",
+"handler": "SetWindowAttrFlag2 (src/Text/font.cpp:357)",
+"jumps": ""
+},
+{
+"value": 313,
+"name": "SET_WINDOW_ATTR_FLAG2",
+"grammar": "",
+"handler": "SetWindowAttrFlag2 (src/Text/font.cpp:357)",
+"jumps": ""
+},
+{
+"value": 314,
+"name": "SAVE_WINDOW_COLOR",
+"grammar": "",
+"handler": "StashWindowColor (src/Script/windowcolor.c:27)",
+"jumps": ""
+},
+{
+"value": 315,
+"name": "RESTORE_WINDOW_COLOR",
+"grammar": "",
+"handler": "StashWindowColor (src/Script/windowcolor.c:27)",
+"jumps": ""
+},
+{
+"value": 316,
+"name": "SET_WINDOW_ALT_COLOR",
+"grammar": "v",
+"handler": "OpSetWindowAltColor (src/Script/windowcolor.c:82)",
+"jumps": ""
+},
+{
+"value": 317,
+"name": "SET_WINDOW_INSTANT_COLOR",
+"grammar": "v",
+"handler": "OpSetWindowInstantColor (src/Script/windowcolor.c:90)",
+"jumps": ""
+},
+{
+"value": 318,
+"name": "ADD_TO_ROSTER",
+"grammar": "o",
+"handler": "OpAddToRoster (src/Script/scriptactor.c:2145)",
+"jumps": ""
+},
+{
+"value": 319,
+"name": "REMOVE_FROM_ROSTER",
+"grammar": "o",
+"handler": "OpRemoveFromRoster (src/Script/scriptactor.c:2182)",
+"jumps": ""
+},
+{
+"value": 320,
+"name": "JOIN_ACTIVE_PARTY",
+"grammar": "o",
+"handler": "OpJoinActiveParty (src/Script/scriptactor.c:2214)",
+"jumps": ""
+},
+{
+"value": 321,
+"name": "LEAVE_ACTIVE_PARTY",
+"grammar": "o",
+"handler": "OpLeaveActiveParty (src/Script/scriptactor.c:2250)",
+"jumps": ""
+},
+{
+"value": 322,
+"name": "MUL_LONG_VAR_EXPLICIT",
+"grammar": "L v v",
+"handler": "OpMulLongVar -> LoadLongOperands (src/Script/scriptactor.c:556, 545)",
+"jumps": ""
+},
+{
+"value": 323,
+"name": "DIV_LONG_VAR_EXPLICIT",
+"grammar": "L v v",
+"handler": "OpDivLongVar -> LoadLongOperands (src/Script/scriptactor.c:562, 545)",
+"jumps": ""
+},
+{
+"value": 324,
+"name": "ADD_LONG_VAR_EXPLICIT",
+"grammar": "L v v",
+"handler": "OpAddLongVar -> LoadLongOperands (src/Script/scriptactor.c:571, 545)",
+"jumps": ""
+},
+{
+"value": 325,
+"name": "SUB_LONG_VAR_EXPLICIT",
+"grammar": "L v v",
+"handler": "OpSubLongVar -> LoadLongOperands (src/Script/scriptactor.c:577, 545)",
+"jumps": ""
+},
+{
+"value": 326,
+"name": "AND_LONG_VAR_EXPLICIT",
+"grammar": "L v v",
+"handler": "OpAndLongVar -> LoadLongOperands (src/Script/scriptactor.c:583, 545)",
+"jumps": ""
+},
+{
+"value": 327,
+"name": "OR_LONG_VAR_EXPLICIT",
+"grammar": "L v v",
+"handler": "OpOrLongVar -> LoadLongOperands (src/Script/scriptactor.c:589, 545)",
+"jumps": ""
+},
+{
+"value": 328,
+"name": "XOR_LONG_VAR_EXPLICIT",
+"grammar": "L v v",
+"handler": "OpXorLongVar -> LoadLongOperands (src/Script/scriptactor.c:595, 545)",
+"jumps": ""
+},
+{
+"value": 329,
+"name": "SHL_LONG_VAR_EXPLICIT",
+"grammar": "L v v",
+"handler": "OpShlLongVar -> LoadLongOperands (src/Script/scriptactor.c:601, 545)",
+"jumps": ""
+},
+{
+"value": 330,
+"name": "SAR_LONG_VAR_EXPLICIT",
+"grammar": "L v v",
+"handler": "OpSarLongVar -> LoadLongOperands (src/Script/scriptactor.c:607, 545)",
+"jumps": ""
+},
+{
+"value": 331,
+"name": "PERCENT_LONG_VAR_EXPLICIT",
+"grammar": "L v v",
+"handler": "OpPercentLongVar -> LoadLongOperands (src/Script/scriptactor.c:613, 545)",
+"jumps": ""
+},
+{
+"value": 332,
+"name": "MUL_LONG_VAR_IN_PLACE",
+"grammar": "L v",
+"handler": "OpMulLongVar -> LoadLongOperands (src/Script/scriptactor.c:556, 545)",
+"jumps": ""
+},
+{
+"value": 333,
+"name": "DIV_LONG_VAR_IN_PLACE",
+"grammar": "L v",
+"handler": "OpDivLongVar -> LoadLongOperands (src/Script/scriptactor.c:562, 545)",
+"jumps": ""
+},
+{
+"value": 334,
+"name": "ADD_LONG_VAR_IN_PLACE",
+"grammar": "L v",
+"handler": "OpAddLongVar -> LoadLongOperands (src/Script/scriptactor.c:571, 545)",
+"jumps": ""
+},
+{
+"value": 335,
+"name": "SUB_LONG_VAR_IN_PLACE",
+"grammar": "L v",
+"handler": "OpSubLongVar -> LoadLongOperands (src/Script/scriptactor.c:577, 545)",
+"jumps": ""
+},
+{
+"value": 336,
+"name": "AND_LONG_VAR_IN_PLACE",
+"grammar": "L v",
+"handler": "OpAndLongVar -> LoadLongOperands (src/Script/scriptactor.c:583, 545)",
+"jumps": ""
+},
+{
+"value": 337,
+"name": "OR_LONG_VAR_IN_PLACE",
+"grammar": "L v",
+"handler": "OpOrLongVar -> LoadLongOperands (src/Script/scriptactor.c:589, 545)",
+"jumps": ""
+},
+{
+"value": 338,
+"name": "XOR_LONG_VAR_IN_PLACE",
+"grammar": "L v",
+"handler": "OpXorLongVar -> LoadLongOperands (src/Script/scriptactor.c:595, 545)",
+"jumps": ""
+},
+{
+"value": 339,
+"name": "SHL_LONG_VAR_IN_PLACE",
+"grammar": "L v",
+"handler": "OpShlLongVar -> LoadLongOperands (src/Script/scriptactor.c:601, 545)",
+"jumps": ""
+},
+{
+"value": 340,
+"name": "SAR_LONG_VAR_IN_PLACE",
+"grammar": "L v",
+"handler": "OpSarLongVar -> LoadLongOperands (src/Script/scriptactor.c:607, 545)",
+"jumps": ""
+},
+{
+"value": 341,
+"name": "PERCENT_LONG_VAR_IN_PLACE",
+"grammar": "L v",
+"handler": "OpPercentLongVar -> LoadLongOperands (src/Script/scriptactor.c:613, 545)",
+"jumps": ""
+},
+{
+"value": 342,
+"name": "TOGGLE_EVENT_FLAG",
+"grammar": "b b",
+"handler": "OpApplyEventFlag (src/Script/scriptactor.c:1261)",
+"jumps": ""
+},
+{
+"value": 343,
+"name": "YIELD",
+"grammar": "",
+"handler": "inline return SCRIPT_YIELD (src/Script/scriptvm.c:1436)",
+"jumps": ""
+},
+{
+"value": 344,
+"name": "PUSH_RETURN_TARGET",
+"grammar": "j",
+"handler": "OpPushReturnTarget (src/Script/scriptactor.c:874)",
+"jumps": "j: pushed as a return address on the call stack (code reached by a later return); execution continues after the j"
+},
+{
+"value": 345,
+"name": "DROP_CALL_FRAME",
+"grammar": "",
+"handler": "DropCallFrame (src/Script/scriptactor.c:883)",
+"jumps": ""
+},
+{
+"value": 346,
+"name": "SWAP_CALL_FRAMES",
+"grammar": "",
+"handler": "SwapCallFrames (src/Script/scriptactor.c:888)",
+"jumps": ""
+},
+{
+"value": 347,
+"name": "CLEAR_CALL_STACK",
+"grammar": "",
+"handler": "ClearCallStack (src/Script/scriptactor.c:893)",
+"jumps": ""
+},
+{
+"value": 348,
+"name": "ADD_MACCA",
+"grammar": "v",
+"handler": "OpAddMacca (src/Script/scriptactor.c:2016)",
+"jumps": ""
+},
+{
+"value": 349,
+"name": "SUBTRACT_MACCA",
+"grammar": "v",
+"handler": "OpAddMacca (src/Script/scriptactor.c:2016)",
+"jumps": ""
+},
+{
+"value": 350,
+"name": "ADD_MAGNETITE",
+"grammar": "v",
+"handler": "OpAddMagnetite (src/Script/scriptactor.c:2011)",
+"jumps": ""
+},
+{
+"value": 351,
+"name": "SUBTRACT_MAGNETITE",
+"grammar": "v",
+"handler": "OpAddMagnetite(SCRIPT_DELTA_SUBTRACT) (src/Script/scriptactor.c:2011)",
+"jumps": ""
+},
+{
+"value": 352,
+"name": "GIVE_ITEM",
+"grammar": "v",
+"handler": "OpGiveItem (src/Script/scriptactor.c:1773)",
+"jumps": ""
+},
+{
+"value": 353,
+"name": "TAKE_ITEM",
+"grammar": "v",
+"handler": "OpTakeItem (src/Script/scriptactor.c:1782)",
+"jumps": ""
+},
+{
+"value": 354,
+"name": "RESTART_AND_DESPAWN_ALIAS",
+"grammar": "",
+"handler": "ExecScriptOpcode (src/Script/scriptvm.c:61) -> case SCRIPT_OP_RESTART_AND_DESPAWN (scriptvm.c:744), RestartScript (src/Script/scriptactor.c:906)",
+"jumps": "RestartScript(0xdf, 1): clears call stack and GotoScript file 0xDF entry 1"
+},
+{
+"value": 355,
+"name": "GRANT_ACTOR_PICK_ITEM",
+"grammar": "",
+"handler": "GrantActorReward(ACTOR_REWARD_PICK_ITEM) (src/Script/scriptactor.c:264)",
+"jumps": ""
+},
+{
+"value": 356,
+"name": "GRANT_ACTOR_PICK_ITEM_ALIAS",
+"grammar": "",
+"handler": "GrantActorReward(ACTOR_REWARD_PICK_ITEM) (src/Script/scriptactor.c:264)",
+"jumps": ""
+},
+{
+"value": 357,
+"name": "GRANT_ACTOR_MACCA",
+"grammar": "",
+"handler": "GrantActorSpoil(ACTOR_SPOIL_MACCA) (src/Script/scriptactor.c:416)",
+"jumps": ""
+},
+{
+"value": 358,
+"name": "GRANT_ACTOR_MAGNETITE",
+"grammar": "",
+"handler": "GrantActorSpoil(ACTOR_SPOIL_MAGNETITE) (src/Script/scriptactor.c:416)",
+"jumps": ""
+},
+{
+"value": 359,
+"name": "GRANT_ACTOR_SECOND_ITEM",
+"grammar": "",
+"handler": "GrantActorReward(ACTOR_REWARD_SECOND_ITEM) (src/Script/scriptactor.c:264)",
+"jumps": ""
+},
+{
+"value": 360,
+"name": "GRANT_ACTOR_FIRST_ITEM",
+"grammar": "",
+"handler": "GrantActorReward(ACTOR_REWARD_FIRST_ITEM) (src/Script/scriptactor.c:264)",
+"jumps": ""
+},
+{
+"value": 361,
+"name": "GRANT_ACTOR_GEM",
+"grammar": "",
+"handler": "GrantActorReward(ACTOR_REWARD_GEM) (src/Script/scriptactor.c:264)",
+"jumps": ""
+},
+{
+"value": 362,
+"name": "GRANT_ACTOR_EXPERIENCE",
+"grammar": "",
+"handler": "GrantActorSpoil(ACTOR_SPOIL_EXPERIENCE) (src/Script/scriptactor.c:416)",
+"jumps": ""
+},
+{
+"value": 363,
+"name": "GRANT_RANDOM_ACTOR_REWARD",
+"grammar": "",
+"handler": "GrantActorReward(ACTOR_REWARD_RANDOM) (src/Script/scriptactor.c:264)",
+"jumps": ""
+},
+{
+"value": 364,
+"name": "GRANT_RANDOM_ACTOR_REWARD_B",
+"grammar": "",
+"handler": "GrantActorReward(ACTOR_REWARD_RANDOM_B) (src/Script/scriptactor.c:264)",
+"jumps": ""
+},
+{
+"value": 365,
+"name": "ROLL_ACTOR_MAGNETITE",
+"grammar": "",
+"handler": "OpRollActorMagnetite (src/Script/scriptactor.c:2583)",
+"jumps": ""
+},
+{
+"value": 366,
+"name": "ROLL_ACTOR_MACCA",
+"grammar": "",
+"handler": "OpRollActorMacca (src/Script/scriptactor.c:2592)",
+"jumps": ""
+},
+{
+"value": 368,
+"name": "LOAD_SPRITE",
+"grammar": "v v v",
+"handler": "OpLoadSprite (src/Script/scriptvars.c:143)",
+"jumps": ""
+},
+{
+"value": 369,
+"name": "PLACE_SPRITE",
+"grammar": "v v v v v",
+"handler": "OpPlaceSprite(0) (src/Script/scriptvars.c:558)",
+"jumps": ""
+},
+{
+"value": 370,
+"name": "HIDE_SPRITE",
+"grammar": "v",
+"handler": "OpHideSprite (src/Script/scriptvars.c:614)",
+"jumps": ""
+},
+{
+"value": 371,
+"name": "PLACE_SPRITE_ALIAS",
+"grammar": "v v v v v",
+"handler": "OpPlaceSprite(1) (src/Script/scriptvars.c:558)",
+"jumps": ""
+},
+{
+"value": 375,
+"name": "FADE_IN",
+"grammar": "v v",
+"handler": "OpFadeIn (src/Script/scriptvars.c:619)",
+"jumps": ""
+},
+{
+"value": 376,
+"name": "FADE_OUT",
+"grammar": "v v",
+"handler": "OpFadeOut (src/Script/scriptvars.c:630)",
+"jumps": ""
+},
+{
+"value": 377,
+"name": "JUMP_UNLESS_FLAG_SET_RESULT_CLEAR",
+"grammar": "j b b",
+"handler": "OpJumpUnlessEventFlag(SCRIPT_FLAG_SET, false) (src/Script/scriptactor.c:1284) -> OpApplyEventFlag -> ReadFlagOperand (src/Script/eventflags.c:97)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 378,
+"name": "JUMP_UNLESS_FLAG_SET_RESULT_SET",
+"grammar": "j b b",
+"handler": "OpJumpUnlessEventFlag(SCRIPT_FLAG_SET, true) (src/Script/scriptactor.c:1284) -> OpApplyEventFlag -> ReadFlagOperand (src/Script/eventflags.c:97)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 379,
+"name": "JUMP_UNLESS_FLAG_CLEAR_RESULT_CLEAR",
+"grammar": "j b b",
+"handler": "OpJumpUnlessEventFlag(SCRIPT_FLAG_CLEAR, false) (src/Script/scriptactor.c:1284) -> OpApplyEventFlag -> ReadFlagOperand (src/Script/eventflags.c:97)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 380,
+"name": "JUMP_UNLESS_FLAG_CLEAR_RESULT_SET",
+"grammar": "j b b",
+"handler": "OpJumpUnlessEventFlag(SCRIPT_FLAG_CLEAR, true) (src/Script/scriptactor.c:1284) -> OpApplyEventFlag -> ReadFlagOperand (src/Script/eventflags.c:97)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 381,
+"name": "JUMP_UNLESS_FLAG_TOGGLE_RESULT_CLEAR",
+"grammar": "j b b",
+"handler": "OpJumpUnlessEventFlag(SCRIPT_FLAG_TOGGLE, false) (src/Script/scriptactor.c:1284) -> OpApplyEventFlag -> ReadFlagOperand (src/Script/eventflags.c:97)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 382,
+"name": "JUMP_UNLESS_FLAG_TOGGLE_RESULT_SET",
+"grammar": "j b b",
+"handler": "OpJumpUnlessEventFlag(SCRIPT_FLAG_TOGGLE, true) (src/Script/scriptactor.c:1284) -> OpApplyEventFlag -> ReadFlagOperand (src/Script/eventflags.c:97)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 383,
+"name": "JUMP_UNLESS_NOT_EQUAL_ZERO",
+"grammar": "j v",
+"handler": "OpJumpUnlessCompare(COMPARE_NOT_EQUAL, SCRIPT_COMPARE_WITH_ZERO=0) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 384,
+"name": "JUMP_UNLESS_EQUAL_ZERO",
+"grammar": "j v",
+"handler": "OpJumpUnlessCompare(COMPARE_EQUAL, SCRIPT_COMPARE_WITH_ZERO=0) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 385,
+"name": "JUMP_UNLESS_GREATER_EQUAL_ZERO",
+"grammar": "j v",
+"handler": "OpJumpUnlessCompare(COMPARE_GREATER_EQUAL, SCRIPT_COMPARE_WITH_ZERO=0) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 386,
+"name": "JUMP_UNLESS_LESS_ZERO",
+"grammar": "j v",
+"handler": "OpJumpUnlessCompare(COMPARE_LESS, SCRIPT_COMPARE_WITH_ZERO=0) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 387,
+"name": "JUMP_UNLESS_GREATER_ZERO",
+"grammar": "j v",
+"handler": "OpJumpUnlessCompare(COMPARE_GREATER, SCRIPT_COMPARE_WITH_ZERO=0) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 388,
+"name": "JUMP_UNLESS_LESS_EQUAL_ZERO",
+"grammar": "j v",
+"handler": "OpJumpUnlessCompare(COMPARE_LESS_EQUAL, SCRIPT_COMPARE_WITH_ZERO=0) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 389,
+"name": "JUMP_UNLESS_NOT_EQUAL_OPERAND",
+"grammar": "j v v",
+"handler": "OpJumpUnlessCompare(COMPARE_NOT_EQUAL, SCRIPT_COMPARE_WITH_OPERAND=1) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 390,
+"name": "JUMP_UNLESS_EQUAL_OPERAND",
+"grammar": "j v v",
+"handler": "OpJumpUnlessCompare(COMPARE_EQUAL, SCRIPT_COMPARE_WITH_OPERAND=1) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 391,
+"name": "JUMP_UNLESS_LESS_EQUAL_OPERAND",
+"grammar": "j v v",
+"handler": "OpJumpUnlessCompare(COMPARE_LESS_EQUAL, SCRIPT_COMPARE_WITH_OPERAND=1) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 392,
+"name": "JUMP_UNLESS_GREATER_EQUAL_OPERAND",
+"grammar": "j v v",
+"handler": "OpJumpUnlessCompare(COMPARE_GREATER_EQUAL, SCRIPT_COMPARE_WITH_OPERAND=1) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 393,
+"name": "JUMP_UNLESS_LESS_OPERAND",
+"grammar": "j v v",
+"handler": "OpJumpUnlessCompare(COMPARE_LESS, SCRIPT_COMPARE_WITH_OPERAND=1) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 394,
+"name": "JUMP_UNLESS_GREATER_OPERAND",
+"grammar": "j v v",
+"handler": "OpJumpUnlessCompare(COMPARE_GREATER, SCRIPT_COMPARE_WITH_OPERAND=1) (src/Script/scriptactor.c:1251)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 395,
+"name": "JUMP_UNLESS_PLAYER_IN_VIEW_NORMAL",
+"grammar": "j",
+"handler": "OpJumpUnlessPlayerInView(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1479)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 396,
+"name": "JUMP_UNLESS_PLAYER_IN_VIEW_INVERTED",
+"grammar": "j",
+"handler": "OpJumpUnlessPlayerInView(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1479)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 397,
+"name": "JUMP_UNLESS_HP_PERCENT_ROLL_LESS_EQUAL",
+"grammar": "j",
+"handler": "OpJumpUnlessHpPercentRoll(COMPARE_LESS_EQUAL) (src/Script/scriptactor.c:1495)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 398,
+"name": "JUMP_UNLESS_HP_PERCENT_ROLL_GREATER",
+"grammar": "j",
+"handler": "OpJumpUnlessHpPercentRoll(COMPARE_GREATER) (src/Script/scriptactor.c:1495)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 399,
+"name": "JUMP_UNLESS_HP_QUARTER_ROLL_GREATER_EQUAL",
+"grammar": "j",
+"handler": "OpJumpUnlessHpQuarterRoll(COMPARE_GREATER_EQUAL) (src/Script/scriptactor.c:1504)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 400,
+"name": "JUMP_UNLESS_HP_QUARTER_ROLL_LESS",
+"grammar": "j",
+"handler": "OpJumpUnlessHpQuarterRoll(COMPARE_LESS) (src/Script/scriptactor.c:1504)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 401,
+"name": "JUMP_UNLESS_ACTOR_VISIBLE_NORMAL",
+"grammar": "j",
+"handler": "OpJumpUnlessActorVisible(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1552)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 402,
+"name": "JUMP_UNLESS_ACTOR_VISIBLE_INVERTED",
+"grammar": "j",
+"handler": "OpJumpUnlessActorVisible(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1552)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 403,
+"name": "JUMP_UNLESS_PLAYER_NEAR_FRONT_NORMAL",
+"grammar": "j",
+"handler": "OpJumpUnlessPlayerNearFront(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1514)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 404,
+"name": "JUMP_UNLESS_PLAYER_NEAR_FRONT_INVERTED",
+"grammar": "j",
+"handler": "OpJumpUnlessPlayerNearFront(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1514)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 405,
+"name": "JUMP_UNLESS_PLAYER_AT_RANGE_NORMAL",
+"grammar": "j",
+"handler": "OpJumpUnlessPlayerAtRange(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1537)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 406,
+"name": "JUMP_UNLESS_PLAYER_AT_RANGE_INVERTED",
+"grammar": "j",
+"handler": "OpJumpUnlessPlayerAtRange(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1537)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 407,
+"name": "JUMP_UNLESS_ACTOR_CAN_STEP_AWAY_NORMAL",
+"grammar": "j",
+"handler": "OpJumpUnlessActorCanStep(SCRIPT_TEST_NORMAL, MOVE_BACK) (src/Script/scriptactor.c:460)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 408,
+"name": "JUMP_UNLESS_ACTOR_CAN_STEP_AWAY_INVERTED",
+"grammar": "j",
+"handler": "OpJumpUnlessActorCanStep(SCRIPT_TEST_INVERTED, MOVE_BACK) (src/Script/scriptactor.c:460)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 409,
+"name": "IF_BLOCKED_BEHIND_NORMAL",
+"grammar": "j",
+"handler": "OpIfBlockedToward(SCRIPT_TEST_NORMAL, MOVE_BACK) (src/Script/scriptactor.c:2096)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 410,
+"name": "IF_BLOCKED_BEHIND_INVERTED",
+"grammar": "j",
+"handler": "OpIfBlockedToward(SCRIPT_TEST_INVERTED, MOVE_BACK) (src/Script/scriptactor.c:2096)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 411,
+"name": "JUMP_UNLESS_IN_ROSTER_NORMAL",
+"grammar": "j o",
+"handler": "OpJumpUnlessInRoster(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1566)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 412,
+"name": "JUMP_UNLESS_IN_ROSTER_INVERTED",
+"grammar": "j o",
+"handler": "OpJumpUnlessInRoster(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1566)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 413,
+"name": "JUMP_UNLESS_ROSTER_FULL_NORMAL",
+"grammar": "j",
+"handler": "OpJumpUnlessRosterFull(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1576)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 414,
+"name": "JUMP_UNLESS_ROSTER_FULL_INVERTED",
+"grammar": "j",
+"handler": "OpJumpUnlessRosterFull(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1576)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 415,
+"name": "JUMP_UNLESS_ALIGNMENT_MATCH_NORMAL",
+"grammar": "j o",
+"handler": "OpJumpUnlessAlignmentMatch(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1587)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 416,
+"name": "JUMP_UNLESS_ALIGNMENT_MATCH_INVERTED",
+"grammar": "j o",
+"handler": "OpJumpUnlessAlignmentMatch(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1587)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 417,
+"name": "JUMP_UNLESS_CAN_AFFORD_NORMAL",
+"grammar": "j o",
+"handler": "OpJumpUnlessCanAfford(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1597)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 418,
+"name": "JUMP_UNLESS_CAN_AFFORD_INVERTED",
+"grammar": "j o",
+"handler": "OpJumpUnlessCanAfford(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1597)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 419,
+"name": "JUMP_UNLESS_IN_PARTY_NORMAL",
+"grammar": "j o",
+"handler": "OpJumpUnlessInParty(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1612)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 420,
+"name": "JUMP_UNLESS_IN_PARTY_INVERTED",
+"grammar": "j o",
+"handler": "OpJumpUnlessInParty(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1612)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 421,
+"name": "IF_HAS_ITEM_NORMAL",
+"grammar": "j v",
+"handler": "OpIfHasItem(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1746)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 422,
+"name": "IF_HAS_ITEM_INVERTED",
+"grammar": "j v",
+"handler": "OpIfHasItem(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1746)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 423,
+"name": "IF_HAS_ALL_ITEMS_NORMAL",
+"grammar": "j I",
+"handler": "OpIfHasAllItems(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1756)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 424,
+"name": "IF_HAS_ALL_ITEMS_INVERTED",
+"grammar": "j I",
+"handler": "OpIfHasAllItems(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1756)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 425,
+"name": "JUMP_UNLESS_HEALTHY_NORMAL",
+"grammar": "j o",
+"handler": "OpJumpUnlessHealthy(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1632)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 426,
+"name": "JUMP_UNLESS_HEALTHY_INVERTED",
+"grammar": "j o",
+"handler": "OpJumpUnlessHealthy(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1632)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 427,
+"name": "JUMP_UNLESS_COMPANION_HEALTHY_NORMAL",
+"grammar": "j",
+"handler": "OpJumpUnlessCompanionHealthy(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1654)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 428,
+"name": "JUMP_UNLESS_COMPANION_HEALTHY_INVERTED",
+"grammar": "j",
+"handler": "OpJumpUnlessCompanionHealthy(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1654)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 429,
+"name": "JUMP_UNLESS_HERO_EQUIPPED_NORMAL",
+"grammar": "j",
+"handler": "OpJumpUnlessHeroEquipped(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1678)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 430,
+"name": "JUMP_UNLESS_HERO_EQUIPPED_INVERTED",
+"grammar": "j",
+"handler": "OpJumpUnlessHeroEquipped(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1678)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 431,
+"name": "IF_NO_ACTOR_NORMAL",
+"grammar": "j",
+"handler": "OpIfNoActor(SCRIPT_TEST_NORMAL) (src/Script/scriptactor.c:1689)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 432,
+"name": "IF_NO_ACTOR_INVERTED",
+"grammar": "j",
+"handler": "OpIfNoActor(SCRIPT_TEST_INVERTED) (src/Script/scriptactor.c:1689)",
+"jumps": "j (operand 1): ReadBranchTarget -> ReadJumpTarget, u16 offset relative to pc after it; taken when the condition fails"
+},
+{
+"value": 433,
+"name": "BEGIN_CHOICES",
+"grammar": "v",
+"handler": "OpBeginChoices(window) (src/Script/scriptvars.c:771); then ReloadTextPeriod (src/Script/textstate.c:132)",
+"jumps": ""
+},
+{
+"value": 434,
+"name": "NEXT_CHOICE",
+"grammar": "",
+"handler": "OpNextChoice(window) (src/Script/scriptvars.c:804)",
+"jumps": ""
+},
+{
+"value": 439,
+"name": "END_CHOICES",
+"grammar": "",
+"handler": "OpEndChoices(window) (src/Script/scriptvars.c:836); then ReloadTextPeriod",
+"jumps": ""
+},
+{
+"value": 442,
+"name": "CLEAR_MESSAGE_WINDOW",
+"grammar": "",
+"handler": "ClearMessageWindow(window) (src/Script/scriptvars.c:1032)",
+"jumps": ""
+},
+{
+"value": 443,
+"name": "SCROLL_WINDOW",
+"grammar": "v",
+"handler": "OpScrollWindow(window) (src/Script/scriptvars.c:968)",
+"jumps": ""
+},
+{
+"value": 444,
+"name": "GET_WINDOW_SCROLL_TOP",
+"grammar": "L",
+"handler": "OpGetWindowScrollTop(window) (src/Script/scriptvars.c:976)",
+"jumps": ""
+},
+{
+"value": 445,
+"name": "SET_WINDOW_SCROLL_TOP",
+"grammar": "v",
+"handler": "OpSetWindowScrollTop(window) (src/Script/scriptvars.c:981)",
+"jumps": ""
+},
+{
+"value": 446,
+"name": "GET_WINDOW_INDENT",
+"grammar": "L",
+"handler": "OpGetWindowIndent(window) (src/Script/scriptvars.c:986)",
+"jumps": ""
+},
+{
+"value": 447,
+"name": "SET_WINDOW_INDENT",
+"grammar": "v",
+"handler": "OpSetWindowIndent(window) (src/Script/scriptvars.c:991)",
+"jumps": ""
+},
+{
+"value": 448,
+"name": "GET_WINDOW_SCROLL_STEP",
+"grammar": "L",
+"handler": "OpGetWindowScrollStep(window) (src/Script/scriptvars.c:995)",
+"jumps": ""
+},
+{
+"value": 449,
+"name": "SET_WINDOW_SCROLL_STEP",
+"grammar": "v",
+"handler": "OpSetWindowScrollStep(window) (src/Script/scriptvars.c:1000)",
+"jumps": ""
+},
+{
+"value": 450,
+"name": "GET_WINDOW_CURSOR",
+"grammar": "L L",
+"handler": "OpGetWindowCursor(window) (src/Script/scriptvars.c:1005)",
+"jumps": ""
+},
+{
+"value": 451,
+"name": "SET_WINDOW_CURSOR",
+"grammar": "v v",
+"handler": "OpSetWindowCursor(window) (src/Script/scriptvars.c:1012)",
+"jumps": ""
+},
+{
+"value": 452,
+"name": "PLAY_SOUND_EFFECT",
+"grammar": "v",
+"handler": "inline in ExecScriptOpcode: PlaySoundEffect(MapSoundEffectId(ReadScriptValue())) (src/Script/scriptvm.c:666)",
+"jumps": ""
+},
+{
+"value": 453,
+"name": "PLAY_MUSIC",
+"grammar": "v",
+"handler": "inline in ExecScriptOpcode: PlayMusic(ReadScriptValue(), true) (src/Script/scriptvm.c:669)",
+"jumps": ""
+},
+{
+"value": 455,
+"name": "INCREASE_HP",
+"grammar": "o v",
+"handler": "OpChangeHp(SCRIPT_DELTA_ADD) (src/Script/scriptactor.c:1157)",
+"jumps": ""
+},
+{
+"value": 456,
+"name": "DECREASE_HP",
+"grammar": "o v",
+"handler": "OpChangeHp(SCRIPT_DELTA_SUBTRACT) (src/Script/scriptactor.c:1157)",
+"jumps": ""
+},
+{
+"value": 457,
+"name": "INCREASE_MP",
+"grammar": "o v",
+"handler": "OpChangeMp(SCRIPT_DELTA_ADD) (src/Script/scriptactor.c:1163)",
+"jumps": ""
+},
+{
+"value": 458,
+"name": "DECREASE_MP",
+"grammar": "o v",
+"handler": "OpChangeMp(SCRIPT_DELTA_SUBTRACT) (src/Script/scriptactor.c:1163)",
+"jumps": ""
+},
+{
+"value": 459,
+"name": "APPLY_OBJECT_CONDITION",
+"grammar": "o v",
+"handler": "OpApplyObjectCondition (src/Script/scriptactor.c:3407)",
+"jumps": ""
+},
+{
+"value": 460,
+"name": "CLEAR_OBJECT_CONDITION",
+"grammar": "o v",
+"handler": "OpClearObjectCondition (src/Script/scriptactor.c:3416)",
+"jumps": ""
+},
+{
+"value": 461,
+"name": "SHIFT_PLAYER_ALIGNMENT_B",
+"grammar": "v v",
+"handler": "OpShiftPlayerAlignmentB (src/Script/scriptactor.c:3469)",
+"jumps": ""
+},
+{
+"value": 462,
+"name": "SHIFT_PLAYER_ALIGNMENT_A",
+"grammar": "v v",
+"handler": "OpShiftPlayerAlignmentA (src/Script/scriptactor.c:3480)",
+"jumps": ""
+},
+{
+"value": 463,
+"name": "SAVE_OBJECT_CONDITIONS",
+"grammar": "o",
+"handler": "OpSaveObjectConditions (src/Script/scriptactor.c:3400)",
+"jumps": ""
+},
+{
+"value": 464,
+"name": "BEGIN_WINDOW_ALT_TEXT",
+"grammar": "",
+"handler": "BeginWindowAltText(window) (src/Script/windowcolor.c:53)",
+"jumps": ""
+},
+{
+"value": 465,
+"name": "END_WINDOW_ALT_TEXT",
+"grammar": "",
+"handler": "EndWindowAltText(window) (src/Script/windowcolor.c:58)",
+"jumps": ""
+},
+{
+"value": 466,
+"name": "BEGIN_WINDOW_INSTANT_TEXT",
+"grammar": "",
+"handler": "BeginWindowInstantText(window) (src/Script/windowcolor.c:63)",
+"jumps": ""
+},
+{
+"value": 467,
+"name": "END_WINDOW_INSTANT_TEXT",
+"grammar": "",
+"handler": "EndWindowInstantText(window) (src/Script/windowcolor.c:72)",
+"jumps": ""
+},
+{
+"value": 468,
+"name": "SET_OBJECT_FAMILIARITY",
+"grammar": "o v",
+"handler": "OpSetObjectFamiliarity(SCRIPT_VALUE_AS_READ) (src/Script/scriptactor.c:3539)",
+"jumps": ""
+},
+{
+"value": 469,
+"name": "SET_OBJECT_FAMILIARITY_NEGATED",
+"grammar": "o v",
+"handler": "OpSetObjectFamiliarity(SCRIPT_VALUE_NEGATED) (src/Script/scriptactor.c:3539)",
+"jumps": ""
+},
+{
+"value": 470,
+"name": "ADD_ACTOR_FAMILIARITY",
+"grammar": "v",
+"handler": "OpAddActorFamiliarity(SCRIPT_VALUE_AS_READ) (src/Script/scriptactor.c:3511)",
+"jumps": ""
+},
+{
+"value": 471,
+"name": "SUBTRACT_ACTOR_FAMILIARITY",
+"grammar": "v",
+"handler": "OpAddActorFamiliarity(SCRIPT_VALUE_NEGATED) (src/Script/scriptactor.c:3511)",
+"jumps": ""
+},
+{
+"value": 472,
+"name": "ADD_FAMILIARITY_COUNT",
+"grammar": "v",
+"handler": "OpAddFamiliarityCount(SCRIPT_VALUE_AS_READ) (src/Script/scriptactor.c:3505)",
+"jumps": ""
+},
+{
+"value": 473,
+"name": "SUBTRACT_FAMILIARITY_COUNT",
+"grammar": "v",
+"handler": "OpAddFamiliarityCount(SCRIPT_VALUE_NEGATED) (src/Script/scriptactor.c:3505)",
+"jumps": ""
+},
+{
+"value": 474,
+"name": "ADD_ACTOR_LEVEL_GAP",
+"grammar": "v",
+"handler": "OpAddActorLevelGap(SCRIPT_VALUE_AS_READ) (src/Script/scriptactor.c:3516)",
+"jumps": ""
+},
+{
+"value": 475,
+"name": "SUBTRACT_ACTOR_LEVEL_GAP",
+"grammar": "v",
+"handler": "OpAddActorLevelGap(SCRIPT_VALUE_NEGATED) (src/Script/scriptactor.c:3516)",
+"jumps": ""
+},
+{
+"value": 476,
+"name": "SET_ACTOR_FAMILIARITY",
+"grammar": "v",
+"handler": "OpSetActorFamiliarity (src/Script/scriptactor.c:3521)",
+"jumps": ""
+},
+{
+"value": 477,
+"name": "SET_ACTOR_LEVEL_GAP",
+"grammar": "v",
+"handler": "OpSetActorLevelGap (src/Script/scriptactor.c:3526)",
+"jumps": ""
+},
+{
+"value": 478,
+"name": "RESTART_AND_DESPAWN",
+"grammar": "",
+"handler": "RestartScript(0xdf, 1) (src/Script/scriptactor.c:906); DespawnScriptActor (src/Script/scriptactor.c:183)",
+"jumps": "goto: RestartScript clears the call stack and GotoScript(0xdf, 1) (fixed file/entry, no operand bytes)"
+},
+{
+"value": 479,
+"name": "RESTART_AND_STEP_ACTOR_BACK",
+"grammar": "",
+"handler": "RestartScript(0xdf, 0) (src/Script/scriptactor.c:906); StepScriptActor(MOVE_BACK) (src/Script/scriptactor.c:199)",
+"jumps": "goto: RestartScript clears the call stack and GotoScript(0xdf, 0) (fixed file/entry, no operand bytes)"
+},
+{
+"value": 481,
+"name": "STEP_ACTOR_FORWARD",
+"grammar": "",
+"handler": "StepScriptActor(MOVE_FORWARD) (src/Script/scriptactor.c:199)",
+"jumps": ""
+},
+{
+"value": 482,
+"name": "STEP_ACTOR_BACK",
+"grammar": "",
+"handler": "StepScriptActor(MOVE_BACK) (src/Script/scriptactor.c:199)",
+"jumps": ""
+},
+{
+"value": 483,
+"name": "TRANSITION_FORWARD",
+"grammar": "",
+"handler": "PlayScreenTransition(MOVE_FORWARD) (src/Script/scriptactor.c:2124)",
+"jumps": ""
+},
+{
+"value": 484,
+"name": "TRANSITION_BACK",
+"grammar": "",
+"handler": "PlayScreenTransition(MOVE_BACK) (src/Script/scriptactor.c:2124)",
+"jumps": ""
+},
+{
+"value": 485,
+"name": "END_ALIAS_2",
+"grammar": "",
+"handler": "inline return SCRIPT_END (src/Script/scriptvm.c:1198)",
+"jumps": ""
+},
+{
+"value": 487,
+"name": "UNEQUIP_LEADER_GUN_AND_AMMO",
+"grammar": "",
+"handler": "inline (src/Script/scriptvm.c:760): UnequipPart x2 + RecalcCharacterStats (src/Game/character.c:2524, :267)",
+"jumps": ""
+},
+{
+"value": 488,
+"name": "SET_LONG_VAR",
+"grammar": "L v",
+"handler": "OpSetLongVar (src/Script/scriptactor.c:645)",
+"jumps": ""
+},
+{
+"value": 489,
+"name": "SWAP_LONG_VARS",
+"grammar": "L L",
+"handler": "OpSwapLongVars (src/Script/scriptactor.c:661)",
+"jumps": ""
+},
+{
+"value": 490,
+"name": "COPY_LONG_VAR",
+"grammar": "L L",
+"handler": "OpCopyLongVar (src/Script/scriptactor.c:667)",
+"jumps": ""
+},
+{
+"value": 491,
+"name": "UNSET_LONG_VAR",
+"grammar": "L",
+"handler": "OpUnsetLongVar (src/Script/scriptactor.c:673)",
+"jumps": ""
+},
+{
+"value": 492,
+"name": "ZERO_LONG_VAR",
+"grammar": "L",
+"handler": "OpZeroLongVar (src/Script/scriptactor.c:678)",
+"jumps": ""
+},
+{
+"value": 493,
+"name": "NEG_LONG_VAR",
+"grammar": "L",
+"handler": "OpNegLongVar (src/Script/scriptactor.c:683) via LoadLongVar",
+"jumps": ""
+},
+{
+"value": 494,
+"name": "NOT_LONG_VAR",
+"grammar": "L",
+"handler": "OpNotLongVar (src/Script/scriptactor.c:689) via LoadLongVar",
+"jumps": ""
+},
+{
+"value": 495,
+"name": "INC_LONG_VAR",
+"grammar": "L",
+"handler": "OpIncLongVar (src/Script/scriptactor.c:695) via LoadLongVar",
+"jumps": ""
+},
+{
+"value": 496,
+"name": "DEC_LONG_VAR",
+"grammar": "L",
+"handler": "OpDecLongVar (src/Script/scriptactor.c:701) via LoadLongVar",
+"jumps": ""
+},
+{
+"value": 497,
+"name": "INC_LONG_VAR_BELOW",
+"grammar": "L v",
+"handler": "OpIncLongVarBelow (src/Script/scriptactor.c:707)",
+"jumps": ""
+},
+{
+"value": 498,
+"name": "DEC_LONG_VAR_ABOVE",
+"grammar": "L v",
+"handler": "OpDecLongVarAbove (src/Script/scriptactor.c:716)",
+"jumps": ""
+},
+{
+"value": 499,
+"name": "CLAMP_LONG_VAR",
+"grammar": "L v v",
+"handler": "OpClampLongVar (src/Script/scriptactor.c:725)",
+"jumps": ""
+},
+{
+"value": 500,
+"name": "ROLL_LONG_VAR",
+"grammar": "L v v v",
+"handler": "OpRollLongVar (src/Script/scriptactor.c:738)",
+"jumps": ""
+},
+{
+"value": 501,
+"name": "RAND_LONG_VAR",
+"grammar": "L",
+"handler": "OpRandLongVar (src/Script/scriptactor.c:748)",
+"jumps": ""
+},
+{
+"value": 502,
+"name": "STORE_FRAME_LOCALS",
+"grammar": "",
+"handler": "StoreFrameLocals (src/Script/scriptactor.c:754)",
+"jumps": ""
+},
+{
+"value": 503,
+"name": "LOAD_FRAME_LOCALS",
+"grammar": "",
+"handler": "LoadFrameLocals (src/Script/scriptactor.c:763)",
+"jumps": ""
+},
+{
+"value": 504,
+"name": "SWAP_FRAME_LOCALS",
+"grammar": "",
+"handler": "SwapFrameLocals (src/Script/scriptactor.c:772)",
+"jumps": ""
+},
+{
+"value": 505,
+"name": "SET_TEXT_CHAR_DELAY",
+"grammar": "v",
+"handler": "OpSetTextCharDelay (src/Script/textstate.c:40) -> ReadTextCharDelay (src/Script/textstate.c:34)",
+"jumps": ""
+},
+{
+"value": 506,
+"name": "ENABLE_TEXT_DELAY",
+"grammar": "",
+"handler": "EnableTextDelay (src/Script/textstate.c:44)",
+"jumps": ""
+},
+{
+"value": 507,
+"name": "DISABLE_TEXT_DELAY",
+"grammar": "",
+"handler": "DisableTextDelay (src/Script/textstate.c:51)",
+"jumps": ""
+},
+{
+"value": 508,
+"name": "REPLACE_TEXT_CHAR_DELAY",
+"grammar": "v",
+"handler": "OpReplaceTextCharDelay (src/Script/textstate.c:58) -> ReadTextCharDelay (src/Script/textstate.c:34)",
+"jumps": ""
+},
+{
+"value": 509,
+"name": "DISABLE_TEXT_DELAY_SKIP",
+"grammar": "",
+"handler": "DisableTextDelaySkip (src/Script/textstate.c:68)",
+"jumps": ""
+},
+{
+"value": 510,
+"name": "ENABLE_TEXT_DELAY_SKIP",
+"grammar": "",
+"handler": "EnableTextDelaySkip (src/Script/textstate.c:72)",
+"jumps": ""
+},
+{
+"value": 511,
+"name": "SET_TEXT_WAIT_FRAMES",
+"grammar": "v",
+"handler": "OpSetTextWaitFrames (src/Script/textstate.c:106)",
+"jumps": ""
+},
+{
+"value": 512,
+"name": "DISABLE_TEXT_TIMED_WAIT",
+"grammar": "",
+"handler": "SetTextTimedWait(false) (src/Script/textstate.c:110)",
+"jumps": ""
+},
+{
+"value": 513,
+"name": "ENABLE_TEXT_TIMED_WAIT",
+"grammar": "",
+"handler": "SetTextTimedWait(true) (src/Script/textstate.c:110)",
+"jumps": ""
+},
+{
+"value": 514,
+"name": "ENABLE_TEXT_SCROLL",
+"grammar": "",
+"handler": "inline (src/Script/scriptvm.c:843): SetTextScrollMode/SetTextPeriod/ClearTextPeriod (src/Script/textstate.c:115/128/136)",
+"jumps": ""
+},
+{
+"value": 515,
+"name": "DISABLE_TEXT_SCROLL",
+"grammar": "",
+"handler": "inline (src/Script/scriptvm.c:848): SetTextScrollMode(false) (src/Script/textstate.c:115)",
+"jumps": ""
+},
+{
+"value": 516,
+"name": "CHANGE_MAP",
+"grammar": "v v v v v",
+"handler": "OpChangeMap (src/Script/scriptactor.c:2046)",
+"jumps": ""
+},
+{
+"value": 517,
+"name": "SET_WORLD_MAP_SPOT",
+"grammar": "v v v",
+"handler": "OpSetWorldMapSpot (src/Script/scriptactor.c:2055)",
+"jumps": ""
+},
+{
+"value": 519,
+"name": "PUSH_SCRIPT_WINDOW",
+"grammar": "v",
+"handler": "OpPushScriptWindow (src/Script/scripttext.c:616)",
+"jumps": ""
+},
+{
+"value": 520,
+"name": "POP_SCRIPT_WINDOW",
+"grammar": "",
+"handler": "PopScriptWindow (src/Script/scripttext.c:626)",
+"jumps": ""
+},
+{
+"value": 521,
+"name": "PUSH_SCRIPT_WINDOW_ALIAS",
+"grammar": "v",
+"handler": "OpPushScriptWindow (src/Script/scripttext.c:616)",
+"jumps": ""
+},
+{
+"value": 522,
+"name": "POP_SCRIPT_WINDOW_ALIAS",
+"grammar": "",
+"handler": "PopScriptWindow (src/Script/scripttext.c:626)",
+"jumps": ""
+},
+{
+"value": 523,
+"name": "START_TICK_COUNTER",
+"grammar": "",
+"handler": "OpStartTickCounter (src/Script/scriptvars.c:1466)",
+"jumps": ""
+},
+{
+"value": 524,
+"name": "PAUSE_TICK_COUNTER",
+"grammar": "",
+"handler": "OpPauseTickCounter (src/Script/scriptvars.c:1470)",
+"jumps": ""
+},
+{
+"value": 525,
+"name": "STOP_TICK_COUNTER",
+"grammar": "",
+"handler": "OpStopTickCounter (src/Script/scriptvars.c:1474)",
+"jumps": ""
+},
+{
+"value": 526,
+"name": "GET_TICK_COUNTER",
+"grammar": "L",
+"handler": "OpGetTickCounter (src/Script/scriptvars.c:1478)",
+"jumps": ""
+},
+{
+"value": 527,
+"name": "SET_TICK_COUNTER",
+"grammar": "L",
+"handler": "OpSetTickCounter (src/Script/scriptvars.c:1483)",
+"jumps": ""
+},
+{
+"value": 528,
+"name": "WAIT_MESSAGE",
+"grammar": "W",
+"handler": "OpWaitMessage (src/Script/scriptvars.c:1697)",
+"jumps": ""
+},
+{
+"value": 529,
+"name": "RUN_CHOICE_MENU",
+"grammar": "",
+"handler": "OpRunChoiceMenu (src/Script/scriptvars.c:843) -> PushScriptChoiceMenu (src/Script/scriptactor.c:3685)",
+"jumps": ""
+},
+{
+"value": 530,
+"name": "IF_FACING_NORMAL",
+"grammar": "j v",
+"handler": "OpIfFacing (src/Script/scriptactor.c:1702)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 531,
+"name": "IF_FACING_INVERTED",
+"grammar": "j v",
+"handler": "OpIfFacing (src/Script/scriptactor.c:1702)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 532,
+"name": "IF_RETURN_FACING_NORMAL",
+"grammar": "j v",
+"handler": "OpIfReturnFacing (src/Script/scriptactor.c:1713)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 533,
+"name": "IF_RETURN_FACING_INVERTED",
+"grammar": "j v",
+"handler": "OpIfReturnFacing (src/Script/scriptactor.c:1713)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 534,
+"name": "IF_OBJECT_HAS_CONDITION_NORMAL",
+"grammar": "j o v",
+"handler": "OpIfObjectHasCondition (src/Script/scriptactor.c:1728)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 535,
+"name": "IF_OBJECT_HAS_CONDITION_INVERTED",
+"grammar": "j o v",
+"handler": "OpIfObjectHasCondition (src/Script/scriptactor.c:1728)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 536,
+"name": "IF_BLOCKED_AHEAD_NORMAL",
+"grammar": "j",
+"handler": "OpIfBlockedToward(.., MOVE_FORWARD) (src/Script/scriptactor.c:2096)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 537,
+"name": "IF_BLOCKED_AHEAD_INVERTED",
+"grammar": "j",
+"handler": "OpIfBlockedToward(.., MOVE_FORWARD) (src/Script/scriptactor.c:2096)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 538,
+"name": "JUMP_UNLESS_ACTOR_CAN_STEP_TOWARD_NORMAL",
+"grammar": "j",
+"handler": "OpJumpUnlessActorCanStep(.., MOVE_FORWARD) (src/Script/scriptactor.c:460)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 539,
+"name": "JUMP_UNLESS_ACTOR_CAN_STEP_TOWARD_INVERTED",
+"grammar": "j",
+"handler": "OpJumpUnlessActorCanStep(.., MOVE_FORWARD) (src/Script/scriptactor.c:460)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 540,
+"name": "BRANCH_ON_ITEMS_FIT_NORMAL",
+"grammar": "j",
+"handler": "OpBranchOnItemsFit (src/Script/scriptactor.c:3553)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 541,
+"name": "BRANCH_ON_ITEMS_FIT_INVERTED",
+"grammar": "j",
+"handler": "OpBranchOnItemsFit (src/Script/scriptactor.c:3553)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 542,
+"name": "QUEUE_AUTO_MOVES",
+"grammar": "Z",
+"handler": "OpQueueAutoMoves (src/Script/scriptactor.c:2021)",
+"jumps": ""
+},
+{
+"value": 543,
+"name": "ADD_PENDING_ITEM",
+"grammar": "v v",
+"handler": "OpAddPendingItem (src/Script/scriptactor.c:3567)",
+"jumps": ""
+},
+{
+"value": 544,
+"name": "REMOVE_PENDING_ITEM",
+"grammar": "v v",
+"handler": "OpRemovePendingItem (src/Script/scriptactor.c:3562)",
+"jumps": ""
+},
+{
+"value": 545,
+"name": "GIVE_POOLED_ITEMS",
+"grammar": "",
+"handler": "GivePooledItems (src/Game/itemrecord.c:628)",
+"jumps": ""
+},
+{
+"value": 546,
+"name": "TAKE_POOLED_ITEMS",
+"grammar": "",
+"handler": "TakePooledItems (src/Game/itemrecord.c:657)",
+"jumps": ""
+},
+{
+"value": 547,
+"name": "FIND_FIRST_MEMBER_BY_HP_STATE",
+"grammar": "L v v",
+"handler": "OpFindMemberByPoolState (src/Script/scriptactor.c:3213)",
+"jumps": ""
+},
+{
+"value": 548,
+"name": "MASK_MEMBERS_BY_HP_STATE",
+"grammar": "L v v",
+"handler": "OpFindMemberByPoolState (src/Script/scriptactor.c:3213)",
+"jumps": ""
+},
+{
+"value": 549,
+"name": "FIND_FIRST_MEMBER_BY_MP_STATE",
+"grammar": "L v v",
+"handler": "OpFindMemberByPoolState (src/Script/scriptactor.c:3213)",
+"jumps": ""
+},
+{
+"value": 550,
+"name": "MASK_MEMBERS_BY_MP_STATE",
+"grammar": "L v v",
+"handler": "OpFindMemberByPoolState (src/Script/scriptactor.c:3213)",
+"jumps": ""
+},
+{
+"value": 551,
+"name": "FIND_FIRST_MEMBER_WITH_CONDITION",
+"grammar": "L v v",
+"handler": "OpFindMemberWithCondition (src/Script/scriptactor.c:3234)",
+"jumps": ""
+},
+{
+"value": 552,
+"name": "MASK_MEMBERS_WITH_CONDITION",
+"grammar": "L v v",
+"handler": "OpFindMemberWithCondition (src/Script/scriptactor.c:3234)",
+"jumps": ""
+},
+{
+"value": 553,
+"name": "FIND_FIRST_MEMBER_BY_ALIGNMENT_A",
+"grammar": "L v v",
+"handler": "OpFindMemberByAlignmentA (src/Script/scriptactor.c:3265)",
+"jumps": ""
+},
+{
+"value": 554,
+"name": "MASK_MEMBERS_BY_ALIGNMENT_A",
+"grammar": "L v v",
+"handler": "OpFindMemberByAlignmentA (src/Script/scriptactor.c:3265)",
+"jumps": ""
+},
+{
+"value": 555,
+"name": "FIND_FIRST_MEMBER_BY_ALIGNMENT_B",
+"grammar": "L v v",
+"handler": "OpFindMemberByAlignmentB (src/Script/scriptactor.c:3296)",
+"jumps": ""
+},
+{
+"value": 556,
+"name": "MASK_MEMBERS_BY_ALIGNMENT_B",
+"grammar": "L v v",
+"handler": "OpFindMemberByAlignmentB (src/Script/scriptactor.c:3296)",
+"jumps": ""
+},
+{
+"value": 557,
+"name": "COUNT_ITEM_OWNED",
+"grammar": "L v v v",
+"handler": "OpCountItemOwned (src/Script/scriptactor.c:3327)",
+"jumps": ""
+},
+{
+"value": 558,
+"name": "ENABLE_CHOICE_CANCEL",
+"grammar": "",
+"handler": "SetWindowOption(MOUSE_CANCEL_ACCEPT) (src/Script/scriptvars.c:767)",
+"jumps": ""
+},
+{
+"value": 559,
+"name": "DISABLE_CHOICE_CANCEL",
+"grammar": "",
+"handler": "SetWindowOption(MOUSE_CANCEL_IGNORE) (src/Script/scriptvars.c:767)",
+"jumps": ""
+},
+{
+"value": 560,
+"name": "CALL_SUB_SCENE",
+"grammar": "",
+"handler": "OpCallSubScene (src/Script/scriptactor.c:1948)",
+"jumps": ""
+},
+{
+"value": 561,
+"name": "GET_ACTOR_MOON_VALUE",
+"grammar": "L",
+"handler": "OpGetActorMoonValue (src/Script/scriptactor.c:2361)",
+"jumps": ""
+},
+{
+"value": 562,
+"name": "STORE_ACTOR_DISTANCE",
+"grammar": "L",
+"handler": "OpStoreActorDistance (src/Script/scriptactor.c:210)",
+"jumps": ""
+},
+{
+"value": 563,
+"name": "PLACE_SCRIPT_ACTOR",
+"grammar": "",
+"handler": "PlaceScriptActor (src/Script/scriptactor.c:218)",
+"jumps": ""
+},
+{
+"value": 564,
+"name": "RETIRE_SCRIPT_ACTOR",
+"grammar": "",
+"handler": "RetireScriptActor (src/Script/scriptactor.c:191)",
+"jumps": ""
+},
+{
+"value": 566,
+"name": "IGNORE_TWO_WORDS",
+"grammar": "w w",
+"handler": "inline (src/Script/scriptvm.c:989)",
+"jumps": ""
+},
+{
+"value": 570,
+"name": "SET_OBJECT_FIELD",
+"grammar": "o b v",
+"handler": "OpSetObjectField (src/Script/scriptactor.c:3067)",
+"jumps": ""
+},
+{
+"value": 571,
+"name": "IGNORE_WORD_BYTE_WORD",
+"grammar": "w b w",
+"handler": "inline (src/Script/scriptvm.c:996)",
+"jumps": ""
+},
+{
+"value": 572,
+"name": "SQRT_LONG_VAR_EXPLICIT",
+"grammar": "L v",
+"handler": "OpSqrtLongVar(LONG_OPERAND_EXPLICIT) (src/Script/scriptactor.c:624) -> ReadLongOperand (src/Script/scriptactor.c:538)",
+"jumps": ""
+},
+{
+"value": 573,
+"name": "SQRT_LONG_VAR_IN_PLACE",
+"grammar": "L",
+"handler": "OpSqrtLongVar(LONG_OPERAND_IN_PLACE) (src/Script/scriptactor.c:624) -> ReadLongOperand (src/Script/scriptactor.c:538)",
+"jumps": ""
+},
+{
+"value": 574,
+"name": "PRINT_ROSTER_NAME",
+"grammar": "v",
+"handler": "OpPrintRosterName (src/Script/scriptvars.c:1415)",
+"jumps": ""
+},
+{
+"value": 576,
+"name": "INCREASE_HP_ALIAS",
+"grammar": "o v",
+"handler": "OpChangeHp(SCRIPT_DELTA_ADD) (src/Script/scriptactor.c:1157)",
+"jumps": ""
+},
+{
+"value": 577,
+"name": "INCREASE_MP_ALIAS",
+"grammar": "o v",
+"handler": "OpChangeMp(SCRIPT_DELTA_ADD) (src/Script/scriptactor.c:1163)",
+"jumps": ""
+},
+{
+"value": 578,
+"name": "CLEAR_OBJECT_CONDITION_ALIAS",
+"grammar": "o v",
+"handler": "OpClearObjectCondition (src/Script/scriptactor.c:3416)",
+"jumps": ""
+},
+{
+"value": 579,
+"name": "GET_SELECTED_OBJECT_ID",
+"grammar": "L",
+"handler": "OpGetSelectedObjectId (src/Script/scriptvars.c:848)",
+"jumps": ""
+},
+{
+"value": 580,
+"name": "NEVER_JUMP_0",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 581,
+"name": "NEVER_JUMP_1",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 582,
+"name": "NEVER_JUMP_2",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 583,
+"name": "NEVER_JUMP_3",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 584,
+"name": "NEVER_JUMP_4",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 585,
+"name": "NEVER_JUMP_5",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 586,
+"name": "NEVER_JUMP_6",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 587,
+"name": "NEVER_JUMP_7",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 588,
+"name": "NEVER_JUMP_8",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 589,
+"name": "NEVER_JUMP_9",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 590,
+"name": "NEVER_JUMP_10",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 591,
+"name": "NEVER_JUMP_11",
+"grammar": "j",
+"handler": "inline (src/Script/scriptvm.c:1025): ReadBranchTarget + ScriptJumpUnless(target, true)",
+"jumps": "j operand (u16 relative to pc after it), but never taken (condition constant true): pure fall-through"
+},
+{
+"value": 592,
+"name": "JUMP_UNLESS_ROSTER_HAS_NO_DEMONS_NORMAL",
+"grammar": "j",
+"handler": "OpJumpUnlessRosterHasNoDemons (src/Script/scriptactor.c:1622)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 593,
+"name": "JUMP_UNLESS_ROSTER_HAS_NO_DEMONS_INVERTED",
+"grammar": "j",
+"handler": "OpJumpUnlessRosterHasNoDemons (src/Script/scriptactor.c:1622)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 604,
+"name": "IF_OBJECT_IS_ALLY_NORMAL",
+"grammar": "j o",
+"handler": "OpIfObjectIsAlly (src/Script/scriptactor.c:2311)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 605,
+"name": "IF_OBJECT_IS_ALLY_INVERTED",
+"grammar": "j o",
+"handler": "OpIfObjectIsAlly (src/Script/scriptactor.c:2311)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 606,
+"name": "IF_STATUS_POSITIVE_NORMAL",
+"grammar": "j",
+"handler": "OpIfStatusPositive (src/Script/scriptfield.c:69)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 607,
+"name": "IF_STATUS_POSITIVE_INVERTED",
+"grammar": "j",
+"handler": "OpIfStatusPositive (src/Script/scriptfield.c:69)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 610,
+"name": "RECOVER_ROSTER_HP",
+"grammar": "v v",
+"handler": "OpRecoverRosterPool(POOL_MASK_HP) (src/Script/scriptactor.c:3587)",
+"jumps": ""
+},
+{
+"value": 611,
+"name": "RECOVER_ROSTER_MP",
+"grammar": "v v",
+"handler": "OpRecoverRosterPool(POOL_MASK_MP) (src/Script/scriptactor.c:3587)",
+"jumps": ""
+},
+{
+"value": 612,
+"name": "CURE_ROSTER_CONDITION",
+"grammar": "v v",
+"handler": "OpCureRosterCondition (src/Script/scriptactor.c:3614)",
+"jumps": ""
+},
+{
+"value": 613,
+"name": "MASK_ROSTER_BY_KIND",
+"grammar": "L v v",
+"handler": "OpMaskRosterByKind (src/Script/scriptactor.c:3572)",
+"jumps": ""
+},
+{
+"value": 614,
+"name": "SHOW_BACKGROUND",
+"grammar": "v v v v",
+"handler": "OpShowBackground (src/Script/scriptvars.c:1834)",
+"jumps": ""
+},
+{
+"value": 615,
+"name": "RESTORE_BACKGROUND",
+"grammar": "",
+"handler": "OpRestoreBackground (src/Script/scriptvars.c:1853)",
+"jumps": ""
+},
+{
+"value": 616,
+"name": "OPEN_SCRIPT_PANEL",
+"grammar": "v v v v",
+"handler": "OpOpenScriptPanel (src/Script/scripttext.c:140)",
+"jumps": ""
+},
+{
+"value": 617,
+"name": "CLOSE_LAST_SCRIPT_PANEL",
+"grammar": "",
+"handler": "CloseLastScriptPanel (src/Script/scripttext.c:71)",
+"jumps": ""
+},
+{
+"value": 618,
+"name": "CLOSE_ALL_SCRIPT_PANELS",
+"grammar": "",
+"handler": "CloseAllScriptPanels (src/Script/scripttext.c:155)",
+"jumps": ""
+},
+{
+"value": 619,
+"name": "SET_PANEL_ENTRY_JUMP",
+"grammar": "v w",
+"handler": "OpSetPanelEntryJump (src/Script/scripttext.c:159)",
+"jumps": "w is NOT a code jump: it is a ScriptPanelJump (file, entry) pair stored for a later CallScript(file, entry) when the panel row is clicked (PollScriptPanels, src/Script/scripttext.c:218); 0xFFFF = none"
+},
+{
+"value": 620,
+"name": "DRAW_SCRIPT_PANELS",
+"grammar": "",
+"handler": "DrawScriptPanels (src/Script/scripttext.c:168)",
+"jumps": ""
+},
+{
+"value": 621,
+"name": "SKIP_PANEL_OPERANDS",
+"grammar": "v v",
+"handler": "OpSkipPanelOperands (src/Script/scripttext.c:175)",
+"jumps": ""
+},
+{
+"value": 622,
+"name": "SET_PANEL_ENTRY_VALUE",
+"grammar": "v v",
+"handler": "OpSetPanelEntryValue (src/Script/scripttext.c:189)",
+"jumps": ""
+},
+{
+"value": 623,
+"name": "PUSH_GAME_STATE",
+"grammar": "b",
+"handler": "OpPushGameState (src/Script/scriptvars.c:1725)",
+"jumps": ""
+},
+{
+"value": 624,
+"name": "LOAD_RECORD",
+"grammar": "v v",
+"handler": "OpLoadRecord (src/Script/scriptactor.c:911)",
+"jumps": ""
+},
+{
+"value": 625,
+"name": "OPEN_ITEM_LIST_WINDOW",
+"grammar": "v v",
+"handler": "OpOpenItemListWindow (src/Script/scriptactor.c:1789)",
+"jumps": ""
+},
+{
+"value": 626,
+"name": "CLOSE_ITEM_LIST_WINDOW",
+"grammar": "",
+"handler": "OpCloseItemListWindow (src/Script/scriptactor.c:1802)",
+"jumps": ""
+},
+{
+"value": 627,
+"name": "CLOSE_SCRIPT_PANEL",
+"grammar": "v",
+"handler": "OpCloseScriptPanel (src/Script/scripttext.c:151)",
+"jumps": ""
+},
+{
+"value": 628,
+"name": "REDRAW_ITEM_LIST_TOTAL",
+"grammar": "",
+"handler": "OpRedrawItemListTotal (src/Script/scriptactor.c:1807)",
+"jumps": ""
+},
+{
+"value": 629,
+"name": "IF_POOL_HAS_ITEMS_NORMAL",
+"grammar": "j",
+"handler": "OpIfPoolHasItems (src/Script/scriptactor.c:1811)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 630,
+"name": "IF_POOL_HAS_ITEMS_INVERTED",
+"grammar": "j",
+"handler": "OpIfPoolHasItems (src/Script/scriptactor.c:1811)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 631,
+"name": "IF_BAG_HAS_ENTRIES_NORMAL",
+"grammar": "j",
+"handler": "OpIfBagHasEntries (src/Script/scriptactor.c:1821)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 632,
+"name": "IF_BAG_HAS_ENTRIES_INVERTED",
+"grammar": "j",
+"handler": "OpIfBagHasEntries (src/Script/scriptactor.c:1821)",
+"jumps": "first operand j (ReadBranchTarget -> ReadJumpTarget: u16 offset relative to pc after it); jump taken when the test fails (ScriptJumpUnless)"
+},
+{
+"value": 633,
+"name": "FUSION_MENU_PAIR_FIRST",
+"grammar": "L",
+"handler": "OpOpenFusionScreen(FUSION_MENU_PAIR_FIRST) (src/Script/scriptactor.c:1964) -> PushFusionMenu (src/Game/fusion.c:2283)",
+"jumps": ""
+},
+{
+"value": 634,
+"name": "FUSION_MENU_PAIR_SECOND",
+"grammar": "L",
+"handler": "OpOpenFusionScreen (src/Script/scriptactor.c:1964)",
+"jumps": ""
+},
+{
+"value": 635,
+"name": "FUSION_MENU_TRIPLE_THIRD",
+"grammar": "L",
+"handler": "OpOpenFusionScreen (src/Script/scriptactor.c:1964)",
+"jumps": ""
+},
+{
+"value": 636,
+"name": "FUSION_MENU_TRIPLE_FIRST",
+"grammar": "L",
+"handler": "OpOpenFusionScreen (src/Script/scriptactor.c:1964)",
+"jumps": ""
+},
+{
+"value": 637,
+"name": "FUSION_MENU_TRIPLE_SECOND",
+"grammar": "L",
+"handler": "OpOpenFusionScreen (src/Script/scriptactor.c:1964)",
+"jumps": ""
+},
+{
+"value": 638,
+"name": "RUN_FUSION_PAIR",
+"grammar": "",
+"handler": "OpRunFusion(false) (src/Script/scriptactor.c:1968)",
+"jumps": ""
+},
+{
+"value": 639,
+"name": "RUN_FUSION_TRIPLE",
+"grammar": "",
+"handler": "OpRunFusion(true) (src/Script/scriptactor.c:1968)",
+"jumps": ""
+},
+{
+"value": 640,
+"name": "END_FUSION",
+"grammar": "",
+"handler": "OpEndFusion (src/Script/scriptactor.c:1977)",
+"jumps": ""
+},
+{
+"value": 641,
+"name": "FUSION_MENU_PAIR_COMMIT",
+"grammar": "L",
+"handler": "OpOpenFusionScreen (src/Script/scriptactor.c:1964)",
+"jumps": ""
+},
+{
+"value": 642,
+"name": "FUSION_MENU_TRIPLE_COMMIT",
+"grammar": "L",
+"handler": "OpOpenFusionScreen (src/Script/scriptactor.c:1964)",
+"jumps": ""
+},
+{
+"value": 643,
+"name": "OPEN_STATUS",
+"grammar": "",
+"handler": "PushGameState(GAME_STATE_STATUS) (src/Game/statestack.c:351)",
+"jumps": ""
+},
+{
+"value": 645,
+"name": "IGNORE_VALUE",
+"grammar": "v",
+"handler": "ReadScriptValue inline (src/Script/scriptvm.c:1154)",
+"jumps": ""
+},
+{
+"value": 646,
+"name": "IGNORE_VALUE_ALIAS_1",
+"grammar": "v",
+"handler": "ReadScriptValue inline (src/Script/scriptvm.c:1154)",
+"jumps": ""
+},
+{
+"value": 647,
+"name": "IGNORE_VALUE_ALIAS_2",
+"grammar": "v",
+"handler": "ReadScriptValue inline (src/Script/scriptvm.c:1154)",
+"jumps": ""
+},
+{
+"value": 649,
+"name": "SET_SCENE_RENDER_MODE",
+"grammar": "",
+"handler": "SetSceneRenderMode (src/Game/gamemain.cpp:627)",
+"jumps": ""
+},
+{
+"value": 650,
+"name": "SET_BLANK_RENDER_MODE",
+"grammar": "",
+"handler": "SetBlankRenderMode (src/Game/gamemain.cpp:675)",
+"jumps": ""
+},
+{
+"value": 652,
+"name": "SET_BLANK_RENDER_MODE_ALIAS",
+"grammar": "",
+"handler": "SetBlankRenderMode (src/Game/gamemain.cpp:675)",
+"jumps": ""
+},
+{
+"value": 660,
+"name": "JUMP_IF",
+"grammar": "j",
+"handler": "OpJumpIf(true) (src/Script/scriptactor.c:1981)",
+"jumps": "j: ALWAYS taken (cond=true makes ScriptJumpUnless(target,false)), i.e. an unconditional jump with no fall-through"
+},
+{
+"value": 661,
+"name": "SKIP_JUMP_TARGET",
+"grammar": "j",
+"handler": "OpSkipJumpTarget(1) (src/Script/scriptactor.c:1990)",
+"jumps": "j: NEVER taken (ScriptJumpUnless(target,true)); always falls through"
+},
+{
+"value": 662,
+"name": "JUMP_UNLESS_AT_MOST_ONE_DEMON",
+"grammar": "j",
+"handler": "OpIfDemonCount(INVERTED,1) (src/Script/scriptactor.c:1995)",
+"jumps": "j: conditional jump"
+},
+{
+"value": 663,
+"name": "JUMP_UNLESS_AT_MOST_TWO_DEMONS",
+"grammar": "j",
+"handler": "OpIfDemonCount(INVERTED,2) (src/Script/scriptactor.c:1995)",
+"jumps": "j: conditional jump"
+},
+{
+"value": 664,
+"name": "CREATE_SCRIPT_MENU",
+"grammar": "L v v v v b b v v v v v",
+"handler": "OpCreateScriptMenu (src/Script/scripttext.c:252)",
+"jumps": "b b = script file, entry of the menu handler (CallScript later from RunScriptMenuHandler, not now)"
+},
+{
+"value": 665,
+"name": "RUN_SCRIPT_MENU",
+"grammar": "v L",
+"handler": "OpRunScriptMenu (src/Script/scripttext.c:297)",
+"jumps": ""
+},
+{
+"value": 666,
+"name": "DESTROY_SCRIPT_MENU",
+"grammar": "L",
+"handler": "OpDestroyScriptMenu (src/Script/scripttext.c:303)",
+"jumps": ""
+},
+{
+"value": 667,
+"name": "ADD_MENU_LINE",
+"grammar": "v v v v",
+"handler": "OpAddMenuLine (src/Script/scripttext.c:308)",
+"jumps": ""
+},
+{
+"value": 668,
+"name": "CLEAR_TEXT_BUFFERS",
+"grammar": "",
+"handler": "ClearTextBuffers (src/Script/scripttext.c:372)",
+"jumps": ""
+},
+{
+"value": 669,
+"name": "FORMAT_NUMBER",
+"grammar": "v v v v v",
+"handler": "OpFormatNumber (src/Script/scripttext.c:393)",
+"jumps": ""
+},
+{
+"value": 670,
+"name": "FORMAT_CAPTURED_TEXT",
+"grammar": "v v v v",
+"handler": "OpFormatCapturedText (src/Script/scripttext.c:407)",
+"jumps": ""
+},
+{
+"value": 671,
+"name": "RETURN_FROM_CALL",
+"grammar": "",
+"handler": "ReturnFromCall (src/Script/scriptactor.c:898), falls through to return SCRIPT_END",
+"jumps": ""
+},
+{
+"value": 672,
+"name": "GET_MENU_TAG",
+"grammar": "v L",
+"handler": "OpGetMenuTag (src/Script/scripttext.c:316)",
+"jumps": ""
+},
+{
+"value": 673,
+"name": "ALLOC_LONG_ARRAY",
+"grammar": "L v",
+"handler": "OpAllocLongArray (src/Script/scripttext.c:424)",
+"jumps": ""
+},
+{
+"value": 674,
+"name": "FREE_LONG_ARRAY",
+"grammar": "L",
+"handler": "OpFreeLongArray (src/Script/scripttext.c:430)",
+"jumps": ""
+},
+{
+"value": 675,
+"name": "GET_LONG_ARRAY_ITEM",
+"grammar": "L v L",
+"handler": "OpGetLongArrayItem (src/Script/scripttext.c:438)",
+"jumps": ""
+},
+{
+"value": 676,
+"name": "SET_LONG_ARRAY_ITEM",
+"grammar": "L v v",
+"handler": "OpSetLongArrayItem (src/Script/scripttext.c:445)",
+"jumps": ""
+},
+{
+"value": 677,
+"name": "CONVERT_CHARACTER_REF",
+"grammar": "L v",
+"handler": "OpConvertCharacterRef (src/Script/scriptctx.c:76)",
+"jumps": ""
+},
+{
+"value": 678,
+"name": "SELECT_PARTY_SLOT",
+"grammar": "L v",
+"handler": "OpSelectPartySlot (src/Script/scriptactor.c:2279)",
+"jumps": ""
+},
+{
+"value": 679,
+"name": "END_PARTY_SLOT_SELECT",
+"grammar": "",
+"handler": "OpEndPartySlotSelect (src/Script/scriptactor.c:2285)",
+"jumps": ""
+},
+{
+"value": 680,
+"name": "JUMP_UNLESS_FLAG_SET",
+"grammar": "j b b",
+"handler": "OpJumpUnlessFlagSet (src/Script/scriptactor.c:1289)",
+"jumps": "j: conditional jump (first operand)"
+},
+{
+"value": 681,
+"name": "LOAD_DATA_FILE",
+"grammar": "L v v v v",
+"handler": "OpLoadDataFile (src/Script/scripttext.c:452)",
+"jumps": ""
+},
+{
+"value": 682,
+"name": "FREE_DATA_FILE",
+"grammar": "L",
+"handler": "OpFreeDataFile (src/Script/scripttext.c:472)",
+"jumps": ""
+},
+{
+"value": 683,
+"name": "READ_RECORD_INT",
+"grammar": "L v v v L",
+"handler": "OpReadRecordInt (src/Script/scripttext.c:499)",
+"jumps": ""
+},
+{
+"value": 684,
+"name": "READ_DATA_INT",
+"grammar": "L v v L",
+"handler": "OpReadDataInt (src/Script/scripttext.c:518)",
+"jumps": ""
+},
+{
+"value": 685,
+"name": "SAVE_SCENE_CELL",
+"grammar": "L",
+"handler": "OpSaveSceneCell (src/Script/scripttext.c:535)",
+"jumps": ""
+},
+{
+"value": 686,
+"name": "MODIFY_EVENT_FLAG_BY_VALUE",
+"grammar": "v v",
+"handler": "OpModifyEventFlagByValue (src/Script/eventflags.c:156)",
+"jumps": ""
+},
+{
+"value": 687,
+"name": "TEST_EVENT_FLAG_BY_VALUE",
+"grammar": "v L",
+"handler": "OpTestEventFlagByValue (src/Script/eventflags.c:164)",
+"jumps": ""
+},
+{
+"value": 688,
+"name": "SWITCH_ON_VALUE_JUMP",
+"grammar": "v S",
+"handler": "OpSwitchOnValue(SCRIPT_BRANCH_JUMP) -> SwitchOnValue(value, 0, exactMatch=true) (src/Script/scriptswitch.c:106, :12, ReadScriptSwitch :29)",
+"jumps": "S entries: local flag != 0 -> j (ScriptJump, no frame); flag == 0 -> b b file,entry = GotoScript (leaves entry)"
+},
+{
+"value": 689,
+"name": "SWITCH_ON_VALUE_CALL",
+"grammar": "v S",
+"handler": "OpSwitchOnValue(SCRIPT_BRANCH_CALL) -> SwitchOnValue(value, 1, exactMatch=true) (src/Script/scriptswitch.c:106)",
+"jumps": "S entries: flag != 0 -> j local call (PushCallFrame then ScriptJump; returns to after the table); flag == 0 -> b b file,entry = CallScript (returns to after the table)"
+},
+{
+"value": 690,
+"name": "GET_PLAYER_LOCATION",
+"grammar": "L L L L L",
+"handler": "OpGetPlayerLocation (src/Script/scriptactor.c:2077)",
+"jumps": ""
+},
+{
+"value": 691,
+"name": "SET_PLAYER_POSITION",
+"grammar": "v v v",
+"handler": "OpSetPlayerPosition (src/Script/scriptactor.c:2090)",
+"jumps": ""
+},
+{
+"value": 692,
+"name": "GET_HOVERED_OBJECT_ID",
+"grammar": "L",
+"handler": "OpGetHoveredObjectId (src/Script/scriptvars.c:853)",
+"jumps": ""
+},
+{
+"value": 694,
+"name": "SET_MENU_LINE_COLOR",
+"grammar": "v v v",
+"handler": "OpSetMenuLineColor (src/Script/scripttext.c:322)",
+"jumps": ""
+},
+{
+"value": 695,
+"name": "CLEAR_MENU_HIGHLIGHT",
+"grammar": "v",
+"handler": "OpClearMenuHighlight (src/Script/scripttext.c:333)",
+"jumps": ""
+},
+{
+"value": 696,
+"name": "GET_MENU_CURSOR",
+"grammar": "v L",
+"handler": "OpGetMenuCursor (src/Script/scripttext.c:337)",
+"jumps": ""
+},
+{
+"value": 697,
+"name": "IF_MEMBER_HAS_CONDITION",
+"grammar": "j v v v",
+"handler": "OpIfMemberHasCondition (src/Script/scriptactor.c:3381)",
+"jumps": "j: conditional jump (first operand)"
+},
+{
+"value": 698,
+"name": "REFRESH_FIELD_SCREEN",
+"grammar": "v",
+"handler": "OpRefreshFieldScreen (src/Script/scriptvars.c:641)",
+"jumps": ""
+},
+{
+"value": 699,
+"name": "FADE_OUT_AND_CLEAR",
+"grammar": "v v",
+"handler": "OpFadeOutAndClear (src/Script/scriptvars.c:654)",
+"jumps": ""
+},
+{
+"value": 700,
+"name": "RESET_MASK",
+"grammar": "v",
+"handler": "OpResetMask (src/Script/scriptvars.c:666)",
+"jumps": ""
+},
+{
+"value": 701,
+"name": "DRAW_IMAGE",
+"grammar": "v v v v v v",
+"handler": "OpDrawImage (src/Script/scriptvars.c:670)",
+"jumps": ""
+},
+{
+"value": 702,
+"name": "ENTER_FIELD_MAP",
+"grammar": "M",
+"handler": "OpEnterFieldMap (src/Script/scriptfield.c:16)",
+"jumps": ""
+},
+{
+"value": 703,
+"name": "ADVANCE_CLOCK",
+"grammar": "v",
+"handler": "OpAdvanceClock (src/Script/scriptactor.c:2367)",
+"jumps": ""
+},
+{
+"value": 704,
+"name": "GET_TICKS_UNTIL_MOON_PHASE",
+"grammar": "v L",
+"handler": "OpGetTicksUntilMoonPhase (src/Script/scriptactor.c:2371)",
+"jumps": ""
+},
+{
+"value": 705,
+"name": "GET_DAY_COUNT",
+"grammar": "L",
+"handler": "OpGetDayCount (src/Script/scriptactor.c:2377)",
+"jumps": ""
+},
+{
+"value": 706,
+"name": "GET_TIME_OF_DAY",
+"grammar": "L",
+"handler": "OpGetTimeOfDay (src/Script/scriptactor.c:2382)",
+"jumps": ""
+},
+{
+"value": 707,
+"name": "MOD_LONG_VAR_EXPLICIT",
+"grammar": "L v v",
+"handler": "OpModLongVar(LONG_OPERAND_EXPLICIT) -> LoadLongOperands (src/Script/scriptactor.c:630, :545)",
+"jumps": ""
+},
+{
+"value": 708,
+"name": "MOD_LONG_VAR_IN_PLACE",
+"grammar": "L v",
+"handler": "OpModLongVar(LONG_OPERAND_IN_PLACE) -> LoadLongOperands (src/Script/scriptactor.c:630, :545)",
+"jumps": ""
+},
+{
+"value": 709,
+"name": "SET_OBJECT_PRESENCE",
+"grammar": "v v",
+"handler": "OpSetObjectPresence (src/Script/scriptactor.c:442)",
+"jumps": ""
+},
+{
+"value": 710,
+"name": "SAVE_DATA_COMMAND",
+"grammar": "v v L v",
+"handler": "OpSaveDataCommand (src/Script/scriptop.c:20)",
+"jumps": ""
+},
+{
+"value": 711,
+"name": "FILL_SCREEN_CELLS",
+"grammar": "v v v",
+"handler": "OpFillScreenCells (src/Script/scriptvars.c:683)",
+"jumps": ""
+},
+{
+"value": 712,
+"name": "MASK_SCREEN_CELLS",
+"grammar": "v v",
+"handler": "OpMaskScreenCells (src/Script/scriptvars.c:705)",
+"jumps": ""
+},
+{
+"value": 713,
+"name": "ENABLE_BACKGROUND",
+"grammar": "",
+"handler": "OpEnableBackground (src/Script/scriptvars.c:729)",
+"jumps": ""
+},
+{
+"value": 714,
+"name": "SKIP_VALUE_AND_VAR",
+"grammar": "v L",
+"handler": "OpSkipValueAndVar (src/Script/scriptvars.c:734)",
+"jumps": ""
+},
+{
+"value": 715,
+"name": "SET_MESSAGE_HOOK",
+"grammar": "b b",
+"handler": "OpSetMessageHook (src/Script/scriptvars.c:1229)",
+"jumps": "b b = script file, entry run later as the message hook (0xFF 0xFF disables); not entered now"
+},
+{
+"value": 716,
+"name": "GET_ITEM_PRICE",
+"grammar": "v L",
+"handler": "OpGetItemPrice (src/Script/scriptactor.c:1831)",
+"jumps": ""
+},
+{
+"value": 717,
+"name": "STEP_LIST_MENU",
+"grammar": "v L L",
+"handler": "OpStepListMenu (src/Script/scripttext.c:636)",
+"jumps": ""
+},
+{
+"value": 718,
+"name": "IF_BATTLE_RESULT",
+"grammar": "j v",
+"handler": "OpIfBattleResult (src/Script/scriptfield.c:49)",
+"jumps": "j: conditional jump (first operand)"
+},
+{
+"value": 719,
+"name": "IF_EVENT_OBJECT_IS",
+"grammar": "j v",
+"handler": "OpIfEventObjectIs (src/Script/scriptfield.c:37)",
+"jumps": "j: conditional jump (first operand)"
+},
+{
+"value": 720,
+"name": "COUNT_OBJECTS_AT",
+"grammar": "L o v",
+"handler": "OpCountObjectsAt (src/Script/scriptfield.c:59)",
+"jumps": ""
+},
+{
+"value": 721,
+"name": "BOOST_POOL",
+"grammar": "o v v v",
+"handler": "OpBoostPool (src/Script/scriptactor.c:1175)",
+"jumps": ""
+},
+{
+"value": 722,
+"name": "DISMISS_TALK_TARGET",
+"grammar": "",
+"handler": "DismissTalkTarget (src/Script/scriptactor.c:447)",
+"jumps": ""
+},
+{
+"value": 723,
+"name": "GET_COMBATANT_ID",
+"grammar": "L o",
+"handler": "OpGetCombatantId (src/Script/scriptactor.c:2297)",
+"jumps": ""
+},
+{
+"value": 724,
+"name": "CAPTURE_DATA_STRING",
+"grammar": "L v",
+"handler": "OpCaptureDataString (src/Script/scripttext.c:542)",
+"jumps": ""
+},
+{
+"value": 725,
+"name": "CAPTURE_RECORD_STRING",
+"grammar": "L v v",
+"handler": "OpCaptureRecordString (src/Script/scripttext.c:548)",
+"jumps": ""
+},
+{
+"value": 726,
+"name": "REQUEST_QUIT",
+"grammar": "",
+"handler": "RequestQuit (src/Script/scriptactor.c:1153)",
+"jumps": ""
+},
+{
+"value": 727,
+"name": "COUNT_ACTIVE_PARTY",
+"grammar": "L v",
+"handler": "OpCountActiveParty (src/Script/scriptactor.c:2290)",
+"jumps": ""
+},
+{
+"value": 728,
+"name": "PEEK_POKE_SCRATCH",
+"grammar": "v v v L v",
+"handler": "OpPeekPokeScratch (src/Script/scriptvars.c:1557)",
+"jumps": ""
+},
+{
+"value": 729,
+"name": "POLL_MOUSE_CLICK",
+"grammar": "L L L v v v",
+"handler": "OpPollMouseClick (src/Script/scriptvars.c:739)",
+"jumps": ""
+},
+{
+"value": 730,
+"name": "REDRAW_SCRIPT_MENU",
+"grammar": "v",
+"handler": "OpRedrawScriptMenu (src/Script/scripttext.c:343)",
+"jumps": ""
+},
+{
+"value": 731,
+"name": "SHOW_PICTURE",
+"grammar": "v v v v",
+"handler": "OpShowPicture (src/Script/scriptvars.c:1858)",
+"jumps": ""
+},
+{
+"value": 732,
+"name": "SAVE_RESTORE_SCREEN",
+"grammar": "L v v v v v",
+"handler": "OpSaveRestoreScreen (src/Script/scriptvars.c:1899)",
+"jumps": ""
+},
+{
+"value": 733,
+"name": "REBALANCE_MEMBER_STATS",
+"grammar": "v",
+"handler": "OpRebalanceMemberStats (src/Script/scriptactor.c:2332)",
+"jumps": ""
+},
+{
+"value": 734,
+"name": "STORE_SCRIPT_VAR",
+"grammar": "v v",
+"handler": "OpStoreScriptVar (src/Script/eventflags.c:172)",
+"jumps": ""
+},
+{
+"value": 735,
+"name": "LOAD_SCRIPT_VAR",
+"grammar": "v L",
+"handler": "OpLoadScriptVar (src/Script/eventflags.c:178)",
+"jumps": ""
+},
+{
+"value": 736,
+"name": "ADD_ROUTE_POINT",
+"grammar": "v v v",
+"handler": "OpAddRoutePoint (src/Script/scriptactor.c:2062)",
+"jumps": ""
+},
+{
+"value": 737,
+"name": "IF_IN_BATTLE",
+"grammar": "j v",
+"handler": "OpIfInBattle (src/Script/scriptfield.c:80)",
+"jumps": "j: conditional jump (first operand)"
+},
+{
+"value": 738,
+"name": "SET_LAST_PANEL_FLAG",
+"grammar": "v",
+"handler": "OpSetLastPanelFlag (src/Script/scripttext.c:243)",
+"jumps": ""
+},
+{
+"value": 739,
+"name": "GET_FUSION_RESULT",
+"grammar": "L",
+"handler": "OpGetFusionResult (src/Script/scriptactor.c:2006)",
+"jumps": ""
+},
+{
+"value": 740,
+"name": "CLEAR_CAPTURED_TEXT",
+"grammar": "",
+"handler": "ClearCapturedText (src/Script/scripttext.c:377)",
+"jumps": ""
+},
+{
+"value": 741,
+"name": "LEVEL_UP_MEMBER",
+"grammar": "v v",
+"handler": "OpLevelUpMember (src/Script/scriptactor.c:3491)",
+"jumps": ""
+},
+{
+"value": 742,
+"name": "STASH_ITEM_LISTS",
+"grammar": "v v",
+"handler": "OpStashItemLists (src/Script/scriptactor.c:1837)",
+"jumps": ""
+},
+{
+"value": 743,
+"name": "GET_BATTLE_OUTCOME",
+"grammar": "L",
+"handler": "OpGetBattleOutcome (src/Script/scriptfield.c:92)",
+"jumps": ""
+},
+{
+"value": 744,
+"name": "START_COUNTDOWN",
+"grammar": "v b b",
+"handler": "OpStartCountdown (src/Script/scriptvars.c:1487)",
+"jumps": "b b = script file, entry pushed later as a field text scene when the countdown fires; not entered now"
+},
+{
+"value": 745,
+"name": "CALL_TEXT_SCRIPT",
+"grammar": "v",
+"handler": "OpCallTextScript -> CallTextScript (src/Script/scripttext.c:556, scriptvars.c:1394)",
+"jumps": ""
+},
+{
+"value": 746,
+"name": "SHOW_EVENT_PICTURE",
+"grammar": "v v v v v",
+"handler": "OpShowEventPicture (src/Script/scriptvars.c:1874)",
+"jumps": ""
+},
+{
+"value": 747,
+"name": "SET_FIELD_OPTION",
+"grammar": "v",
+"handler": "OpSetFieldOption (src/Script/scriptfield.c:97)",
+"jumps": ""
+},
+{
+"value": 748,
+"name": "SET_FIELD_PARAMS",
+"grammar": "v v v",
+"handler": "OpSetFieldParams (src/Script/scriptfield.c:101)",
+"jumps": ""
+},
+{
+"value": 749,
+"name": "SET_MENU_CHARACTER",
+"grammar": "v",
+"handler": "OpSetMenuCharacter (src/Script/scripttext.c:655)",
+"jumps": ""
+},
+{
+"value": 750,
+"name": "SET_MENU_SCROLL",
+"grammar": "v v v",
+"handler": "OpSetMenuScroll (src/Script/scripttext.c:348)",
+"jumps": ""
+},
+{
+"value": 751,
+"name": "PLAY_ANIMATION",
+"grammar": "v v v",
+"handler": "OpPlayAnimation (src/Script/scriptvars.c:752)",
+"jumps": ""
+},
+{
+"value": 752,
+"name": "ADJUST_ITEM_COUNT",
+"grammar": "v v L",
+"handler": "OpAdjustItemCount (src/Script/scriptactor.c:1852)",
+"jumps": ""
+},
+{
+"value": 753,
+"name": "LIST_BAG_BY_CATEGORY",
+"grammar": "L L v v",
+"handler": "OpListBagByCategory (src/Script/scriptactor.c:1870)",
+"jumps": ""
+},
+{
+"value": 754,
+"name": "GET_BAG_ENTRY",
+"grammar": "v L",
+"handler": "OpGetBagEntry (src/Script/scriptactor.c:1914)",
+"jumps": ""
+},
+{
+"value": 755,
+"name": "CLEAR_BAG_ENTRY",
+"grammar": "v",
+"handler": "OpClearBagEntry (src/Script/scriptactor.c:1920)",
+"jumps": ""
+},
+{
+"value": 756,
+"name": "TAKE_DROP_SLOT",
+"grammar": "v L L",
+"handler": "OpTakeDropSlot (src/Script/scriptactor.c:1928)",
+"jumps": ""
+},
+{
+"value": 757,
+"name": "MODIFY_EVENT_FLAG",
+"grammar": "o b b v",
+"handler": "OpModifyEventFlag (src/Script/eventflags.c:184)",
+"jumps": ""
+},
+{
+"value": 758,
+"name": "TEST_EVENT_FLAG",
+"grammar": "o b b L",
+"handler": "OpTestEventFlag (src/Script/eventflags.c:198)",
+"jumps": ""
+},
+{
+"value": 759,
+"name": "STACK_MESSAGE_WINDOW",
+"grammar": "v",
+"handler": "OpStackMessageWindow (src/Script/scripttext.c:600)",
+"jumps": ""
+},
+{
+"value": 760,
+"name": "JUMP_UNLESS_PLAYER_IN_LINE_NORMAL",
+"grammar": "j",
+"handler": "OpJumpUnlessPlayerInLine(NORMAL) (src/Script/scriptactor.c:508)",
+"jumps": "j: conditional jump"
+},
+{
+"value": 761,
+"name": "JUMP_UNLESS_PLAYER_IN_LINE_INVERTED",
+"grammar": "j",
+"handler": "OpJumpUnlessPlayerInLine(INVERTED) (src/Script/scriptactor.c:508)",
+"jumps": "j: conditional jump"
+},
+{
+"value": 762,
+"name": "SCREEN_TRANSITION",
+"grammar": "v",
+"handler": "OpScreenTransition (src/Script/scriptactor.c:2130)",
+"jumps": ""
+},
+{
+"value": 763,
+"name": "SWAP_SCREEN_STATE",
+"grammar": "v L",
+"handler": "OpSwapScreenState (src/Script/scriptvars.c:759)",
+"jumps": ""
+},
+{
+"value": 764,
+"name": "COPY_ITEM_RECORD",
+"grammar": "L v",
+"handler": "OpCopyItemRecord (src/Script/scriptactor.c:1953)",
+"jumps": ""
+},
+{
+"value": 765,
+"name": "ADD_MEMBER_SKILL",
+"grammar": "v v",
+"handler": "OpAddMemberSkill (src/Script/scriptactor.c:2348)",
+"jumps": ""
+}
+]

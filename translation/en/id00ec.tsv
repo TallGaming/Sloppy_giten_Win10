@@ -1,0 +1,8 @@
+id	english	fit	status
+S:id00ec:0:0:0	> What will you do?{n}		draft
+S:id00ec:0:0:19	{choice}Gem{choice}Life Stone{choice}MAG{choice}Money{choice}Something else		draft
+S:id00ec:0:0:95	{choice}Milk{choice}Shoes{choice}Stop{choice}Something else		draft
+S:id00ec:0:0:154	Luckily, you had some milk!{n}		draft
+S:id00ec:0:0:249	Luckily, you had some milk!{n}		draft
+S:id00ec:0:0:328	But you didn't have any milk{n}		draft
+S:id00ec:0:0:395	{delay-on}.....{n}{delay-off}		draft

@@ -1,0 +1,217 @@
+id	english	fit	status
+S:ms00dd:0:3:0	It had no effect on {d3:5}{n}		draft
+S:ms00dd:0:4:0	But {d3:5} dodged it{n}		draft
+S:ms00dd:0:10:7	{d3:5} deftly dodged!{n}		draft
+S:ms00dd:0:10:25	But {d3:5} dodged it{n}		draft
+S:ms00dd:0:11:7	{d3:5} took no damage{n}		draft
+S:ms00dd:0:11:31	{d3:5} took no damage{n}		draft
+S:ms00dd:0:12:13	 got a scratch and took{n}		draft
+S:ms00dd:0:12:35	 was grazed and took 		draft
+S:ms00dd:0:13:0	{d3:5} took{n}		draft
+S:ms00dd:0:14:51	Critical hit!{n}		draft
+S:ms00dd:0:14:67	A fierce blow!{n}		draft
+S:ms00dd:0:14:90	 took 		draft
+S:ms00dd:0:15:60	A deadly blow!{n}		draft
+S:ms00dd:0:15:76	A crushing blow!{n}		draft
+S:ms00dd:0:16:13	 is unaffected		draft
+S:ms00dd:0:16:32	 is completely unaffected		draft
+S:ms00dd:0:17:28	But {d3:5} reflected it!{n}		draft
+S:ms00dd:0:17:74	 took 		draft
+S:ms00dd:0:17:82	 HP of damage{n}		draft
+S:ms00dd:0:17:135	 lost 		draft
+S:ms00dd:0:17:143	 MP{n}		draft
+S:ms00dd:0:17:190	 lost 		draft
+S:ms00dd:0:17:196	 EXP{n}		draft
+S:ms00dd:0:17:212	But it did no damage{n}		draft
+S:ms00dd:0:17:238	But {d3:5} reflected it!{n}		draft
+S:ms00dd:0:17:288	 took 		draft
+S:ms00dd:0:17:294	 HP of damage{n}		draft
+S:ms00dd:0:17:347	 lost 		draft
+S:ms00dd:0:17:353	 MP{n}		draft
+S:ms00dd:0:17:396	 lost 		draft
+S:ms00dd:0:17:402	 EXP{n}		draft
+S:ms00dd:0:17:414	But it did no damage{n}		draft
+S:ms00dd:0:17:434	A deadly counter!{n}		draft
+S:ms00dd:0:17:452	A crushing counter!{n}		draft
+S:ms00dd:0:18:0	{d3:5}		draft
+S:ms00dd:0:18:9	 absorbed it and gained 		draft
+S:ms00dd:0:18:24	 HP		draft
+S:ms00dd:0:18:35	 absorbed the HP		draft
+S:ms00dd:0:19:0	{d3:5}		draft
+S:ms00dd:0:19:9	 absorbed it and gained 		draft
+S:ms00dd:0:19:24	 MP{n}		draft
+S:ms00dd:0:19:36	 absorbed the MP{n}		draft
+S:ms00dd:0:20:0	{d3:5}		draft
+S:ms00dd:0:20:9	 evaded it{n}		draft
+S:ms00dd:0:20:21	 evaded it{n}		draft
+S:ms00dd:0:21:0	{d3:5}		draft
+S:ms00dd:0:21:9	 endured it{n}		draft
+S:ms00dd:0:21:19	 was unaffected{n}		draft
+S:ms00dd:0:23:0	{d3:5}		draft
+S:ms00dd:0:23:9	 got a scratch and{n}		draft
+S:ms00dd:0:23:29	 was grazed and{n}		draft
+S:ms00dd:0:24:0	{d3:5} 		draft
+S:ms00dd:0:25:0	{d3:5} had 		draft
+S:ms00dd:0:25:21	 drained{n}		draft
+S:ms00dd:0:25:40	 HP		draft
+S:ms00dd:0:25:48	 MP		draft
+S:ms00dd:0:25:56	 EXP		draft
+S:ms00dd:0:27:28	Also, 		draft
+S:ms00dd:0:27:61	{d3:5}'s HP is at max{n}		draft
+S:ms00dd:0:28:43	{d3:5}'s MP is at max{n}		draft
+S:ms00dd:0:29:0	{d3:5}		draft
+S:ms00dd:0:29:9	's HP was fully restored{n}		draft
+S:ms00dd:0:29:27	's wounds were fully healed{n}		draft
+S:ms00dd:0:30:0	{d3:5}		draft
+S:ms00dd:0:30:9	's MP was fully restored{n}		draft
+S:ms00dd:0:30:27	 regained its magic power{n}		draft
+S:ms00dd:0:31:0	{d3:5}		draft
+S:ms00dd:0:31:9	 gained 		draft
+S:ms00dd:0:31:16	 HP{n}		draft
+S:ms00dd:0:31:28	 increased its HP{n}		draft
+S:ms00dd:0:33:26	{d3:5} returned to the computer{n}		draft
+S:ms00dd:0:33:44	{d3:5} returned to the demon world{n}		draft
+S:ms00dd:0:34:0	{d3:5}		draft
+S:ms00dd:0:34:9	 recovered 		draft
+S:ms00dd:0:34:16	 HP		draft
+S:ms00dd:0:34:28	,{n}bringing HP to max{n}		draft
+S:ms00dd:0:34:49	{d3:38}{n}		draft
+S:ms00dd:0:34:55	 recovered{n}		draft
+S:ms00dd:0:34:69	 HP{n}		draft
+S:ms00dd:0:36:0	{d3:5}		draft
+S:ms00dd:0:36:9	 recovered 		draft
+S:ms00dd:0:36:16	 MP		draft
+S:ms00dd:0:36:28	,{n}bringing MP to max{n}		draft
+S:ms00dd:0:36:49	{d3:38}{n}		draft
+S:ms00dd:0:36:55	 regained its magic power{n}		draft
+S:ms00dd:0:38:15	{d3:5}'s attack power		draft
+S:ms00dd:0:38:38	 has		draft
+S:ms00dd:0:38:42	 dropped{n}		draft
+S:ms00dd:0:39:15	{d3:5}'s accuracy		draft
+S:ms00dd:0:39:40	 has		draft
+S:ms00dd:0:39:44	 dropped{n}		draft
+S:ms00dd:0:40:15	{d3:5}'s defense		draft
+S:ms00dd:0:40:40	 has		draft
+S:ms00dd:0:40:44	 dropped{n}		draft
+S:ms00dd:0:41:15	{d3:5}'s magic power		draft
+S:ms00dd:0:41:42	 has		draft
+S:ms00dd:0:41:46	 dropped{n}		draft
+S:ms00dd:0:42:15	{d3:5}'s attack power went up{n}		draft
+S:ms00dd:0:43:15	{d3:5}'s accuracy went up{n}		draft
+S:ms00dd:0:44:15	{d3:5}'s defense went up{n}		draft
+S:ms00dd:0:45:15	{d3:5}'s magic power went up{n}		draft
+S:ms00dd:0:46:15	A magic barrier formed around {d3:28}{n}		draft
+S:ms00dd:0:47:15	A black hole appeared before {d3:28}{n}		draft
+S:ms00dd:0:48:15	The illusions haunting {d3:5} vanished{n}		draft
+S:ms00dd:0:49:91	But 		draft
+S:ms00dd:0:49:98	 was not knocked away{n}		draft
+S:ms00dd:0:49:116	{d3:27}'s 		draft
+S:ms00dd:0:49:125	 was knocked away{n}		draft
+S:ms00dd:0:49:181	 was quickly picked up!{n}		draft
+S:ms00dd:0:49:208	But{n}{d3:7} had no weapon{n}		draft
+S:ms00dd:0:50:6	 is in a state of 		draft
+S:ms00dd:0:50:14	{d3:38}{n}		draft
+S:ms00dd:0:51:6	 is dancing{n}		draft
+S:ms00dd:0:52:0	But their magic is sealed{n}		draft
+S:ms00dd:0:53:6	 is suffering from 		draft
+S:ms00dd:0:53:14	{d3:38}{n}		draft
+S:ms00dd:0:54:31	Then 		draft
+S:ms00dd:0:54:40	 HP was restored{n}		draft
+S:ms00dd:0:54:54	Also, 		draft
+S:ms00dd:0:54:65	 MP was restored{n}		draft
+S:ms00dd:0:54:85	{d3:5}		draft
+S:ms00dd:0:54:117	Also, 		draft
+S:ms00dd:0:54:126	{d3:5} 		draft
+S:ms00dd:0:54:150	But the revival failed!{n}		draft
+S:ms00dd:0:54:181	But the magic has no effect{n}		draft
+S:ms00dd:0:55:144	However, 		draft
+S:ms00dd:0:56:10	 was revived{n}		draft
+S:ms00dd:0:57:10	 woke up{n}		draft
+S:ms00dd:0:58:10	 came to their senses{n}		draft
+S:ms00dd:0:59:10	 suddenly snapped out of it{n}		draft
+S:ms00dd:0:60:10	's body is free to move again{n}		draft
+S:ms00dd:0:61:10	 returned to normal{n}		draft
+S:ms00dd:0:62:10	 is stirring from sleep{n}		draft
+S:ms00dd:0:63:6	's ice began to melt{n}		draft
+S:ms00dd:0:64:6	 sobered up a little{n}		draft
+S:ms00dd:0:65:10	 can see again{n}		draft
+S:ms00dd:0:66:10	 sobered up{n}		draft
+S:ms00dd:0:67:10	's 		draft
+S:ms00dd:0:67:20	magic seal was lifted{n}		draft
+S:ms00dd:0:67:34	curse was lifted{n}		draft
+S:ms00dd:0:68:10	's flames went out{n}		draft
+S:ms00dd:0:69:10	's 		draft
+S:ms00dd:0:69:20	poison wore off{n}		draft
+S:ms00dd:0:69:32	paralysis wore off{n}		draft
+S:ms00dd:0:70:10	's poison eased a little{n}		draft
+S:ms00dd:0:71:10	 went Berserk{n}		draft
+S:ms00dd:0:72:10	 fell into a panic{n}		draft
+S:ms00dd:0:73:10	 started dancing{n}		draft
+S:ms00dd:0:74:10	 burst into flames{n}		draft
+S:ms00dd:0:75:4	Joining the fight, 		draft
+S:ms00dd:0:75:16	 appeared{n}		draft
+S:ms00dd:0:76:11	 HP of damage		draft
+S:ms00dd:0:76:31	{d3:38}{n}		draft
+S:ms00dd:0:76:119	 woke from a doze{n}		draft
+S:ms00dd:0:76:170	 stirred from sleep to a doze{n}		draft
+S:ms00dd:0:76:266	{n}Also struck by 		draft
+S:ms00dd:0:77:0	lost 		draft
+S:ms00dd:0:77:7	 MP		draft
+S:ms00dd:0:77:26	{d3:38}{n}		draft
+S:ms00dd:0:77:32	{d3:38}{n}		draft
+S:ms00dd:0:77:49	{d3:38}{n}		draft
+S:ms00dd:0:77:55	{d3:38}{n}		draft
+S:ms00dd:0:77:60	{n}Also struck by 		draft
+S:ms00dd:0:79:11	 		draft
+S:ms00dd:0:79:90	 was defeated!{n}		draft
+S:ms00dd:0:79:98	 shut down{n}		draft
+S:ms00dd:0:79:114	 vanished{n}		draft
+S:ms00dd:0:79:126	 crumbled away{n}		draft
+S:ms00dd:0:79:140	 was reduced to ashes{n}		draft
+S:ms00dd:0:79:154	 fell with a thud{n}		draft
+S:ms00dd:0:79:166	 dropped dead from the sky{n}		draft
+S:ms00dd:0:80:15	 collapsed, all strength spent{n}		draft
+S:ms00dd:0:81:0	{d3:26}'s party came out on top{n}		draft
+S:ms00dd:0:82:0	{d3:26}'s party gained 		draft
+S:ms00dd:0:82:7	 EXP{n}		draft
+S:ms00dd:0:83:0	Found 		draft
+S:ms00dd:0:83:7	 yen{n}		draft
+S:ms00dd:0:84:5	 points of living Magnetite were absorbed{n}		draft
+S:ms00dd:0:85:105	 gave up 		draft
+S:ms00dd:0:85:112	{d3:38}{n}		draft
+S:ms00dd:0:85:138	 threw away 		draft
+S:ms00dd:0:85:145	 and obtained 		draft
+S:ms00dd:0:85:178	{d3:26} obtained 		draft
+S:ms00dd:0:85:193	 		draft
+S:ms00dd:0:85:207	x		draft
+S:ms00dd:0:85:209	{d3:38}{n}		draft
+S:ms00dd:0:86:0	{d3:26}'s party won the battle{n}		draft
+S:ms00dd:0:87:0	The enemy fled{n}		draft
+S:ms00dd:0:88:0	{d3:26}'s party survived the battle{n}		draft
+S:ms00dd:0:89:115	Something was left behind...{n}		draft
+S:ms00dd:0:90:23	{d3:3} refuses to fight{n}		draft
+S:ms00dd:0:90:48	{d3:3} returned to the computer{n}		draft
+S:ms00dd:0:90:68	{d3:3} ran away{n}		draft
+S:ms00dd:0:91:6	 was freed of the possessing demon{n}		draft
+S:ms00dd:0:92:0	{d3:29} recovered{n}		draft
+S:ms00dd:0:93:0	{d3:26}'s party avoided the battle{n}		draft
+S:ms00dd:0:94:75	{d3:27}'s 		draft
+S:ms00dd:0:94:93	 was touched, but nothing happened{n}		draft
+S:ms00dd:0:94:117	 was turned to gold{n}		draft
+S:ms00dd:0:94:145	But{n}{d3:7} had no weapon{n}		draft
+S:ms00dd:0:95:0	An illusion of {d3:5} appeared!{n}		draft
+S:ms00dd:0:96:0	{d3:5}'s barrier was nullified{n}		draft
+S:ms00dd:0:97:0	{d3:5} was protected by a barrier{n}		draft
+S:ms00dd:0:98:0	{d3:5} vanished from sight{n}		draft
+S:ms00dd:0:99:18	A deadly blow!{n}All MP drained!{n}		draft
+S:ms00dd:0:99:57	A crushing blow!{n}All MP lost!{n}		draft
+S:ms00dd:0:100:0	{d3:5} received 10 MP{n}		draft
+S:ms00dd:0:101:0	{d3:5} took{n}		draft
+S:ms00dd:0:101:18	 HP of damage{n}		draft
+S:ms00dd:0:101:50	{d3:3} gained 		draft
+S:ms00dd:0:101:58	 MP{n}		draft
+S:ms00dd:0:102:50	{d3:3} gained 		draft
+S:ms00dd:0:102:58	 HP{n}		draft
+S:ms00dd:0:102:238	{d3:3} absorbed {d3:5},{n}stealing HP and MP{n}		draft
+S:ms00dd:0:102:390	Combat abilities rose as well!{n}		draft
+S:ms00dd:0:102:522	Stats rose as well!{n}		draft

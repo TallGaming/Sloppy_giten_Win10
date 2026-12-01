@@ -1,0 +1,23 @@
+id	english	fit	status
+S:ms0106:0:0:0	Will there be anything else?{n}		draft
+S:ms0106:0:1:0	...Welcome.{n}		draft
+S:ms0106:0:2:0	This is our list of goods for sale. Here.{n}		draft
+S:ms0106:0:3:0	...You don't seem to have anything we deal in.{n}		draft
+S:ms0106:0:4:0	What would you like me to buy?{n}		draft
+S:ms0106:0:5:0	...Um. You seem to be short of money.{n}		draft
+S:ms0106:0:6:0	These are your purchases, correct?{n}		draft
+S:ms0106:0:7:0	...Um. I don't think you can carry that many...{n}		draft
+S:ms0106:0:8:0	I-I can't do that.{n}		draft
+S:ms0106:0:9:0	...Could we say about this much, please?{n}		draft
+S:ms0106:0:10:0	...All right.{n}		draft
+S:ms0106:0:11:0	Thank you very much.{n}		draft
+S:ms0106:0:12:0	I'm buying this one from you, correct?{n}		draft
+S:ms0106:0:13:0	I-I can't do that.{n}		draft
+S:ms0106:0:14:0	I-I can't do that. ...How about this much?{n}		draft
+S:ms0106:0:15:0	...All right.{n}		draft
+S:ms0106:0:16:0	Thank you very much.{n}		draft
+S:ms0106:0:17:0	...Oh, one moment, please.{n}		draft
+S:ms0106:0:18:0	...Thank you very much. Take care.{n}		draft
+S:ms0106:0:19:0	...Thank you very much. Please come again.{n}		draft
+S:ms0106:0:20:0	...Thank you very much.{n}		draft
+S:ms0106:0:21:2	{fast}Clerk:{/fast} Um... It's nothing much, but I hope it helps.{n}		draft

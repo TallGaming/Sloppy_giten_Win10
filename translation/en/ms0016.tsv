@@ -1,0 +1,118 @@
+id	english	fit	status
+S:ms0016:0:0:5	{alt}The Virtual Trainer's system has been destroyed...{n}		draft
+S:ms0016:0:0:72	{fast}Nishino:{/fast} 		draft
+S:ms0016:0:0:86	! There's no time for the Virtual Trainer!{n}We're going!{n}		draft
+S:ms0016:0:0:157	{fast}Hayasaka:{/fast} 		draft
+S:ms0016:0:0:170	Hey, 		draft
+S:ms0016:0:0:180	. We've got no time to be going in there.{n}Let's get out of here, fast.{n}		draft
+S:ms0016:0:0:229	, we can't afford to be going in there.{n}Let's get moving.{n}		draft
+S:ms0016:0:0:284	{fast}Emi:{/fast} 		draft
+S:ms0016:0:0:303	-kun. We don't have time to be going in there.{n}We have to get out, quick.{n}		draft
+S:ms0016:0:0:352	Hey. We can't afford to be going in there.{n}We have to go, quick.{n}		draft
+S:ms0016:0:0:417	{fast}Newton:{/fast} Bow-wow! Rrrr...{n}		draft
+S:ms0016:0:0:452	{alt}Newton barks for a while, then tugs at 		draft
+S:ms0016:0:0:480	's clothes.{n}He seems to be saying there is no time to go in there.{n}		draft
+S:ms0016:0:0:560	 had no choice but to leave the Virtual Trainer behind.{n}		draft
+S:ms0016:0:0:607	{alt}With every communication system down, the Virtual Trainer's system{n}had fallen completely silent as well...{n}		draft
+S:ms0016:0:0:697	Hey, this is no time to be doing that.{n}Emi		draft
+S:ms0016:0:0:741	 needs finding, and fast...{n}		draft
+S:ms0016:0:0:759	's room. Let's go, quick.{n}		draft
+S:ms0016:0:0:784	Listen, this is no time to be doing that.{n}Tatsuya		draft
+S:ms0016:0:0:842	...Hey, let's go tell Emi about tomorrow.{n}Training can wait till after that, can't it?{n}		draft
+S:ms0016:0:0:924	...Listen, let's go tell Tatsuya about tomorrow.{n}Training can wait till after that, right?{n}		draft
+S:ms0016:0:0:1075	:{/fast} 		draft
+S:ms0016:0:0:1085	Ah... 		draft
+S:ms0016:0:0:1095	-kun.{n}I want to be of more use to everyone, so...{n}		draft
+S:ms0016:0:0:1147	:{/fast} I was just about to do some training...{n}		draft
+S:ms0016:0:0:1189	I'm just about to go into the Virtual Trainer.{n}		draft
+S:ms0016:0:0:1228	Won't you... join me?{n}		draft
+S:ms0016:0:0:1270	{fast}Devil Buster:{/fast} 		draft
+S:ms0016:0:0:1284	This Virtual Trainer is open to the general public as well.{n}		draft
+S:ms0016:0:0:1335	{fast}Devil Buster:{/fast} But civilians can choose only the LOW level.{n}MIDDLE and HI are dangerous, you see.{n}		draft
+S:ms0016:0:0:1429	{fast}Devil Buster:{/fast} You're not a Devil Buster, are you?{n}		draft
+S:ms0016:0:0:1464	{fast}Devil Buster:{/fast} LOW is the only level open to you. Care to use the trainer?{n}		draft
+S:ms0016:0:0:1563	{fast}Devil Buster:{/fast} Then put on this headset and take that seat there.{n}		draft
+S:ms0016:0:0:1632	{fast}Devil Buster:{/fast} Inside, your equipment becomes trainer equipment too.{n}After that, just follow the electronic voice.{n}Good luck in there!{n}		draft
+S:ms0016:0:0:1748	{fast}Devil Buster:{/fast} I see. Come by when you feel like it, then.{n}		draft
+S:ms0016:0:0:1801	{fast}Devil Buster:{/fast} Even a civilian does well to keep in some training.{n}		draft
+S:ms0016:0:0:1855	Care to use the Virtual Trainer?{n}		draft
+S:ms0016:0:0:1980	{fast}Hayasaka:{/fast} I'm going to explain how the Virtual Trainer is used.{n}		draft
+S:ms0016:0:0:2039	{fast}Hayasaka:{/fast} First you climb into this pod and put on the headgear.{n}After that, just follow the computer voice.{n}		draft
+S:ms0016:0:0:2131	{fast}Hayasaka:{/fast} Unlike the exam, though, you normally set the level yourself.{n}		draft
+S:ms0016:0:0:2202	{fast}Hayasaka:{/fast} The demons' strength changes with each level,{n}and so does the boss demon.{n}		draft
+S:ms0016:0:0:2275	{fast}Hayasaka:{/fast} There are three level settings:{n}HIGH / MIDDLE / LOW.{n}		draft
+S:ms0016:0:0:2349	{fast}Hayasaka:{/fast} HIGH is the top level.{n}		draft
+S:ms0016:0:0:2394	{fast}Hayasaka:{/fast} MIDDLE is the level in between.{n}		draft
+S:ms0016:0:0:2441	{fast}Hayasaka:{/fast} LOW is the weakest setting.{n}		draft
+S:ms0016:0:0:2478	{fast}Hayasaka:{/fast} Don't overreach at first: start from LOW.{n}		draft
+S:ms0016:0:0:2537	{fast}Hayasaka:{/fast} Also, you're issued trainer equipment in there.{n}Like the demons, it changes with each level.{n}		draft
+S:ms0016:0:0:2637	That's the end of the briefing.{n}		draft
+S:ms0016:0:0:2668	{fast}Hayasaka:{/fast} Now you'll actually train in the Virtual Trainer,{n}with the level set to LOW.{n}		draft
+S:ms0016:0:0:2755	{fast}Hayasaka:{/fast} Beat the boss set inside the dungeon and the training's over.{n}You return to the real world automatically.{n}		draft
+S:ms0016:0:0:2841	{fast}Hayasaka:{/fast} If you die in there, you come back just the same,{n}so either way, the training ends once you're back in the real world.{n}		draft
+S:ms0016:0:0:2957	{fast}Hayasaka:{/fast} All right, go give it your best!{n}		draft
+S:ms0016:0:0:3020	{fast}Devil Buster:{/fast} You've only just enlisted, haven't you?{n}		draft
+S:ms0016:0:0:3061	{fast}Devil Buster:{/fast} Until you've had the lecture, only LOW is cleared for you.{n}		draft
+S:ms0016:0:0:3138	{fast}Devil Buster:{/fast} For now you can only pick LOW. Want to train anyway?{n}		draft
+S:ms0016:0:0:3222	:{/fast} 		draft
+S:ms0016:0:0:3232	-kun.{n}This is no time to be training.{n}		draft
+S:ms0016:0:0:3284	:{/fast} Let's hurry on.{n}		draft
+S:ms0016:0:0:3397	:{/fast} 		draft
+S:ms0016:0:0:3407	Oh, 		draft
+S:ms0016:0:0:3417	-kun!{n}		draft
+S:ms0016:0:0:3430	-kun, did you come to train too?{n}		draft
+S:ms0016:0:0:3473	:{/fast} Then won't you join me?{n}		draft
+S:ms0016:0:0:3503	Oh, did you come to train?{n}Then won't you join me?{n}		draft
+S:ms0016:0:0:3612	:{/fast} 		draft
+S:ms0016:0:0:3621	The level is... LOW... there.{n}		draft
+S:ms0016:0:0:3648	Let's do our best.{n}		draft
+S:ms0016:0:0:3670	Which level shall we use?{n}		draft
+S:ms0016:0:0:3704	{choice}HIGH, no holding back{choice}MIDDLE, to be sensible{choice}LOW, for a start		draft
+S:ms0016:0:0:3794	:{/fast} I see...{n}		draft
+S:ms0016:0:0:3819	:{/fast} Then let's train together another time.{n}		draft
+S:ms0016:0:0:3900	:{/fast} 		draft
+S:ms0016:0:0:3921	-kun! You came.{n}Then won't you train with me?{n}		draft
+S:ms0016:0:0:3996	-kun. I was waiting for you.{n}Come, let's train.{n}		draft
+S:ms0016:0:0:4043	Here to train again?{n}Then let's do it together.{n}		draft
+S:ms0016:0:0:4106	{alt}This is no time to be idling in a place like this...{n}Better get to the squad room, and quickly...{n}		draft
+S:ms0016:0:0:4174	Enter the virtual space?{n}		draft
+S:ms0016:0:0:4245	Please put on the headset and sit in the seat.{n}When you are ready...		draft
+S:ms0016:0:0:4327	 please wait as you are...{n}		draft
+S:ms0016:0:0:4358	Please set the level.{n}		draft
+S:ms0016:0:0:4405	{choice}HIGH{choice}MIDDLE{choice}LOW		draft
+S:ms0016:0:0:4561	With your abilities, using this level{n}is dangerous.{n}		draft
+S:ms0016:0:0:4627	Please lower the level setting.{n}		draft
+S:ms0016:0:0:4676	:{/fast} I'm sorry, 		draft
+S:ms0016:0:0:4698	-kun.{n}It seems my abilities fall short...{n}		draft
+S:ms0016:0:0:4750	With your abilities, using this level{n}is dangerous.{n}		draft
+S:ms0016:0:0:4816	Please lower the level setting.{n}		draft
+S:ms0016:0:4:2	Now, please set the level.{n}		draft
+S:ms0016:0:4:59	{choice}HIGH{choice}MIDDLE{choice}LOW{choice}Cancel		draft
+S:ms0016:0:4:149	This level is not available to the general public.{n}		draft
+S:ms0016:0:4:235	Those who have not had the lecture{n}cannot use this level.{n}		draft
+S:ms0016:0:4:418	With your abilities, using this level{n}is dangerous.{n}		draft
+S:ms0016:0:4:484	Please lower the level setting.{n}		draft
+S:ms0016:0:4:533	:{/fast} I'm sorry, 		draft
+S:ms0016:0:4:555	-kun.{n}It seems my abilities fall short...{n}		draft
+S:ms0016:0:4:607	With your abilities, using this level{n}is dangerous.{n}		draft
+S:ms0016:0:4:673	Please lower the level setting.{n}		draft
+S:ms0016:0:4:752	This level is not available to the general public.{n}		draft
+S:ms0016:0:4:838	Those who have not had the lecture{n}cannot use this level.{n}		draft
+S:ms0016:0:4:1071	Further use canceled.{n}Thank you for your hard work...{n}		draft
+S:ms0016:0:4:1190	:{/fast} Well then, 		draft
+S:ms0016:0:4:1208	-kun.{n}I'm going to train a little longer.{n}		draft
+S:ms0016:0:4:1262	:{/fast} Good work today!{n}		draft
+S:ms0016:0:5:47	{fast}Hayasaka:{/fast} Not bad at all, you two!{n}		draft
+S:ms0016:0:5:95	{fast}Hayasaka:{/fast} You two have a long way to go.{n}		draft
+S:ms0016:0:5:128	Well, that's how it goes the first time. Keep at it in training.{n}		draft
+S:ms0016:0:5:181	{fast}Hayasaka:{/fast} All right, that's the end of today's training.{n}For a while from here on, you train on your own.{n}		draft
+S:ms0016:0:5:261	{fast}Hayasaka:{/fast} Well, let's head back to the squad room.{n}		draft
+S:ms0016:0:5:304	 and the others finished training safely and returned{n}with Hayasaka to the squad room, where Nishino and the rest waited.{n}		draft
+S:ms0016:0:5:384	Do you wish to continue using the trainer?{n}		draft
+S:ms0016:0:5:457	Thank you for your hard work...{n}		draft
+S:ms0016:0:5:551	:{/fast} Well then, 		draft
+S:ms0016:0:5:569	-kun.{n}I'm going to train a little longer.{n}		draft
+S:ms0016:0:5:623	:{/fast} Good work today!{n}		draft
+S:ms0016:0:11:4	You have defeated the boss.{n}		draft
+S:ms0016:0:12:4	You were defeated by the boss.{n}		draft
+S:ms0016:0:13:4	You were killed{n}by an enemy demon's attack.{n}		draft

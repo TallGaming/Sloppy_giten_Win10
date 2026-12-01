@@ -1,0 +1,32 @@
+id	english	fit	status
+S:id0099:0:0:0	> What will you do?{n}		draft
+S:id0099:0:0:19	{choice}Gem{choice}Life Stone{choice}MAG{choice}Money{choice}Something else		draft
+S:id0099:0:0:95	{choice}Give meat{choice}Give a bone{choice}Stop{choice}Something else		draft
+S:id0099:0:0:230	{choice}Yes{choice}No{choice}There's no more		draft
+S:id0099:0:0:284	You're out of meat!{n}		draft
+S:id0099:0:0:378	You don't have any meat!{n}		draft
+S:id0099:0:0:447	{choice}I'm begging you{choice}Throw a bone		draft
+S:id0099:0:0:551	 ran off after the bone{n}		draft
+S:id0099:0:0:579	...{n}		draft
+S:id0099:0:0:592	 came back with the bone in its mouth{n}		draft
+S:id0099:0:0:638	{choice}Yes{choice}No{choice}Let me think...		draft
+S:id0099:0:0:726	{choice}Oh, fine{choice}Let me think...		draft
+S:id0099:0:0:859	You don't have a bone!{n}		draft
+S:id0099:2:0:17	{choice}Force my way{choice}Ask nicely{choice}Throw a bone		draft
+S:id0099:2:0:129	 was overawed by{n}		draft
+S:id0099:2:0:138	's sheer intensity!{n}		draft
+S:id0099:2:0:159	...{n}		draft
+S:id0099:2:0:238	{choice}I'll give you something else{choice}Beg on my knees		draft
+S:id0099:2:0:304	...		draft
+S:id0099:2:0:334	You don't have a bone!{n}		draft
+S:id0099:2:0:387	 ran off{n}after the bone{n}		draft
+S:id0099:2:0:418	 came back{n}with the bone in its mouth{n}		draft
+S:id0099:2:0:465	{choice}Yes{choice}No{choice}Let me think...		draft
+S:id0099:2:0:561	{choice}Oh, fine{choice}Let me think...		draft
+S:id0099:3:0:0	DELICIOUS!{n}		draft
+S:id0099:15:0:0	What is the meaning of this?{n}		draft
+S:id0099:15:1:0	M-My body moves on its own!{n}		draft
+S:id0099:15:2:0	Curses. I could not help it...!{n}		draft
+S:id0099:15:3:0	Will you keep this from the others?{n}		draft
+S:id0099:15:4:0	On my name as the hound of hell, 		draft
+S:id0099:15:4:22	,{n}none shall pass!!{n}		draft

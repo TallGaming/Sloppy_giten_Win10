@@ -1,0 +1,335 @@
+id	english	fit	status
+S:ms0008:0:0:0	{alt}There is no one here...{n}		draft
+S:ms0008:0:1:0	{fast}Man:{/fast} 		draft
+S:ms0008:0:1:15	That building that's gone up on top of the Tocho...{n}		draft
+S:ms0008:0:1:50	Word is it's Bael's Castle!{n}		draft
+S:ms0008:0:1:75	{fast}Man:{/fast} ...If that's true, it's no joke!{n}		draft
+S:ms0008:0:1:128	I hear the demon who ran Roppongi is gone.{n}		draft
+S:ms0008:0:1:169	{fast}Man:{/fast} Well, there's still Ginza. Plenty of places left to have fun.{n}		draft
+S:ms0008:0:1:221	Roppongi's pleasure quarter isn't this way, pal.{n}		draft
+S:ms0008:0:2:0	{fast}Half-Demon:{/fast} 		draft
+S:ms0008:0:2:15	...Maybe the age of demons is coming...{n}		draft
+S:ms0008:0:2:57	Around Roppongi, demons and humans are all jumbled together.{n}So it's pretty comfortable for us half-demons too.{n}		draft
+S:ms0008:0:2:139	{fast}Half-Demon:{/fast} No way I'd ever set foot in a place like Shibuya!{n}		draft
+S:ms0008:0:3:0	{fast}Man:{/fast} 		draft
+S:ms0008:0:3:15	They say that building is nearly finished.{n}The area around the Tocho is already a garden of demons.{n}No human can get anywhere near it.{n}		draft
+S:ms0008:0:3:114	Ikebukuro was liberated the other day, right?{n}		draft
+S:ms0008:0:3:142	Then the demon in Ochanomizu was beaten...{n}		draft
+S:ms0008:0:3:173	And now Ipos here in Roppongi has been beaten too...{n}		draft
+S:ms0008:0:3:214	{fast}Man:{/fast} Demons going down one after another like this...{n}Who on earth is doing it?{n}		draft
+S:ms0008:0:3:283	I hear there's a doctor in Ichigaya with advanced medical skills.{n}		draft
+S:ms0008:0:3:336	{fast}Man:{/fast} Though, as always with cybernetic medicine,{n}the fees are fiendishly high, they say.{n}		draft
+S:ms0008:0:3:419	{fast}Man:{/fast} His skill is second to none; they say Millennium General Hospital{n}doesn't even come close.{n}Well, if you've got the money, go and see.{n}		draft
+S:ms0008:0:4:0	{fast}Man:{/fast} 		draft
+S:ms0008:0:4:15	Shinjuku's close to Shibuya, right?{n}		draft
+S:ms0008:0:4:50	{fast}Man:{/fast} If Shibuya has angels, why do they leave a thing like that alone?{n}		draft
+S:ms0008:0:4:111	{fast}Man:{/fast} Or was the talk of angels just a rumor all along?{n}		draft
+S:ms0008:0:4:170	The pleasure quarter... gone, huh...{n}Oh well. Guess I'll head for Ginza.{n}		draft
+S:ms0008:0:4:234	{fast}Man:{/fast} Getting there's the hard part, though...{n}		draft
+S:ms0008:0:4:268	I came into a bit of money, so I came here to have some fun...{n}		draft
+S:ms0008:0:4:325	{fast}Man:{/fast} I got carried away, and in no time I was flat broke.{n}You watch yourself too!{n}		draft
+S:ms0008:0:5:0	{fast}Woman:{/fast} 		draft
+S:ms0008:0:5:15	Is it true demons are going to attack from Shinjuku?{n}		draft
+S:ms0008:0:5:58	{fast}Woman:{/fast} Ahh! If I'd known, I would have run off toward Shibuya!{n}		draft
+S:ms0008:0:5:119	It's fine that Ipos is dead, but...{n}I'd hate to see Roppongi go downhill and turn rough.{n}		draft
+S:ms0008:0:5:196	This area's a real jumble, isn't it?{n}Humans and demons all mixed together...{n}		draft
+S:ms0008:0:5:258	{fast}Woman:{/fast} What's more, the pleasure quarter is run by a demon called Ipos.{n}Somehow... it feels like you can't live here in peace.{n}		draft
+S:ms0008:0:6:0	{fast}Woman:{/fast} 		draft
+S:ms0008:0:6:15	They say Ebisu has few demons, being so close to Shibuya.{n}		draft
+S:ms0008:0:6:72	{fast}Woman:{/fast} But after what happened to Shinjuku,{n}won't the demons multiply in Ebisu too?{n}		draft
+S:ms0008:0:6:151	I'm tired of these cyber parts.{n}Maybe I'll go buy different ones in Akihabara.{n}		draft
+S:ms0008:0:6:225	{fast}Woman:{/fast} Or I could save up reeeally hard and have something{n}several times better put in at Ichigaya...{n}There's that option too...{n}		draft
+S:ms0008:0:6:324	Ichigaya Shelter used to belong to the military, it seems.{n}And that doctor, Kusaka, bought the place, they say.{n}		draft
+S:ms0008:0:6:402	{fast}Woman:{/fast} I wonder how much it cost him?{n}		draft
+S:ms0008:0:7:0	{fast}Man:{/fast} 		draft
+S:ms0008:0:7:15	I wonder if there's a god in this world.{n}		draft
+S:ms0008:0:7:42	{fast}Man:{/fast} Well, with this many demons around, a god wouldn't be so strange.{n}		draft
+S:ms0008:0:7:110	I hear Ginza has no fewer than three religious groups.{n}		draft
+S:ms0008:0:7:145	{fast}Man:{/fast} I had it down as a real straitlaced town, but it's nothing of the kind.{n}Surprised me.{n}		draft
+S:ms0008:0:8:0	{fast}Woman:{/fast} 		draft
+S:ms0008:0:8:15	Seeing that nightmare of a building really go up, built by demons...{n}		draft
+S:ms0008:0:8:84	{fast}Woman:{/fast} It makes me want to believe in that legend of a savior.{n}		draft
+S:ms0008:0:8:134	Otemachi has the head temple of a religious group called Millennium.{n}		draft
+S:ms0008:0:8:187	{fast}Woman:{/fast} They believe a savior is going to descend, or some such...{n}Ridiculous, isn't it? Nobody like that is coming.{n}		draft
+S:ms0008:0:8:279	{fast}Woman:{/fast} You hear things like "The savior healed my wounds!" too,{n}but that's just talk.{n}I'm sure of it!!{n}		draft
+S:ms0008:0:9:0	{fast}Half-Demon:{/fast} 		draft
+S:ms0008:0:9:15	Say, is that building on top of the Tocho Bael's?{n}		draft
+S:ms0008:0:9:56	{fast}Half-Demon:{/fast} If a thing like that rules Tokyo again, will we get rounded up{n}and put to work...?{n}		draft
+S:ms0008:0:9:150	So Ipos got killed!{n}Rumor says a human did it...{n}		draft
+S:ms0008:0:9:200	{fast}Half-Demon:{/fast} Is there really a human with that kind of power?{n}		draft
+S:ms0008:0:9:242	Half-demons are all over, but we're not exactly liked.{n}		draft
+S:ms0008:0:9:295	{fast}Half-Demon:{/fast} This is about the only place where we don't have to feel small.{n}		draft
+S:ms0008:0:10:22	{fast}Man:{/fast} 		draft
+S:ms0008:0:10:37	Even stronger demons showing up and grinding us down...{n}I want no part of that!{n}		draft
+S:ms0008:0:10:101	I don't know who did it, but after wrecking the Grand Pleasure Quarter,{n}won't some men hold a grudge?{n}		draft
+S:ms0008:0:10:180	You came here for the pleasure quarter too, didn't you?{n}		draft
+S:ms0008:0:10:221	{fast}Man:{/fast} Demons run it, sure, but you'll leave satisfied.{n}Your money leaves just as fast, mind...{n}		draft
+S:ms0008:0:11:22	{fast}Woman:{/fast} 		draft
+S:ms0008:0:11:37	Ariake used to have something called the Rinkai Coliseum, it seems,{n}but now there's no way across, and it's gone to ruin.{n}		draft
+S:ms0008:0:11:135	{fast}Woman:{/fast} If there's anyone over there, they must have very odd tastes!!{n}		draft
+S:ms0008:0:11:194	Shibuya has angels, they say, but apart from the Ochanomizu story{n}you never hear of angels helping anyone, do you?{n}		draft
+S:ms0008:0:11:280	{fast}Woman:{/fast} Aren't they a heartless bunch?!{n}		draft
+S:ms0008:0:11:316	I hear Millennium General Hospital is good.{n}		draft
+S:ms0008:0:11:359	{fast}Woman:{/fast} It's cheap for the equipment it has, and surely better{n}than a certain doctor who bleeds you dry.{n}		draft
+S:ms0008:0:12:22	{fast}Old Woman:{/fast} 		draft
+S:ms0008:0:12:37	...Will it be the age of demons from here on...{n}or will humans endure... That will be a sight to see...{n}		draft
+S:ms0008:0:12:103	So Ipos has been beaten...{n}		draft
+S:ms0008:0:12:130	{fast}Old Woman:{/fast} I never thought I'd see the day someone felled that demon.{n}That's the tide of the times for you, I suppose.{n}It pays to live long.{n}		draft
+S:ms0008:0:12:247	{fast}Old Woman:{/fast} And you, don't you go doing things that cut your own life short.{n}		draft
+S:ms0008:0:12:303	I may look like this now, but in my day{n}I was the talk of the town for my "nice bod-ee"!{n}		draft
+S:ms0008:0:12:362	{fast}Old Woman:{/fast} And I've still got it, I tell you!{n}		draft
+S:ms0008:0:12:395	Or so I'd like to say, but there's no beating the years.{n}		draft
+S:ms0008:0:13:22	{fast}Half-Demon:{/fast} 		draft
+S:ms0008:0:13:37	Whatever happens to the Tocho has nothing to do with meee.{n}As long as I'm comfy, that's all I care about.{n}		draft
+S:ms0008:0:13:117	The pleasure quarter got wrecked? Serves them right!{n}		draft
+S:ms0008:0:13:160	{fast}Half-Demon:{/fast} The woman who always picked on me must be suffering too!{n}		draft
+S:ms0008:0:13:226	Hey, listen to this!!{n}The pleasure quarter's demon women call us half-things and pick on us!!{n}It makes me sooo mad!{n}		draft
+S:ms0008:0:13:327	{fast}Half-Demon:{/fast} ...Even so, they say this place is one of the better ones.{n}		draft
+S:ms0008:0:13:372	{fast}Half-Demon:{/fast} Elsewhere, I hear, humans stone us, or at worst kill us...{n}		draft
+S:ms0008:0:14:30	{fast}Shady Man:{/fast} 		draft
+S:ms0008:0:14:49	With the pleasure quarter wrecked, my business is finished.{n}...Guess I'll head for Ginza...{n}		draft
+S:ms0008:0:14:114	...Hey, mister, want to buy a virility tonic I made myself?{n}		draft
+S:ms0008:0:14:159	{fast}Shady Man:{/fast} I guarantee it works.{n}		draft
+S:ms0008:0:14:196	What happens after it wears off, though, I couldn't say...{n}Heh heh heh...{n}		draft
+S:ms0008:0:15:22	{fast}Half-Demon:{/fast} 		draft
+S:ms0008:0:15:37	Ueno's a scary place, they say.{n}		draft
+S:ms0008:0:15:74	{fast}Half-Demon:{/fast} Lots of Baal Soldiers, sure. But they say the trash heaps there{n}have a lot of brand-new clothes mixed in, too.{n}		draft
+S:ms0008:0:15:190	{fast}Half-Demon:{/fast} Are they offering up sacrifices or something...?{n}		draft
+S:ms0008:0:15:231	They say Millennium has a savior, but this savior of theirs{n}is still just a boy, I hear!{n}		draft
+S:ms0008:0:15:305	{fast}Half-Demon:{/fast} If a brat like that can be called a savior, then so can we!{n}		draft
+S:ms0008:0:15:371	In Ginza, a religious group called Mother Venus{n}teaches you a mother's love, or so they say.{n}		draft
+S:ms0008:0:15:438	{fast}Half-Demon:{/fast} That's the official line, anyway. In fact it's prostitution.{n}		draft
+S:ms0008:0:16:22	{fast}Woman:{/fast} 		draft
+S:ms0008:0:16:37	I get the feeling demons have been getting stronger lately...{n}		draft
+S:ms0008:0:16:74	They say it was a human who beat Ipos.{n}I want to be that strong too...!{n}		draft
+S:ms0008:0:16:127	Under Kanda there are lots of mutants who do nothing but research.{n}		draft
+S:ms0008:0:16:188	{fast}Woman:{/fast} So people call it the "Academic Research City."{n}		draft
+S:ms0008:0:17:22	{fast}Man:{/fast} 		draft
+S:ms0008:0:17:37	Yaesu is nothing but ruins, but it has a lot of orphans.{n}		draft
+S:ms0008:0:17:80	{fast}Man:{/fast} They say the orphans live together in groups,{n}and it really is just boys and girls.{n}		draft
+S:ms0008:0:17:157	{fast}Man:{/fast} That's really something!{n}		draft
+S:ms0008:0:17:190	So Roppongi's pleasure quarter is gone. We've still got Ginza!{n}		draft
+S:ms0008:0:17:238	They say there's a doctor in Ichigaya with incredible skills.{n}		draft
+S:ms0008:0:17:285	{fast}Man:{/fast} But his fees are so high you can't just drop in.{n}		draft
+S:ms0008:0:18:22	{fast}Man:{/fast} 		draft
+S:ms0008:0:18:37	...Just between us, they say that Bael is back from the dead.{n}And the top of the Tocho, that's his new castle!{n}		draft
+S:ms0008:0:18:121	You know, Millennium has a boy they say is the savior.{n}		draft
+S:ms0008:0:18:172	{fast}Man:{/fast} And it looks like he's the real thing.{n}They say he can even heal people at death's door!{n}		draft
+S:ms0008:0:18:241	If you're buying cyber parts, Akihabara's the place!{n}		draft
+S:ms0008:0:18:292	{fast}Man:{/fast} Best selection in Tokyo. And cheap, too.{n}		draft
+S:ms0008:0:18:341	{fast}Man:{/fast} Just steer clear of the dodgy stuff, for your own good.{n}		draft
+S:ms0008:0:19:22	{fast}Woman:{/fast} 		draft
+S:ms0008:0:19:37	Why are demons so hungry for power and so eager to show off?{n}		draft
+S:ms0008:0:19:84	{fast}Woman:{/fast} Going out of their way to put a thing like that on top of the Tocho.{n}		draft
+S:ms0008:0:19:147	Looks like the pleasure quarter's been wrecked.{n}		draft
+S:ms0008:0:19:180	{fast}Woman:{/fast} Good medicine for all those lechers, don't you think?{n}		draft
+S:ms0008:0:19:220	The Ebisu area has relatively few demons, thanks to Shibuya.{n}		draft
+S:ms0008:0:19:269	{fast}Woman:{/fast} So it's turned into a gathering place for people{n}who couldn't get into a shelter.{n}		draft
+S:ms0008:0:19:334	{fast}Woman:{/fast} Bounty hunters often stop by too, so there seem to be{n}quite a few shops and such.{n}		draft
+S:ms0008:0:20:22	{fast}Woman:{/fast} 		draft
+S:ms0008:0:20:37	They say Hanayashiki in Asakusa was a very old amusement park.{n}		draft
+S:ms0008:0:20:84	{fast}Woman:{/fast} And the word is that if you go to its haunted house now,{n}you'll meet real ghosts...{n}		draft
+S:ms0008:0:20:161	Millennium General Hospital is run by that Millennium sect{n}in Otemachi, you know.{n}		draft
+S:ms0008:0:20:232	{fast}Woman:{/fast} The fees are low and it's good, they say, but...		draft
+S:ms0008:0:20:274	{n}somehow I feel they'd make me join. No, thanks.{n}		draft
+S:ms0008:0:20:310	In Shinagawa there's the ruin of a big hotel.{n}		draft
+S:ms0008:0:20:351	{fast}Woman:{/fast} Lately, they say, a pretty girl who doesn't belong in such a place{n}is sometimes seen there...{n}And her clothes looked somehow old-fashioned, the story goes.{n}		draft
+S:ms0008:0:20:469	{fast}Woman:{/fast} A ghost from before the Great Cataclysm, maybe...?{n}		draft
+S:ms0008:0:21:22	{fast}Half-Demon:{/fast} 		draft
+S:ms0008:0:21:37	In Ueno there's a statue of someone called Saigo.{n}		draft
+S:ms0008:0:21:78	{fast}Half-Demon:{/fast} They say it's terribly old. It's a wonder it's still standing.{n}		draft
+S:ms0008:0:21:132	Are humans and demons just never meant to get along...?{n}		draft
+S:ms0008:0:21:177	{fast}Half-Demon:{/fast} If everyone could live together,{n}life would be easier for half-demons like us...{n}		draft
+S:ms0008:0:22:22	{fast}Man:{/fast} 		draft
+S:ms0008:0:22:37	Rumor has it the building on top of the Tocho is Bael's Castle.{n}So he was alive after all.{n}		draft
+S:ms0008:0:22:99	{fast}Man:{/fast} So the one the Resistance killed was a body double!{n}		draft
+S:ms0008:0:22:144	Rumor has it the Baal Cult has its headquarters in Ueno.{n}		draft
+S:ms0008:0:22:191	{fast}Man:{/fast} As the name says, they seem to worship a god called Baal...{n}I wonder if it has anything to do with that Bael...{n}		draft
+S:ms0008:0:22:284	The other day I wandered into the upper levels of the pleasure quarter{n}by mistake, and the place was crawling with demons!{n}		draft
+S:ms0008:0:22:362	{fast}Man:{/fast} The moment they spotted me, they came after me...{n}I ran for my life!!{n}		draft
+S:ms0008:0:23:22	{fast}Man:{/fast} 		draft
+S:ms0008:0:23:37	They say the Shinjuku area has become a world out of a nightmare.{n}		draft
+S:ms0008:0:23:80	{fast}Man:{/fast} A faint-hearted person could drop dead just passing through, right?{n}		draft
+S:ms0008:0:23:143	Whoever beat Ipos in the pleasure quarter is amazing!{n}		draft
+S:ms0008:0:23:186	{fast}Man:{/fast} So there are still daredevils like that around!{n}		draft
+S:ms0008:0:23:228	I had myself cyberized by that Dr. Kusaka in Ichigaya!{n}		draft
+S:ms0008:0:23:279	{fast}Man:{/fast} It cost a lot, but I got the very best fitted.{n}Works like a dream, too...{n}It pays to go for the best, even if it costs a bit more.{n}		draft
+S:ms0008:0:24:0	{fast}Man:{/fast} There's booze here, and there are women! It's the best!{n}		draft
+S:ms0008:0:24:51	{fast}Man:{/fast} This is about the only place you can do it with a demon woman.{n}They're just different. From human women.{n}		draft
+S:ms0008:0:25:0	{fast}Man:{/fast} I don't care if it's demons running this place!{n}		draft
+S:ms0008:0:25:55	{fast}Man:{/fast} Even they do something good once in a while!{n}		draft
+S:ms0008:0:25:102	{fast}Man:{/fast} Josephine in particular is superb!{n}Every man who's been with her...{n}		draft
+S:ms0008:0:25:176	{fast}Man:{/fast} Whoa! I'd better not say any more!{n}If Josephine's reputation gets any better, I'll never get my turn!{n}		draft
+S:ms0008:0:26:0	{fast}Half-Demon:{/fast} Play around too much and it's not just your money that goes;{n}it might shorten your life too!!{n}		draft
+S:ms0008:0:26:85	{fast}Half-Demon:{/fast} Watch yourself, kid!{n}		draft
+S:ms0008:0:27:0	{fast}Man:{/fast} Ahhh, this is heaven... I'm a lucky man...{n}To think that Josephine herself took me on...{n}		draft
+S:ms0008:0:27:96	{fast}Man:{/fast} You should try it with Josephine once too!{n}It'll change you, guaranteed!!{n}		draft
+S:ms0008:0:28:0	{fast}Half-Demon:{/fast} Here, anyone can play as long as they pay.{n}		draft
+S:ms0008:0:28:45	{fast}Half-Demon:{/fast} The prices are pretty steep, though.{n}		draft
+S:ms0008:0:29:0	{fast}Man:{/fast} When you're worn out, you can recover at the spring here.{n}They really think of everything, don't they!{n}		draft
+S:ms0008:0:29:70	{fast}Man:{/fast} It does cost you a bundle, though...{n}		draft
+S:ms0008:0:30:0	{fast}Man:{/fast} Go through the door at the back and you can reach Ipos,{n}the one who runs this place, or so they say.{n}		draft
+S:ms0008:0:30:85	{fast}Man:{/fast} But it's crawling with demons; no ordinary person could make it.{n}What's more, they say it's rigged with traps.{n}		draft
+S:ms0008:0:30:183	{fast}Man:{/fast} If you go in by mistake, turn back at once.{n}Otherwise you won't come back alive...{n}		draft
+S:ms0008:0:31:38	{fast}Ipos:{/fast} Ho... I had heard there were intruders...{n}Why, it is nothing but a brat.{n}		draft
+S:ms0008:0:31:112	{fast}Ipos:{/fast} Beaten by a brat! What a pack of cowards my servants have become!{n}Utterly pathetic...!{n}		draft
+S:ms0008:0:31:197	{fast}Ipos:{/fast} ...Ho... I thought I had seen you somewhere. You are that pitiful,{n}wormlike boy from Hatsudai!{n}		draft
+S:ms0008:0:31:298	{fast}Ipos:{/fast} And in such a pitiful state, at that... Heh heh heh heh!{n}		draft
+S:ms0008:0:31:365	{fast}Ipos:{/fast} I do not know your face... but you are this boy's companion, yes?{n}		draft
+S:ms0008:0:31:430	{fast}Sanshiro:{/fast} Yeah.{n}		draft
+S:ms0008:0:31:451	{fast}Ipos:{/fast} You poor wretch.{n}To be dragged into this merely because you traveled with this boy...{n}		draft
+S:ms0008:0:31:537	{fast}Ipos:{/fast} Not that I mean to let you go on that account.{n}Pathetic as they were, I owe you something for my fallen underlings!{n}		draft
+S:ms0008:0:31:639	{fast}Sanshiro:{/fast} ...Quit your yammering and come at me!{n}		draft
+S:ms0008:0:31:696	{fast}Ipos:{/fast} Heh heh heh heh...!{n}You do not know your place!!{n}		draft
+S:ms0008:0:31:761	{fast}Ipos:{/fast} Heh heh heh... You have strange tastes yourself...{n}Trailing around after a brat like this...{n}		draft
+S:ms0008:0:31:837	{fast}Ipos:{/fast} I shall dispose of you all together!!{n}		draft
+S:ms0008:0:31:882	{fast}Rui:{/fast} ...I wonder if it'll be that easy...?{n}		draft
+S:ms0008:0:31:925	{fast}Ipos:{/fast} Silence!! Here I come!!!{n}		draft
+S:ms0008:0:31:980	{fast}Newton:{/fast} ...Grrrrr...{n}		draft
+S:ms0008:0:31:1013	{fast}Ipos:{/fast} Ho... So you too are a survivor of Hatsudai...{n}To think that mutt is still alive!{n}		draft
+S:ms0008:0:31:1097	{fast}Ipos:{/fast} But I shall put an end to that here!{n}		draft
+S:ms0008:0:31:1144	 and you shall go to hell together!!{n}		draft
+S:ms0008:0:31:1176	{fast}Ipos:{/fast} To think you were still alive!!{n}So you have survived this Tokyo of ours!{n}		draft
+S:ms0008:0:31:1246	{fast}Ipos:{/fast} Now, having come this far, you must have some business with me?{n}		draft
+S:ms0008:0:31:1315	{choice}I came to defeat you{choice}Not really		draft
+S:ms0008:0:31:1363	{fast}Ipos:{/fast} Ho... Revenge... is that it...{n}Defeating me will not bring your comrades back to life...{n}		draft
+S:ms0008:0:31:1459	{choice}That doesn't matter{choice}You have a point		draft
+S:ms0008:0:31:1501	{fast}Ipos:{/fast} Humans are creatures I shall never understand...{n}		draft
+S:ms0008:0:31:1550	{fast}Ipos:{/fast} You kept your life, only to waste it on a thing like revenge...{n}		draft
+S:ms0008:0:31:1615	{fast}Ipos:{/fast} Very well... I am not one to be beaten by the likes of you!!{n}Repent of it in the next world...{n}		draft
+S:ms0008:0:31:1697	{fast}Ipos:{/fast} No... I shall devour your very soul!!{n}		draft
+S:ms0008:0:31:1751	{fast}Ipos:{/fast} All the same, I cannot simply let you walk away unscathed.{n}		draft
+S:ms0008:0:31:1818	{fast}Ipos:{/fast} Worthless as they were, you must atone for my fallen servants...{n}		draft
+S:ms0008:0:31:1895	{fast}Ipos:{/fast} Prepare yourself... I am not one to be beaten by the likes of you...{n}		draft
+S:ms0008:0:31:1959	{fast}Ipos:{/fast} ...Hmph... Ha ha ha ha ha!!{n}An amusing brat!!{n}		draft
+S:ms0008:0:31:2019	{fast}Ipos:{/fast} And having said so, do you think I will simply let you walk away?{n}		draft
+S:ms0008:0:31:2090	{choice}I do{choice}I don't		draft
+S:ms0008:0:31:2124	{fast}Ipos:{/fast} ...Hmph! Insolent to the last, this brat!{n}		draft
+S:ms0008:0:31:2177	{fast}Ipos:{/fast} ...Prepare yourself. You will atone for my precious servants...{n}with your life...{n}		draft
+S:ms0008:0:31:2270	{fast}Ipos:{/fast} How sensible of you...{n}		draft
+S:ms0008:0:31:2305	{fast}Ipos:{/fast} Then you shall atone for killing my precious servants...{n}		draft
+S:ms0008:0:31:2368	With your life! Prepare yourself!!{n}		draft
+S:ms0008:0:31:2460	{fast}Ipos:{/fast} ...Gah...?! I-impossible...!!{n}That I... should lose... It... cannot... be...{n}		draft
+S:ms0008:0:31:2546	{fast}Ipos:{/fast} ...Kh... Had I... beaten you...{n}		draft
+S:ms0008:0:31:2583	...still greater power... would have... been mine... A... pity...{n}		draft
+S:ms0008:0:31:2646	{alt}Ipos's corpse began to crumble and ooze out across the floor.{n}		draft
+S:ms0008:0:31:2709	From within it, something that shone white appeared...{n}		draft
+S:ms0008:0:31:2801	It was 		draft
+S:ms0008:0:31:2811	's right leg...{n}		draft
+S:ms0008:0:31:2836	's right leg was pulsing on its own, just like the other parts.{n}Unless some way to preserve it was found soon, it would dry up...{n}		draft
+S:ms0008:0:31:2946	, with 		draft
+S:ms0008:0:31:2954	's right leg safely stowed, left the room...{n}		draft
+S:ms0008:0:32:30	{fast}Man:{/fast} That's funny...{n}I'm sure I was told to wait right here...{n}		draft
+S:ms0008:0:33:34	{fast}Wendy:{/fast} Oh, honestly! Thanks to you, my cushy little job is gone!{n}		draft
+S:ms0008:0:33:121	{fast}Wendy:{/fast} Now I'll have to slip into the dreams of the men around here{n}to get my MAG...{n}		draft
+S:ms0008:0:33:198	{fast}Wendy:{/fast} Or should I pose as a human and pick up every man I see...?{n}		draft
+S:ms0008:0:33:269	{alt}Wendy went away...{n}		draft
+S:ms0008:0:33:327	{fast}Wendy:{/fast} 		draft
+S:ms0008:0:33:371	Oh my, little boy. Do you want me?{n}		draft
+S:ms0008:0:33:442	{fast}Wendy:{/fast} That's 1,000 Macca. If you think that's too much, get lost!{n}		draft
+S:ms0008:0:33:519	{choice}Too much!{choice}That's fine		draft
+S:ms0008:0:33:555	{fast}Wendy:{/fast} 		draft
+S:ms0008:0:33:583	Oh? But you have so little MAG.{n}With that, I'm afraid I can't keep you company.{n}		draft
+S:ms0008:0:33:675	Hee hee. Thank you...{n}		draft
+S:ms0008:0:33:696	{fast}Wendy:{/fast} Come with me, into dizzying pleasure...{n}		draft
+S:ms0008:0:33:777	{fast}Wendy:{/fast} Hee hee. That was fun, little boy!{n}You really set me on fire!{n}		draft
+S:ms0008:0:33:847	{fast}Wendy:{/fast} Come again!!{n}		draft
+S:ms0008:0:33:879	Oh dear, you don't have enough money.{n}		draft
+S:ms0008:0:33:910	{fast}Wendy:{/fast} Come back when you've got the money!{n}		draft
+S:ms0008:0:33:958	{fast}Wendy:{/fast} Oh, really? Come by anytime if you change your mind!{n}		draft
+S:ms0008:0:33:1014	I'll play with you another time.{n}		draft
+S:ms0008:0:33:1038	Sorry. I have a customer right now.{n}Another time!{n}		draft
+S:ms0008:0:34:22	{fast}Belinda:{/fast} 		draft
+S:ms0008:0:34:41	If Bael-sama comes back...{n}I wonder if this place will be lively again, like before...{n}		draft
+S:ms0008:0:34:97	I've got nowhere to go now...{n}Maybe I'll just make my life around here...{n}		draft
+S:ms0008:0:34:148	Meee, I was wandering around here when Ipos-sama picked me up.{n}But this job, like, kind of suits meee.{n}		draft
+S:ms0008:0:35:30	{fast}Josephine:{/fast} 		draft
+S:ms0008:0:35:76	Oh my, little boy. Do you want me?{n}		draft
+S:ms0008:0:35:147	{fast}Josephine:{/fast} Playing with me comes rather expensive...{n}...10,000 Macca. If you think that's too much, it's goodbye.{n}		draft
+S:ms0008:0:35:261	{choice}Too much!{choice}Not too much		draft
+S:ms0008:0:35:297	{fast}Josephine:{/fast} 		draft
+S:ms0008:0:35:327	Oh? But you have so little MAG.{n}With that, I can't keep you company, you know.{n}		draft
+S:ms0008:0:35:424	Hee hee. Thank you...{n}		draft
+S:ms0008:0:35:445	{fast}Josephine:{/fast} Come with me, into dizzying pleasure...{n}		draft
+S:ms0008:0:35:504	{fast}Josephine:{/fast} ...Now... you are... my... captive...{n}		draft
+S:ms0008:0:35:585	{fast}Josephine:{/fast} Hee hee. You entertained me rather well, little boy...{n}		draft
+S:ms0008:0:35:650	{fast}Josephine:{/fast} Until next time. Whenever that may be...{n}		draft
+S:ms0008:0:35:700	Oh, you don't have enough money.{n}		draft
+S:ms0008:0:35:729	{fast}Josephine:{/fast} What a shame. It was such a chance, too...{n}Come back when you have the money!{n}		draft
+S:ms0008:0:35:824	{fast}Josephine:{/fast} Oh, really? Come anytime if you change your mind...{n}Though I can't promise I'll be free.{n}		draft
+S:ms0008:0:35:909	Sorry. I have a customer right now.{n}Another time!{n}		draft
+S:ms0008:0:36:33	{fast}Navi:{/fast} Awww! It was such a sweet job, and it felt so good, toooo!{n}		draft
+S:ms0008:0:36:110	{fast}Navi:{/fast} Thanks to you, I'm out of work!!{n}		draft
+S:ms0008:0:36:151	{fast}Navi:{/fast} It's back to drifting around for me!!{n}		draft
+S:ms0008:0:36:202	{alt}Navi stormed out of the room...{n}		draft
+S:ms0008:0:36:262	{fast}Navi:{/fast} 		draft
+S:ms0008:0:36:294	Oh my, mister. Do you w-a-n-t me?{n}		draft
+S:ms0008:0:36:369	{fast}Navi:{/fast} That's 1,000 Macca. If you think that's too much, scram!{n}		draft
+S:ms0008:0:36:438	{choice}Too much!{choice}That's fine		draft
+S:ms0008:0:36:474	{fast}Navi:{/fast} 		draft
+S:ms0008:0:36:496	But, liiike, aren't you a teensy bit short on MAG?{n}With that, I can't keep you company.{n}		draft
+S:ms0008:0:36:584	Hee hee. Th-a-n-k you!{n}		draft
+S:ms0008:0:36:615	{fast}Navi:{/fast} Well then, let me take you into dizzying pleasure...{n}		draft
+S:ms0008:0:36:690	{fast}Navi:{/fast} Hee hee. That was fun, mister!{n}You really set me on fire!{n}		draft
+S:ms0008:0:36:756	{fast}Navi:{/fast} Come again!!{n}		draft
+S:ms0008:0:36:782	Looks like you don't have enough money.{n}		draft
+S:ms0008:0:36:809	{fast}Navi:{/fast} Come back when you've saved up!{n}		draft
+S:ms0008:0:36:849	{fast}Navi:{/fast} Oh, okay. Come by anytime if you change your mind!{n}		draft
+S:ms0008:0:36:897	I'll play with you another time!!{n}		draft
+S:ms0008:0:37:30	{fast}Sara:{/fast} Here, the men get their pleasure and we get our MAG...{n}		draft
+S:ms0008:0:37:89	{fast}Sara:{/fast} Could any business serve both sides' interests so neatly?{n}		draft
+S:ms0008:0:38:30	{fast}Melanie:{/fast} 		draft
+S:ms0008:0:38:64	Oh my, mister. Do you w-a-n-t me?{n}		draft
+S:ms0008:0:38:139	{fast}Melanie:{/fast} That's 1,000 Macca. If you think that's too much, go on home!{n}		draft
+S:ms0008:0:38:218	{choice}Too much!{choice}That's fine		draft
+S:ms0008:0:38:254	{fast}Melanie:{/fast} 		draft
+S:ms0008:0:38:278	Awww. But, liiike, you're so low on MAAAG.{n}That's a bit... you know.{n}		draft
+S:ms0008:0:38:348	Hee hee. Th-a-n-k you!{n}		draft
+S:ms0008:0:38:379	{fast}Melanie:{/fast} Well then, let me take you into dizzying pleasure...{n}		draft
+S:ms0008:0:38:456	{fast}Melanie:{/fast} Hee hee. That was fun, mister!{n}You really set me on fire!{n}		draft
+S:ms0008:0:38:524	{fast}Melanie:{/fast} Come again!!{n}		draft
+S:ms0008:0:38:552	Looks like you don't have enough money.{n}		draft
+S:ms0008:0:38:579	{fast}Melanie:{/fast} Come back when you've saved up!{n}		draft
+S:ms0008:0:38:621	{fast}Melanie:{/fast} Oh, okay. Come by anytime if you change your mind!{n}		draft
+S:ms0008:0:38:671	Oh! You came back!{n}		draft
+S:ms0008:0:38:698	{fast}Melanie:{/fast} But sorry. I've got a customer coming in right now.{n}So... another time, okay?{n}		draft
+S:ms0008:0:39:30	{fast}Kiara:{/fast} He's so late... "Wait in this room"...{n}I'm sure that's what I told him...{n}		draft
+S:ms0008:0:40:37	{fast}Miranda:{/fast} 		draft
+S:ms0008:0:40:71	Welcome... Is it me you want?{n}		draft
+S:ms0008:0:40:146	{fast}Miranda:{/fast} That's 1,000 Macca. If you think that's too much, go on home!{n}		draft
+S:ms0008:0:40:225	{choice}Too much!{choice}That's fine		draft
+S:ms0008:0:40:261	{fast}Miranda:{/fast} 		draft
+S:ms0008:0:40:285	But you're a little short on MAG.{n}With that... I'm afraid I can't keep you company.{n}		draft
+S:ms0008:0:40:380	Hee hee... Thank you...{n}		draft
+S:ms0008:0:40:403	{fast}Miranda:{/fast} Then let me show you into a world of dizzying pleasure...{n}		draft
+S:ms0008:0:40:496	{fast}Miranda:{/fast} Hee hee. You're not bad at all.{n}It's been a while since anyone set me on fire like that...{n}		draft
+S:ms0008:0:40:566	{fast}Miranda:{/fast} Come again!!{n}		draft
+S:ms0008:0:40:594	Looks like you don't have enough money.{n}		draft
+S:ms0008:0:40:619	{fast}Miranda:{/fast} Come back when you've saved up!{n}		draft
+S:ms0008:0:40:661	{fast}Miranda:{/fast} Oh, really? Well, fine.{n}Whenever you feel like playing with me, come by.{n}		draft
+S:ms0008:0:40:737	{fast}Miranda:{/fast} Whether we actually get to play... is another matter.{n}		draft
+S:ms0008:0:40:787	Oh, you came back?{n}But I have a customer coming in now.{n}		draft
+S:ms0008:0:40:847	{fast}Miranda:{/fast} And after you came all this way... I'm sorry.{n}		draft
+S:ms0008:0:41:30	{fast}Mia:{/fast} 		draft
+S:ms0008:0:41:46	Mmm! Looking perfect again today!!{n}This nice body of mine!!{n}		draft
+S:ms0008:0:41:104	{fast}Mia:{/fast} Oh no! How long have you been standing there?{n}Jeez, don't go watching things like that!!{n}		draft
+S:ms0008:0:41:173	Hee hee. I'm going to rake it in again today!{n}And help myself to looots of MAG!{n}		draft
+S:ms0008:0:42:33	{fast}Sherry:{/fast} You've really done it now!!{n}		draft
+S:ms0008:0:42:74	{fast}Sherry:{/fast} And I was getting my MAG so easily, too!{n}		draft
+S:ms0008:0:42:137	{alt}Sherry stormed out of the room...{n}		draft
+S:ms0008:0:42:199	{fast}Sherry:{/fast} 		draft
+S:ms0008:0:42:233	Oh my, little boy. Do you want me?{n}		draft
+S:ms0008:0:42:304	{fast}Sherry:{/fast} That's 1,500 Macca. If you think that's too much, get lost!{n}		draft
+S:ms0008:0:42:377	{choice}Too much!{choice}That's fine		draft
+S:ms0008:0:42:413	{fast}Sherry:{/fast} 		draft
+S:ms0008:0:42:437	Oh? The Magnetite you're carrying... is awfully scant.{n}With that, I can't keep you company. Bye, now.{n}		draft
+S:ms0008:0:42:547	Hee hee. Thank you...{n}		draft
+S:ms0008:0:42:566	{fast}Sherry:{/fast} Come, into dizzying pleasure with you...{n}		draft
+S:ms0008:0:42:641	{fast}Sherry:{/fast} Hee hee. You were rather good, little boy.{n}It's been a while since I burned like that...{n}		draft
+S:ms0008:0:42:709	{fast}Sherry:{/fast} Come again!!{n}		draft
+S:ms0008:0:42:737	Looks like you don't have enough money.{n}		draft
+S:ms0008:0:42:764	{fast}Sherry:{/fast} I have no use for paupers! Get lost!!{n}		draft
+S:ms0008:0:42:814	{fast}Sherry:{/fast} Oh, really? Come anytime if you change your mind.{n}		draft
+S:ms0008:0:42:866	I'll play with you another time...{n}		draft
+S:ms0008:0:45:0	Oh my?{n}		draft
+S:ms0008:0:45:13	With your companions in such a bad way,{n}is this really the time to be in a place like this?{n}Come back once they've been treated.{n}		draft

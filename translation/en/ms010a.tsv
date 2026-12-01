@@ -1,0 +1,30 @@
+id	english	fit	status
+S:ms010a:0:0:0	{fast}Clerk:{/fast} Need anything else?{n}		draft
+S:ms010a:0:1:0	{fast}Clerk:{/fast} Welcome. What'll it be?{n}		draft
+S:ms010a:0:2:0	{fast}Clerk:{/fast} What do you want?{n}		draft
+S:ms010a:0:3:0	{fast}Clerk:{/fast} No summoning data, no deal.{n}		draft
+S:ms010a:0:4:0	{fast}Clerk:{/fast} Which one am I buying off you?{n}		draft
+S:ms010a:0:5:0	{fast}Clerk:{/fast} ...You're short on Macca.{n}		draft
+S:ms010a:0:6:0	{fast}Clerk:{/fast} 		draft
+S:ms010a:0:6:15	, huh. That's the one you want?{n}		draft
+S:ms010a:0:7:0	{fast}Clerk:{/fast} You've already got that one installed.{n}		draft
+S:ms010a:0:8:0	{fast}Clerk:{/fast} You've got a newer version of that software installed.{n}No point putting in the old one, right?{n}		draft
+S:ms010a:0:9:0	{fast}Clerk:{/fast} Quit joking. No way I'm knocking off that much.{n}		draft
+S:ms010a:0:10:0	{fast}Clerk:{/fast} Hmm... Won't this do?{n}		draft
+S:ms010a:0:11:0	{fast}Clerk:{/fast} Well, fine.{n}		draft
+S:ms010a:0:12:0	{fast}Clerk:{/fast} Right, loading it in.{n}		draft
+S:ms010a:0:12:39	{delay-on}.{n}.{n}.{n}{delay-off}{fast}Clerk:{/fast} Done. Thanks a lot!{n}		draft
+S:ms010a:0:13:0	{fast}Clerk:{/fast} 		draft
+S:ms010a:0:13:14	 data, huh. You really sure about this one?{n}		draft
+S:ms010a:0:14:0	{fast}Clerk:{/fast} Don't be stupid. That's way too high.{n}		draft
+S:ms010a:0:15:0	{fast}Clerk:{/fast} Look... At least settle for this much. Yeah?{n}		draft
+S:ms010a:0:16:0	{fast}Clerk:{/fast} OK. It's a deal.{n}		draft
+S:ms010a:0:17:0	{fast}Clerk:{/fast} Right, I'll take it.{n}		draft
+S:ms010a:0:17:37	{delay-on}.{n}.{n}.{n}{delay-off}{fast}Clerk:{/fast} All done. Thanks a lot!{n}		draft
+S:ms010a:0:18:0	{fast}Clerk:{/fast} Hm? Oh, now that I think of it...{n}		draft
+S:ms010a:0:19:0	{fast}Clerk:{/fast} Come again.{n}		draft
+S:ms010a:0:20:0	{fast}Clerk:{/fast} Bring me quality stuff and I'll pay well for it.{n}		draft
+S:ms010a:0:21:0	{fast}Clerk:{/fast} ...Tch. Just looking, huh.{n}		draft
+S:ms010a:0:22:0	Note: info MSG goes here.{n}		draft
+S:ms010a:0:23:0	Heads up: 		draft
+S:ms010a:0:23:12	 is summoned right now and goes back to the demon world.{n}That OK?{n}		draft

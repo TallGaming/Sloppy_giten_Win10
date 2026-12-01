@@ -1,0 +1,354 @@
+id	english	fit	status
+S:ms0029:0:0:115	{fast}Yoko:{/fast} Dear, what on earth has happened?!{n}		draft
+S:ms0029:0:0:160	{fast}Chita:{/fast} Daddyyy! I saw a demon too!!{n}		draft
+S:ms0029:0:0:203	{fast}Nishino:{/fast} You must not leave this room.{n}And if any instructions come, follow them promptly.{n}		draft
+S:ms0029:0:0:283	{fast}Nishino:{/fast} Chita, you are a boy, so no fussing: you protect your mommy.{n}		draft
+S:ms0029:0:0:356	{fast}Nishino:{/fast} Do you understand?{n}		draft
+S:ms0029:0:0:379	{fast}Chita:{/fast} Uh-huh!!{n}		draft
+S:ms0029:0:0:404	{fast}Nishino:{/fast} If anything happens, call me on my radio.{n}		draft
+S:ms0029:0:0:451	{fast}Yoko:{/fast} I will.{n}		draft
+S:ms0029:0:0:482	{fast}Yoko:{/fast} Dear... be careful.{n}		draft
+S:ms0029:0:0:516	{fast}Yoko:{/fast} Dear...{n}		draft
+S:ms0029:0:0:539	{fast}Chita:{/fast} Daddyyy!! Did you beat the demons!!{n}		draft
+S:ms0029:0:0:582	{fast}Nishino:{/fast} We are checking the area now.{n}It is all right. There is nothing to worry about.{n}		draft
+S:ms0029:0:0:638	{fast}Yoko:{/fast} Dear... be careful.{n}		draft
+S:ms0029:0:0:673	{fast}Chita:{/fast} You can do it, Daddy! 		draft
+S:ms0029:0:0:701	-oniichan too!!{n}		draft
+S:ms0029:0:0:754	{fast}Yoko:{/fast} Oh my. 		draft
+S:ms0029:0:0:776	-kun and 		draft
+S:ms0029:0:0:790	-chan.{n}My husband left just a moment ago.{n}		draft
+S:ms0029:0:0:840	:{/fast} If we don't hurry, we really will be late.{n}Let's go to the squad room!{n}		draft
+S:ms0029:0:0:908	:{/fast} Well then, Auntie. Excuse us!{n}		draft
+S:ms0029:0:0:947	{fast}Yoko:{/fast} Off you go. Do your best.{n}		draft
+S:ms0029:0:0:1002	{fast}Yoko:{/fast} Oh, you two. Aren't you on duty right now?{n}		draft
+S:ms0029:0:0:1061	:{/fast} Y-yes...{n}		draft
+S:ms0029:0:0:1083	Let's hurry to Emi-san's room, 		draft
+S:ms0029:0:0:1117	-kun.{n}		draft
+S:ms0029:0:0:1160	:{/fast} Let's hurry back to the squad room.{n}		draft
+S:ms0029:0:0:1195	{fast}Yoko:{/fast} Oh, 		draft
+S:ms0029:0:0:1217	-kun, you look well.{n}Chita has been wanting to see you. I'm sorry he's so attached to you.{n}That boy thinks of you as his own big brother, you know.{n}		draft
+S:ms0029:0:0:1385	{alt}Nishino Yoshio and his wife, Yoko...{n}		draft
+S:ms0029:0:0:1412	Nishino is captain of Devil Buster Unit 2, and to{n}		draft
+S:ms0029:0:0:1465	, who lost both parents early, he is like a father.{n}		draft
+S:ms0029:0:0:1502	He and Yoko have one son, Chita,{n}who seems to be out just now and is nowhere to be seen.{n}		draft
+S:ms0029:0:0:1569	{fast}Nishino:{/fast} Ah, 		draft
+S:ms0029:0:0:1589	. Did your eligibility come through?{n}		draft
+S:ms0029:0:0:1620	{fast}Nishino:{/fast} What? No notice yet?{n}I would have thought it was about time it came...{n}		draft
+S:ms0029:0:0:1690	{fast}Yoko:{/fast} Come to think of it, how was it in Emi-chan's case?{n}		draft
+S:ms0029:0:0:1749	{fast}Nishino:{/fast} Ah, Kirishima's case.{n}In hers, I believe the answer came at once.{n}		draft
+S:ms0029:0:0:1848	{fast}Yoko:{/fast} Oh, 		draft
+S:ms0029:0:0:1870	-kun. What is it?{n}		draft
+S:ms0029:0:0:1897	{choice}Explain{choice}It's nothing		draft
+S:ms0029:0:0:1950	 told Yoko what had happened.{n}		draft
+S:ms0029:0:0:1977	{fast}Yoko:{/fast} What?! I'll get hold of my husband right away!{n}		draft
+S:ms0029:0:0:2034	-kun, you go to the squad room too, just in case!{n}		draft
+S:ms0029:0:0:2085	 rushed out of the room.{n}		draft
+S:ms0029:0:0:2109	{fast}Yoko:{/fast} If it's urgent, I can reach him any time.{n}Tell me if anything comes up.{n}		draft
+S:ms0029:0:0:2178	{fast}Yoko:{/fast} 		draft
+S:ms0029:0:0:2194	-kun!?{n}Hurry over to the squad room, please!{n}		draft
+S:ms0029:0:0:2252	{fast}Yoko:{/fast} Oh... 		draft
+S:ms0029:0:0:2274	-kun!{n}		draft
+S:ms0029:0:0:2285	{fast}Yoko:{/fast} Thanks to you, everyone was saved...{n}Thank you.		draft
+S:ms0029:0:0:2326	 Let me add my own thanks.{n}		draft
+S:ms0029:0:0:2363	{fast}Yoko:{/fast} And it really is something. 		draft
+S:ms0029:0:0:2395	-chan too.{n}Only just made Devil Busters, and you judged it exactly right...{n}I'm proud of you both.{n}		draft
+S:ms0029:0:0:2539	{fast}Yoko:{/fast} Oh, 		draft
+S:ms0029:0:0:2561	-kun. My husband is at work just now.{n}If it's urgent I can reach him by radio, so tell me any time.{n}		draft
+S:ms0029:0:0:2670	{fast}Nishino:{/fast} 		draft
+S:ms0029:0:0:2684	, I hear your eligibility came through!{n}Do your best. I expect great things!{n}		draft
+S:ms0029:0:0:2736	{fast}Yoko:{/fast} 		draft
+S:ms0029:0:0:2752	-kun, good luck on the exam!{n}		draft
+S:ms0029:0:0:2777	-chan was all fired up. Don't let her outdo you.{n}		draft
+S:ms0029:0:0:2822	{fast}Nishino:{/fast} The exam is tomorrow, is it not?{n}There is a practical test too. A tired body cannot show what it can do.{n}Go and rest in your own room.{n}		draft
+S:ms0029:0:0:3030	{fast}Nishino:{/fast} 		draft
+S:ms0029:0:0:3044	. You fought very well in that battle just now.{n}		draft
+S:ms0029:0:0:3087	{fast}Yoko:{/fast} My husband told me all about it.{n}To think that little 		draft
+S:ms0029:0:0:3140	-kun has grown so strong...{n}No wonder Auntie is getting old.{n}		draft
+S:ms0029:0:0:3204	{fast}Chita:{/fast} 		draft
+S:ms0029:0:0:3220	-oniichan is so cooool!{n}		draft
+S:ms0029:0:0:3248	{fast}Nishino:{/fast} That was a pity, 		draft
+S:ms0029:0:0:3272	.{n}		draft
+S:ms0029:0:0:3281	{fast}Nishino:{/fast} You are still young. You will have any number of chances.{n}Do not brood so over a single failure.{n}		draft
+S:ms0029:0:0:3369	{fast}Chita:{/fast} 		draft
+S:ms0029:0:0:3385	-oniichan...{n}Even if you didn't pass the exam, I look up to you sooo much!!{n}		draft
+S:ms0029:0:0:3467	{fast}Chita:{/fast} I really mean it!!{n}		draft
+S:ms0029:0:0:3503	{fast}Chita:{/fast} Oh! Onii-chan!!{n}Congratulations on passing!!{n}		draft
+S:ms0029:0:0:3561	{fast}Nishino:{/fast} 		draft
+S:ms0029:0:0:3575	, Administration has told me that you passed.{n}		draft
+S:ms0029:0:0:3604	{fast}Nishino:{/fast} And by happy chance, you have been assigned to{n}Devil Buster Unit 2, the unit I lead.{n}		draft
+S:ms0029:0:0:3675	{fast}Nishino:{/fast} Your late father was captain of the unit I served in.{n}Strict at times, but a splendid captain who cared for his people.{n}I hope to be the same for you.{n}		draft
+S:ms0029:0:0:3820	{fast}Nishino:{/fast} Now, from tomorrow you begin training.{n}You must be worn out from the strain today.{n}Go to bed early and build up your strength.{n}		draft
+S:ms0029:0:0:3916	{fast}Chita:{/fast} Mommy and Daddy both said Onii-chan would be a Devil Buster{n}for sure, and I thought so too!{n}		draft
+S:ms0029:0:0:3998	{fast}Yoko:{/fast} 		draft
+S:ms0029:0:0:4014	-kun, you're in my husband's unit:{n}Auntie is so relieved.{n}		draft
+S:ms0029:0:0:4077	{fast}Yoko:{/fast} In another unit, you see, I'd be wondering whether{n}you were having a hard time, and all sorts of things.{n}		draft
+S:ms0029:0:0:4161	{fast}Yoko:{/fast} Do your best from tomorrow.{n}		draft
+S:ms0029:0:0:4201	{fast}Nishino:{/fast} Well, 		draft
+S:ms0029:0:0:4221	.{n}		draft
+S:ms0029:0:0:4232	{fast}Nishino:{/fast} I have put Kirishima and Hayasaka in charge{n}of tomorrow's training. Give it your best.{n}		draft
+S:ms0029:0:0:4316	{fast}Nishino:{/fast} Ah, 		draft
+S:ms0029:0:0:4336	.{n}Unit 2 has many wounded and might not be fit for its duties,{n}so we have been taken off duty at short notice.{n}		draft
+S:ms0029:0:0:4423	{fast}Nishino:{/fast} Do not let the bulkhead weigh on you so.{n}Neither Kirishima nor Yamase is badly hurt. They will be out tomorrow.{n}You and 		draft
+S:ms0029:0:0:4513	 both did well.{n}		draft
+S:ms0029:0:0:4538	{fast}Nishino:{/fast} 		draft
+S:ms0029:0:0:4552	 seemed to be taking it very hard, though...{n}		draft
+S:ms0029:0:0:4579	{fast}Nishino:{/fast} It seems she has not gone back to her room yet.{n}Could she be at the Virtual Trainer?{n}		draft
+S:ms0029:0:0:4646	{fast}Yoko:{/fast} 		draft
+S:ms0029:0:0:4662	-kun, come in.{n}My husband has told me most of it.{n}		draft
+S:ms0029:0:0:4718	{fast}Yoko:{/fast} 		draft
+S:ms0029:0:0:4734	-kun, my husband said you did well too.{n}So... 		draft
+S:ms0029:0:0:4785	-kun, you mustn't take it so hard.{n}		draft
+S:ms0029:0:0:4818	{fast}Yoko:{/fast} Neither Yamase-kun nor Emi-chan was badly hurt, after all.{n}		draft
+S:ms0029:0:0:4867	{fast}Yoko:{/fast} My husband seems to be at the medical facility,{n}sitting with Yamase-kun. Do go and see them, if you like.{n}		draft
+S:ms0029:0:0:4980	{fast}Nishino:{/fast} 		draft
+S:ms0029:0:0:4994	, well done.{n}		draft
+S:ms0029:0:0:5013	{fast}Nishino:{/fast} Your duties begin tomorrow, straight away.{n}Take a good rest today and be ready for it.{n}		draft
+S:ms0029:0:0:5124	{fast}Yoko:{/fast} Oh, 		draft
+S:ms0029:0:0:5146	-kun, come in.{n}		draft
+S:ms0029:0:0:5169	{fast}Nishino:{/fast} 		draft
+S:ms0029:0:0:5183	. A first day is tense work. You must be tired.{n}		draft
+S:ms0029:0:0:5226	{fast}Nishino:{/fast} Go back to your room and rest well.{n}Looking after your health is part of the job.{n}		draft
+S:ms0029:0:0:5305	{fast}Yoko:{/fast} 		draft
+S:ms0029:0:0:5321	-kun.{n}My husband called, and I've heard most of it...{n}		draft
+S:ms0029:0:0:5369	{fast}Yoko:{/fast} Why must the higher-ups in Administration be like that...?{n}		draft
+S:ms0029:0:0:5462	{fast}Nishino:{/fast} Well, 		draft
+S:ms0029:0:0:5482	.{n}You know, being at home now and then is not so bad.{n}Though Yoko does not look too pleased about it. Ha ha ha!{n}		draft
+S:ms0029:0:0:5579	{fast}Chita:{/fast} I'm happy about it!{n}		draft
+S:ms0029:0:0:5610	{fast}Nishino:{/fast} Ha ha ha!{n}Short of something like this, I am never home for long.{n}		draft
+S:ms0029:0:0:5676	{fast}Chita:{/fast} Daddyyy! What do we play next?{n}		draft
+S:ms0029:0:1:108	{fast}Nishino:{/fast} Ah, 		draft
+S:ms0029:0:1:126	.{n}I have just had word from Hayasaka.{n}		draft
+S:ms0029:0:1:162	{fast}Nishino:{/fast} I hear you had the data from Harajuku sent for analysis.{n}		draft
+S:ms0029:0:1:217	{fast}Yoko:{/fast} What a relief.{n}Harajuku Shelter is safe.{n}		draft
+S:ms0029:0:1:257	{fast}Nishino:{/fast} Now we can only pray that Hayasaka finishes{n}the analysis and the program becomes usable.{n}		draft
+S:ms0029:0:1:338	{fast}Nishino:{/fast} Something is not right with Hayasaka.{n}		draft
+S:ms0029:0:1:379	{fast}Nishino:{/fast} He began analyzing the program said to be from Harajuku,{n}which is well and good, but he has not reported his progress to{n}Administration, and when contacted he only says he is still at it...{n}		draft
+S:ms0029:0:1:507	{fast}Nishino:{/fast} Even I am at a loss.{n}		draft
+S:ms0029:0:1:549	{fast}Nishino:{/fast} ...Hayasaka... what on earth has come over him?{n}An earnest man like that...{n}		draft
+S:ms0029:0:1:609	{fast}Yoko:{/fast} I wonder if something is troubling Tatsuya-kun...{n}		draft
+S:ms0029:0:1:700	{fast}Nishino:{/fast} Ah, 		draft
+S:ms0029:0:1:718	.{n}I have just had word from Kirishima.{n}		draft
+S:ms0029:0:1:754	{fast}Nishino:{/fast} I hear you had the data from Harajuku sent for analysis.{n}		draft
+S:ms0029:0:1:809	{fast}Yoko:{/fast} What a relief.{n}Harajuku Shelter is safe.{n}		draft
+S:ms0029:0:1:849	{fast}Nishino:{/fast} Now we can only pray that Kirishima finishes{n}the analysis and the program becomes usable.{n}		draft
+S:ms0029:0:1:930	{fast}Nishino:{/fast} Ah, 		draft
+S:ms0029:0:1:950	.{n}Something is not right with Kirishima.{n}		draft
+S:ms0029:0:1:990	{fast}Nishino:{/fast} She began analyzing the program said to be from Harajuku,{n}which is well and good... but she reports nothing of her progress{n}to Administration, and she is not like her usual self.{n}		draft
+S:ms0029:0:1:1106	{fast}Yoko:{/fast} I can't imagine a girl as able as Emi-chan{n}taking so long over an analysis...{n}		draft
+S:ms0029:0:1:1171	{fast}Nishino:{/fast} When contacted, she only says curtly that she is still at it.{n}Even I am at a loss.{n}		draft
+S:ms0029:0:1:1264	{fast}Yoko:{/fast} I wonder if something is troubling Emi-chan.{n}		draft
+S:ms0029:0:1:1315	I'm worried.{n}		draft
+S:ms0029:0:1:1330	{fast}Nishino:{/fast} What on earth is behind the change in Kirishima?{n}		draft
+S:ms0029:0:1:1383	She is a girl, so I cannot very well ask carelessly...{n}		draft
+S:ms0029:0:1:1428	It is a difficult business.{n}		draft
+S:ms0029:0:1:1462	{fast}Nishino:{/fast} But what on earth has happened to Hayasaka...?{n}That earnest man...{n}		draft
+S:ms0029:0:1:1539	{fast}Nishino:{/fast} What on earth has happened to Kirishima?{n}If something troubles her, she need only talk to someone...{n}		draft
+S:ms0029:0:2:71	{fast}Yoko:{/fast} My husband is in a meeting right now.{n}		draft
+S:ms0029:0:2:118	It seems he can't get away from it all day today.{n}		draft
+S:ms0029:0:3:44	{fast}Nishino:{/fast} Ah, here at last.{n}		draft
+S:ms0029:0:3:73	There really is no time left. I am sorry, but keep it brief.{n}		draft
+S:ms0029:0:3:120	{fast}Emi:{/fast} It's about Tatsuya... I mean, about Hayasaka...{n}		draft
+S:ms0029:0:3:161	{alt}Emi told of all that had befallen Hayasaka, beginning with{n}the decompression of the Demon Repulsion Program.{n}		draft
+S:ms0029:0:3:229	{fast}Yamase:{/fast} Well, damn. The demons' side using D.D.M.!{n}		draft
+S:ms0029:0:3:282	{fast}Nishino:{/fast} Yet it is something we should have foreseen.{n}		draft
+S:ms0029:0:3:321	{fast}Nishino:{/fast} A demon of high intelligence can use a computer too.{n}		draft
+S:ms0029:0:3:370	{fast}Nishino:{/fast} Look for a way to bring down a shelter that is sealed{n}by a barrier and cannot be touched, and you arrive, naturally, at D.D.M.{n}		draft
+S:ms0029:0:3:466	{fast}Nishino:{/fast} Harajuku Shelter was probably entered by demons in the{n}same way, and by the time its Devil Busters saw what was happening...{n}		draft
+S:ms0029:0:3:554	{fast}Yamase:{/fast} It was already too late, that's what! You've gotta be kidding!!{n}		draft
+S:ms0029:0:3:609	{fast}Nishino:{/fast} Now... as to Hayasaka.{n}		draft
+S:ms0029:0:3:638	There is almost no doubt that he is possessed by a demon.{n}		draft
+S:ms0029:0:3:683	{fast}Yamase:{/fast} Killing the girl was to get Magnetite the quick way.{n}		draft
+S:ms0029:0:3:750	{fast}Emi:{/fast} ............{n}		draft
+S:ms0029:0:3:771	{fast}Yamase:{/fast} Kirishima, there's one thing I can say for sure.{n}		draft
+S:ms0029:0:3:814	Strictly speaking, Hayasaka hasn't committed any murder.{n}		draft
+S:ms0029:0:3:867	{fast}Emi:{/fast} But even if it was the will of the demon in him,{n}it was by Tatsuya's hand...{n}		draft
+S:ms0029:0:3:914	{fast}Yamase:{/fast} That's just it: it wasn't.{n}		draft
+S:ms0029:0:3:941	It used Hayasaka's body to get to the Farm, sure.{n}But the demon left his body first, and then killed Miri-chan.{n}		draft
+S:ms0029:0:3:1031	{fast}Emi:{/fast} How can you know that, Yamase?{n}		draft
+S:ms0029:0:3:1072	{fast}Yamase:{/fast} There wasn't a scratch on that girl's body.{n}		draft
+S:ms0029:0:3:1127	Even a human with a demon pulling the strings couldn't kill like that.{n}		draft
+S:ms0029:0:3:1176	{fast}Emi:{/fast} ...Of course. That's right!{n}		draft
+S:ms0029:0:3:1209	{fast}Yamase:{/fast} Even if Administration finds out, stick to that line{n}and Hayasaka's no criminal.{n}		draft
+S:ms0029:0:3:1278	{fast}Emi:{/fast} Yamase... thank you!{n}		draft
+S:ms0029:0:3:1301	{fast}Yamase:{/fast} By the way, Captain.{n}		draft
+S:ms0029:0:3:1324	So how exactly do we go about undoing a possession?{n}		draft
+S:ms0029:0:3:1373	{fast}Nishino:{/fast} There is no one sure means of undoing a demon's possession.{n}There are many methods.{n}		draft
+S:ms0029:0:3:1453	{fast}Nishino:{/fast} But if the life and mind of the possessed are to be kept safe,{n}		draft
+S:ms0029:0:3:1510	the surest way, in my experience, is to bring the demon{n}to come out of its own accord.{n}		draft
+S:ms0029:0:3:1585	{fast}Emi:{/fast} Can that really be done!?{n}		draft
+S:ms0029:0:3:1622	{fast}Nishino:{/fast} Yes... but it puts those nearby in danger.{n}		draft
+S:ms0029:0:3:1679	{fast}Yamase:{/fast} Ugh... I think I see where this is going.{n}		draft
+S:ms0029:0:3:1718	{fast}Nishino:{/fast} We taunt the demon.{n}		draft
+S:ms0029:0:3:1747	Oddly enough, the cleverer the demon, the more readily it takes the bait.{n}		draft
+S:ms0029:0:3:1808	{fast}Emi:{/fast} Might the taunting make it harm the person it possesses?{n}		draft
+S:ms0029:0:3:1867	{fast}Nishino:{/fast} I cannot say it will never happen.{n}		draft
+S:ms0029:0:3:1904	{fast}Nishino:{/fast} But in most cases it is their nature to go first for{n}the insolent human who angered them, not for the human who is{n}under their control and is, besides, their dwelling.{n}		draft
+S:ms0029:0:3:2040	{fast}Yamase:{/fast} Ain't that the truth...{n}		draft
+S:ms0029:0:3:2063	{fast}Nishino:{/fast} Time is up. Let us move on to the operation itself.{n}		draft
+S:ms0029:0:3:2122	{fast}Nishino:{/fast} First, have Hayasaka called to the squad room tomorrow.{n}		draft
+S:ms0029:0:3:2175	Also, 		draft
+S:ms0029:0:3:2187	-kun need not be called.{n}		draft
+S:ms0029:0:3:2214	Worn out in body and mind, she would find it too much.{n}		draft
+S:ms0029:0:3:2259	{fast}Emi:{/fast} Understood.{n}		draft
+S:ms0029:0:3:2286	{fast}Nishino:{/fast} And then...{n}		draft
+S:ms0029:0:3:2309	{alt}Nishino gave each of them precise instructions{n}for tomorrow's "exorcism".{n}		draft
+S:ms0029:0:3:2380	{fast}Nishino:{/fast} Now I must go to the meeting. I leave the arrangements to you.{n}		draft
+S:ms0029:0:3:2447	{fast}Yamase:{/fast} Getting Hayasaka there is your job, you two.{n}		draft
+S:ms0029:0:3:2492	Me, I'll go give AKO-chan a cleaning, ready for tomorrow.{n}		draft
+S:ms0029:0:3:2547	{fast}Emi:{/fast} AKO?{n}		draft
+S:ms0029:0:3:2572	{fast}Yamase:{/fast} My favorite gun. See ya!{n}		draft
+S:ms0029:0:3:2641	{fast}Emi:{/fast} I... don't know what to make of Yamase anymore.{n}		draft
+S:ms0029:0:3:2684	{fast}Emi:{/fast} Well, never mind that. Let's go back to Tatsuya's room.{n}		draft
+S:ms0029:0:3:2735	We have to tell him about tomorrow.{n}		draft
+S:ms0029:0:4:44	{fast}Nishino:{/fast} Ah, here at last.{n}		draft
+S:ms0029:0:4:73	There really is no time left. I am sorry, but keep it brief.{n}		draft
+S:ms0029:0:4:120	{fast}Hayasaka:{/fast} It's about Emi... I mean, about Kirishima...{n}		draft
+S:ms0029:0:4:161	{alt}Hayasaka told of all that had befallen Emi, beginning with{n}the decompression of the Demon Repulsion Program.{n}		draft
+S:ms0029:0:4:231	{fast}Yamase:{/fast} Well, damn. The demons' side using D.D.M.!{n}		draft
+S:ms0029:0:4:284	{fast}Nishino:{/fast} Yet it is something we should have foreseen.{n}		draft
+S:ms0029:0:4:323	{fast}Nishino:{/fast} A demon of high intelligence can use a computer too.{n}		draft
+S:ms0029:0:4:372	{fast}Nishino:{/fast} Look for a way to bring down a shelter that is sealed{n}by a barrier and cannot be touched, and you arrive, naturally, at D.D.M.{n}		draft
+S:ms0029:0:4:468	{fast}Nishino:{/fast} Harajuku Shelter was probably entered by demons in the{n}same way, and by the time its Devil Busters saw what was happening...{n}		draft
+S:ms0029:0:4:556	{fast}Yamase:{/fast} It was already too late, that's what! You've gotta be kidding!!{n}		draft
+S:ms0029:0:4:611	{fast}Nishino:{/fast} Now... as to Kirishima-kun.{n}		draft
+S:ms0029:0:4:642	There is almost no doubt that she is possessed by a demon.{n}		draft
+S:ms0029:0:4:689	{fast}Yamase:{/fast} Killing the girl was to get Magnetite the quick way.{n}		draft
+S:ms0029:0:4:756	{fast}Hayasaka:{/fast} ............{n}		draft
+S:ms0029:0:4:777	{fast}Yamase:{/fast} Hayasaka, there's one thing I can say for sure.{n}		draft
+S:ms0029:0:4:820	Strictly speaking, Kirishima hasn't committed any murder.{n}		draft
+S:ms0029:0:4:869	{fast}Hayasaka:{/fast} Spare me the comfort.{n}		draft
+S:ms0029:0:4:900	Even if it was the demon's will, it was still Emi's hands that killed.{n}		draft
+S:ms0029:0:4:951	{fast}Yamase:{/fast} That's just it: it wasn't.{n}		draft
+S:ms0029:0:4:978	It used Kirishima's body to get to the Farm, sure.{n}But the demon left her body first, and then killed Miri-chan.{n}		draft
+S:ms0029:0:4:1066	{fast}Hayasaka:{/fast} How can you know that, Yamase?{n}		draft
+S:ms0029:0:4:1105	{fast}Yamase:{/fast} There wasn't a scratch on that girl's body.{n}		draft
+S:ms0029:0:4:1160	Even a human with a demon pulling the strings couldn't kill like that.{n}		draft
+S:ms0029:0:4:1209	{fast}Hayasaka:{/fast} ...Of course. That's right!{n}		draft
+S:ms0029:0:4:1240	{fast}Yamase:{/fast} Even if Administration finds out, stick to that line{n}and Kirishima's no criminal.{n}		draft
+S:ms0029:0:4:1309	{fast}Hayasaka:{/fast} Thank you!{n}		draft
+S:ms0029:0:4:1328	{fast}Yamase:{/fast} By the way, Captain.{n}		draft
+S:ms0029:0:4:1351	So how exactly do we go about undoing a possession?{n}		draft
+S:ms0029:0:4:1400	{fast}Nishino:{/fast} There is no one sure means of undoing a demon's possession.{n}There are many methods.{n}		draft
+S:ms0029:0:4:1480	{fast}Nishino:{/fast} But if the life and mind of the possessed are to be kept safe,{n}		draft
+S:ms0029:0:4:1537	the surest way, in my experience, is to bring the demon{n}to come out of its own accord.{n}		draft
+S:ms0029:0:4:1612	{fast}Hayasaka:{/fast} Can that really be done!?{n}		draft
+S:ms0029:0:4:1649	{fast}Nishino:{/fast} Yes... but it puts those nearby in danger.{n}		draft
+S:ms0029:0:4:1706	{fast}Yamase:{/fast} Ugh... I think I see where this is going.{n}		draft
+S:ms0029:0:4:1745	{fast}Nishino:{/fast} We taunt the demon.{n}		draft
+S:ms0029:0:4:1774	Oddly enough, the cleverer the demon, the more readily it takes the bait.{n}		draft
+S:ms0029:0:4:1835	{fast}Hayasaka:{/fast} Might the taunting make it harm the person it possesses?{n}		draft
+S:ms0029:0:4:1894	{fast}Nishino:{/fast} I cannot say it will never happen.{n}		draft
+S:ms0029:0:4:1931	{fast}Nishino:{/fast} But in most cases it is their nature to go first for{n}the insolent human who angered them, not for the human who is{n}under their control and is, besides, their dwelling.{n}		draft
+S:ms0029:0:4:2067	{fast}Yamase:{/fast} Ain't that the truth...{n}		draft
+S:ms0029:0:4:2090	{fast}Nishino:{/fast} Time is up. Let us move on to the operation itself.{n}		draft
+S:ms0029:0:4:2149	{fast}Nishino:{/fast} First, have Kirishima-kun called to the squad room tomorrow.{n}		draft
+S:ms0029:0:4:2204	Also, 		draft
+S:ms0029:0:4:2216	-kun need not be called.{n}		draft
+S:ms0029:0:4:2243	Worn out in body and mind, she would find it too much.{n}		draft
+S:ms0029:0:4:2288	{fast}Hayasaka:{/fast} Understood.{n}		draft
+S:ms0029:0:4:2315	{fast}Nishino:{/fast} And then...{n}		draft
+S:ms0029:0:4:2338	{alt}Nishino gave each of them precise instructions{n}for tomorrow's "exorcism".{n}		draft
+S:ms0029:0:4:2409	{fast}Nishino:{/fast} Now I must go to the meeting. I leave the arrangements to you.{n}		draft
+S:ms0029:0:4:2476	{fast}Yamase:{/fast} Getting Kirishima there is your job, you two.{n}		draft
+S:ms0029:0:4:2521	Me, I'll go give AKO-chan a cleaning, ready for tomorrow.{n}		draft
+S:ms0029:0:4:2576	{fast}Hayasaka:{/fast} AKO?{n}		draft
+S:ms0029:0:4:2601	{fast}Yamase:{/fast} My favorite gun. See ya!{n}		draft
+S:ms0029:0:4:2670	{fast}Hayasaka:{/fast} I... don't know what to make of Yamase anymore.{n}		draft
+S:ms0029:0:4:2713	{fast}Hayasaka:{/fast} Well, never mind that. Let's go back to Emi's room.{n}		draft
+S:ms0029:0:4:2760	We have to tell her about tomorrow.{n}		draft
+S:ms0029:0:5:32	{fast}Nishino:{/fast} What is it, you two?{n}Have you finished your talk?{n}		draft
+S:ms0029:0:5:82	{fast}Emi:{/fast} Y-yes.{n}The two of us are just off to look for something...{n}		draft
+S:ms0029:0:5:132	{fast}Emi:{/fast} Let's go, 		draft
+S:ms0029:0:5:160	-kun!{n}		draft
+S:ms0029:0:5:181	 was pulled by the arm out of Nishino's home by Emi.{n}		draft
+S:ms0029:0:5:259	{fast}Nishino:{/fast} Ah, 		draft
+S:ms0029:0:5:279	.{n}		draft
+S:ms0029:0:5:290	{fast}Nishino:{/fast} Hayasaka is not himself. Do you have any idea why?{n}		draft
+S:ms0029:0:5:347	Kirishima has gone to look in on him just now...{n}		draft
+S:ms0029:0:5:393	{alt}At that moment Emi came in.{n}		draft
+S:ms0029:0:5:450	{fast}Nishino:{/fast} Kirishima, how did you find Hayasaka?{n}		draft
+S:ms0029:0:5:489	{fast}Emi:{/fast} ...Something really is wrong.{n}		draft
+S:ms0029:0:5:534	{fast}Emi:{/fast} He won't answer whatever I ask, he only sleeps...{n}it's as if he's lost interest in everything...{n}		draft
+S:ms0029:0:5:634	{fast}Nishino:{/fast} Hmm...{n}		draft
+S:ms0029:0:5:659	Very well. I will make more of an approach myself.{n}		draft
+S:ms0029:0:5:706	{fast}Emi:{/fast} Please do.{n}		draft
+S:ms0029:0:5:733	{fast}Emi:{/fast} And, 		draft
+S:ms0029:0:5:753	-kun!{n}		draft
+S:ms0029:0:5:764	There's something I badly need to ask you, 		draft
+S:ms0029:0:5:774	-kun.{n}		draft
+S:ms0029:0:5:807	{fast}Emi:{/fast} So come to my room later... please.{n}		draft
+S:ms0029:0:5:908	{fast}Nishino:{/fast} Well? How is Hayasaka?{n}		draft
+S:ms0029:0:5:1038	{alt}Yamase and 		draft
+S:ms0029:0:5:1066	 were already in Nishino's home.{n}		draft
+S:ms0029:0:5:1077	But there is no sign of Hayasaka.{n}		draft
+S:ms0029:0:5:1100	{fast}Nishino:{/fast} Ah, you have come.{n}		draft
+S:ms0029:0:5:1172	{fast}Nishino:{/fast} I have called you here this time in case of the worst.{n}Though we will probably not be sent out.{n}		draft
+S:ms0029:0:5:1248	{fast}Yamase:{/fast} But Captain... why do demons keep turning up{n}inside the shelter these days?{n}		draft
+S:ms0029:0:5:1307	{fast}Yamase:{/fast} Well, not demons with bodies, mind you:{n}nothing but spirit demons.{n}		draft
+S:ms0029:0:5:1378	{fast}Nishino:{/fast} That is just it: the cause is not known.{n}		draft
+S:ms0029:0:5:1413	The barrier is working normally. Nothing is wrong with it.{n}		draft
+S:ms0029:0:5:1456	And yet the spiritual magnetic field inside the shelter is rising.{n}		draft
+S:ms0029:0:5:1501	{fast}Yamase:{/fast} Huh... which means.{n}		draft
+S:ms0029:0:5:1528	Ghosts and their kind are always swarming around the world{n}people live in, even when you can't see 'em.{n}		draft
+S:ms0029:0:5:1618	{fast}Yamase:{/fast} Add a high spiritual magnetic field, and it means{n}the power of the people in here is producing them.{n}		draft
+S:ms0029:0:5:1706	{fast}Emi:{/fast} Come to think of it, the entrance exam had a question like that.{n}		draft
+S:ms0029:0:5:1761	{fast}Nishino:{/fast} Well, since they are not coming in from outside,{n}it is easier on the mind...{n}		draft
+S:ms0029:0:5:1824	{fast}Yamase:{/fast} But being homemade, there's no end to 'em however many you beat.{n}		draft
+S:ms0029:0:5:1873	{fast}Nishino:{/fast} Just so.{n}		draft
+S:ms0029:0:5:1902	{fast}Yamase:{/fast} Still, short of something drastic they don't show up{n}indoors, where the barrier's strong, or in the residential areas,{n}which are built to be safer and purer. That much I'm thankful for.{n}		draft
+S:ms0029:0:5:2082	{fast}Voice:{/fast} The demons that appeared in the B10F residential area{n}have been cleared by DB Unit 1.{n}		draft
+S:ms0029:0:5:2160	{fast}Voice:{/fast} The alarm is therefore lifted.{n}		draft
+S:ms0029:0:5:2201	{fast}Yamase:{/fast} Oh, looks like it's all clear.{n}		draft
+S:ms0029:0:5:2234	{fast}Emi:{/fast} So in the end, no word ever came from Hayasaka.{n}		draft
+S:ms0029:0:5:2285	{fast}Nishino:{/fast} Indeed...{n}		draft
+S:ms0029:0:5:2306	I will keep trying to make contact myself.{n}		draft
+S:ms0029:0:5:2347	{fast}Nishino:{/fast} Then that is all for today. Dismissed!{n}		draft
+S:ms0029:0:6:22	{fast}Nishino:{/fast} Come now, 		draft
+S:ms0029:0:6:42	.{n}		draft
+S:ms0029:0:6:49	You are going to hear it out, are you not? Go on, quickly.{n}		draft
+S:ms0029:0:7:32	{fast}Nishino:{/fast} What is it, you two?{n}Have you finished your talk?{n}		draft
+S:ms0029:0:7:82	{fast}Hayasaka:{/fast} Y-yes... more or less.{n}The two of us are just off to look for something.{n}		draft
+S:ms0029:0:7:150	{fast}Hayasaka:{/fast} Come on! Let's go, 		draft
+S:ms0029:0:7:182	!{n}		draft
+S:ms0029:0:7:199	, hurried along by Hayasaka, left Nishino's home.{n}		draft
+S:ms0029:0:7:265	{fast}Nishino:{/fast} Ah, 		draft
+S:ms0029:0:7:285	.{n}		draft
+S:ms0029:0:7:296	{fast}Nishino:{/fast} Kirishima is not herself. Do you have any idea why?{n}		draft
+S:ms0029:0:7:353	Hayasaka has gone to look in on her just now...{n}		draft
+S:ms0029:0:7:399	{alt}At that moment Hayasaka came in.{n}		draft
+S:ms0029:0:7:461	{fast}Nishino:{/fast} Hayasaka, how did you find Kirishima?{n}		draft
+S:ms0029:0:7:500	{fast}Hayasaka:{/fast} ...Something really is wrong.{n}		draft
+S:ms0029:0:7:545	{fast}Hayasaka:{/fast} She won't answer whatever I ask, she only sleeps...{n}it's as if she's lost interest in everything...{n}		draft
+S:ms0029:0:7:645	{fast}Nishino:{/fast} Hmm...{n}		draft
+S:ms0029:0:7:670	Very well. I will make more of an approach myself.{n}		draft
+S:ms0029:0:7:717	{fast}Hayasaka:{/fast} Please do.{n}		draft
+S:ms0029:0:7:744	{fast}Hayasaka:{/fast} And, 		draft
+S:ms0029:0:7:764	!{n}		draft
+S:ms0029:0:7:777	, there's something I badly need to ask you.{n}		draft
+S:ms0029:0:7:806	{fast}Hayasaka:{/fast} So come to my room later... please.{n}		draft
+S:ms0029:0:7:909	{fast}Nishino:{/fast} Well? How is Kirishima?{n}		draft
+S:ms0029:0:7:1039	{alt}Yamase and 		draft
+S:ms0029:0:7:1067	 were already in Nishino's home.{n}		draft
+S:ms0029:0:7:1078	But there is no sign of Emi.{n}		draft
+S:ms0029:0:7:1101	{fast}Nishino:{/fast} Ah, you have come.{n}		draft
+S:ms0029:0:7:1173	{fast}Nishino:{/fast} I have called you here this time in case of the worst.{n}Though we will probably not be sent out.{n}		draft
+S:ms0029:0:7:1249	{fast}Yamase:{/fast} But Captain... why do demons keep turning up{n}inside the shelter these days?{n}		draft
+S:ms0029:0:7:1308	{fast}Yamase:{/fast} Well, not demons with bodies, mind you:{n}nothing but spirit demons.{n}		draft
+S:ms0029:0:7:1379	{fast}Nishino:{/fast} That is just it: the cause is not known.{n}		draft
+S:ms0029:0:7:1414	The barrier is working normally. Nothing is wrong with it.{n}		draft
+S:ms0029:0:7:1457	And yet the spiritual magnetic field inside the shelter is rising.{n}		draft
+S:ms0029:0:7:1502	{fast}Yamase:{/fast} Huh... which means.{n}		draft
+S:ms0029:0:7:1529	Ghosts and their kind are always swarming around the world{n}people live in, even when you can't see 'em.{n}		draft
+S:ms0029:0:7:1619	{fast}Yamase:{/fast} Add a high spiritual magnetic field, and it means{n}the power of the people in here is producing them.{n}		draft
+S:ms0029:0:7:1707	{fast}Hayasaka:{/fast} Come to think of it, the entrance exam had a question like that.{n}		draft
+S:ms0029:0:7:1762	{fast}Nishino:{/fast} Well, since they are not coming in from outside,{n}it is easier on the mind...{n}		draft
+S:ms0029:0:7:1825	{fast}Yamase:{/fast} But being homemade, there's no end to 'em however many you beat.{n}		draft
+S:ms0029:0:7:1874	{fast}Nishino:{/fast} Just so.{n}		draft
+S:ms0029:0:7:1903	{fast}Yamase:{/fast} Still, short of something drastic they don't show up{n}indoors, where the barrier's strong, or in the residential areas,{n}which are built to be safer and purer. That much I'm thankful for.{n}		draft
+S:ms0029:0:7:2083	{fast}Voice:{/fast} The demons that appeared in the B10F residential area{n}have been cleared by DB Unit 1.{n}		draft
+S:ms0029:0:7:2161	{fast}Voice:{/fast} The alarm is therefore lifted.{n}		draft
+S:ms0029:0:7:2202	{fast}Yamase:{/fast} Oh, looks like it's all clear.{n}		draft
+S:ms0029:0:7:2235	{fast}Hayasaka:{/fast} So in the end, no word ever came from Kirishima.{n}		draft
+S:ms0029:0:7:2286	{fast}Nishino:{/fast} Indeed...{n}		draft
+S:ms0029:0:7:2307	I will keep trying to make contact myself.{n}		draft
+S:ms0029:0:7:2348	{fast}Nishino:{/fast} Then that is all for today. Dismissed!{n}		draft

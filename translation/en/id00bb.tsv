@@ -1,0 +1,19 @@
+id	english	fit	status
+S:id00bb:2:0:17	{choice}Force my way{choice}I'm begging you{choice}Slip a bribe{choice}My business is with you		draft
+S:id00bb:2:0:119	{choice}Bring it on{choice}No way!		draft
+S:id00bb:2:0:169	{delay-on}.....{n}{delay-off}		draft
+S:id00bb:2:0:188	{delay-on}.....{n}{delay-off}		draft
+S:id00bb:2:0:210	's spear{n}went flying!{n}		draft
+S:id00bb:2:0:291	 had his weapon{n}knocked out of his hands!{n}		draft
+S:id00bb:2:0:338	 had his weapon{n}knocked out of his hands!{n}		draft
+S:id00bb:2:0:385	 had his weapon{n}knocked out of his hands!{n}		draft
+S:id00bb:2:0:477	{choice}Yes{choice}No way!		draft
+S:id00bb:2:0:538	{choice}Slip a bribe{choice}Grovel		draft
+S:id00bb:2:0:607	{choice}Yes{choice}No way!		draft
+S:id00bb:2:0:710	{choice}Join me{choice}Give me something		draft
+S:id00bb:4:0:0	Begone!{n}		draft
+S:id00bb:15:0:0	I cannot let the likes of you pass!{n}		draft
+S:id00bb:15:1:0	Fight me.{n}		draft
+S:id00bb:15:2:0	Here I come!{n}		draft
+S:id00bb:15:3:0	I yield! You have bested me completely...{n}		draft
+S:id00bb:15:4:0	You are a disgrace to all warriors!{n}		draft

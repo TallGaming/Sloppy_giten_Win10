@@ -1,0 +1,22 @@
+id	english	fit	status
+S:id00c1:0:0:0	> What will you do?{n}		draft
+S:id00c1:0:0:19	{choice}Gem{choice}Life Stone{choice}MAG{choice}Money{choice}Something else		draft
+S:id00c1:0:0:95	{choice}Give candy{choice}Pumpkin head{choice}Stop{choice}Something else		draft
+S:id00c1:0:0:212	You don't have any candy!{n}		draft
+S:id00c1:0:0:289	{choice}Oh, fine{choice}No means no!{choice}I don't have any more		draft
+S:id00c1:0:0:358	You don't have any candy!{n}		draft
+S:id00c1:0:0:481	You don't have any candy!{n}		draft
+S:id00c1:0:0:534	You don't have anything like that!{n}		draft
+S:id00c1:0:0:610	{choice}But it looks just like you{choice}Sorry		draft
+S:id00c1:5:0:26	 is trying{n}to set the whole place on fire!{n}		draft
+S:id00c1:5:0:66	{choice}Join in{choice}That's bad news{choice}Leave it		draft
+S:id00c1:5:0:216	{choice}No means no!{choice}Oh, fine		draft
+S:id00c1:5:0:353	{choice}Oh, fine{choice}No way, ever		draft
+S:id00c1:5:1:0	Hey, hey! Let's plaaay!{n}		draft
+S:id00c1:15:0:0	Leeet's... fiiire!{n}		draft
+S:id00c1:15:1:0	Not bad, bro!{n}		draft
+S:id00c1:15:2:0	I'll make ya a man on fire!{n}Here goes, Agiii!{n}		draft
+S:id00c1:15:3:0	But you said you'd play with meee...{n}		draft
+S:id00c1:15:4:0	What's that?{n}My face ain't that weeeird!{n}		draft
+S:id00c1:15:5:0	Sooo handsome!{n}With this, the cute girls{n}are all mine!{n}		draft
+S:id00c1:15:6:0	Cheapskate!{n}		draft

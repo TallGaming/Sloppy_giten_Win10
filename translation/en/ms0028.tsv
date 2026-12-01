@@ -1,0 +1,124 @@
+id	english	fit	status
+S:ms0028:0:0:152	{fast}Yamase:{/fast} Heeey! Congrats!{n}		draft
+S:ms0028:0:0:189	{fast}Yamase:{/fast} So now you're one of us, huh.{n}		draft
+S:ms0028:0:0:232	Well, I'm gonna work you over gooood and proper, so brace yourself!{n}		draft
+S:ms0028:0:0:377	{fast}Yamase:{/fast} Hey, if it isn't 		draft
+S:ms0028:0:0:395	! Come over to hang out?{n}		draft
+S:ms0028:0:0:428	Sorry, but I'm busy modding my Arm Terminal right now.{n}Drop by some other time!{n}		draft
+S:ms0028:0:0:549	{alt}Yamase Isamu.{n}Of the Devil Busters under Nishino, he has served the longest.{n}		draft
+S:ms0028:0:0:597	{fast}Yamase:{/fast} I hear you applied for eligibility for the DB entrance exam?{n}		draft
+S:ms0028:0:0:642	{fast}Yamase:{/fast} Go get 'em! I'm rooting for ya!!{n}		draft
+S:ms0028:0:0:689	, you're bound to pass that exam, no question!!{n}		draft
+S:ms0028:0:0:726	{fast}Yamase:{/fast} ...Getting told that is a whooole lot of pressure, ain't it?{n}		draft
+S:ms0028:0:0:779	Well, give it your best shot!{n}		draft
+S:ms0028:0:0:829	{fast}Yamase:{/fast} 		draft
+S:ms0028:0:0:885	Nah, no way, no way!!{n}Beg all you like, you're not getting this Arm Terminal.{n}		draft
+S:ms0028:0:0:953	{fast}Yamase:{/fast} Tomorrow you get issued a plaaain old ordinary Arm Terminal.{n}		draft
+S:ms0028:0:0:1030	{fast}Yamase:{/fast} Tooo baaad for you.{n}		draft
+S:ms0028:0:0:1072	Hey, if it isn't 		draft
+S:ms0028:0:0:1082	. How'd the exam go?{n}		draft
+S:ms0028:0:0:1109	{fast}Yamase:{/fast} What? Still waiting on the results? Then tell me when they're out.{n}		draft
+S:ms0028:0:0:1170	{fast}Yamase:{/fast} If you pass, I'll congratulate you, I guess.{n}If you fail, I'll laugh at you.{n}		draft
+S:ms0028:0:0:1238	{fast}Yamase:{/fast} ...Kidding. You think I'm that mean a guy?{n}		draft
+S:ms0028:0:0:1298	-kuuun.{n}I hear you went and flunked the exam?{n}		draft
+S:ms0028:0:0:1342	{fast}Yamase:{/fast} Too bad, huh. Well, I didn't get in on my first try either,{n}so don't let it get you down.{n}		draft
+S:ms0028:0:0:1429	I hear you passed. Not bad!{n}		draft
+S:ms0028:0:0:1462	{fast}Yamase:{/fast} But hey, my ultra Arm Terminal "HIROMI", the one I was gonna{n}give you as a consolation if you flunked? You're not getting it.{n}		draft
+S:ms0028:0:0:1572	{fast}Yamase:{/fast} Modded to the hilt, y'know, a real beauty, a whole version{n}up on the standard-issue Arm Terminal. Too bad for you!{n}		draft
+S:ms0028:0:0:1686	{fast}Yamase:{/fast} Oh, and by the way, she's got a family name too.{n}It's MAD-WADA. Cute, huh!{n}		draft
+S:ms0028:0:0:1799	{fast}Yamase:{/fast} Yo, you came!{n}You're more obedient than I figured. Cute!{n}		draft
+S:ms0028:0:0:1863	{fast}Yamase:{/fast} So, the something good I called you over for is this! 		draft
+S:ms0028:0:0:1925	Ta-daaa!!{n}		draft
+S:ms0028:0:0:1948	{fast}Yamase:{/fast} Hey, what're you spacing out for!{n}		draft
+S:ms0028:0:0:1985	This, I'm telling you, this!!{n}		draft
+S:ms0028:0:0:2022	{choice}I don't want Yamase{choice}Let's see...		draft
+S:ms0028:0:0:2066	{fast}Yamase:{/fast} Nooow liiisten, 		draft
+S:ms0028:0:0:2096	-kun.{n}		draft
+S:ms0028:0:0:2105	Even a mellow guy like me gets seriously mad at jokes like that.{n}		draft
+S:ms0028:0:0:2156	Just 'cause I don't have a girlfriend doesn't mean I'm into guys!!{n}		draft
+S:ms0028:0:0:2204	{fast}Yamase:{/fast} ...Sheesh. Can't you see this ultra-fine, super-cool thing{n}shining away on my arm? Huh?{n}		draft
+S:ms0028:0:0:2294	{fast}Yamase:{/fast} It's an Arm Terminal! 		draft
+S:ms0028:0:0:2330	{delay-on}Arm Ter-mi-nal		draft
+S:ms0028:0:0:2350	{delay-on}!!{n}		draft
+S:ms0028:0:0:2363	{fast}Yamase:{/fast} You, my friend, flunked the entrance exam, right?{n}		draft
+S:ms0028:0:0:2406	{fast}Yamase:{/fast} And me, I felt so sorry for you I couldn't stand it,{n}so out of sheer generosity I figured I'd give you this{n}artistically modded Arm Terminal.{n}		draft
+S:ms0028:0:0:2528	{fast}Yamase:{/fast} Happy?{n}		draft
+S:ms0028:0:0:2569	{choice}I'm happy!{choice}Not really		draft
+S:ms0028:0:0:2609	{fast}Yamase:{/fast} Good, good.{n}		draft
+S:ms0028:0:0:2634	{fast}Yamase:{/fast} Right then, for the total amateur 		draft
+S:ms0028:0:0:2668	-kun,{n}I shall now graciously explain how to use the Arm Terminal.{n}		draft
+S:ms0028:0:0:2736	{fast}Yamase:{/fast} Aheeem!{n}The Arm Terminal I have given you has become{n}a symbol of the DB member.{n}		draft
+S:ms0028:0:0:2824	{fast}Yamase:{/fast} Even among DB members, it is issued only to those who are{n}at home with computers and have the willpower to face a demon.{n}Handle it with the greatest possible care, and graaatefully!{n}		draft
+S:ms0028:0:0:2963	{fast}Yamase:{/fast} It comes installed with excellent software{n}developed for fighting demons.{n}		draft
+S:ms0028:0:0:3043	{fast}Yamase:{/fast} First up, the Mapper... there.{n}Even in a place you've never been, it sends out sensor pulses{n}and gives you a rough idea of the lie of the land. Handy stuff.{n}		draft
+S:ms0028:0:0:3164	{fast}Yamase:{/fast} It always shows your position as a white triangle.{n}By an option, you can keep north fixed at the top,{n}or always keep the way you're facing at the top. That's the deal!{n}		draft
+S:ms0028:0:0:3317	{fast}Yamase:{/fast} However bad your sense of direction, you're fine with this!{n}		draft
+S:ms0028:0:0:3374	{fast}Yamase:{/fast} It also gets information about your location{n}from a satellite in real time.{n}		draft
+S:ms0028:0:0:3451	{fast}Yamase:{/fast} You'd do well to practice with navigation programs{n}like these inside the shelter!{n}		draft
+S:ms0028:0:0:3527	{fast}Yamase:{/fast} Then again, you're no Devil Buster, so I don't suppose{n}you'll ever be going outside the shelter.{n}		draft
+S:ms0028:0:0:3605	{fast}Yamase:{/fast} Now, the power hidden in our Arm Terminals{n}goes waaay beyond this.{n}		draft
+S:ms0028:0:0:3678	{fast}Yamase:{/fast} The next two programs, DDS and DDC, are what really{n}prove their worth when you actually meet a demon!{n}		draft
+S:ms0028:0:0:3776	{fast}Yamase:{/fast} You'll hardly ever go up to the surface, but among{n}the demons there are races that aren't necessarily hostile to humankind.{n}		draft
+S:ms0028:0:0:3876	{fast}Yamase:{/fast} Talking with those and making allies of them: that's DDC.{n}Not that talking gets them to join you very often.{n}		draft
+S:ms0028:0:0:3974	{fast}Yamase:{/fast} Well, unless you're as overflowing with charm as the great me,{n}you can forget about making allies!{n}		draft
+S:ms0028:0:0:4043	{fast}Yamase:{/fast} And a demon you've made your servant with DDC and your wits{n}can be saved as a Digital Devil in the memory of that Arm Terminal.{n}		draft
+S:ms0028:0:0:4177	{fast}Yamase:{/fast} Then you summon that allied demon whenever you need it{n}and put it to work. What makes that possible is DDS,{n}the Digital Devil Summoner.{n}		draft
+S:ms0028:0:0:4289	{fast}Yamase:{/fast} The saved data isn't the demon itself:{n}it's the data the demon needs to materialize in this world.{n}		draft
+S:ms0028:0:0:4371	{fast}Yamase:{/fast} So to materialize a demon, you need loads of living Magnetite,{n}which is life energy.{n}		draft
+S:ms0028:0:0:4467	{fast}Yamase:{/fast} Since way back there've been rituals that offer up{n}sacrifices to extract living Magnetite and summon demons...{n}		draft
+S:ms0028:0:0:4557	But we can't exactly go offering sacrifices, right?{n}		draft
+S:ms0028:0:0:4608	{fast}Yamase:{/fast} And if the living Magnetite got drawn from the summoner,{n}no number of lives would be enough.{n}		draft
+S:ms0028:0:0:4700	{fast}Yamase:{/fast} So what we do is help ourselves to it from other demons.{n}		draft
+S:ms0028:0:0:4761	{fast}Yamase:{/fast} When a demon is defeated, living Magnetite scatters from{n}the body that gave it shape. The Arm Terminal has a function{n}that collects it and stores it in a battery: the MAG Batteryyy!{n}		draft
+S:ms0028:0:0:4930	{fast}Yamase:{/fast} Handy, huuuh? Hmm?{n}		draft
+S:ms0028:0:0:4965	{fast}Yamase:{/fast} Oh, right. That DDC and DDS I just told you about?{n}They're not in the Arm Terminal I gave you.{n}		draft
+S:ms0028:0:0:5061	{fast}Yamase:{/fast} They're not the kind of thing an amateur can handle.{n}		draft
+S:ms0028:0:0:5116	{fast}Yamase:{/fast} Well, you'll get 'em someday, if the chance comes up!{n}If it comes up, that is.{n}		draft
+S:ms0028:0:0:5178	{fast}Yamase:{/fast} Thing is, when and by whom these astonishing inventions{n}were developed, nobody knows to this day.{n}		draft
+S:ms0028:0:0:5270	{fast}Yamase:{/fast} We do know that a mysterious man called Dr. Stephen{n}seems to have appeared all over the world before the Great Cataclysm,{n}handing out these programs, and the hardware the Arm Terminal grew from,{n}far and wide.{n}		draft
+S:ms0028:0:0:5427	{fast}Yamase:{/fast} A real mysteryyy.{n}		draft
+S:ms0028:0:0:5454	{fast}Yamase:{/fast} Well, be that as it may...{n}		draft
+S:ms0028:0:0:5485	My modded Arm Terminal's the best, right?{n}		draft
+S:ms0028:0:0:5544	{choice}It's the best!{choice}I can't tell		draft
+S:ms0028:0:0:5582	{fast}Yamase:{/fast} Ooh, I'm very fond of an honest fella.{n}		draft
+S:ms0028:0:0:5638	{fast}Yamase:{/fast} Compared to what the Devil Busters get issued, this baby is{n}		draft
+S:ms0028:0:0:5695	a whole grade up in version!{n}		draft
+S:ms0028:0:0:5728	{fast}Yamase:{/fast} And on the quiet, I'll throw in this program too,{n}one that only DBs get issued!{n}		draft
+S:ms0028:0:0:5806	{fast}Yamase:{/fast} Ta-daaa! Auto Mappiiing!{n}		draft
+S:ms0028:0:0:5857	{fast}Yamase:{/fast} Auto Mapping automatically records where you've been{n}and can show that record on the screen at the touch of a button.{n}A dream of a program for anyone with no sense of direction.{n}		draft
+S:ms0028:0:0:6020	{fast}Yamase:{/fast} By rights it's only issued to DBs, mind you...{n}		draft
+S:ms0028:0:0:6067	but you, I'm giving it to as a special favor!{n}		draft
+S:ms0028:0:0:6100	{fast}Yamase:{/fast} And whatever you do, keep it secret from the others. Got it!{n}		draft
+S:ms0028:0:0:6163	 received a modded Arm Terminal and Auto Mapping from Yamase.{n}		draft
+S:ms0028:0:0:6224	...Yamase... might be a pretty good guy after all.{n}		draft
+S:ms0028:0:0:6265	{fast}Yamase:{/fast} My blood and sweat are packed into that Arm Terminal.{n}Take very good care of it.{n}		draft
+S:ms0028:0:0:6357	{fast}Yamase:{/fast} By the way, that Arm Terminal's name is "HIROMI".{n}Hiromi-chan... make sure your new big brother dotes on you looots.{n}...So there you go.{n}		draft
+S:ms0028:0:0:6494	{fast}Yamase:{/fast} Oh, right, she's got a family name too.{n}It's "MAD-WADA". Cool, huh!{n}		draft
+S:ms0028:0:0:6578	{fast}Yamase:{/fast} Well, I'm on duty at B5 today, so I'm off.{n}If I don't get a move on, that married couple will chew me out again.{n}		draft
+S:ms0028:0:0:6679	Oh yeah? Then you're not getting it.{n}		draft
+S:ms0028:0:0:6730	{choice}Just kidding!{choice}Don't want it		draft
+S:ms0028:0:0:6770	{fast}Yamase:{/fast} Grrr!{n}		draft
+S:ms0028:0:0:6793	Talk like that just makes me want to force you to see{n}how good this Arm Terminal is!{n}		draft
+S:ms0028:0:0:6885	{fast}Yamase:{/fast} Shut up and take it!!{n}		draft
+S:ms0028:0:0:6932	{choice}No way!{choice}I'll take it		draft
+S:ms0028:0:0:6968	{fast}Yamase:{/fast} Well, a civvy like you can't be expected to tell... but even so.{n}		draft
+S:ms0028:0:0:7031	{fast}Yamase:{/fast} Tell or not, the great me's ultra Arm Terminal is{n}		draft
+S:ms0028:0:0:7094	{delay-on}seeeriously 		draft
+S:ms0028:0:0:7108	{delay-on}the best there is!!{n}		draft
+S:ms0028:0:0:7133	{fast}Yamase:{/fast} Got that!! No more choices for you!!{n}		draft
+S:ms0028:0:0:7180	{fast}Yamase:{/fast} ...Right, on to the next part. Next!!{n}		draft
+S:ms0028:0:0:7252	{fast}Yamase:{/fast} Yo! Good work today!{n}You've been doing all kinds of stuff you're not used to,{n}so take it easy and rest up!{n}		draft
+S:ms0028:0:1:72	{fast}Yamase:{/fast} Hey, if it isn't 		draft
+S:ms0028:0:1:90	! Come over to hang out?{n}		draft
+S:ms0028:0:1:123	Sorry, but I'm busy modding my Arm Terminal right now.{n}Drop by some other time!{n}		draft
+S:ms0028:0:1:221	{fast}Yamase:{/fast} Hey, something's off about Hayasaka, y'know.{n}Isn't that kinda bad news?{n}		draft
+S:ms0028:0:1:319	{fast}Yamase:{/fast} Lately the great wrestler Eminoumi of Kirishima stable's been{n}kinda scary, huh? Must be a reeeal heavy one, this month's you-know-what.{n}		draft
+S:ms0028:0:1:442	{fast}Yamase:{/fast} Huh? 		draft
+S:ms0028:0:1:463	Hayasaka		draft
+S:ms0028:0:1:473	Kirishima		draft
+S:ms0028:0:1:475	's not in the room?{n}		draft
+S:ms0028:0:1:498	{fast}Yamase:{/fast} Probably got hungry and went off to eat or something, no?{n}		draft
+S:ms0028:0:1:553	{fast}Yamase:{/fast} Well, I didn't actually see anything, so I can't really say.{n}		draft
+S:ms0028:0:1:633	{fast}Yamase:{/fast} 		draft
+S:ms0028:0:1:646	What the heck's gotten into Hayasaka?{n}This is seriously bad!{n}		draft
+S:ms0028:0:1:702	Kirishima's way past normal.{n}This is a whole lot more than her time of the month!{n}		draft

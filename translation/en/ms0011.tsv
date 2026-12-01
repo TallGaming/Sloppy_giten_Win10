@@ -1,0 +1,322 @@
+id	english	fit	status
+S:ms0011:0:0:6	{alt}Come to think of it, Dr. Hirasawa said he would leave open{n}a shortcut that leads to the laboratory...{n}		draft
+S:ms0011:0:0:85	It is supposed to be a door near the exit...{n}		draft
+S:ms0011:0:0:127	The door in view over there is probably the one.{n}		draft
+S:ms0011:0:0:182	The door in view on the right is probably the one.{n}		draft
+S:ms0011:0:2:6	{fast} {/fast}		draft
+S:ms0011:0:2:21	{fast}Scholar:{/fast} What's this? So many odd visitors from outside of late.{n}		draft
+S:ms0011:0:2:76	{fast}Scholar:{/fast} Well, I have no reason to welcome you, but you did come all the way{n}through the maze. Rest a little before you go.{n}		draft
+S:ms0011:0:2:175	{fast}Scholar:{/fast} What's this? Now that I look, you are in a dreadful state...{n}		draft
+S:ms0011:0:2:228	{fast}Scholar:{/fast} A man cannot enjoy his tea with such a dismal lot for company.{n}		draft
+S:ms0011:0:2:287	{fast}Scholar:{/fast} Dear me, there is no help for it... Come, let me look at you.{n}		draft
+S:ms0011:0:2:363	{alt}With a show of reluctance, the man walked up to 		draft
+S:ms0011:0:2:411	 and the others.{n}		draft
+S:ms0011:0:2:430	 and the others received his treatment.{n}		draft
+S:ms0011:0:2:457	Belying his words, his touch and manner were little short of miraculous.{n}		draft
+S:ms0011:0:2:569	{fast}Scholar:{/fast} ...What troublesome guests I have let in.{n}		draft
+S:ms0011:0:2:616	{fast}Scholar:{/fast} Well, what's done is done.{n}		draft
+S:ms0011:0:2:653	{alt}With that, the aging, scholarly-looking man snapped his fingers.{n}		draft
+S:ms0011:0:2:712	{fast}Scholar:{/fast} I have little but herbal tea to offer. Will you have some?{n}		draft
+S:ms0011:0:2:773	{/alt}> What will you do?{n}		draft
+S:ms0011:0:2:794	{choice}Yes, please!{choice}No, thank you		draft
+S:ms0011:0:2:834	{fast}Scholar:{/fast} The herbs are of my own growing, so I can vouch for the taste.{n}		draft
+S:ms0011:0:2:898	{fast}Scholar:{/fast} I see. Then I shall drink alone.{n}		draft
+S:ms0011:0:2:935	The herbs are of my own growing, so I can vouch for the taste,{n}but, well, I make it a rule never to press anyone.{n}		draft
+S:ms0011:0:2:1013	{fast}Rui:{/fast} I would love some.{n}I am very fond of herbal tea...{n}		draft
+S:ms0011:0:2:1069	{fast}Scholar:{/fast} Splendid!{n}Then I shall have the very finest brought at once.{n}		draft
+S:ms0011:0:2:1137	{alt}As the aging scholar finished speaking, a strange figure came trotting{n}out from the back, moving like a clockwork doll.{n}		draft
+S:ms0011:0:2:1267	{fast}Card Soldier:{/fast} You called, Doctor?{n}		draft
+S:ms0011:0:2:1314	{fast}Scholar:{/fast} Oh... there you are. A little slow, aren't you!{n}		draft
+S:ms0011:0:2:1355	{fast}Card Soldier:{/fast} My deepest apologies, Doctor.{n}The Hatter simply would not let me go...{n}		draft
+S:ms0011:0:2:1437	{fast}Scholar:{/fast} Bring the herbal tea.{n}Oh, and those scones the rabbit was baking yesterday!{n}		draft
+S:ms0011:0:2:1521	{fast}Card Soldier:{/fast} As you wish.{n}		draft
+S:ms0011:0:2:1562	{alt}The figure, like a playing-card soldier out of a fairy tale,{n}bowed respectfully and trotted off into the back again.{n}		draft
+S:ms0011:0:2:1678	{fast}Scholar:{/fast} Surprised?{n}		draft
+S:ms0011:0:2:1705	That is a demi-human of my own making... in short, an artificial human.{n}		draft
+S:ms0011:0:2:1770	{fast}Rui:{/fast} Are you Dr. Hirasawa?{n}		draft
+S:ms0011:0:2:1807	{fast}Dr. Hirasawa:{/fast} Charming young lady... I am surprised you know my name.{n}		draft
+S:ms0011:0:2:1874	{fast}Rui:{/fast} In certain circles your fame is considerable, Doctor.{n}You are the authority on demi-humans, after all...{n}		draft
+S:ms0011:0:2:1966	{fast}Dr. Hirasawa:{/fast} ...That was long ago.{n}These days they call me the "out-there" professor, a mad scientist,{n}whatever they please.{n}		draft
+S:ms0011:0:2:2070	{alt}Just then the card soldier came in carrying a tea set.{n}Behind him followed a rabbit in a tailcoat,{n}holding a basket heaped with scones.{n}		draft
+S:ms0011:0:2:2259	{fast}Card Soldier:{/fast} I am sorry to have kept you waiting, Doctor.{n}		draft
+S:ms0011:0:2:2308	{fast}Clock Rabbit:{/fast} It is a somewhat awkward hour for teatime,{n}but the scones are plump and golden brown!{n}		draft
+S:ms0011:0:2:2397	{fast}Clock Rabbit:{/fast} And the rose jam has turned out beautifully!{n}		draft
+S:ms0011:0:2:2440	{fast}Dr. Hirasawa:{/fast} That is most excellent!{n}		draft
+S:ms0011:0:2:2475	{fast}Dr. Hirasawa:{/fast} Now then, let us have ourselves a proper teatime!{n}		draft
+S:ms0011:0:2:2524	{fast}Card Soldier:{/fast} Then please, take your time...{n}		draft
+S:ms0011:0:2:2565	{fast}Clock Rabbit:{/fast} Ohh, busy, busy!!{n}It is time to baste the roast chicken with its gravy!!{n}		draft
+S:ms0011:0:2:2651	{alt}The card soldier went off at the same steady trot...{n}		draft
+S:ms0011:0:2:2694	The rabbit in the tailcoat hurried away with restless steps,{n}glancing fretfully at his pocket watch.{n}		draft
+S:ms0011:0:2:2792	 and the others ate their fill of rare foods from a past age,{n}and in the end all of them shared a most peculiar herbal teatime.{n}		draft
+S:ms0011:0:2:2895	{fast}Dr. Hirasawa:{/fast} Now then...{n}		draft
+S:ms0011:0:2:2922	What business could have brought you all this way?{n}		draft
+S:ms0011:0:2:2975	{choice}Just by chance...{choice}To see you, Doctor!		draft
+S:ms0011:0:2:3023	{fast}Dr. Hirasawa:{/fast} You came through that labyrinth for such a reason as that?{n}...An amusing joke.{n}		draft
+S:ms0011:0:2:3103	{fast}Dr. Hirasawa:{/fast} Come to think of it, only a few months ago a man in a{n}Devil Buster uniform also wandered in here.{n}		draft
+S:ms0011:0:2:3197	{fast}Dr. Hirasawa:{/fast} Yes... Nishino, I believe the name was.{n}		draft
+S:ms0011:0:2:3250	{fast}Dr. Hirasawa:{/fast} ...Hm? What is it? An acquaintance of yours?{n}		draft
+S:ms0011:0:2:3311	{choice}Yes!{choice}No, not really...		draft
+S:ms0011:0:2:3353	{fast}Dr. Hirasawa:{/fast} Oh...?{n}		draft
+S:ms0011:0:2:3380	{fast}Dr. Hirasawa:{/fast} As I recall, he said he was heading for Akihabara.{n}I did not ask why, but from the look of him{n}he had no particular place in mind...{n}		draft
+S:ms0011:0:2:3507	{fast}Dr. Hirasawa:{/fast} Now then...{n}		draft
+S:ms0011:0:2:3534	I shall be getting back to my research.{n}		draft
+S:ms0011:0:2:3569	{fast}Dr. Hirasawa:{/fast} Well, do as you please.{n}From the look of you, you are outsiders too.{n}People of that sort I do not dislike.{n}		draft
+S:ms0011:0:2:3682	{fast}Dr. Hirasawa:{/fast} If you have any business with me, just call.{n}		draft
+S:ms0011:0:2:3733	If you have none, do not.{n}		draft
+S:ms0011:0:2:3762	{fast}Dr. Hirasawa:{/fast} Well then, good day to you all...{n}		draft
+S:ms0011:0:2:3803	{alt}With that, Dr. Hirasawa courteously showed 		draft
+S:ms0011:0:2:3831	 and the others{n}out of the room.{n}		draft
+S:ms0011:0:2:3872	 and the others had, in effect, been politely thrown out.{n}		draft
+S:ms0011:0:2:3904	{fast}Scholar:{/fast} What's this? So many odd visitors from outside of late.{n}		draft
+S:ms0011:0:2:3959	{fast}Scholar:{/fast} Well, I have no reason to welcome you, but you did come all the way{n}through the maze. Rest a little before you go.{n}		draft
+S:ms0011:0:2:4058	{fast}Scholar:{/fast} What's this? Now that I look, you are in a dreadful state...{n}		draft
+S:ms0011:0:2:4111	{fast}Scholar:{/fast} A man cannot enjoy his tea with such a dismal lot for company.{n}		draft
+S:ms0011:0:2:4170	{fast}Scholar:{/fast} Dear me, there is no help for it... Come, let me look at you.{n}		draft
+S:ms0011:0:2:4246	{alt}With a show of reluctance, the man walked up to 		draft
+S:ms0011:0:2:4294	 and the others.{n}		draft
+S:ms0011:0:2:4313	 and the others received his treatment.{n}		draft
+S:ms0011:0:2:4340	Belying his words, his touch and manner were little short of miraculous.{n}		draft
+S:ms0011:0:2:4452	{fast}Scholar:{/fast} ...What troublesome guests I have let in.{n}		draft
+S:ms0011:0:2:4499	{fast}Scholar:{/fast} Well, what's done is done.{n}		draft
+S:ms0011:0:2:4536	{alt}With that, the aging, scholarly-looking man snapped his fingers.{n}		draft
+S:ms0011:0:2:4595	{fast}Scholar:{/fast} I have little but herbal tea to offer. Will you have some?{n}		draft
+S:ms0011:0:2:4656	{alt}{/alt}> What will you do?{n}		draft
+S:ms0011:0:2:4679	{choice}Yes, please!{choice}No, thank you		draft
+S:ms0011:0:2:4719	{fast}Scholar:{/fast} I see. Then I shall drink alone.{n}		draft
+S:ms0011:0:2:4756	The herbs are of my own growing, so I can vouch for the taste,{n}but, well, I make it a rule never to press anyone.{n}		draft
+S:ms0011:0:2:4837	{fast}Scholar:{/fast} Ah yes, I have forgotten to introduce myself.{n}		draft
+S:ms0011:0:2:4886	{fast}Scholar:{/fast} My name is Hirasawa Susumu.{n}		draft
+S:ms0011:0:2:4923	{fast}Dr. Hirasawa:{/fast} Outsiders who know of me call me the "out-there" professor,{n}a mad scientist, whatever they please.{n}		draft
+S:ms0011:0:2:5037	{fast}Dr. Hirasawa:{/fast} It is a long time now since I withdrew to this laboratory...{n}		draft
+S:ms0011:0:2:5094	Among young people like you, I daresay hardly anyone knows of me now.{n}		draft
+S:ms0011:0:2:5155	{alt}Just then the card soldier came in carrying a tea set.{n}Behind him followed a rabbit in a tailcoat,{n}holding a basket heaped with scones.{n}		draft
+S:ms0011:0:2:5344	{fast}Card Soldier:{/fast} I am sorry to have kept you waiting, Doctor.{n}		draft
+S:ms0011:0:2:5393	{fast}Clock Rabbit:{/fast} It is a somewhat awkward hour for teatime,{n}but the scones are plump and golden brown!{n}		draft
+S:ms0011:0:2:5482	{fast}Clock Rabbit:{/fast} And the rose jam has turned out beautifully!{n}		draft
+S:ms0011:0:2:5525	{fast}Dr. Hirasawa:{/fast} That is most excellent!{n}		draft
+S:ms0011:0:2:5560	{fast}Dr. Hirasawa:{/fast} Now then, let us have ourselves a proper teatime!{n}		draft
+S:ms0011:0:2:5609	{fast}Card Soldier:{/fast} Then please, take your time...{n}		draft
+S:ms0011:0:2:5650	{fast}Clock Rabbit:{/fast} Ohh, busy, busy!!{n}It is time to baste the roast chicken with its gravy!!{n}		draft
+S:ms0011:0:2:5736	{alt}The card soldier went off at the same steady trot...{n}		draft
+S:ms0011:0:2:5779	The rabbit in the tailcoat hurried away with restless steps,{n}glancing fretfully at his pocket watch.{n}		draft
+S:ms0011:0:2:5877	 ate heartily of rare foods from a past age{n}and passed a most peculiar herbal teatime.{n}		draft
+S:ms0011:0:2:5966	{fast}Dr. Hirasawa:{/fast} Now then...{n}		draft
+S:ms0011:0:2:5993	What business could have brought you all this way?{n}		draft
+S:ms0011:0:2:6050	{choice}Preserving the parts{choice}Nothing		draft
+S:ms0011:0:2:6090	{fast}Dr. Hirasawa:{/fast} You came through the labyrinth all this way for no reason?{n}...An amusing joke.{n}		draft
+S:ms0011:0:2:6172	{fast}Dr. Hirasawa:{/fast} Come to think of it, only a few months ago a man in a{n}Devil Buster uniform also wandered in here.{n}		draft
+S:ms0011:0:2:6266	{fast}Dr. Hirasawa:{/fast} Yes... Nishino, I believe the name was.{n}		draft
+S:ms0011:0:2:6319	{fast}Dr. Hirasawa:{/fast} ...Hm? What is it? An acquaintance of yours?{n}		draft
+S:ms0011:0:2:6380	{choice}Yes!{choice}No, not really...		draft
+S:ms0011:0:2:6422	{fast}Dr. Hirasawa:{/fast} Oh...?{n}		draft
+S:ms0011:0:2:6449	{fast}Dr. Hirasawa:{/fast} As I recall, he said he was heading for Akihabara.{n}I did not ask why, but from the look of him{n}he had no particular place in mind...{n}		draft
+S:ms0011:0:3:6	{fast}Dr. Hirasawa:{/fast} Ah yes... young people like you may find my pupil,{n}Kusaka Akito, more interesting in many ways.{n}		draft
+S:ms0011:0:3:112	{fast}Dr. Hirasawa:{/fast} His laboratory is in Ichigaya.{n}		draft
+S:ms0011:0:3:157	{fast}Dr. Hirasawa:{/fast} Not musty old demi-human research like mine:{n}he should be doing rather showy work, centered on cybernetic medicine.{n}		draft
+S:ms0011:0:3:285	{fast}Dr. Hirasawa:{/fast} Mind you, he is a thoroughly contrary fellow.{n}Whether he will let you in easily, even I cannot say.{n}		draft
+S:ms0011:0:3:375	{fast}Dr. Hirasawa:{/fast} Well, if you have time to spare, you might pay him a visit.{n}		draft
+S:ms0011:0:3:431	{fast}Dr. Hirasawa:{/fast} ...Hm? Did you want something of me?{n}		draft
+S:ms0011:0:3:476	If it is nothing in particular, go and let the demi-humans entertain you.{n}		draft
+S:ms0011:0:3:535	{fast}Dr. Hirasawa:{/fast} They are company enough for a chat, at least.{n}		draft
+S:ms0011:0:4:3	{fast}Dr. Hirasawa:{/fast} ...Hm? What is the matter?{n}		draft
+S:ms0011:0:4:47	{fast}Dr. Hirasawa:{/fast} ...What's this?{n}		draft
+S:ms0011:0:4:74	Now that I look, you are in a shocking state...{n}		draft
+S:ms0011:0:4:115	{fast}Dr. Hirasawa:{/fast} Young people these days...{n}		draft
+S:ms0011:0:4:180	{fast}Dr. Hirasawa:{/fast} There is such a thing as manners when one comes calling...{n}		draft
+S:ms0011:0:4:233	{fast}Dr. Hirasawa:{/fast} Now, did you want something of me?{n}		draft
+S:ms0011:0:4:290	{choice}Ask about the parts{choice}Stay silent		draft
+S:ms0011:0:4:346	 showed Dr. Hirasawa 		draft
+S:ms0011:0:4:354	's parts{n}and asked whether there was some way to preserve them.{n}		draft
+S:ms0011:0:4:417	{fast}Dr. Hirasawa:{/fast} Hmm... I am sorry to say that I no longer keep{n}a proper bio-tank for preserving living tissue here.{n}		draft
+S:ms0011:0:4:515	{fast}Dr. Hirasawa:{/fast} But set your mind at rest.{n}The laboratory of my pupil Kusaka Akito should have them by the dozen.{n}		draft
+S:ms0011:0:4:609	{fast}Dr. Hirasawa:{/fast} I shall write you a letter of introduction now.{n}		draft
+S:ms0011:0:4:656	{fast}Dr. Hirasawa:{/fast} He is more contrary than I am, you see.{n}Simply turning up with them would get you nowhere with him.{n}		draft
+S:ms0011:0:4:736	{fast}Dr. Hirasawa:{/fast} Wait there a moment.{n}		draft
+S:ms0011:0:4:785	{alt}Dr. Hirasawa withdrew into the back...{n}		draft
+S:ms0011:0:4:855	{fast}Dr. Hirasawa:{/fast} There, this is the letter of introduction.{n}Take it with you, and even he will not be able to refuse.{n}		draft
+S:ms0011:0:4:931	{fast}Dr. Hirasawa:{/fast} Oh, I nearly forgot...{n}Kusaka Akito's laboratory is in Ichigaya.{n}It stands where the military's shelter once was, so it is easy to find.{n}		draft
+S:ms0011:0:4:1055	{fast}Dr. Hirasawa:{/fast} Surely it cannot be nothing?{n}		draft
+S:ms0011:0:4:1102	{alt}{/alt}> What will you do?{n}		draft
+S:ms0011:0:4:1125	{choice}Ask about the parts{choice}Stay silent		draft
+S:ms0011:0:4:1173	{fast}Dr. Hirasawa:{/fast} Really... how tiresome.{n}		draft
+S:ms0011:0:4:1212	{fast}Dr. Hirasawa:{/fast} If you have something to say, then out with it.{n}		draft
+S:ms0011:0:4:1269	{alt}{/alt}> What will you do?{n}		draft
+S:ms0011:0:4:1292	{choice}Ask about the parts{choice}Stay silent		draft
+S:ms0011:0:5:3	{alt}Just as the doctor finished speaking, a little girl came bounding in,{n}lively as a young rabbit.{n}		draft
+S:ms0011:0:5:104	{fast}Mei:{/fast} Hirasawa-ojiichan! Something awful's happened!!{n}		draft
+S:ms0011:0:5:149	Clock Rabbit-san burned the cookies...{n}		draft
+S:ms0011:0:5:197	{fast}Mei:{/fast} Aaah!! Onii-chan!!{n}		draft
+S:ms0011:0:5:242	{fast}Dr. Hirasawa:{/fast} What's this? Someone you know, Mei?{n}		draft
+S:ms0011:0:5:289	{fast}Mei:{/fast} Uh-huh!{n}This Onii-chan saved Kazumi-oniichan and me!{n}		draft
+S:ms0011:0:5:363	{fast}Dr. Hirasawa:{/fast} Oh... is that so?{n}		draft
+S:ms0011:0:5:400	{fast}Mei:{/fast} But what are you doing here, Onii-chan?!{n}		draft
+S:ms0011:0:5:453	{choice}What about you?!{choice}Well, um...		draft
+S:ms0011:0:5:497	{fast}Mei:{/fast} Well, after that, I walked and walked with my Onii-chan...{n}		draft
+S:ms0011:0:5:562	We heard I might get some good medicine if we came here,{n}so I tried my best and came all the way with him!{n}		draft
+S:ms0011:0:5:648	{fast}Dr. Hirasawa:{/fast} Alice, the Deminoid I made in my granddaughter's likeness,{n}had just gone missing at the time, you see...{n}		draft
+S:ms0011:0:5:744	{fast}Dr. Hirasawa:{/fast} So, quite unlike me, I decided to take Mei in.{n}		draft
+S:ms0011:0:5:807	Traveling is no way to treat this child's illness.{n}		draft
+S:ms0011:0:5:858	{fast}Mei:{/fast} I'm lots better now!{n}I still cough and stuff, but I can run and everything!!{n}		draft
+S:ms0011:0:5:940	{fast}Dr. Hirasawa:{/fast} Tokyo is a big place, yet such meetings do happen.{n}		draft
+S:ms0011:0:5:1003	{fast}Dr. Hirasawa:{/fast} Now then...{n}I shall be getting back to my research.{n}		draft
+S:ms0011:0:5:1065	{fast}Mei:{/fast} Hirasawa-ojiichan! Can I bake cookies too?{n}		draft
+S:ms0011:0:5:1124	{fast}Dr. Hirasawa:{/fast} Of course you may!{n}Have the Clock Rabbit show you how to bake them well.{n}		draft
+S:ms0011:0:5:1196	{fast}Mei:{/fast} Yaaay!{n}Well, see you later, Onii-chan!!{n}		draft
+S:ms0011:0:5:1256	{alt}With that, Mei ran off full of energy.{n}		draft
+S:ms0011:0:5:1301	{fast}Dr. Hirasawa:{/fast} Children are without guile... A fine thing.{n}		draft
+S:ms0011:0:5:1354	{fast}Dr. Hirasawa:{/fast} Now, what will you do?{n}		draft
+S:ms0011:0:5:1393	{fast}Dr. Hirasawa:{/fast} Any friend of Mei's is heartily welcome here.{n}If you wish to look around the laboratory, do as you like.{n}		draft
+S:ms0011:0:5:1504	{fast}Dr. Hirasawa:{/fast} That reminds me... a one-armed man came with Kazumi-kun...{n}Is he an acquaintance of yours as well?{n}		draft
+S:ms0011:0:5:1598	{fast}Dr. Hirasawa:{/fast} Well, no matter. If you have any business with me, just call.{n}		draft
+S:ms0011:0:5:1665	But if you have none, do not... Is that clear?{n}		draft
+S:ms0011:0:6:0	{fast}Dr. Hirasawa:{/fast} ...Hm? Have you some business with me?{n}		draft
+S:ms0011:0:6:52	{fast}Dr. Hirasawa:{/fast} ...What's this?{n}		draft
+S:ms0011:0:6:79	Now that I look, you are in a shocking state...{n}		draft
+S:ms0011:0:6:120	{fast}Dr. Hirasawa:{/fast} Young people these days...{n}		draft
+S:ms0011:0:6:185	{fast}Dr. Hirasawa:{/fast} There is such a thing as manners when one comes calling...{n}		draft
+S:ms0011:0:6:238	{fast}Dr. Hirasawa:{/fast} Now, did you want something of me?{n}		draft
+S:ms0011:0:6:295	{choice}Ask about the parts{choice}Stay silent		draft
+S:ms0011:0:6:351	 showed Dr. Hirasawa 		draft
+S:ms0011:0:6:359	's parts{n}and asked whether there was some way to preserve them.{n}		draft
+S:ms0011:0:6:422	{fast}Dr. Hirasawa:{/fast} Hmm... I am sorry to say that I no longer keep{n}a proper bio-tank for preserving living tissue here.{n}		draft
+S:ms0011:0:6:520	{fast}Dr. Hirasawa:{/fast} But set your mind at rest.{n}The laboratory of my pupil Kusaka Akito should have them by the dozen.{n}		draft
+S:ms0011:0:6:614	{fast}Dr. Hirasawa:{/fast} I shall write you a letter of introduction now.{n}		draft
+S:ms0011:0:6:661	{fast}Dr. Hirasawa:{/fast} He is more contrary than I am, you see.{n}Simply turning up with them would get you nowhere with him.{n}		draft
+S:ms0011:0:6:741	{fast}Dr. Hirasawa:{/fast} Wait there a moment.{n}		draft
+S:ms0011:0:6:790	{alt}Dr. Hirasawa withdrew into the back...{n}		draft
+S:ms0011:0:6:860	{fast}Dr. Hirasawa:{/fast} There, this is the letter of introduction.{n}Take it with you, and even he will not be able to refuse.{n}		draft
+S:ms0011:0:6:936	{fast}Dr. Hirasawa:{/fast} Oh, I nearly forgot...{n}Kusaka Akito's laboratory is in Ichigaya.{n}It stands where the military's shelter once was, so it is easy to find.{n}		draft
+S:ms0011:0:6:1060	{fast}Dr. Hirasawa:{/fast} Surely it cannot be nothing?{n}		draft
+S:ms0011:0:6:1107	{alt}{/alt}> What will you do?{n}		draft
+S:ms0011:0:6:1130	{choice}Ask about the parts{choice}Stay silent		draft
+S:ms0011:0:6:1178	{fast}Dr. Hirasawa:{/fast} Really... how tiresome.{n}		draft
+S:ms0011:0:6:1217	{fast}Dr. Hirasawa:{/fast} If you have something to say, then out with it.{n}		draft
+S:ms0011:0:6:1274	{alt}{/alt}> What will you do?{n}		draft
+S:ms0011:0:6:1297	{choice}Ask about the parts{choice}Stay silent		draft
+S:ms0011:0:7:0	{fast}Dr. Hirasawa:{/fast} ...Hm? Have you some business with me?{n}		draft
+S:ms0011:0:7:43	If it is nothing urgent, would you be so good as to leave it for later?{n}		draft
+S:ms0011:0:8:6	{fast}Dr. Hirasawa:{/fast} If it is Mei you want...{n}Kazumi-kun came and took her away from here.{n}		draft
+S:ms0011:0:8:72	{fast}Dr. Hirasawa:{/fast} Her attacks are all but cured, and Alice is repaired.{n}Everything is as it was...{n}		draft
+S:ms0011:0:8:164	{fast}Dr. Hirasawa:{/fast} Yes... everything is as it was...{n}		draft
+S:ms0011:0:8:222	{fast}Dr. Hirasawa:{/fast} What Kusaka aims at is the remaking of death into life.{n}		draft
+S:ms0011:0:8:283	{fast}Dr. Hirasawa:{/fast} But what I aim at only resembles that, and is something else.{n}		draft
+S:ms0011:0:8:346	{fast}Dr. Hirasawa:{/fast} What I am aiming at is a doll as near to perfect as can be...{n}		draft
+S:ms0011:0:8:407	{fast}Dr. Hirasawa:{/fast} One that spins and dances on, free of time and space...{n}To bring forth a perpetual motion machine of fantasy.{n}		draft
+S:ms0011:0:8:511	{fast}Dr. Hirasawa:{/fast} To have Alice back is happiness enough for me...{n}		draft
+S:ms0011:0:8:574	Of course, I will not say I do not miss Mei now that she is gone.{n}		draft
+S:ms0011:0:8:627	{fast}Dr. Hirasawa:{/fast} But she is a living human being.{n}Not something one may do with as one likes, as with a toy.{n}		draft
+S:ms0011:0:8:714	{fast}Dr. Hirasawa:{/fast} Ah yes, yes...{n}		draft
+S:ms0011:0:8:743	There was something I meant to tell you when you came.{n}		draft
+S:ms0011:0:8:790	{fast}Dr. Hirasawa:{/fast} I very nearly forgot.{n}		draft
+S:ms0011:0:8:833	{fast}Dr. Hirasawa:{/fast} The Academic Research City in Kanda, I hear,{n}sells fairly small bio-tanks that even a private person can buy.{n}		draft
+S:ms0011:0:8:931	{fast}Dr. Hirasawa:{/fast} If you still need a bio-tank, you might go and see.{n}		draft
+S:ms0011:0:9:33	{fast}Clock Rabbit:{/fast} Ohh, busy... so busy!!{n}		draft
+S:ms0011:0:9:74	{alt}A rabbit in a tailcoat, as if escaped from a fairy tale,{n}bustles about irritably, pocket watch in hand...{n}		draft
+S:ms0011:0:9:170	{fast}Clock Rabbit:{/fast} And who might you be?{n}From what I observe, you carry no watch!!{n}		draft
+S:ms0011:0:9:244	{fast}Clock Rabbit:{/fast} Can a being without a watch in this world truly hope{n}to establish the meaning of its own existence?!{n}		draft
+S:ms0011:0:9:344	{fast}Clock Rabbit:{/fast} Now listen well.{n}		draft
+S:ms0011:0:9:373	{fast}Clock Rabbit:{/fast} A roast chicken goes in a hot oven for precisely 45 minutes;{n}		draft
+S:ms0011:0:9:448	after that, every 5 minutes, the drippings are drawn up with a baster{n}		draft
+S:ms0011:0:9:511	and poured evenly over the whole. Otherwise it simply is not roast chicken.{n}		draft
+S:ms0011:0:9:556	{fast}Clock Rabbit:{/fast} And as for Christmas pudding, my good sir...{n}		draft
+S:ms0011:0:9:623	{alt}Checking his watch all the while, the rabbit in the tailcoat launched{n}into an eloquent account of some recipe, and could not be stopped...{n}		draft
+S:ms0011:0:9:721	{fast}Clock Rabbit:{/fast} Oh! What a calamity!{n}		draft
+S:ms0011:0:9:756	Talking to you has put me ten whole seconds past the five minutes!!{n}		draft
+S:ms0011:0:9:817	{fast}Clock Rabbit:{/fast} Ohh, busy... so busy!!{n}		draft
+S:ms0011:0:9:856	You there! I am busy, so kindly do not speak to me from now on!{n}		draft
+S:ms0011:0:9:906	{fast}Clock Rabbit:{/fast} Ohh, busy... so busy!!{n}		draft
+S:ms0011:0:9:947	{alt}The rabbit in the tailcoat bustles about, as busy as ever.{n}		draft
+S:ms0011:0:9:1045	{fast}Clock Rabbit:{/fast} Ohh, busy... so busy!!{n}		draft
+S:ms0011:0:9:1086	{alt}The rabbit in the tailcoat bustles about, as busy as ever.{n}		draft
+S:ms0011:0:9:1145	Beside him Alice toys with a heap of apples,{n}watching the bustling rabbit with eyes as round as saucers.{n}		draft
+S:ms0011:0:9:1251	{fast}Alice:{/fast} Tell me, why are apples red?{n}		draft
+S:ms0011:0:9:1294	Were they always angry, I wonder?{n}		draft
+S:ms0011:0:9:1327	{fast}Clock Rabbit:{/fast} Why, no, not at all!{n}		draft
+S:ms0011:0:9:1364	The apple is in fact a most demure fruit, you see...{n}		draft
+S:ms0011:0:9:1415	{fast}Alice:{/fast} What does "demure" mean?{n}		draft
+S:ms0011:0:9:1450	{fast}Clock Rabbit:{/fast} An excellent point to notice!!{n}The word "demure" has a great many stories behind it...{n}		draft
+S:ms0011:0:9:1538	{alt}The Clock Rabbit gave his spectacles a little push{n}and began a long tale on the subject of "demureness."{n}		draft
+S:ms0011:0:9:1630	The fairy-tale folk hold faithfully to the fairy tale's way of seeing,{n}and live out their borrowed lives inside the laboratory.{n}		draft
+S:ms0011:0:9:1728	The repaired Alice is not the Alice seen at the Prince Hotel:{n}only a lifeless thing that goes on playing the eternal girl...{n}		draft
+S:ms0011:0:9:1832	With mixed feelings, 		draft
+S:ms0011:0:9:1856	 quietly left the room.{n}		draft
+S:ms0011:0:9:1888	{fast}Clock Rabbit:{/fast} ...Then are you acquainted with the other-time pocket watch?{n}		draft
+S:ms0011:0:9:1941	{fast}Alice:{/fast} Other-time?{n}		draft
+S:ms0011:0:9:1972	{fast}Clock Rabbit:{/fast} A special property, namely... the watch does not obey time;{n}time obeys the watch.{n}		draft
+S:ms0011:0:9:2063	{fast}Alice:{/fast} Hmm... If there were such a watch, what things would happen!{n}		draft
+S:ms0011:0:9:2124	{fast}Alice:{/fast} Oh, but never mind that!{n}The other day, playing in the garden, I found a hollow in a tree...{n}		draft
+S:ms0011:0:9:2204	{alt}With girlish little gestures, Alice began to tell a tale of fantasy.{n}		draft
+S:ms0011:0:9:2277	The too-perfect lilt of her words{n}only made Alice seem the more lifeless...{n}		draft
+S:ms0011:0:9:2363	A fairy tale has no end...{n}		draft
+S:ms0011:0:9:2390	There, time like a maze of facing mirrors{n}went on and on like weaving that never ends.{n}		draft
+S:ms0011:0:9:2464	{fast}Clock Rabbit:{/fast} Ohh, busy... so busy!!{n}		draft
+S:ms0011:0:9:2505	{fast}Alice:{/fast} You always say that.{n}If you're so busy, I think you should just throw your watch away.{n}		draft
+S:ms0011:0:9:2591	{fast}Clock Rabbit:{/fast} What a thing to say!{n}Throw away one's watch? How utterly illogical!!{n}		draft
+S:ms0011:0:9:2667	{fast}Alice:{/fast} Is it...? I don't think so.{n}		draft
+S:ms0011:0:9:2714	{fast}Clock Rabbit:{/fast} Without a watch, nothing can begin, nor can anything end.{n}Ohh, busy... so busy!!{n}		draft
+S:ms0011:0:9:2822	{fast}Clock Rabbit:{/fast} Ah, you have come at just the right moment.{n}		draft
+S:ms0011:0:9:2867	I have this very instant made a momentous discovery!!{n}		draft
+S:ms0011:0:9:2912	{fast}Clock Rabbit:{/fast} As a special favor to you, fortunate one,{n}I shall reveal the greatest discovery of the century!!{n}		draft
+S:ms0011:0:9:2989	{alt}So saying, the rabbit produced a strange vegetable,{n}boiled in a great pot until its color had changed.{n}		draft
+S:ms0011:0:9:3052	 was shown it with great ceremony.{n}		draft
+S:ms0011:0:9:3085	{fast}Clock Rabbit:{/fast} Listen most carefully!{n}"Vegetables must not be boiled too long"... Do you understand?{n}		draft
+S:ms0011:0:9:3175	{fast}Clock Rabbit:{/fast} Overboiled, a vegetable becomes a limp substance like this;{n}but with the proper boiling time and... this is the vital point...{n}a little salt in the water, the result is magnificent!!{n}		draft
+S:ms0011:0:9:3338	{alt}Leaving the rabbit to hold forth happily{n}on the boiling of vegetables, 		draft
+S:ms0011:0:9:3394	 left the room.{n}		draft
+S:ms0011:0:9:3432	{fast}Clock Rabbit:{/fast} Ah, the very person.{n}		draft
+S:ms0011:0:9:3465	Have you ever, in the course of your life, given any thought{n}to the matter of "the telescopic crocodile"?{n}		draft
+S:ms0011:0:9:3563	{choice}Absolutely never!{choice}A little...		draft
+S:ms0011:0:9:3607	{fast}Clock Rabbit:{/fast} Just so! Just so!!{n}		draft
+S:ms0011:0:9:3650	{fast}Clock Rabbit:{/fast} That is exactly it!{n}The study of the telescopic crocodile is a great question{n}that no one has ever taken up!{n}		draft
+S:ms0011:0:9:3758	{fast}Clock Rabbit:{/fast} Oho... you have?{n}		draft
+S:ms0011:0:9:3797	{fast}Clock Rabbit:{/fast} How splendid!!{n}		draft
+S:ms0011:0:9:3832	I have long meant to set down my thoughts on "the telescopic crocodile"{n}in a paper and publish it.{n}		draft
+S:ms0011:0:9:3914	{fast}Clock Rabbit:{/fast} To find a kindred spirit in so unlikely a place...!!{n}		draft
+S:ms0011:0:9:3961	{fast}Clock Rabbit:{/fast} Oh dear, three minutes and forty seconds gone already!{n}		draft
+S:ms0011:0:9:4010	{fast}Clock Rabbit:{/fast} Well, I thank you most sincerely for your valuable opinion.{n}		draft
+S:ms0011:0:9:4069	{alt}The rabbit began bustling about once more.{n}He seemed to have forgotten that 		draft
+S:ms0011:0:9:4122	 was even there.{n}		draft
+S:ms0011:0:9:4200	{fast}Clock Rabbit:{/fast} To have burned the cookies... What a state of affairs...{n}		draft
+S:ms0011:0:9:4257	{fast}Mei:{/fast} I think the oven just got carried away.{n}Let's bake them again!{n}		draft
+S:ms0011:0:9:4331	{fast}Clock Rabbit:{/fast} Yes, quite so...{n}This oven does have a habit of forgetting itself now and then.{n}		draft
+S:ms0011:0:9:4403	{fast}Mei:{/fast} The doctor said I can bake cookies too!{n}So I'm going to help!{n}		draft
+S:ms0011:0:9:4479	{fast}Clock Rabbit:{/fast} Then let us collect ourselves and begin again.{n}		draft
+S:ms0011:0:9:4524	{fast}Mei:{/fast} Uh-huh!!{n}		draft
+S:ms0011:0:9:4549	{alt}Mei is dragging an enormous rolling pin over to the table.{n}		draft
+S:ms0011:0:9:4614	Wrestling with a great many eggs, the rabbit boldly sets to the baking.{n}		draft
+S:ms0011:0:9:4685	So as not to get in their way, 		draft
+S:ms0011:0:9:4715	 quietly left the room.{n}		draft
+S:ms0011:0:9:4741	{fast}Clock Rabbit:{/fast} Ohh, busy... so busy!!{n}		draft
+S:ms0011:0:9:4782	{alt}The rabbit in the tailcoat bustles about, as busy as ever.{n}		draft
+S:ms0011:0:9:4841	Beside him Mei bustles too, folding napkins and packing them in a basket.{n}		draft
+S:ms0011:0:9:4918	{fast}Clock Rabbit:{/fast} The fold must be at an angle of precisely 45 degrees.{n}Anything else is simply unpleasant!{n}		draft
+S:ms0011:0:9:5004	{fast}Mei:{/fast} Okaaay!{n}		draft
+S:ms0011:0:9:5031	{fast}Clock Rabbit:{/fast} Now, how is the oven behaving, I wonder?{n}		draft
+S:ms0011:0:9:5084	{fast}Clock Rabbit:{/fast} Ohh, busy... so busy!!{n}		draft
+S:ms0011:0:9:5125	{alt}Mei looks thoroughly happy.{n}		draft
+S:ms0011:0:9:5158	This place is a fairy-tale world itself.{n}		draft
+S:ms0011:0:9:5187	For a child, there can be no happier place to be.{n}		draft
+S:ms0011:0:9:5271	{fast}Clock Rabbit:{/fast} Of late, teatime means Humpty Dumpty pudding{n}and nothing else, you know.{n}		draft
+S:ms0011:0:9:5371	{fast}Clock Rabbit:{/fast} And a frightfully laborious sweet it is, too...{n}Misjudge its time in the oven by the least bit, and it collapses pitifully.{n}		draft
+S:ms0011:0:9:5497	{fast}Clock Rabbit:{/fast} Yes, yes, just like the face of a hornet!!{n}		draft
+S:ms0011:0:9:5546	{fast}Mei:{/fast} The other day it blew up big!{n}It just swelled and swelled right out, it was amazing!{n}		draft
+S:ms0011:0:9:5624	{fast}Clock Rabbit:{/fast} Ah! You must not speak of that!!{n}		draft
+S:ms0011:0:9:5669	{fast}Mei:{/fast} Tee hee hee...{n}		draft
+S:ms0011:0:10:28	{fast}Card Soldier:{/fast} ...Zzz... zzz... Snnk... pfff...{n}		draft
+S:ms0011:0:10:85	{alt}The card soldier seems to be dozing.{n}		draft
+S:ms0011:0:10:176	{/alt}> What will you do?{n}		draft
+S:ms0011:0:10:197	{choice}Shout!{choice}Leave him be		draft
+S:ms0011:0:10:243	{alt}Seized by an impish urge, 		draft
+S:ms0011:0:10:269	 crept up beside the card soldier{n}and suddenly let out a great shout!!{n}		draft
+S:ms0011:0:10:333	:{/fast} Enemy attack! Enemy attaaack!!!{n}		draft
+S:ms0011:0:10:374	{fast}Card Soldier:{/fast} Waaaaah!!{n}Wh-where... where is the enemy?! The mice again, is it?!{n}		draft
+S:ms0011:0:10:476	Crash! Bang! Clatter!!{n}		draft
+S:ms0011:0:10:507	{fast}Card Soldier:{/fast} Waaaaaah!! I am hiiit!!{n}		draft
+S:ms0011:0:10:570	{alt}The card soldier bolted off wildly and crashed headlong into a shelf.{n}		draft
+S:ms0011:0:10:647	{fast}Card Soldier:{/fast} ...Ohh... Ah! How did I come to be here?{n}		draft
+S:ms0011:0:10:724	{fast}Card Soldier:{/fast} It seems... I was most spectacularly half asleep.{n}Oh dear, how embarrassing!{n}		draft
+S:ms0011:0:10:834	{alt}So saying, the card soldier went straight back to sleep...{n}		draft
+S:ms0011:0:10:888	{alt}Thinking it a shame to wake him, 		draft
+S:ms0011:0:10:920	 slipped out of the room,{n}making as little noise as possible.{n}		draft
+S:ms0011:0:10:991	{fast}Card Soldier:{/fast} ...Zzz... zzz... Snnk... pfff...{n}		draft
+S:ms0011:0:10:1048	{alt}The card soldier is dozing...{n}		draft

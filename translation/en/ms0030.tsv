@@ -1,0 +1,624 @@
+id	english	fit	status
+S:ms0030:0:1:9	{alt}The party reached the entrance of Harajuku Shelter.{n}But its door is locked tight and does not budge.{n}		draft
+S:ms0030:0:1:261	{fast}Nishino:{/fast} ...Of all things... At this rate...{n}		draft
+S:ms0030:0:1:298	No, not yet. There has to be a way...{n}		draft
+S:ms0030:0:1:327	{alt}Nishino wired his Arm Terminal straight into the keypad{n}and tried to release the lock.{n}		draft
+S:ms0030:0:1:392	{fast}Nishino:{/fast} What?! ...There is no power?!{n}		draft
+S:ms0030:0:1:437	{fast}Nishino:{/fast} ...Which means... this shelter... has shut down...{n}		draft
+S:ms0030:0:1:484	{fast}Nishino:{/fast} That being so... we can only ask for engineers to be sent.{n}		draft
+S:ms0030:0:1:543	{alt}Nishino set his Arm Terminal to radio mode.{n}		draft
+S:ms0030:0:1:600	{fast}Nishino:{/fast} This is Nishino, captain of Devil Buster Unit 2.{n}Administration, please respond at once.{n}		draft
+S:ms0030:0:1:666	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:1:689	{fast}Nishino:{/fast} Unit 2 is now at the entrance of Harajuku Shelter.{n}But no power is reaching Harajuku Shelter, and we cannot get in.{n}		draft
+S:ms0030:0:1:783	{fast}Nishino:{/fast} We believe there are survivors.{n}Please send engineers at once.{n}		draft
+S:ms0030:0:1:857	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:1:915	{fast}Nishino:{/fast} ...{n}		draft
+S:ms0030:0:1:938	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:1:1032	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:1:1096	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:1:1139	{alt}The call was cut off from the other end.{n}		draft
+S:ms0030:0:1:1170	{fast}Nishino:{/fast} If the electrical systems are all dead...{n}the supply of oxygen in the shelter is cut off too...{n}		draft
+S:ms0030:0:1:1252	{fast}Nishino:{/fast} The oxygen in the shelter will last... three days, perhaps.{n}And if there are demons inside, things are worse... yes.{n}		draft
+S:ms0030:0:1:1334	{fast}Nishino:{/fast} No, wait...{n}If a demon army attacked, why does this door show no damage?{n}		draft
+S:ms0030:0:1:1410	{fast}Nishino:{/fast} Still, with the electrical systems dead,{n}some accident has certainly occurred inside.{n}		draft
+S:ms0030:0:1:1487	{fast}Nishino:{/fast} The talk of a demon attack may only be people in a panic...{n}		draft
+S:ms0030:0:1:1544	{fast}Nishino:{/fast} ...I must return... There is nothing more I can do here.{n}		draft
+S:ms0030:0:1:1601	{fast}Nishino:{/fast} If this guess is right, Unit 1 will be able to rescue them...{n}		draft
+S:ms0030:0:1:1662	{fast}Nishino:{/fast} More than that, I must get everyone treated quickly...{n}		draft
+S:ms0030:0:1:1712	{fast}Nishino:{/fast} We must hurry, Newton!{n}		draft
+S:ms0030:0:1:1741	{alt}Nishino set off for Hatsudai Shelter at a quick pace...{n}		draft
+S:ms0030:0:1:1820	{fast}Hayasaka:{/fast} ...Damn it all! ...At this rate...{n}		draft
+S:ms0030:0:1:1857	No, not yet. There has to be a way...{n}		draft
+S:ms0030:0:1:1886	{alt}Hayasaka wired his Arm Terminal straight into the keypad{n}and tried to release the lock.{n}		draft
+S:ms0030:0:1:1951	{fast}Hayasaka:{/fast} What?! ...There's no power?!{n}		draft
+S:ms0030:0:1:1998	{fast}Hayasaka:{/fast} ...Which means... this shelter... has shut down...{n}No... Emi's parents are...{n}		draft
+S:ms0030:0:1:2064	{fast}Hayasaka:{/fast} There has to be some other way...{n}		draft
+S:ms0030:0:1:2098	...All I can do... is ask for engineers to be sent... huh.{n}		draft
+S:ms0030:0:1:2139	{alt}Hayasaka set his Arm Terminal to radio mode.{n}		draft
+S:ms0030:0:1:2196	{fast}Hayasaka:{/fast} This is Hayasaka Tatsuya, Devil Buster Unit 2.{n}Administration, please respond at once.{n}		draft
+S:ms0030:0:1:2262	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:1:2285	{fast}Hayasaka:{/fast} Unit 2 is now at the entrance of Harajuku Shelter.{n}But no power is reaching Harajuku Shelter, and we cannot get in.{n}		draft
+S:ms0030:0:1:2379	{fast}Hayasaka:{/fast} We believe there are survivors.{n}Please send engineers at once.{n}		draft
+S:ms0030:0:1:2453	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:1:2511	{fast}Hayasaka:{/fast} What?!{n}		draft
+S:ms0030:0:1:2540	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:1:2634	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:1:2698	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:1:2741	{alt}The call was cut off from the other end.{n}		draft
+S:ms0030:0:1:2772	{fast}Hayasaka:{/fast} Dammit!! How thick-headed can Administration get?!{n}		draft
+S:ms0030:0:1:2829	{fast}Hayasaka:{/fast} If the electrical systems are all dead...{n}the supply of oxygen in the shelter is cut off too...{n}		draft
+S:ms0030:0:1:2911	{fast}Hayasaka:{/fast} The oxygen in the shelter will last... three days, maybe.{n}And if there are demons inside, things are worse... yeah.{n}		draft
+S:ms0030:0:1:2993	{fast}Hayasaka:{/fast} Hm? Hold on...{n}If a demon army attacked, why is there no damage to the door?{n}		draft
+S:ms0030:0:1:3065	{fast}Hayasaka:{/fast} But with the electrical systems dead,{n}some accident must have happened inside.{n}		draft
+S:ms0030:0:1:3142	{fast}Hayasaka:{/fast} Even so, that demon attack might just be people in a panic...{n}		draft
+S:ms0030:0:1:3203	{fast}Hayasaka:{/fast} ...I'll head back... There's nothing more I can do...{n}		draft
+S:ms0030:0:1:3254	{fast}Hayasaka:{/fast} If this guess is right, Unit 1 will be able to rescue them...{n}		draft
+S:ms0030:0:1:3315	{fast}Hayasaka:{/fast} More than that, I've got to get everyone treated quickly...{n}		draft
+S:ms0030:0:1:3365	{fast}Hayasaka:{/fast} Let's hurry, Newton!{n}		draft
+S:ms0030:0:1:3394	{alt}Hayasaka set off for Hatsudai Shelter at a quick pace...{n}		draft
+S:ms0030:0:1:3473	{fast}Emi:{/fast} After coming all this way... the door...{n}		draft
+S:ms0030:0:1:3508	{fast}Emi:{/fast} ...There's still something I can try.{n}I'll wire my Arm Terminal straight into the keypad and see if it unlocks.{n}		draft
+S:ms0030:0:1:3600	{alt}Emi set to work at once.{n}		draft
+S:ms0030:0:1:3635	{fast}Emi:{/fast} ...There's no power!!{n}		draft
+S:ms0030:0:1:3672	{fast}Emi:{/fast} ...Which means... this shelter... has shut down...{n}		draft
+S:ms0030:0:1:3719	{fast}Emi:{/fast} Please!! Open!{n}		draft
+S:ms0030:0:1:3756	{alt}Emi tried somehow to force the door open, but the door, a mass of{n}tough iron and lead built to survive a nuclear blast, did not budge.{n}		draft
+S:ms0030:0:1:3856	{fast}Emi:{/fast} Then... all I can do is ask for engineers to be sent...{n}		draft
+S:ms0030:0:1:3907	{alt}Emi set her Arm Terminal to radio mode.{n}		draft
+S:ms0030:0:1:3964	{fast}Emi:{/fast} This is Kirishima Emi, Devil Buster Unit 2.{n}Administration, please respond at once.{n}		draft
+S:ms0030:0:1:4030	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:1:4053	{fast}Emi:{/fast} Unit 2 is now at the entrance of Harajuku Shelter.{n}But no power is reaching Harajuku Shelter, and we cannot get in.{n}		draft
+S:ms0030:0:1:4147	{fast}Emi:{/fast} We believe there are survivors.{n}Please send engineers at once.{n}		draft
+S:ms0030:0:1:4221	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:1:4279	{fast}Emi:{/fast} What did you say?!{n}		draft
+S:ms0030:0:1:4308	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:1:4402	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:1:4466	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:1:4509	{alt}The call was cut off from the other end.{n}		draft
+S:ms0030:0:1:4540	{fast}Emi:{/fast} If the electrical systems are all shot...{n}the supply of oxygen in the shelter is cut off too...{n}		draft
+S:ms0030:0:1:4622	{fast}Emi:{/fast} The oxygen in the shelter will last... three days at most.{n}And if there are demons inside...{n}With all the time that's already gone by...{n}		draft
+S:ms0030:0:1:4717	{fast}Emi:{/fast} ...Hope... less...?{n}No... Dad... Mom...{n}		draft
+S:ms0030:0:1:4769	{alt}Tears welled in Emi's eyes...{n}		draft
+S:ms0030:0:1:4800	Then, as those eyes stared at the door, a light flashed in them.{n}		draft
+S:ms0030:0:1:4841	{fast}Emi:{/fast} Why... If a demon army attacked, why isn't the door damaged at all?{n}		draft
+S:ms0030:0:1:4914	{fast}Emi:{/fast} But some accident did happen inside, that's for sure.{n}The electrical systems are shot, after all!!{n}		draft
+S:ms0030:0:1:5000	{fast}Emi:{/fast} But the demon attack itself might just be people in a panic...{n}		draft
+S:ms0030:0:1:5061	{fast}Emi:{/fast} ...I have to head back.{n}There's nothing more I can do here.{n}		draft
+S:ms0030:0:1:5123	{fast}Emi:{/fast} I have to get everyone treated, fast...{n}		draft
+S:ms0030:0:1:5169	{fast}Emi:{/fast} Let's go, Newton!{n}		draft
+S:ms0030:0:1:5198	{fast}Newton:{/fast} Woof!{n}		draft
+S:ms0030:0:1:5273	:{/fast} After coming all this way... the door...{n}		draft
+S:ms0030:0:1:5312	:{/fast} ...There is still something I can try.{n}If I wire my Arm Terminal straight into the keypad, it may unlock...{n}		draft
+S:ms0030:0:1:5402	:{/fast} ...Um... just the way Emi-san taught me...{n}		draft
+S:ms0030:0:1:5458	:{/fast} ...There is no power?!{n}		draft
+S:ms0030:0:1:5499	:{/fast} ...Which means... this shelter... has shut down...{n}		draft
+S:ms0030:0:1:5550	:{/fast} Please!! Open!{n}		draft
+S:ms0030:0:1:5591	 tried somehow to force the door open, but the door, a mass of{n}tough iron and lead built to survive a nuclear blast, did not budge.{n}		draft
+S:ms0030:0:1:5695	:{/fast} All that's left... is to ask for engineers to be sent...{n}		draft
+S:ms0030:0:1:5748	 set her Arm Terminal to radio mode.{n}		draft
+S:ms0030:0:1:5809	:{/fast} This is 		draft
+S:ms0030:0:1:5839	, Devil Buster Unit 2.{n}Administration, please respond at once.{n}		draft
+S:ms0030:0:1:5875	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:1:5906	:{/fast} Unit 2 is now at the entrance of Harajuku Shelter.{n}But no power is reaching Harajuku Shelter, and we cannot get in.{n}		draft
+S:ms0030:0:1:6004	:{/fast} We believe there are survivors.{n}Please send engineers at once.{n}		draft
+S:ms0030:0:1:6074	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:1:6140	:{/fast} ...?!{n}		draft
+S:ms0030:0:1:6163	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:1:6257	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:1:6321	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:1:6364	{alt}The call was cut off from the other end.{n}		draft
+S:ms0030:0:1:6403	:{/fast} If the electrical systems are all dead...{n}the supply of oxygen in the shelter will be cut off too...{n}		draft
+S:ms0030:0:1:6493	:{/fast} The oxygen in the shelter will last... three days at most.{n}And if there are demons inside...{n}With all the time that has already gone by...{n}		draft
+S:ms0030:0:1:6592	:{/fast} ...Hope... less...?{n}No... Mother...{n}		draft
+S:ms0030:0:1:6640	's eyes welled with tears...{n}		draft
+S:ms0030:0:1:6667	Then, as those eyes stared at the door, a light flashed in them.{n}		draft
+S:ms0030:0:1:6716	:{/fast} Why... If a demon army attacked,{n}why isn't the door damaged at all?{n}		draft
+S:ms0030:0:1:6793	:{/fast} But some accident did happen inside, surely.{n}The electrical systems have gone wrong, after all...{n}		draft
+S:ms0030:0:1:6883	:{/fast} The demon attack itself might only be people in a panic...{n}		draft
+S:ms0030:0:1:6944	:{/fast} ...I have to go back.{n}There is nothing more I can do here.{n}		draft
+S:ms0030:0:1:7010	:{/fast} I have to get everyone treated, quickly...{n}		draft
+S:ms0030:0:1:7060	:{/fast} Let's go, Newton!{n}		draft
+S:ms0030:0:1:7129	{alt}Newton at once ran a cable out to the keypad{n}and set about releasing the door lock.{n}		draft
+S:ms0030:0:1:7207	But no power was reaching the door...{n}		draft
+S:ms0030:0:1:7240	Judging there was nothing he could do, Newton switched radio mode ON{n}and called Administration.{n}		draft
+S:ms0030:0:1:7318	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:1:7341	{alt}Newton transmitted the current situation and requested engineers.{n}		draft
+S:ms0030:0:1:7400	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:1:7456	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:1:7550	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:1:7614	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:1:7653	{alt}The call was cut off from the other end...{n}		draft
+S:ms0030:0:1:7688	There is nothing more Newton can do.{n}		draft
+S:ms0030:0:1:7721	And any more dawdling would truly put everyone's lives in danger.{n}Newton hurried toward Hatsudai Shelter...{n}		draft
+S:ms0030:0:1:7834	{choice}Try to release the lock{choice}Examine the door		draft
+S:ms0030:0:1:7890	 wired the Arm Terminal into the keypad{n}and tried to release the lock.{n}		draft
+S:ms0030:0:1:7958	But the lock would not release.{n}And no wonder: no power is reaching the door!{n}		draft
+S:ms0030:0:1:8007	Examining the door, 		draft
+S:ms0030:0:1:8034	The door shows no notable damage.{n}But it is a mass of tough iron and lead built to survive a nuclear blast,{n}and mere human strength could not budge it.{n}		draft
+S:ms0030:0:1:8165	{choice}Try to release the lock{choice}Examine it further		draft
+S:ms0030:0:1:8221	 examined the door further...{n}		draft
+S:ms0030:0:1:8250	At that point, 		draft
+S:ms0030:0:1:8264	 noticed something grave.{n}...No power is reaching the door.{n}		draft
+S:ms0030:0:1:8316	No power means that the shelter has shut down.{n}The oxygen inside will last three days at most.{n}And if demons are inside, the situation grows worse still...{n}		draft
+S:ms0030:0:1:8447	{choice}Request backup{choice}Return at once		draft
+S:ms0030:0:1:8499	 switched the Arm Terminal's radio mode ON{n}and asked Administration for backup...{n}		draft
+S:ms0030:0:1:8580	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:1:8601	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:1:8657	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:1:8751	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:1:8815	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:1:8858	{alt}The call was cut off from the other end.{n}		draft
+S:ms0030:0:1:8895	 has no further means to hand...{n}		draft
+S:ms0030:0:1:8930	And without haste, the lives of these comrades are in danger...{n}		draft
+S:ms0030:0:1:8976	 has no further means to hand...{n}		draft
+S:ms0030:0:1:9011	And without haste, the lives of these comrades are in danger...{n}		draft
+S:ms0030:0:1:9048	Just then, a call came in...{n}		draft
+S:ms0030:0:1:9089	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:1:9110	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:1:9166	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:1:9260	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:1:9324	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:1:9367	{alt}The call was cut off from the other end.{n}		draft
+S:ms0030:0:1:9404	 returned to Hatsudai Shelter with all speed.{n}		draft
+S:ms0030:0:1:9475	{fast}Hayasaka:{/fast} Dammit! Of all the...! After coming this far...{n}		draft
+S:ms0030:0:1:9520	{fast}Emi:{/fast} Wait! There's still something we can try.{n}		draft
+S:ms0030:0:1:9555	{fast}Emi:{/fast} I'll wire my Arm Terminal straight into the keypad{n}and see if it unlocks.{n}		draft
+S:ms0030:0:1:9632	{alt}Emi set to work at once.{n}		draft
+S:ms0030:0:1:9667	{fast}Emi:{/fast} It's no good! There's no power!!{n}		draft
+S:ms0030:0:1:9710	{fast}Nishino:{/fast} No power?! ...Which means...{n}this shelter... has shut down...{n}		draft
+S:ms0030:0:1:9778	:{/fast} No!! What on earth happened in there...{n}		draft
+S:ms0030:0:1:9821	 sank to the ground where she stood.{n}		draft
+S:ms0030:0:1:9850	{fast}Hayasaka:{/fast} Open! Open up, damn you!!{n}		draft
+S:ms0030:0:1:9885	{alt}Hayasaka tried somehow to force the door open, but the door, a mass of{n}tough iron and lead built to survive a nuclear blast, did not budge.{n}		draft
+S:ms0030:0:1:9985	{fast}Emi:{/fast} Captain. Is there any other way to open the door...?{n}		draft
+S:ms0030:0:1:10036	{fast}Nishino:{/fast} All that is left... is to ask for engineers to be sent.{n}		draft
+S:ms0030:0:1:10087	{fast}Nishino:{/fast} We come back with engineers and rewire the door{n}so that power can be fed to it from outside. There is no other way.{n}		draft
+S:ms0030:0:1:10183	{alt}With that, Nishino set his Arm Terminal to radio mode.{n}		draft
+S:ms0030:0:1:10250	{fast}Nishino:{/fast} This is Nishino, captain of Devil Buster Unit 2.{n}Administration, please respond at once.{n}		draft
+S:ms0030:0:1:10316	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:1:10339	{fast}Nishino:{/fast} Unit 2 is now at the entrance of Harajuku Shelter.{n}But no power is reaching Harajuku Shelter, and we cannot get in.{n}		draft
+S:ms0030:0:1:10433	{fast}Nishino:{/fast} We believe there are survivors.{n}Please send engineers at once.{n}		draft
+S:ms0030:0:1:10507	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:1:10565	{fast}Hayasaka:{/fast} What?!{n}		draft
+S:ms0030:0:1:10594	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:1:10688	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:1:10752	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:1:10795	{alt}The call was cut off from the other end.{n}		draft
+S:ms0030:0:1:10826	Silence falls over the party...{n}		draft
+S:ms0030:0:1:10857	{fast}Hayasaka:{/fast} If the electrical systems are all shot...{n}the supply of oxygen in the shelter is cut off too...{n}		draft
+S:ms0030:0:1:10939	{fast}Hayasaka:{/fast} The oxygen in there lasts... three days at best, right?!{n}		draft
+S:ms0030:0:1:10992	{fast}Emi:{/fast} And if there are demons inside...{n}With all the time that's already gone by...{n}		draft
+S:ms0030:0:1:11064	:{/fast} The people inside... is it hopeless...?{n}		draft
+S:ms0030:0:1:11105	 and the others fall into a silence heavier than before...{n}		draft
+S:ms0030:0:1:11154	Having held back until then, 		draft
+S:ms0030:0:1:11182	 finally broke down sobbing.{n}		draft
+S:ms0030:0:1:11215	Beside her, Emi, standing there wordless, broke the silence with a start.{n}		draft
+S:ms0030:0:1:11278	{fast}Emi:{/fast} Why... If a demon army attacked, why isn't the door damaged at all?{n}		draft
+S:ms0030:0:1:11351	{alt}Emi's words give the party a start.{n}		draft
+S:ms0030:0:1:11384	{fast}Hayasaka:{/fast} Then you're saying that call for help was a false alarm?{n}		draft
+S:ms0030:0:1:11441	{fast}Emi:{/fast} That's not what I'm saying.{n}Some accident did happen inside, that's for sure.{n}The electrical systems are shot, after all!!{n}		draft
+S:ms0030:0:1:11538	{fast}Emi:{/fast} But the demon attack itself might just be people in a panic...{n}		draft
+S:ms0030:0:1:11607	:{/fast} Then... there is still hope!{n}		draft
+S:ms0030:0:1:11646	{fast}Hayasaka:{/fast} But the oxygen lasts three days at best.{n}Unless something is done fast...{n}		draft
+S:ms0030:0:1:11712	{fast}Nishino:{/fast} ...Let us return.{n}We have no further means to hand.{n}		draft
+S:ms0030:0:1:11770	{fast}Nishino:{/fast} If Kirishima's guess is right, Unit 1 will be able to rescue them.{n}		draft
+S:ms0030:0:1:11831	{fast}Nishino:{/fast} I will not see you discharged! ...Now, come!{n}		draft
+S:ms0030:0:1:11892	{fast}Hayasaka:{/fast} ...I'm sorry... Captain...{n}		draft
+S:ms0030:0:1:11927	{alt}With heavy steps, the party returned to Hatsudai Shelter.{n}		draft
+S:ms0030:0:1:11980	{fast}Hayasaka:{/fast} Dammit! Of all the...! After coming this far...{n}		draft
+S:ms0030:0:1:12030	{fast}Emi:{/fast} Wait! There's still something we can try.{n}		draft
+S:ms0030:0:1:12070	{fast}Emi:{/fast} I'll wire my Arm Terminal straight into the keypad{n}and see if it unlocks.{n}		draft
+S:ms0030:0:1:12147	{alt}Emi set to work at once.{n}		draft
+S:ms0030:0:1:12182	{fast}Emi:{/fast} It's no good! There's no power!!{n}		draft
+S:ms0030:0:1:12233	{fast}Nishino:{/fast} I will wire my Arm Terminal straight into the keypad{n}and see whether it unlocks.{n}		draft
+S:ms0030:0:1:12308	{alt}Nishino set to work at once.{n}		draft
+S:ms0030:0:1:12343	{fast}Nishino:{/fast} !!! There is no power!!{n}		draft
+S:ms0030:0:1:12398	:{/fast} I will wire my Arm Terminal straight into the keypad{n}and see whether it unlocks.{n}		draft
+S:ms0030:0:1:12477	 set to work at once.{n}		draft
+S:ms0030:0:1:12516	:{/fast} It's no good! There is no power!!{n}		draft
+S:ms0030:0:1:12563	{fast}Hayasaka:{/fast} I'll wire my Arm Terminal straight into the keypad{n}and see if it unlocks.{n}		draft
+S:ms0030:0:1:12638	{alt}Hayasaka set to work at once.{n}		draft
+S:ms0030:0:1:12673	{fast}Hayasaka:{/fast} !!! There's no power!!{n}		draft
+S:ms0030:0:1:12712	{alt}No power...{n}That means the shelter has shut down...{n}		draft
+S:ms0030:0:1:12787	:{/fast} No!! What on earth happened in there...{n}		draft
+S:ms0030:0:1:12830	 sank to the ground where she stood.{n}		draft
+S:ms0030:0:1:12864	{fast}Hayasaka:{/fast} Open! Open up, damn you!!{n}		draft
+S:ms0030:0:1:12899	{alt}Hayasaka tried somehow to force the door open, but the door, a mass of{n}tough iron and lead built to survive a nuclear blast, did not budge.{n}		draft
+S:ms0030:0:2:5	{fast}Sonoda:{/fast} All right, we're here.{n}This is Pentagramma's forward base.{n}		draft
+S:ms0030:0:2:57	{fast}Kamikawa:{/fast} Please watch your step.{n}There is quite a lot of rubble...{n}		draft
+S:ms0030:0:2:129	 and the others got down from the jeep and went into the base...{n}		draft
+S:ms0030:0:2:201	{alt}There is the sound of a trailer approaching...{n}		draft
+S:ms0030:0:2:242	The party climbed aboard the trailer as it pulled up.{n}		draft
+S:ms0030:0:2:312	{alt}The party split up among the jeeps waiting outside{n}and made straight for the Tocho in Shinjuku.{n}		draft
+S:ms0030:0:2:401	{alt}Outside, a single jeep was waiting.{n}		draft
+S:ms0030:0:2:444	{fast}Young Man:{/fast} The Leader sent me to take you all to the Tocho.{n}		draft
+S:ms0030:0:2:511	{fast}Young Man:{/fast} Please, get in.{n}		draft
+S:ms0030:0:2:548	{fast}Young Man:{/fast} Let's see, that leaves Hayasaka-san and Kirishima-san.{n}They don't seem to have come yet...{n}		draft
+S:ms0030:0:2:620	{alt}Just then, Hayasaka and Emi came along together.{n}		draft
+S:ms0030:0:2:661	{fast}Emi:{/fast} Sorry to keep you waiting.{n}		draft
+S:ms0030:0:2:698	{fast}Young Man:{/fast} Not at all.{n}Now, please get in. We're off!{n}		draft
+S:ms0030:0:2:752	{alt}The party boarded the jeep and headed for the Tocho,{n}now Pentagramma's new base.{n}		draft
+S:ms0030:0:3:17	{alt}The trailer reached the entrance of the Shinjuku labor camp.{n}A Baal Soldier stands on either side of the entrance,{n}watching everyone who goes into the camp.{n}		draft
+S:ms0030:0:3:128	As planned, the trailer made to drive in as if nothing were amiss.{n}		draft
+S:ms0030:0:3:191	Just then, one of the Baal Soldiers spoke up.{n}		draft
+S:ms0030:0:3:232	{fast}Baal Soldier:{/fast} Hold it! ...Something doesn't sit right.{n}For one thing, I haven't seen your face before...{n}		draft
+S:ms0030:0:3:312	{alt}The Baal Soldier seems suspicious of 		draft
+S:ms0030:0:3:330	.{n}		draft
+S:ms0030:0:3:355	{/alt}> What will you do?{n}		draft
+S:ms0030:0:3:376	{choice}I've been here a while{choice}I'm new here		draft
+S:ms0030:0:3:420	{fast}Baal Soldier:{/fast} ...For that, I sure don't remember your face...{n}		draft
+S:ms0030:0:3:483	{choice}Aren't you mistaken?{choice}Look him in the eye		draft
+S:ms0030:0:3:541	 looked the Baal Soldier straight in the eye.{n}		draft
+S:ms0030:0:3:582	{fast}Baal Soldier:{/fast} Mm... W-well, all right{n}		draft
+S:ms0030:0:3:620	{fast}Baal Soldier:{/fast} Hmm... Now that you mention it...{n}Well, all right.{n}		draft
+S:ms0030:0:3:673	{fast}Baal Soldier:{/fast} ...I see.{n}		draft
+S:ms0030:0:3:709	{fast}Baal Soldier:{/fast} All right! Go on through!{n}		draft
+S:ms0030:0:3:744	{alt}Carrying the party, the trailer rolled into the labor camp's warehouse.{n}		draft
+S:ms0030:0:3:801	{fast}Kamikawa:{/fast} That had me in a cold sweat...{n}		draft
+S:ms0030:0:4:7	Having somehow escaped the Yoyogi labor camp, 		draft
+S:ms0030:0:4:39	 and the others...{n}		draft
+S:ms0030:0:4:50	At long last, the party made it back to the Tocho in Shinjuku...{n}		draft
+S:ms0030:0:4:92	Carrying the party, the jeep arrived at the front entrance of the Tocho.{n}		draft
+S:ms0030:0:4:141	The young man who had driven the jeep led the party into the Tocho.{n}		draft
+S:ms0030:0:4:196	The party was shown inside the Tocho{n}		draft
+S:ms0030:0:5:37	 and the others borrowed a jeep and got away from the Tocho.{n}		draft
+S:ms0030:0:5:78	{fast}Sonoda:{/fast} So where do we head from here...{n}		draft
+S:ms0030:0:5:117	{fast}Rui:{/fast} What about Harajuku Shelter?{n}		draft
+S:ms0030:0:5:142	{fast}Sonoda:{/fast} Don't joke. That place fell long ago. It's a nest of demons now.{n}		draft
+S:ms0030:0:5:205	{fast}Rui:{/fast} It seems that's not quite so.{n}		draft
+S:ms0030:0:5:238	{fast}Rui:{/fast} While Watanabe-san was questioning me, I did some probing.{n}Harajuku is now the base of some guy called Adonis,{n}and hardly any demons show up there, they say.{n}		draft
+S:ms0030:0:5:357	{fast}Sonoda:{/fast} Adonis, you say!!{n}		draft
+S:ms0030:0:5:388	{fast}Rui:{/fast} What's more, he keeps people brought in from somewhere{n}waiting on him, and lives in style, I hear.{n}		draft
+S:ms0030:0:5:462	{fast}Sonoda:{/fast} I see... Then Harajuku is worth the trip.{n}All right, let's go!{n}		draft
+S:ms0030:0:5:528	{alt}The party headed for Harajuku Shelter...{n}		draft
+S:ms0030:0:6:5	{fast}Emi:{/fast} 		draft
+S:ms0030:0:6:21	{fast}Hayasaka:{/fast} 		draft
+S:ms0030:0:6:45	:{/fast} 		draft
+S:ms0030:0:6:71	{choice}Is there another way...?{choice}What now...		draft
+S:ms0030:0:6:127	 asked Nishino whether there was no other way to open the door.{n}		draft
+S:ms0030:0:6:187	 could only stand there, helpless...{n}		draft
+S:ms0030:0:6:222	Then Nishino spoke, gravely...{n}		draft
+S:ms0030:0:6:260	Captain. Is there any other way to open the door...?{n}		draft
+S:ms0030:0:6:303	{fast}Nishino:{/fast} All that is left... is to ask for engineers to be sent.{n}		draft
+S:ms0030:0:6:354	{fast}Nishino:{/fast} We come back with engineers and rewire the door{n}so that power can be fed to it from outside. There is no other way.{n}		draft
+S:ms0030:0:6:450	{alt}With that, Nishino set his Arm Terminal to radio mode.{n}		draft
+S:ms0030:0:6:517	{fast}Nishino:{/fast} This is Nishino, captain of Devil Buster Unit 2.{n}Administration, please respond at once.{n}		draft
+S:ms0030:0:6:583	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:6:606	{fast}Nishino:{/fast} Unit 2 is now at the entrance of Harajuku Shelter.{n}But no power is reaching Harajuku Shelter, and we cannot get in.{n}		draft
+S:ms0030:0:6:700	{fast}Nishino:{/fast} We believe there are survivors.{n}Please send engineers at once.{n}		draft
+S:ms0030:0:6:774	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:6:837	{fast}Hayasaka:{/fast} What?!{n}		draft
+S:ms0030:0:6:870	{fast}Emi:{/fast} What did you say!!{n}		draft
+S:ms0030:0:6:911	:{/fast} ...!!{n}		draft
+S:ms0030:0:6:933	{fast}Nishino:{/fast} ...{n}		draft
+S:ms0030:0:6:956	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:6:1050	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:6:1114	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:6:1157	{alt}The call was cut off from the other end.{n}		draft
+S:ms0030:0:6:1188	Silence falls over the party...{n}		draft
+S:ms0030:0:6:1224	{fast}Hayasaka:{/fast} If the electrical systems are all shot...{n}the supply of oxygen in the shelter is cut off too...{n}		draft
+S:ms0030:0:6:1306	{fast}Hayasaka:{/fast} The oxygen in there lasts... three days at best, right?!{n}		draft
+S:ms0030:0:6:1364	{fast}Emi:{/fast} And if there are demons inside...{n}With all the time that's already gone by...{n}		draft
+S:ms0030:0:6:1444	:{/fast} And if there are demons inside...{n}With all the time that has already gone by...{n}		draft
+S:ms0030:0:6:1507	{alt}And if demons are inside, as the call from Harajuku said,{n}the situation grows worse still...{n}		draft
+S:ms0030:0:6:1587	:{/fast} The people inside... is it hopeless...?{n}		draft
+S:ms0030:0:6:1628	{fast}Emi:{/fast} The people inside... is it hopeless...?{n}		draft
+S:ms0030:0:6:1668	{fast}Hayasaka:{/fast} The people inside... is it hope... less...?{n}		draft
+S:ms0030:0:6:1707	{alt}A silence heavier than before falls over the party...{n}		draft
+S:ms0030:0:6:1765	Having held back until then, 		draft
+S:ms0030:0:6:1793	 finally broke down sobbing.{n}		draft
+S:ms0030:0:6:1831	Emi, standing there wordless, broke the silence with a start.{n}		draft
+S:ms0030:0:6:1886	{fast}Emi:{/fast} Why... If a demon army attacked, why isn't the door damaged at all?{n}		draft
+S:ms0030:0:6:1959	{alt}Emi's words give the party a start.{n}		draft
+S:ms0030:0:6:1992	{fast}Hayasaka:{/fast} Then you're saying that call for help was a false alarm?{n}		draft
+S:ms0030:0:6:2049	{fast}Emi:{/fast} That's not what I'm saying.{n}Some accident did happen inside, that's for sure.{n}The electrical systems are shot, after all!!{n}		draft
+S:ms0030:0:6:2146	{fast}Emi:{/fast} But the demon attack itself might just be people in a panic...{n}		draft
+S:ms0030:0:6:2220	:{/fast} Then... there is still hope!{n}		draft
+S:ms0030:0:6:2262	{fast}Hayasaka:{/fast} Then there's still hope...!{n}		draft
+S:ms0030:0:6:2303	{fast}Hayasaka:{/fast} But the oxygen lasts three days at best.{n}Unless something is done fast...{n}		draft
+S:ms0030:0:6:2368	{fast}Nishino:{/fast} ...Let us return.{n}We have no further means to hand.{n}		draft
+S:ms0030:0:6:2426	{fast}Nishino:{/fast} If Kirishima's guess is right, Unit 1 will be able to rescue them.{n}		draft
+S:ms0030:0:6:2495	Sobbing until now, 		draft
+S:ms0030:0:6:2513	 raised her head with a start.{n}		draft
+S:ms0030:0:6:2552	:{/fast} Why... 		draft
+S:ms0030:0:6:2566	If a demon army attacked,{n}why isn't the door damaged at all?{n}		draft
+S:ms0030:0:6:2633	's words give the party a start.{n}		draft
+S:ms0030:0:6:2662	{fast}Hayasaka:{/fast} Then you're saying that call for help was a false alarm?{n}		draft
+S:ms0030:0:6:2727	:{/fast} That is not what I'm saying.{n}Some accident surely did happen inside.{n}The electrical systems have failed, after all...{n}		draft
+S:ms0030:0:6:2828	:{/fast} But the demon attack itself might only be people in a panic...{n}		draft
+S:ms0030:0:6:2885	{fast}Hayasaka:{/fast} Then there's still hope...!{n}		draft
+S:ms0030:0:6:2926	{fast}Hayasaka:{/fast} ...But the oxygen lasts three days at best.{n}Unless something is done fast...{n}		draft
+S:ms0030:0:6:2994	{fast}Nishino:{/fast} ...Let us return.{n}We have no further means to hand.{n}		draft
+S:ms0030:0:6:3052	{fast}Nishino:{/fast} 		draft
+S:ms0030:0:6:3066	's guess, if it is right, means Unit 1 will be able to rescue them.{n}		draft
+S:ms0030:0:6:3120	{alt}Suddenly, a look of realization crossed Nishino's face.{n}{fast}Nishino:{/fast} Why... If a demon army attacked,{n}why does the door show no damage at all...?{n}		draft
+S:ms0030:0:6:3218	{alt}At Nishino's words, the party starts.{n}		draft
+S:ms0030:0:6:3253	{fast}Hayasaka:{/fast} Then... are you saying that call for help was a false alarm, sir?{n}		draft
+S:ms0030:0:6:3312	{fast}Nishino:{/fast} I am not saying that.{n}Some accident has certainly occurred inside.{n}The electrical systems have gone wrong, after all...{n}		draft
+S:ms0030:0:6:3415	{fast}Nishino:{/fast} But the talk of a demon attack may only be people in a panic...{n}		draft
+S:ms0030:0:6:3474	{fast}Hayasaka:{/fast} Then there is still hope, isn't there...!{n}		draft
+S:ms0030:0:6:3521	{fast}Hayasaka:{/fast} But the oxygen lasts three days at best... isn't that right?{n}Unless something is done fast...{n}		draft
+S:ms0030:0:6:3591	{fast}Nishino:{/fast} ...Let us return.{n}We have no further means to hand.{n}		draft
+S:ms0030:0:6:3649	{fast}Nishino:{/fast} If my guess is right, Unit 1 will be able to rescue them.{n}		draft
+S:ms0030:0:6:3710	{fast}Nishino:{/fast} The wounded must be treated without delay as well.{n}And I will not see you discharged! ...Now, come!{n}		draft
+S:ms0030:0:6:3808	{fast}Hayasaka:{/fast} ...I'm sorry... Captain...{n}		draft
+S:ms0030:0:6:3851	{fast}Nishino:{/fast} If the electrical systems are all dead...		draft
+S:ms0030:0:6:3897	{n}the supply of oxygen in the shelter is cut off too...{n}		draft
+S:ms0030:0:6:3930	{fast}Nishino:{/fast} The oxygen in the shelter will last... three days at the most...{n}		draft
+S:ms0030:0:6:3992	:{/fast} And if there are demons inside...{n}With all the time that has already gone by...{n}		draft
+S:ms0030:0:6:4055	{alt}And if demons are inside, as the call from Harajuku said,{n}the situation grows worse still...{n}		draft
+S:ms0030:0:6:4135	:{/fast} The people inside... is it hopeless...?{n}		draft
+S:ms0030:0:6:4171	{fast}Nishino:{/fast} Then... by now... the people inside...{n}		draft
+S:ms0030:0:6:4208	{alt}A silence heavier than before falls over the party...{n}		draft
+S:ms0030:0:6:4266	Having held back until then, 		draft
+S:ms0030:0:6:4294	 finally broke down sobbing.{n}		draft
+S:ms0030:0:6:4327	Emi, standing there wordless, broke the silence with a start.{n}		draft
+S:ms0030:0:6:4382	{fast}Emi:{/fast} Why... If a demon army attacked, why isn't the door damaged at all?{n}		draft
+S:ms0030:0:6:4455	{alt}Emi's words give the party a start.{n}		draft
+S:ms0030:0:6:4501	:{/fast} Then that call for help was a false alarm...?{n}		draft
+S:ms0030:0:6:4548	{fast}Emi:{/fast} That's not what I'm saying.{n}Some accident did happen inside, that's for sure.{n}The electrical systems are shot, after all!!{n}		draft
+S:ms0030:0:6:4648	{fast}Nishino:{/fast} Then you mean that call for help was a false alarm...?{n}		draft
+S:ms0030:0:6:4699	{fast}Emi:{/fast} That's not what I'm saying, sir.{n}Some accident did happen inside, that much is certain.{n}The electrical systems are shot, after all...!!{n}		draft
+S:ms0030:0:6:4802	{fast}Emi:{/fast} But the demon attack itself might just be people in a panic...{n}		draft
+S:ms0030:0:6:4876	:{/fast} Then... there is still hope!{n}		draft
+S:ms0030:0:6:4926	{fast}Nishino:{/fast} But the oxygen lasts three days at best.{n}Unless something is done quickly...{n}		draft
+S:ms0030:0:6:4991	{fast}Nishino:{/fast} ...Let us return.{n}We have no further means to hand.{n}		draft
+S:ms0030:0:6:5049	{fast}Nishino:{/fast} If Kirishima's guess is right, Unit 1 will be able to rescue them.{n}		draft
+S:ms0030:0:6:5110	{fast}Nishino:{/fast} The wounded must be treated without delay as well.{n}And I will not see you discharged! ...Now, come!{n}		draft
+S:ms0030:0:6:5208	{fast}Hayasaka:{/fast} ...I'm sorry... Captain...{n}		draft
+S:ms0030:0:6:5259	:{/fast} If the electrical systems have all failed...		draft
+S:ms0030:0:6:5299	{n}the supply of oxygen in the shelter will be cut off too...{n}		draft
+S:ms0030:0:6:5344	:{/fast} The oxygen in the shelter will last... three days at the most...{n}		draft
+S:ms0030:0:6:5389	{fast}Nishino:{/fast} And if demons are inside, as the call from Harajuku said,{n}the situation grows worse still...{n}		draft
+S:ms0030:0:6:5470	:{/fast} The people inside... is it hopeless...?{n}		draft
+S:ms0030:0:6:5503	{alt}A silence heavier than before falls over the party...{n}		draft
+S:ms0030:0:6:5556	Having held back until then, 		draft
+S:ms0030:0:6:5584	's eyes began to well with tears.{n}		draft
+S:ms0030:0:6:5609	Nishino, standing there wordless, broke the silence with a start.{n}		draft
+S:ms0030:0:6:5664	{fast}Nishino:{/fast} Why... If a demon army attacked, why is the door undamaged?{n}		draft
+S:ms0030:0:6:5731	{alt}Nishino's words give the party a start.{n}		draft
+S:ms0030:0:6:5772	:{/fast} Then that call for help was a false alarm...?{n}		draft
+S:ms0030:0:6:5819	{fast}Nishino:{/fast} No, I am not saying that.{n}With the electrical systems down, some accident certainly occurred inside.{n}		draft
+S:ms0030:0:6:5913	{fast}Nishino:{/fast} But the talk of a demon attack may only be people in a panic...{n}		draft
+S:ms0030:0:6:5980	:{/fast} Then... there is still hope, isn't there!{n}		draft
+S:ms0030:0:6:6021	{fast}Nishino:{/fast} But the oxygen lasts three days at best.{n}Unless something is done quickly...{n}		draft
+S:ms0030:0:6:6086	{fast}Nishino:{/fast} ...Let us return.{n}We have no further means to hand.{n}		draft
+S:ms0030:0:6:6144	{fast}Nishino:{/fast} If my guess is right, Unit 1 will be able to rescue them.{n}		draft
+S:ms0030:0:6:6205	{fast}Nishino:{/fast} The wounded must be treated without delay as well.{n}And I will not see you discharged! ...Now, come!{n}		draft
+S:ms0030:0:6:6311	:{/fast} ...I am sorry... Captain...{n}		draft
+S:ms0030:0:6:6345	{fast}Nishino:{/fast} If the electrical systems are all dead...		draft
+S:ms0030:0:6:6391	{n}the supply of oxygen in the shelter is cut off too...{n}		draft
+S:ms0030:0:6:6424	{fast}Nishino:{/fast} The oxygen in the shelter will last... three days at the most...{n}		draft
+S:ms0030:0:6:6473	{fast}Nishino:{/fast} And if demons are inside, as the call from Harajuku said,{n}the situation grows worse still...{n}		draft
+S:ms0030:0:6:6549	{alt}A silence heavier than before falls over the party...{n}		draft
+S:ms0030:0:6:6602	Nishino, standing there wordless, broke the silence with a start.{n}		draft
+S:ms0030:0:6:6657	{fast}Nishino:{/fast} Why... If a demon army attacked, why is the door undamaged?{n}		draft
+S:ms0030:0:6:6738	{choice}Was that call a false alarm?{choice}Now that you mention it...		draft
+S:ms0030:0:6:6786	{alt}Then was that call for help a false alarm...?{n}		draft
+S:ms0030:0:6:6841	 murmured.{n}		draft
+S:ms0030:0:6:6856	{fast}Nishino:{/fast} No, I am not saying that.{n}		draft
+S:ms0030:0:6:6888	{alt}Come to think of it, the door shows no notable damage...{n}		draft
+S:ms0030:0:6:6939	{fast}Nishino:{/fast} Still, 		draft
+S:ms0030:0:6:6949	I am sure an accident occurred inside: the power is dead.{n}		draft
+S:ms0030:0:6:7014	{fast}Nishino:{/fast} But the talk of a demon attack may only be people in a panic...{n}		draft
+S:ms0030:0:6:7076	{fast}Nishino:{/fast} But the oxygen lasts three days at best.{n}Unless something is done quickly...{n}		draft
+S:ms0030:0:6:7141	{fast}Nishino:{/fast} ...Let us return.{n}We have no further means to hand.{n}		draft
+S:ms0030:0:6:7199	{fast}Nishino:{/fast} If my guess is right, Unit 1 will be able to rescue them.{n}		draft
+S:ms0030:0:6:7260	{fast}Nishino:{/fast} The wounded must be treated without delay as well.{n}And I will not see you discharged! ...Now, come!{n}		draft
+S:ms0030:0:7:5	{fast}Hayasaka:{/fast} Dammit! Isn't there any other way to open this door?{n}		draft
+S:ms0030:0:7:64	{fast}Emi:{/fast} ...All we can do now is ask for engineers to be sent.{n}		draft
+S:ms0030:0:7:119	{fast}Hayasaka:{/fast} So we bring engineers and rewire the door{n}to feed it power from outside. That's the only way, huh...{n}		draft
+S:ms0030:0:7:215	{fast}Hayasaka:{/fast} ...That's all there is...{n}		draft
+S:ms0030:0:7:260	:{/fast} ...Is there no other way to open the door...?{n}		draft
+S:ms0030:0:7:322	{choice}Is there another way...?{choice}What now...		draft
+S:ms0030:0:7:378	 asked Hayasaka whether there was no other way to open the door.{n}		draft
+S:ms0030:0:7:438	 could only stand there, helpless...{n}		draft
+S:ms0030:0:7:473	Then Hayasaka spoke, gravely...{n}		draft
+S:ms0030:0:7:508	{fast}Hayasaka:{/fast} All that's left... is to ask for engineers to be sent... yeah.{n}		draft
+S:ms0030:0:7:559	{fast}Hayasaka:{/fast} 		draft
+S:ms0030:0:7:567	{alt}With that, Hayasaka set his Arm Terminal to radio mode.{n}		draft
+S:ms0030:0:7:634	{fast}Hayasaka:{/fast} This is Hayasaka Tatsuya, Devil Buster Unit 2.{n}Administration, please respond at once.{n}		draft
+S:ms0030:0:7:700	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:7:723	{fast}Hayasaka:{/fast} Unit 2 is now at the entrance of Harajuku Shelter.{n}But no power is reaching Harajuku Shelter, and we cannot get in.{n}		draft
+S:ms0030:0:7:817	{fast}Hayasaka:{/fast} We believe there are survivors.{n}Please send engineers at once.{n}		draft
+S:ms0030:0:7:891	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:7:949	{fast}Hayasaka:{/fast} What?!{n}		draft
+S:ms0030:0:7:978	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:7:1072	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:7:1136	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:7:1179	{alt}The call was cut off from the other end.{n}		draft
+S:ms0030:0:7:1210	Silence falls over the party...{n}		draft
+S:ms0030:0:7:1241	{fast}Hayasaka:{/fast} If the electrical systems are all shot...{n}the supply of oxygen in the shelter is cut off too...{n}		draft
+S:ms0030:0:7:1323	{fast}Hayasaka:{/fast} The oxygen in there lasts... three days at best, right?!{n}		draft
+S:ms0030:0:7:1381	{fast}Emi:{/fast} And if there are demons inside...{n}With all the time that's already gone by...{n}		draft
+S:ms0030:0:7:1458	:{/fast} The people inside... is it hopeless...?{n}		draft
+S:ms0030:0:7:1497	{alt}A silence heavier than before falls over the party...{n}		draft
+S:ms0030:0:7:1555	Having held back until then, 		draft
+S:ms0030:0:7:1583	 finally broke down sobbing.{n}		draft
+S:ms0030:0:7:1614	Beside her, Emi, standing there wordless, broke the silence with a start.{n}		draft
+S:ms0030:0:7:1677	{fast}Emi:{/fast} Why... If a demon army attacked, why isn't the door damaged at all?{n}		draft
+S:ms0030:0:7:1750	{alt}Emi's words give the party a start.{n}		draft
+S:ms0030:0:7:1783	{fast}Hayasaka:{/fast} Then you're saying that call for help was a false alarm?{n}		draft
+S:ms0030:0:7:1840	{fast}Emi:{/fast} That's not what I'm saying.{n}Some accident did happen inside, that's for sure.{n}The electrical systems are shot, after all!!{n}		draft
+S:ms0030:0:7:1937	{fast}Emi:{/fast} But the demon attack itself might just be people in a panic...{n}		draft
+S:ms0030:0:7:2011	:{/fast} Then... there is still hope!{n}		draft
+S:ms0030:0:7:2056	{fast}Emi:{/fast} But the oxygen lasts three days at best.{n}We have to do something fast...{n}		draft
+S:ms0030:0:7:2128	{fast}Hayasaka:{/fast} ...Let's head back.{n}There's nothing more we can do here.{n}		draft
+S:ms0030:0:7:2188	{fast}Hayasaka:{/fast} If Emi's guess is right, Unit 1 will be able to rescue them.{n}If those Administration types really send them, that is!{n}		draft
+S:ms0030:0:7:2282	{fast}Emi:{/fast} Let's hurry back. We have to get everyone treated soon...{n}		draft
+S:ms0030:0:7:2351	:{/fast} And if there are demons inside...{n}With all the time that has already gone by...{n}		draft
+S:ms0030:0:7:2414	{alt}A silence heavier than before falls over the party...{n}		draft
+S:ms0030:0:7:2467	Having held back until then, 		draft
+S:ms0030:0:7:2495	's eyes are welling with tears...{n}		draft
+S:ms0030:0:7:2524	But the next moment she was staring hard at the door, struck by a thought.{n}		draft
+S:ms0030:0:7:2573	:{/fast} Why... If a demon army attacked,{n}why isn't the door damaged at all?{n}		draft
+S:ms0030:0:7:2650	's words give the party a start.{n}		draft
+S:ms0030:0:7:2679	{fast}Hayasaka:{/fast} Then you're saying that call for help was a false alarm?{n}		draft
+S:ms0030:0:7:2744	:{/fast} That is not what I'm saying...{n}Some accident did happen inside, that much is certain.{n}The electrical systems have failed, after all...!!{n}		draft
+S:ms0030:0:7:2847	:{/fast} But the demon attack itself might only be people in a panic...{n}		draft
+S:ms0030:0:7:2904	{fast}Hayasaka:{/fast} Then there's still hope, right!{n}		draft
+S:ms0030:0:7:2953	:{/fast} But the oxygen lasts three days at best... doesn't it?{n}Unless something is done quickly...{n}		draft
+S:ms0030:0:7:3023	{fast}Hayasaka:{/fast} ...Let's head back.{n}There's nothing more we can do here.{n}		draft
+S:ms0030:0:7:3083	{fast}Hayasaka:{/fast} 		draft
+S:ms0030:0:7:3097	-san's guess, if it's right, means Unit 1 can rescue them.{n}If those Administration types really send them, that is!{n}		draft
+S:ms0030:0:7:3185	{fast}Hayasaka:{/fast} Come on, let's hurry back. Everyone needs treating, and soon...{n}		draft
+S:ms0030:0:7:3245	{fast}Hayasaka:{/fast} And if there are demons inside, things are even worse...{n}		draft
+S:ms0030:0:7:3305	{alt}A silence heavier than before falls over the party...{n}		draft
+S:ms0030:0:7:3358	Suddenly, Hayasaka broke that silence.{n}		draft
+S:ms0030:0:7:3389	{fast}Hayasaka:{/fast} ...If a demon army attacked, why isn't the door damaged at all?{n}		draft
+S:ms0030:0:7:3466	{choice}Who knows...{choice}Was the demon attack false?		draft
+S:ms0030:0:7:3516	 gave a vague answer.{n}		draft
+S:ms0030:0:7:3541	{fast}Hayasaka:{/fast} No, but some accident did happen inside, that's for sure...{n}The electrical systems are shot, after all...{n}		draft
+S:ms0030:0:7:3638	{alt}Then was the call for help a false alarm...?{n}		draft
+S:ms0030:0:7:3689	 murmured.{n}		draft
+S:ms0030:0:7:3704	{fast}Hayasaka:{/fast} No, I doubt that.{n}With the electrical systems shot, some accident must have happened inside.{n}		draft
+S:ms0030:0:7:3802	{fast}Hayasaka:{/fast} But that demon attack might just be people in a panic...{n}		draft
+S:ms0030:0:7:3877	{choice}There's still hope...{choice}But it's a slim one		draft
+S:ms0030:0:7:3921	{alt}So there is still hope...{n}		draft
+S:ms0030:0:7:3958	's heart lights with a spark of hope.{n}		draft
+S:ms0030:0:7:3991	{fast}Hayasaka:{/fast} Yeah. Hope isn't gone yet!{n}		draft
+S:ms0030:0:7:4034	{fast}Hayasaka:{/fast} But the oxygen lasts three days at best...{n}Unless something is done fast...{n}		draft
+S:ms0030:0:7:4105	{alt}Even so, the oxygen is known to last three days at best.{n}And this is Administration: even Unit 1 is unlikely to be sent quickly.{n}		draft
+S:ms0030:0:7:4225	 murmured...{n}		draft
+S:ms0030:0:7:4244	{fast}Hayasaka:{/fast} ...But hope isn't gone completely!{n}		draft
+S:ms0030:0:7:4293	{fast}Hayasaka:{/fast} ...Let's head back.{n}There's nothing more we can do here.{n}		draft
+S:ms0030:0:7:4353	{fast}Hayasaka:{/fast} If my guess is right, Unit 1 will be able to rescue them.{n}If those Administration types really send them, that is!{n}		draft
+S:ms0030:0:7:4447	{fast}Hayasaka:{/fast} Come on, let's hurry back. Everyone needs treating, and soon...{n}		draft
+S:ms0030:0:8:13	:{/fast} Emi-san! Isn't there some other way to open the door?{n}		draft
+S:ms0030:0:8:89	{choice}Is there another way...?{choice}What now...		draft
+S:ms0030:0:8:145	 asked Emi whether there was no other way to open the door.{n}		draft
+S:ms0030:0:8:205	 could only stand there, helpless...{n}		draft
+S:ms0030:0:8:240	Then Emi spoke, gravely...{n}		draft
+S:ms0030:0:8:275	{fast}Emi:{/fast} ...All we can do now is ask for engineers to be sent, I think.{n}		draft
+S:ms0030:0:8:332	{fast}Emi:{/fast} We bring engineers and have them rewire the door{n}to feed it power from outside. That's the only way.{n}		draft
+S:ms0030:0:8:426	{alt}With that, Emi set her Arm Terminal to radio mode.{n}		draft
+S:ms0030:0:8:493	{fast}Hayasaka:{/fast} This is Kirishima Emi, Devil Buster Unit 2.{n}Administration, please respond at once.{n}		draft
+S:ms0030:0:8:559	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:8:582	{fast}Emi:{/fast} Unit 2 is now at the entrance of Harajuku Shelter.{n}But no power is reaching Harajuku Shelter, and we cannot get in.{n}		draft
+S:ms0030:0:8:676	{fast}Emi:{/fast} We believe there are survivors.{n}Please send engineers at once.{n}		draft
+S:ms0030:0:8:750	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:8:808	{fast}Emi:{/fast} Why...?!{n}		draft
+S:ms0030:0:8:839	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:8:933	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:8:997	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:8:1040	{alt}The call was cut off from the other end.{n}		draft
+S:ms0030:0:8:1071	Silence falls over the party...{n}		draft
+S:ms0030:0:8:1115	:{/fast} If the electrical systems are all dead...{n}		draft
+S:ms0030:0:8:1162	the supply of oxygen in the shelter is cut off too...{n}		draft
+S:ms0030:0:8:1205	:{/fast} The oxygen in there lasts... three days at best, doesn't it?!{n}		draft
+S:ms0030:0:8:1258	{fast}Emi:{/fast} And if there are demons inside...{n}With all the time that's already gone by...{n}		draft
+S:ms0030:0:8:1330	:{/fast} The people inside... is it hopeless...?{n}		draft
+S:ms0030:0:8:1363	{alt}A silence heavier than before falls over the party...{n}		draft
+S:ms0030:0:8:1416	Having held back until then, 		draft
+S:ms0030:0:8:1444	 finally broke down sobbing.{n}		draft
+S:ms0030:0:8:1475	Beside her, Emi, standing there wordless, broke the silence with a start.{n}		draft
+S:ms0030:0:8:1538	{fast}Emi:{/fast} Why... If a demon army attacked, why isn't the door damaged at all?{n}		draft
+S:ms0030:0:8:1611	{alt}Emi's words give the party a start.{n}		draft
+S:ms0030:0:8:1652	:{/fast} Then that call for help was... a false alarm?{n}		draft
+S:ms0030:0:8:1695	{fast}Emi:{/fast} That's not what I'm saying.{n}Some accident did happen inside, that's for sure.{n}The electrical systems are shot, after all!!{n}		draft
+S:ms0030:0:8:1792	{fast}Emi:{/fast} But the demon attack itself might just be people in a panic...{n}		draft
+S:ms0030:0:8:1861	:{/fast} Then... there is still hope!{n}		draft
+S:ms0030:0:8:1900	{fast}Emi:{/fast} But the oxygen lasts three days at best.{n}We have to do something fast...{n}		draft
+S:ms0030:0:8:1972	{fast}Emi:{/fast} ...Let's head back.{n}There's nothing more we can do here.{n}		draft
+S:ms0030:0:8:2044	:{/fast} If Emi-san is right, Unit 1 will... rescue them, won't they?{n}		draft
+S:ms0030:0:8:2111	{fast}Emi:{/fast} Come on, let's hurry back. Everyone needs treating, and soon...{n}		draft
+S:ms0030:0:8:2171	{fast}Emi:{/fast} If the electrical systems are all shot, the supply of oxygen{n}into the shelter must have stopped too...{n}		draft
+S:ms0030:0:8:2259	{fast}Emi:{/fast} The oxygen in the shelter will last three days...{n}		draft
+S:ms0030:0:8:2298	{fast}Emi:{/fast} And if there are demons inside...{n}With all the time that's already gone by...{n}		draft
+S:ms0030:0:8:2365	{alt}A silence heavier than before falls over the party...{n}		draft
+S:ms0030:0:8:2418	Hard as she fought to stay calm, faint tears welled in Emi's eyes...{n}		draft
+S:ms0030:0:8:2475	But the next moment she was staring hard at the door, struck by a thought.{n}		draft
+S:ms0030:0:8:2516	{fast}Emi:{/fast} Why... If a demon army attacked, why isn't the door damaged at all?{n}		draft
+S:ms0030:0:8:2603	{choice}Was the demon attack false?{choice}I can't tell		draft
+S:ms0030:0:8:2649	{alt}Then was that call for help a false alarm?{n}		draft
+S:ms0030:0:8:2700	 put the question to Emi.{n}		draft
+S:ms0030:0:8:2725	{fast}Emi:{/fast} ...That's not what I'm saying.{n}The electrical systems really are shot, after all.{n}Some accident did happen inside, that's for sure.{n}		draft
+S:ms0030:0:8:2831	{alt}An undamaged door... What that might mean, 		draft
+S:ms0030:0:8:2875	 could not tell.{n}		draft
+S:ms0030:0:8:2894	{fast}Emi:{/fast} ...Damage or no damage, something did happen inside, right?{n}The electrical systems are shot, after all...!{n}		draft
+S:ms0030:0:8:3000	:{/fast} But the demon attack itself might only be people in a panic...{n}		draft
+S:ms0030:0:8:3071	{choice}There's still hope...{choice}But it's a slim one		draft
+S:ms0030:0:8:3115	{alt}So there is still hope...{n}		draft
+S:ms0030:0:8:3152	's heart lights with a spark of hope.{n}		draft
+S:ms0030:0:8:3185	{fast}Emi:{/fast} Yes. Hope isn't gone yet!{n}		draft
+S:ms0030:0:8:3230	{fast}Emi:{/fast} But the oxygen lasts three days at best... right?{n}We have to do something fast...{n}		draft
+S:ms0030:0:8:3309	{alt}Even so, the oxygen is known to last three days at best.{n}And this is Administration: even Unit 1 is unlikely to be sent quickly.{n}		draft
+S:ms0030:0:8:3429	 murmured to no one...{n}		draft
+S:ms0030:0:8:3452	{fast}Emi:{/fast} ...But hope isn't gone completely!{n}		draft
+S:ms0030:0:8:3503	{fast}Emi:{/fast} ...Let's head back.{n}There's nothing more we can do here.{n}		draft
+S:ms0030:0:8:3567	{fast}Emi:{/fast} If my guess is right, Unit 1 will... rescue them. They should.{n}		draft
+S:ms0030:0:8:3628	{fast}Emi:{/fast} Come on, let's hurry back. Everyone needs treating, and soon...{n}		draft
+S:ms0030:0:9:14	{choice}Is there another way...?{choice}What now...		draft
+S:ms0030:0:9:70	 asked 		draft
+S:ms0030:0:9:78	 if there was no better way to open the door.{n}		draft
+S:ms0030:0:9:138	 could only stand there, helpless...{n}		draft
+S:ms0030:0:9:173	Then 		draft
+S:ms0030:0:9:183	 spoke, gravely...{n}		draft
+S:ms0030:0:9:220	:{/fast} ...All we can do now... is ask for engineers, isn't it?{n}		draft
+S:ms0030:0:9:277	{fast}Emi:{/fast} We bring the engineers and have them rewire the door{n}to feed it power from outside.{n}That's the only way.{n}		draft
+S:ms0030:0:9:386	 said this and set her Arm Terminal to radio mode.{n}		draft
+S:ms0030:0:9:457	:{/fast} This is 		draft
+S:ms0030:0:9:487	, Devil Buster Unit 2.{n}Administration, please respond at once.{n}		draft
+S:ms0030:0:9:523	{fast}Administration:{/fast} This is Administration.{n}		draft
+S:ms0030:0:9:554	:{/fast} Unit 2 is now at the entrance of Harajuku Shelter.{n}But no power is reaching Harajuku Shelter, and we cannot get in.{n}		draft
+S:ms0030:0:9:652	:{/fast} We believe there are survivors.{n}Please send engineers at once.{n}		draft
+S:ms0030:0:9:722	{fast}Administration:{/fast} Unit 2: Captain Nishino's party of four.{n}Return at once.{n}		draft
+S:ms0030:0:9:788	:{/fast} ...?!{n}		draft
+S:ms0030:0:9:811	{fast}Administration:{/fast} Members who disobeyed orders{n}are confined to quarters.{n}Should you fail to return, the penalty will be heavier still.{n}		draft
+S:ms0030:0:9:905	{fast}Administration:{/fast} As for Harajuku Shelter, Unit 1 will take{n}charge and carry out the mission.{n}		draft
+S:ms0030:0:9:969	{fast}Administration:{/fast} Unit 2, return at once.{n}		draft
+S:ms0030:0:9:1012	{alt}The call was cut off from the other end.{n}		draft
+S:ms0030:0:9:1043	Silence falls over the party...{n}		draft
+S:ms0030:0:9:1082	:{/fast} If the electrical systems have all failed,{n}the supply of oxygen into the shelter must have stopped too...{n}		draft
+S:ms0030:0:9:1175	{choice}That's dangerous...{choice}How much oxygen is left?		draft
+S:ms0030:0:9:1233	:{/fast} The oxygen in there, at normal use... will last three days...{n}		draft
+S:ms0030:0:9:1292	:{/fast} And if there are demons inside...{n}With all the time that has already gone by...{n}		draft
+S:ms0030:0:9:1355	{alt}A silence heavier than before falls over the party...{n}		draft
+S:ms0030:0:9:1408	Hard as she fought to stay calm, faint tears welled in 		draft
+S:ms0030:0:9:1434	's eyes...{n}		draft
+S:ms0030:0:9:1483	{choice}Look for a way to unlock the door{choice}Urge her to return		draft
+S:ms0030:0:9:1535	{alt}Hoping to find some way to open the door, 		draft
+S:ms0030:0:9:1575	 examined it with care.{n}		draft
+S:ms0030:0:9:1602	But nothing that might serve as a lead turned up.{n}		draft
+S:ms0030:0:9:1653	 returned empty-handed to 		draft
+S:ms0030:0:9:1687	, and{n}		draft
+S:ms0030:0:9:1712	 looked up with a start and said:{n}		draft
+S:ms0030:0:9:1746	{alt}There is Administration's order to return to think of.{n}And everyone's treatment cannot wait, either.{n}		draft
+S:ms0030:0:9:1810	 urged 		draft
+S:ms0030:0:9:1818	 to turn back.{n}		draft
+S:ms0030:0:9:1841	But 		draft
+S:ms0030:0:9:1849	 is staring at the door, struck by a thought.{n}		draft
+S:ms0030:0:9:1892	:{/fast} Say... 		draft
+S:ms0030:0:9:1908	-kun... that door...{n}		draft
+S:ms0030:0:9:1939	:{/fast} ...If a demon army attacked,{n}why isn't the door damaged at all?{n}		draft
+S:ms0030:0:9:2018	{choice}Was the demon attack false?{choice}I can't tell		draft
+S:ms0030:0:9:2064	{alt}Then was that call for help a false alarm?{n}		draft
+S:ms0030:0:9:2115	 put the question to 		draft
+S:ms0030:0:9:2123	.{n}		draft
+S:ms0030:0:9:2152	:{/fast} No... I don't think that's it.{n}The electrical systems really are dead,{n}so some accident did happen inside, I'm sure.{n}		draft
+S:ms0030:0:9:2256	{alt}An undamaged door... What that might mean, 		draft
+S:ms0030:0:9:2300	 could not tell.{n}		draft
+S:ms0030:0:9:2327	:{/fast} ...Damage or no damage, something did happen inside.{n}The electrical systems are dead, after all...!{n}		draft
+S:ms0030:0:9:2433	:{/fast} But the demon attack itself might only be people in a panic...{n}		draft
+S:ms0030:0:9:2504	{choice}There's still hope...{choice}But it's a slim one		draft
+S:ms0030:0:9:2548	{alt}So there is still hope...{n}		draft
+S:ms0030:0:9:2585	's heart lights with a spark of hope.{n}		draft
+S:ms0030:0:9:2626	:{/fast} Yes. Hope is not gone yet!{n}		draft
+S:ms0030:0:9:2675	:{/fast} But the oxygen lasts three days at best... doesn't it?{n}We have to do something quickly...{n}		draft
+S:ms0030:0:9:2744	{alt}Even so, the oxygen is known to last three days at best.{n}And this is Administration: even Unit 1 is unlikely to be sent quickly.{n}		draft
+S:ms0030:0:9:2864	 murmured to no one...{n}		draft
+S:ms0030:0:9:2895	:{/fast} ...But hope is not gone completely!{n}		draft
+S:ms0030:0:9:2950	 says, with some heat.{n}		draft
+S:ms0030:0:9:2983	:{/fast} ...Let's go back.{n}There is nothing more we can do here...{n}		draft
+S:ms0030:0:9:3053	:{/fast} If my guess is right,{n}Unit 1 should rescue the people of Harajuku for us.{n}		draft
+S:ms0030:0:9:3134	:{/fast} ...Let's hurry back. Everyone needs treating, and soon...{n}		draft
+S:ms0030:0:10:14	{choice}It's hopeless for them...{choice}No...		draft
+S:ms0030:0:10:56	{alt}For the people inside... it must be hopeless...{n}		draft
+S:ms0030:0:10:87	's mind was crossed by a despairing thought.{n}		draft
+S:ms0030:0:10:125	{alt}No...{n}		draft
+S:ms0030:0:10:146	 could not think straight before so hopeless a reality...{n}		draft
+S:ms0030:0:11:14	{choice}So there's still hope{choice}Even so... by now...		draft
+S:ms0030:0:11:64	{alt}So there is still hope, then...{n}		draft
+S:ms0030:0:11:98	{alt}...Even so... by now... the people inside...{n}		draft
+S:ms0030:0:11:141	's mind was crossed by that thought.{n}		draft
+S:ms0030:0:12:0	{alt}With heavy steps, the party returned to Hatsudai Shelter.{n}		draft

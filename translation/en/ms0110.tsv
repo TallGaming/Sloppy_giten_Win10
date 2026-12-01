@@ -1,0 +1,36 @@
+id	english	fit	status
+S:ms0110:0:0:0	{fast}Receptionist:{/fast} Is there anything else I can do for you?{n}		draft
+S:ms0110:0:1:0	{fast}Receptionist:{/fast} What can I do for you? We must ask demons to stay out, though.{n}		draft
+S:ms0110:0:2:0	{fast}Receptionist:{/fast} No one seems to be injured.{n}		draft
+S:ms0110:0:3:0	{fast}Receptionist:{/fast} No one seems to be ill.{n}		draft
+S:ms0110:0:4:0	{fast}Receptionist:{/fast} This is all we can offer...{n}Is there anything you need?{n}		draft
+S:ms0110:0:5:0	{fast}Receptionist:{/fast} You can't carry that many.{n}		draft
+S:ms0110:0:6:0	{fast}Receptionist:{/fast} So this is what you're buying, correct?{n}		draft
+S:ms0110:0:7:0	{fast}Receptionist:{/fast} ...It looks like you're short on money?{n}		draft
+S:ms0110:0:8:0	{fast}Receptionist:{/fast} We can't let it go for that price.{n}		draft
+S:ms0110:0:9:0	{fast}Receptionist:{/fast} Well, I suppose that will do.{n}		draft
+S:ms0110:0:10:0	{fast}Receptionist:{/fast} Please use it properly.{n}		draft
+S:ms0110:0:11:0	{fast}Receptionist:{/fast} Hmm, not at that price... But for about this much...{n}		draft
+S:ms0110:0:12:0	{fast}Receptionist:{/fast} Please go on through to the treatment room.{n}		draft
+S:ms0110:0:13:0	{fast}Receptionist:{/fast} You'd better get treated before it gets any worse.{n}		draft
+S:ms0110:0:14:0	{fast}Receptionist:{/fast} Take care of yourself.{n}		draft
+S:ms0110:0:15:0	{fast}Receptionist:{/fast} Please be careful to use it correctly.{n}		draft
+S:ms0110:0:16:0	{fast}Receptionist:{/fast} Please visit us again any time.{n}		draft
+S:ms0110:0:17:0	{fast}Receptionist:{/fast} Oh... by the way...{n}		draft
+S:ms0110:0:18:0	{fast}Doctor:{/fast} No one seems to be injured.{n}		draft
+S:ms0110:0:19:0	{fast}Doctor:{/fast} Who shall I treat?{n}		draft
+S:ms0110:0:20:0	{fast}Doctor:{/fast} No one seems to be ill.{n}		draft
+S:ms0110:0:21:0	{fast}Doctor:{/fast} So these are the ones I'm treating?{n}		draft
+S:ms0110:0:22:0	{fast}Doctor:{/fast} So these are the ones I'm treating?{n}		draft
+S:ms0110:0:23:0	{fast}Doctor:{/fast} You don't have enough money.{n}		draft
+S:ms0110:0:24:0	{fast}Doctor:{/fast} That's out of the question.{n}		draft
+S:ms0110:0:25:0	{fast}Doctor:{/fast} Well, I suppose that will do.{n}		draft
+S:ms0110:0:26:0	{fast}Doctor:{/fast} Then let's begin the treatment.{n}		draft
+S:ms0110:0:27:0	{fast}Doctor:{/fast} Hmm, that amount won't quite do... At least this much.{n}		draft
+S:ms0110:0:28:0	{fast}Doctor:{/fast} Oh... by the way...{n}		draft
+S:ms0110:0:29:0	Note: info MSG goes here.{n}		draft
+S:ms0110:0:30:0	No one here seems to need treatment.{n}		draft
+S:ms0110:0:31:0	Is there anything else?{n}		draft
+S:ms0110:0:32:0	What seems to be the trouble?{n}		draft
+S:ms0110:0:33:0	Are you sure you don't want those injuries looked at?{n}		draft
+S:ms0110:0:34:0	Are you sure you don't want to be examined?{n}		draft

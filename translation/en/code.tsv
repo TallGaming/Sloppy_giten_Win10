@@ -1,0 +1,201 @@
+id	english	fit	status
+C:src/Game/character.c:172:1	Ash		draft
+C:src/Game/character.c:173:2	Dead		draft
+C:src/Game/character.c:174:3	Dying		draft
+C:src/Game/character.c:175:4	Out Cold	KO	draft
+C:src/Game/character.c:176:5	Stone		draft
+C:src/Game/character.c:177:6	Paralyze	Paral.	draft
+C:src/Game/character.c:178:7	Frozen		draft
+C:src/Game/character.c:179:8	Possessed	Poss.	draft
+C:src/Game/character.c:180:9	Zombie		draft
+C:src/Game/character.c:181:10	Curse		draft
+C:src/Game/character.c:182:11	Stun		draft
+C:src/Game/character.c:183:12	Suffocate	Suffo.	draft
+C:src/Game/character.c:184:13	Bind		draft
+C:src/Game/character.c:185:14	Sleep		draft
+C:src/Game/character.c:186:15	Fear		draft
+C:src/Game/character.c:187:16	Venom		draft
+C:src/Game/character.c:188:17	Poison		draft
+C:src/Game/character.c:189:18	Hallucination	Hallu.	draft
+C:src/Game/character.c:190:19	Charm		draft
+C:src/Game/character.c:191:20	Panic		draft
+C:src/Game/character.c:192:21	Dance		draft
+C:src/Game/character.c:193:22	Shock		draft
+C:src/Game/character.c:194:23	Chill		draft
+C:src/Game/character.c:195:24	Burn		draft
+C:src/Game/character.c:196:25	Blind		draft
+C:src/Game/character.c:197:26	Mute		draft
+C:src/Game/character.c:198:27	Doze		draft
+C:src/Game/character.c:199:28	Berserk	Bersk.	draft
+C:src/Game/character.c:200:29	High		draft
+C:src/Game/character.c:201:30	Drunk		draft
+C:src/Game/character.c:202:31	Tipsy		draft
+C:src/Game/character.c:203:32	Happy		draft
+C:src/Game/character.c:204:33	Slime		draft
+C:src/Game/character.c:205:34	Vampire	Vamp.	draft
+C:src/Game/character.c:206:35	Wound		draft
+C:src/Game/character.c:321:37	Katsuragi		draft
+C:src/Game/character.c:321:38	Ayato		draft
+C:src/Game/character.c:322:39	Tachibana		draft
+C:src/Game/character.c:322:40	Yuka		draft
+C:src/Game/character.c:323:41	Asuka		draft
+C:src/Game/character.c:323:42	Rui		draft
+C:src/Game/character.c:324:43	Nishino		draft
+C:src/Game/character.c:324:44	Yoshio		draft
+C:src/Game/character.c:325:45	Hayasaka		draft
+C:src/Game/character.c:325:46	Tatsuya		draft
+C:src/Game/character.c:326:47	Yamase		draft
+C:src/Game/character.c:326:48	Isamu		draft
+C:src/Game/character.c:327:49	Kirishima		draft
+C:src/Game/character.c:327:50	Emi		draft
+C:src/Game/character.c:331:51	Newton		draft
+C:src/Game/character.c:335:52	Yamada		draft
+C:src/Game/character.c:335:53	Kazumi		draft
+C:src/Game/character.c:336:54	Tachikawa		draft
+C:src/Game/character.c:336:55	Sogen		draft
+C:src/Game/character.c:337:56	Sonoda		draft
+C:src/Game/character.c:337:57	Tetsuya		draft
+C:src/Game/character.c:338:58	Kamikawa		draft
+C:src/Game/character.c:338:59	Koki		draft
+C:src/Game/character.c:339:60	Soma		draft
+C:src/Game/character.c:339:61	Sanshiro		draft
+C:src/Game/fieldmain.c:206:0	The door is locked.		draft
+C:src/Game/fieldmain.c:299:1	The door is locked.		draft
+C:src/Game/fieldobj.c:1644:0	Enemy Action Flow		draft
+C:src/Game/fieldscreen.c:288:0	[ITEM] No one can use it.		draft
+C:src/Game/fieldscreen.c:291:1	[ITEM] You have no items.		draft
+C:src/Game/fieldscreen.c:329:2	[DDS] You do not have a DDS.		draft
+C:src/Game/fieldscreen.c:349:3	[FIGHT] There is no one to fight.		draft
+C:src/Game/fieldscreen.c:370:4	[TALK] There is no one to talk to.		draft
+C:src/Game/fieldscreen.c:377:5	[TALK] You do not have a DCS.		draft
+C:src/Game/fieldscreen.c:400:6	[MAPPING] You do not have an AMS.		draft
+C:src/Game/fieldscreen.c:489:7	[TALK] You do not have a DCS.		draft
+C:src/Game/fieldscreen.c:503:8	[FIGHT] There is no one to fight.		draft
+C:src/Game/fieldscreen.c:520:9	[GUN] There is no one to fight.		draft
+C:src/Game/fieldscreen.c:563:10	[ITEM] Items cannot be used.		draft
+C:src/Game/fieldscreen.c:575:11	[ITEM] You have no items.		draft
+C:src/Game/fieldscreen.c:598:12	[DEFENSE] There is no one to fight.		draft
+C:src/Game/fieldscreen.c:623:13	[DDS] You do not have a DDS.		draft
+C:src/Game/fieldscreen.c:661:14	[MAPPING] You do not have an AMS.		draft
+C:src/Game/fusion.c:56:0	D		draft
+C:src/Game/fusion.c:56:1	N		draft
+C:src/Game/fusion.c:56:2	L		draft
+C:src/Game/fusion.c:58:3	C		draft
+C:src/Game/fusion.c:58:4	N		draft
+C:src/Game/fusion.c:58:5	L		draft
+C:src/Game/gamemain.cpp:2556:43	/28		draft
+C:src/Game/itemrecord.c:2010:1	Discard Item		draft
+C:src/Game/itemrecord.c:2015:2	You cannot carry any more items.		draft
+C:src/Game/partyaction.c:293:0	Condition Effect Flow		draft
+C:src/Game/partyaction.c:2436:11	The attack cannot reach!		draft
+C:src/Game/savegame.c:40:0	Auto Mapping		draft
+C:src/Game/savegame.c:41:1	Auto Navigation		draft
+C:src/Game/savegame.c:42:2	Suspend Game		draft
+C:src/Game/savegame.c:47:3	Suspend		draft
+C:src/Game/savegame.c:48:4	Do not suspend		draft
+C:src/Game/savegame.c:52:5	Free display		draft
+C:src/Game/savegame.c:53:6	Fixed display		draft
+C:src/Game/statestack.c:1703:4	Learned %s!		draft
+C:src/Game/statestack.c:1743:5	Learned %s!		draft
+C:src/Game/statestack.c:1779:6	Distribute your points.{n}		draft
+C:src/Game/statestack.c:1786:7	Points left: %.1d  {n}		draft
+C:src/Game/statestack.c:1951:8	%s leveled up.{n}		draft
+C:src/Game/statestack.c:2362:9	<Items>		draft
+C:src/Game/statuspanel.c:181:0	Intuition	ITN	draft
+C:src/Game/statuspanel.c:182:1	Willpower	WIL	draft
+C:src/Game/statuspanel.c:183:2	Magic	MGC	draft
+C:src/Game/statuspanel.c:184:3	Intelligence	INT	draft
+C:src/Game/statuspanel.c:185:4	Grace	GRC	draft
+C:src/Game/statuspanel.c:186:5	Strength	STR	draft
+C:src/Game/statuspanel.c:187:6	Vitality	VIT	draft
+C:src/Game/statuspanel.c:188:7	Agility	AGI	draft
+C:src/Game/statuspanel.c:189:8	Dexterity	DEX	draft
+C:src/Game/statuspanel.c:190:9	Charisma	CHA	draft
+C:src/Game/statuspanel.c:191:10	Luck	LUK	draft
+C:src/Game/statuspanel.c:196:11	Skill		draft
+C:src/Game/statuspanel.c:197:12	Hit		draft
+C:src/Game/statuspanel.c:198:13	Attack		draft
+C:src/Game/statuspanel.c:199:14	Evade		draft
+C:src/Game/statuspanel.c:200:15	Defense		draft
+C:src/Game/statuspanel.c:201:16	Ammo		draft
+C:src/Game/statuspanel.c:208:17	0		draft
+C:src/Game/statuspanel.c:208:18	1		draft
+C:src/Game/statuspanel.c:208:19	2		draft
+C:src/Game/statuspanel.c:208:20	3		draft
+C:src/Game/statuspanel.c:208:21	4		draft
+C:src/Game/statuspanel.c:208:22	5		draft
+C:src/Game/statuspanel.c:209:23	6		draft
+C:src/Game/statuspanel.c:209:24	7		draft
+C:src/Game/statuspanel.c:209:25	8		draft
+C:src/Game/statuspanel.c:209:26	9		draft
+C:src/Game/statuspanel.c:209:27	10		draft
+C:src/Game/statuspanel.c:209:28	11		draft
+C:src/Game/statuspanel.c:210:29	12		draft
+C:src/Game/statuspanel.c:210:30	13		draft
+C:src/Game/statuspanel.c:210:31	14		draft
+C:src/Game/statuspanel.c:210:32	15		draft
+C:src/Game/statuspanel.c:210:33	16		draft
+C:src/Game/statuspanel.c:210:34	17		draft
+C:src/Game/statuspanel.c:211:35	18		draft
+C:src/Game/statuspanel.c:211:36	19		draft
+C:src/Game/statuspanel.c:211:37	20		draft
+C:src/Game/statuspanel.c:211:38	21		draft
+C:src/Game/statuspanel.c:211:39	22		draft
+C:src/Game/statuspanel.c:211:40	23		draft
+C:src/Game/statuspanel.c:212:41	24		draft
+C:src/Game/statuspanel.c:212:42	25		draft
+C:src/Game/statuspanel.c:212:43	26		draft
+C:src/Game/statuspanel.c:212:44	27		draft
+C:src/Game/statuspanel.c:212:45	28		draft
+C:src/Game/statuspanel.c:212:46	29		draft
+C:src/Game/statuspanel.c:213:47	30		draft
+C:src/Game/statuspanel.c:213:48	31		draft
+C:src/Game/statuspanel.c:213:49	32		draft
+C:src/Game/statuspanel.c:213:50	33		draft
+C:src/Game/statuspanel.c:213:51	34		draft
+C:src/Game/statuspanel.c:213:52	35		draft
+C:src/Game/statuspanel.c:214:53	36		draft
+C:src/Game/statuspanel.c:214:54	37		draft
+C:src/Game/statuspanel.c:214:55	38		draft
+C:src/Game/statuspanel.c:214:56	39		draft
+C:src/Game/statuspanel.c:228:58	Maximum level.		draft
+C:src/Game/statuspanel.c:246:60	HP  %4d/%4d		draft
+C:src/Game/statuspanel.c:253:61	MP    %3d/%3d		draft
+C:src/Game/statuspanel.c:357:64	Allies %5d/%2d		draft
+C:src/Game/statuspanel.c:1451:79	 set in place.		draft
+C:src/Game/statuspanel.c:1456:80	 swapped with %s.		draft
+C:src/Game/statuspanel.c:1478:82	 set in place.		draft
+C:src/Game/statuspanel.c:1484:83	 swapped with %s.		draft
+C:src/Game/statuspanel.c:1708:87	Items held %1d/8		draft
+C:src/Game/statuspanel.c:1948:95	%-16.16s  MP  Effect		draft
+C:src/Game/statuspanel.c:1949:96	Spell name		draft
+C:src/Game/treasurebox.c:251:0	Pleading		draft
+C:src/Game/treasurebox.c:252:1	Friendly		draft
+C:src/Game/treasurebox.c:253:2	Very Hostile		draft
+C:src/Game/treasurebox.c:254:3	Hostile		draft
+C:src/Game/treasurebox.c:255:4	Normal		draft
+C:src/Game/treasurebox.c:502:10	DAS is not installed.		draft
+C:src/Game/treasurebox.c:514:11	%s  %s{n}		draft
+C:src/Game/treasurebox.c:532:12	No analysis data.{n}		draft
+C:src/Game/treasurebox.c:547:13	Alignment %c/%c{n}		draft
+C:src/Game/treasurebox.c:552:14	Level     %2d{n}		draft
+C:src/Game/treasurebox.c:556:15	HP        %d/%d{n}		draft
+C:src/Game/treasurebox.c:563:16	MP        %d/%d{n}		draft
+C:src/Game/treasurebox.c:568:17	Attitude  %s{n}		draft
+C:src/Game/treasurebox.c:572:18	Condition %s{n}		draft
+C:src/Game/treasurebox.c:598:19	Run a detailed analysis?{n}		draft
+C:src/Game/treasurebox.c:971:24	               Total %10ld   		draft
+C:src/Game/treasurebox.c:973:25	               Total 		draft
+C:src/Game/treasurebox.c:993:26	Total %10ld   		draft
+C:src/Platform/winmain.cpp:2484:23	Quit the game?		draft
+C:src/Platform/winmain.cpp:2513:25	Quit the game?		draft
+C:src/Platform/winmain.cpp:2949:46	Failed to initialize DirectX.		draft
+C:src/Platform/winmain.cpp:2964:47	Initialization failed.		draft
+C:src/Script/scriptactor.c:103:0	A		draft
+C:src/Script/scriptactor.c:103:1	B		draft
+C:src/Script/scriptactor.c:103:2	AB		draft
+C:src/Script/scriptactor.c:103:3	O		draft
+C:src/Script/scriptactor.c:2712:43	Macca		draft
+C:src/Script/scriptactor.c:2717:44	MAG		draft
+C:src/Script/scriptctx.c:215:0	Macca		draft
+C:src/Script/scriptctx.c:228:1	MAG		draft

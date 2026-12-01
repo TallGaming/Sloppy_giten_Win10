@@ -1,0 +1,368 @@
+id	english	fit	status
+S:ms0005:0:0:0	{alt}There is no one here...{n}		draft
+S:ms0005:0:1:18	{alt}In this state, defeating Adonis is out of the question.{n}		draft
+S:ms0005:0:1:73	 turned to leave the shelter.{n}		draft
+S:ms0005:0:1:96	{fast}Girl:{/fast} U-um...{n}		draft
+S:ms0005:0:1:125	{fast}Girl:{/fast} Don't go...{n}		draft
+S:ms0005:0:1:150	A...		draft
+S:ms0005:0:1:158	 Adonis... Please defeat him!!{n}		draft
+S:ms0005:0:1:187	{fast}Girl:{/fast} I... didn't take the drug.{n}		draft
+S:ms0005:0:1:222	But... 		draft
+S:ms0005:0:1:230	Everyone else does whatever he tells them now...{n}		draft
+S:ms0005:0:1:279	{fast}Girl:{/fast} I saw you arrive, and I have been watching you ever since.{n}		draft
+S:ms0005:0:1:342	{fast}Girl:{/fast} It's because your friends are in a bad way, isn't it?{n}		draft
+S:ms0005:0:1:385	{fast}Girl:{/fast} So... here...{n}		draft
+S:ms0005:0:1:412	{alt}With that, the girl had Sonoda and Rui drink the liquid from a small vial.{n}		draft
+S:ms0005:0:1:566	{fast}Girl:{/fast} Um... this is for you too...{n}		draft
+S:ms0005:0:1:601	{alt}Hands trembling, the girl offered 		draft
+S:ms0005:0:1:629	 the vial of liquid too.{n}		draft
+S:ms0005:0:1:664	{alt}{/alt}> What will you do?{n}		draft
+S:ms0005:0:1:687	{choice}Drink it{choice}Decline		draft
+S:ms0005:0:1:725	 took the vial the girl held out and drained it in one gulp!{n}		draft
+S:ms0005:0:1:811	{fast}Girl:{/fast} I see...{n}		draft
+S:ms0005:0:1:838	{fast}Girl:{/fast} Oh... I have to go now!{n}		draft
+S:ms0005:0:1:877	{fast}Girl:{/fast} Please! I beg you...		draft
+S:ms0005:0:1:909	 please, save everyone!!{n}		draft
+S:ms0005:0:1:938	{alt}With that, the girl ran off.{n}		draft
+S:ms0005:0:1:977	{fast}Sonoda:{/fast} 		draft
+S:ms0005:0:1:991	, I'm all right now.{n}Let's go and get Adonis!!{n}		draft
+S:ms0005:0:1:1066	{fast}Rui:{/fast} 		draft
+S:ms0005:0:1:1080	... Are you going back?{n}		draft
+S:ms0005:0:1:1099	{fast}Rui:{/fast} We've come this far.{n}		draft
+S:ms0005:0:1:1126	I won't rest until I've made him pay.{n}		draft
+S:ms0005:0:1:1169	{fast}Rui:{/fast} ...		draft
+S:ms0005:0:1:1183	 Are you worried about Sonoda-kun?{n}		draft
+S:ms0005:0:1:1222	{choice}Yes{choice}No...		draft
+S:ms0005:0:1:1252	{fast}Rui:{/fast} Just because we're one short...{n}		draft
+S:ms0005:0:1:1281	{fast}Girl:{/fast} U-um...{n}		draft
+S:ms0005:0:1:1310	{fast}Girl:{/fast} Don't go...{n}		draft
+S:ms0005:0:1:1335	A...		draft
+S:ms0005:0:1:1343	 Adonis... Please defeat him!!{n}		draft
+S:ms0005:0:1:1372	{fast}Girl:{/fast} I... didn't take the drug.{n}		draft
+S:ms0005:0:1:1407	But... 		draft
+S:ms0005:0:1:1415	Everyone else does whatever he tells them now...{n}		draft
+S:ms0005:0:1:1464	{fast}Girl:{/fast} I saw you arrive, and I have been watching you ever since.{n}		draft
+S:ms0005:0:1:1527	{fast}Girl:{/fast} It's because your friends are in a bad way, isn't it?{n}		draft
+S:ms0005:0:1:1570	{fast}Girl:{/fast} So... here...{n}		draft
+S:ms0005:0:1:1597	{alt}With that, the girl had Sonoda drink the liquid from a small vial.{n}		draft
+S:ms0005:0:1:1819	{fast}Girl:{/fast} Um... this...{n}		draft
+S:ms0005:0:1:1848	{alt}Hands trembling, the girl offered Rui the vial of liquid too.{n}		draft
+S:ms0005:0:1:1907	{fast}Rui:{/fast} Adonis's secret elixir, isn't it?{n}		draft
+S:ms0005:0:1:1946	{alt}The girl gave a small nod.{n}		draft
+S:ms0005:0:1:1981	{fast}Rui:{/fast} Thank you. I'll take it.{n}		draft
+S:ms0005:0:1:2008	{alt}With that, Rui took the vial from the girl and drank the liquid down.{n}		draft
+S:ms0005:0:1:2117	{fast}Girl:{/fast} Um... this...{n}		draft
+S:ms0005:0:1:2146	{alt}Hands trembling, the girl offered 		draft
+S:ms0005:0:1:2174	 and the others the vial too.{n}		draft
+S:ms0005:0:1:2211	{fast}Rui:{/fast} Adonis's secret elixir, isn't it?{n}		draft
+S:ms0005:0:1:2250	{alt}The girl gave a small nod.{n}		draft
+S:ms0005:0:1:2285	{fast}Rui:{/fast} Thank you. I'll take it.{n}		draft
+S:ms0005:0:1:2312	{alt}With that, Rui took the vial from the girl and drank the liquid down.{n}		draft
+S:ms0005:0:1:2421	{fast}Sonoda:{/fast} 		draft
+S:ms0005:0:1:2435	... You mean to go back?{n}		draft
+S:ms0005:0:1:2456	{fast}Sonoda:{/fast} No... going back is the wise thing, for sure.{n}		draft
+S:ms0005:0:1:2501	{fast}Sonoda:{/fast} With her in this state...{n}		draft
+S:ms0005:0:1:2534	{fast}Girl:{/fast} U-um...{n}		draft
+S:ms0005:0:1:2563	{fast}Girl:{/fast} Don't go...{n}		draft
+S:ms0005:0:1:2588	A...		draft
+S:ms0005:0:1:2596	 Adonis... Please defeat him!!{n}		draft
+S:ms0005:0:1:2625	{fast}Girl:{/fast} I... didn't take the drug.{n}		draft
+S:ms0005:0:1:2660	But... 		draft
+S:ms0005:0:1:2668	Everyone else does whatever he tells them now...{n}		draft
+S:ms0005:0:1:2717	{fast}Girl:{/fast} I saw you arrive, and I have been watching you ever since.{n}		draft
+S:ms0005:0:1:2780	{fast}Girl:{/fast} It's because your friends are in a bad way, isn't it?{n}		draft
+S:ms0005:0:1:2823	{fast}Girl:{/fast} So... here...{n}		draft
+S:ms0005:0:1:2850	{alt}With that, the girl had Rui drink the liquid from a small vial.{n}		draft
+S:ms0005:0:1:3072	{fast}Girl:{/fast} Um... this...{n}		draft
+S:ms0005:0:1:3101	{alt}Hands trembling, the girl offered Sonoda the vial of liquid too.{n}		draft
+S:ms0005:0:1:3160	{fast}Sonoda:{/fast} What's that?{n}		draft
+S:ms0005:0:1:3181	{fast}Girl:{/fast} A...		draft
+S:ms0005:0:1:3199	 Adonis had it. It's a healing medicine.{n}		draft
+S:ms0005:0:1:3236	{fast}Girl:{/fast} It's safe.{n}I saw it used the other day... Please believe me!{n}		draft
+S:ms0005:0:1:3300	{fast}Sonoda:{/fast} Thanks. I'll take it, then.{n}		draft
+S:ms0005:0:1:3333	{alt}With that, Sonoda took the vial from the girl and drank the liquid down.{n}		draft
+S:ms0005:0:1:3442	{fast}Girl:{/fast} Um... this...{n}		draft
+S:ms0005:0:1:3471	{alt}Hands trembling, the girl offered 		draft
+S:ms0005:0:1:3499	 and the others the vial too.{n}		draft
+S:ms0005:0:1:3536	{fast}Sonoda:{/fast} What's that?{n}		draft
+S:ms0005:0:1:3557	{fast}Girl:{/fast} A...		draft
+S:ms0005:0:1:3575	 Adonis had it. It's a healing medicine.{n}		draft
+S:ms0005:0:1:3612	{fast}Girl:{/fast} It's safe.{n}I saw it used the other day... Please believe me!{n}		draft
+S:ms0005:0:1:3676	{fast}Sonoda:{/fast} Thanks. I'll take it, then.{n}		draft
+S:ms0005:0:1:3709	{alt}With that, Sonoda took the vial from the girl and drank the liquid down.{n}		draft
+S:ms0005:0:1:3813	{fast}Sonoda:{/fast} 		draft
+S:ms0005:0:1:3827	. Let's not go back.{n}		draft
+S:ms0005:0:1:3852	{fast}Sonoda:{/fast} Let's save the people Adonis is holding!{n}		draft
+S:ms0005:0:1:3899	{fast}Sonoda:{/fast} Besides, Adonis has done plenty to us.{n}Let's pay him back for all of it!{n}		draft
+S:ms0005:0:1:3996	{fast}Rui:{/fast} By the way... where do you mean to go once we're out of here?{n}		draft
+S:ms0005:0:1:4041	{fast}Sonoda:{/fast} I'm thinking Shinjuku. We might be able to do something there.{n}		draft
+S:ms0005:0:1:4114	{fast}Rui:{/fast} But won't there be Pentagramma members there?{n}		draft
+S:ms0005:0:1:4157	{fast}Sonoda:{/fast} Around Shinjuku Station is where Pentagramma's people live.{n}I doubt the word about us has got that far.{n}		draft
+S:ms0005:0:1:4251	{fast}Rui:{/fast} All right. Anyway, let's head toward Shinjuku.{n}		draft
+S:ms0005:0:1:4315	{fast}Rui:{/fast} By the way... where do you mean to go once we're out of here?{n}		draft
+S:ms0005:0:1:4368	{choice}I don't know{choice}Well, that's...{choice}Where's good?		draft
+S:ms0005:0:1:4426	{alt}{/alt}> How will you answer?{n}		draft
+S:ms0005:0:1:4455	{choice}Shinjuku{choice}Ikebukuro{choice}Roppongi{choice}I haven't decided		draft
+S:ms0005:0:1:4517	{fast}Rui:{/fast} That's still too much for you...{n}		draft
+S:ms0005:0:1:4555	{fast}Rui:{/fast} ...Don't tell me you're after the nightlife?{n}		draft
+S:ms0005:0:1:4609	{fast}Rui:{/fast} I think we'd do better to go to Shinjuku.{n}		draft
+S:ms0005:0:1:4660	I hear Pentagramma's people live there, but they aren't the ones{n}at the front, so I think we'll be fine...{n}		draft
+S:ms0005:0:1:4729	{fast}Rui:{/fast} Above all, you can get anything there, so it's easy to operate from.{n}		draft
+S:ms0005:0:1:4782	{fast}Rui:{/fast} Anyway, let's head toward Shinjuku.{n}		draft
+S:ms0005:0:1:4826	{fast}Rui:{/fast} Good idea.{n}		draft
+S:ms0005:0:1:4855	{fast}Rui:{/fast} I hear Pentagramma's people live there, but they aren't the ones{n}at the front, so I think we'll be fine...{n}		draft
+S:ms0005:0:1:4932	{fast}Rui:{/fast} Above all, you can get anything there, so it's easy to operate from.{n}		draft
+S:ms0005:0:1:4985	{fast}Rui:{/fast} Anyway, let's head toward Shinjuku.{n}		draft
+S:ms0005:0:1:5031	{fast}Rui:{/fast} I see...{n}		draft
+S:ms0005:0:1:5054	{fast}Rui:{/fast} Then it's simple...		draft
+S:ms0005:0:1:5084	 Let's head for Shinjuku first.{n}		draft
+S:ms0005:0:1:5113	{fast}Rui:{/fast} I hear Pentagramma's people live there, but they aren't the ones{n}at the front, so I think we'll be fine...{n}		draft
+S:ms0005:0:1:5190	{fast}Rui:{/fast} Above all, you can get anything there, so it's easy to operate from.{n}		draft
+S:ms0005:0:1:5243	{fast}Rui:{/fast} Anyway, let's head toward Shinjuku.{n}		draft
+S:ms0005:0:1:5297	{fast}Sonoda:{/fast} By the way... 		draft
+S:ms0005:0:1:5317	, where do we go once we're out of here?{n}		draft
+S:ms0005:0:1:5354	{fast}Sonoda:{/fast} If you've nowhere in mind, I think we should make for Shinjuku.{n}We might be able to do something around there...{n}		draft
+S:ms0005:0:1:5454	{fast}Sonoda:{/fast} The one worry is that Pentagramma's people live in Shinjuku...{n}		draft
+S:ms0005:0:1:5517	{fast}Sonoda:{/fast} But I doubt the word has got that far.{n}		draft
+S:ms0005:0:1:5562	{fast}Sonoda:{/fast} Above all, it's safer than most places, and well supplied.{n}Stopping there first is our best bet, I think.{n}		draft
+S:ms0005:0:1:5656	{fast}Sonoda:{/fast} Anyway, let's head for Shinjuku, 		draft
+S:ms0005:0:1:5698	!{n}		draft
+S:ms0005:0:1:5706	{alt}With Sonoda and Rui in this state, no risks can be taken...{n}		draft
+S:ms0005:0:1:5753	The nearest place where they could recover...{n}		draft
+S:ms0005:0:1:5800	 thought it over, and hit on Shinjuku.{n}It was long rumored to be one of the lively settlements on the surface.{n}		draft
+S:ms0005:0:1:5912	 decided to head for Shinjuku.{n}		draft
+S:ms0005:0:4:5	{alt}There is no one here...{n}		draft
+S:ms0005:0:4:22	But a saber lies on the floor. Did it belong to a Devil Buster?{n}		draft
+S:ms0005:0:4:112	Gave up Saber.{n}		draft
+S:ms0005:0:4:151	Obtained Saber.{n}		draft
+S:ms0005:0:5:0	{alt}There is no one here...{n}		draft
+S:ms0005:0:5:27	But a Tokarev M54 and some 7.62mm Standard rounds lie on the table.{n}		draft
+S:ms0005:0:5:140	Gave up Tokarev M54.{n}		draft
+S:ms0005:0:5:188	Obtained Tokarev M54.{n}		draft
+S:ms0005:0:5:265	Gave up 7.62mm Standard.{n}		draft
+S:ms0005:0:5:314	Obtained 7.62mm Standard.{n}		draft
+S:ms0005:0:5:361	A few 7.62mm Standard rounds lie on the table.{n}		draft
+S:ms0005:0:5:433	A Tokarev M54 lies on the table.{n}		draft
+S:ms0005:0:6:52	{fast}Girl:{/fast} 		draft
+S:ms0005:0:6:68	Eek... Wh-who... are you?{n}		draft
+S:ms0005:0:6:101	{fast}Little Girl:{/fast} No... I-I'm scared!!{n}		draft
+S:ms0005:0:6:138	{alt}The girls are thoroughly frightened.{n}		draft
+S:ms0005:0:6:176	{fast}Rui:{/fast} It won't do us any good if they raise a fuss here.{n}Let's get out, quick!{n}		draft
+S:ms0005:0:6:240	{fast}Sonoda:{/fast} No use having them raise a fuss here.{n}Let's clear out.{n}		draft
+S:ms0005:0:6:293	{/alt}> What will you do?{n}		draft
+S:ms0005:0:6:320	{choice}Speak gently{choice}Get angry		draft
+S:ms0005:0:6:370	 spoke to them gently.{n}		draft
+S:ms0005:0:6:401	:{/fast} It's all right.{n}We've come to help you...{n}		draft
+S:ms0005:0:6:447	{alt}With those gentle words, 		draft
+S:ms0005:0:6:473	 held out a hand to one of the girls.{n}		draft
+S:ms0005:0:6:510	{fast}Girl:{/fast} No... Stay away!!{n}Get out, now! If you don't, I'll call someone!!{n}		draft
+S:ms0005:0:6:588	{fast}Little Girl:{/fast} Th-that's right!{n}G-get out, right now!!{n}		draft
+S:ms0005:0:6:653	{fast}Rui:{/fast} Hey, this is bad.{n}		draft
+S:ms0005:0:6:696	{fast}Sonoda:{/fast} Hey, 		draft
+S:ms0005:0:6:716	, this isn't good...{n}		draft
+S:ms0005:0:6:746	{alt}That seems to have gone a little too far...{n}		draft
+S:ms0005:0:6:777	{alt}Nothing good can come of a fuss here.{n}		draft
+S:ms0005:0:6:818	 gave up and left the room.{n}		draft
+S:ms0005:0:6:850	 snapped at the frightened girls.{n}		draft
+S:ms0005:0:6:891	:{/fast} We came here to help you!{n}You're only children. Don't go doubting everything like that!!{n}{alt}With those rough words, 		draft
+S:ms0005:0:6:997	 tried to grab one girl by the arm.{n}{fast}Girl:{/fast} No!! Don't touch me!!{n}Get out, now! If you don't, I'll call someone!!{n}		draft
+S:ms0005:0:6:1114	{fast}Little Girl:{/fast} A-Adonis-sama is really strong, you know!{n}He'll finish off the likes of you in no time!!{n}		draft
+S:ms0005:0:6:1211	{fast}Girl:{/fast} No!! Stay away!! Get out, now!{n}I told you, I'll call someone if you don't!!{n}		draft
+S:ms0005:0:6:1309	{fast}Little Girl:{/fast} A-Adonis-sama is really strong, you know!{n}He'll finish off the likes of you in no time!!{n}		draft
+S:ms0005:0:10:5	{alt}There is no one here...{n}		draft
+S:ms0005:0:10:22	A bottle of sake stands on the table...{n}		draft
+S:ms0005:0:10:102	Gave up Kikumusume Sake.{n}		draft
+S:ms0005:0:10:141	Obtained Kikumusume Sake.{n}		draft
+S:ms0005:0:12:27	{fast}Young Man:{/fast} 		draft
+S:ms0005:0:12:43	Wh-who are you people?!{n}		draft
+S:ms0005:0:12:78	{fast}Young Man:{/fast} Th-this is the residence of the great Adonis-sama.{n}None may enter but those Adonis-sama has chosen.{n}		draft
+S:ms0005:0:12:172	{fast}Young Man:{/fast} P-please leave!!{n}		draft
+S:ms0005:0:12:209	{alt}The young man has gone rigid, and stares this way...{n}		draft
+S:ms0005:0:12:258	{fast}Rui:{/fast} Leave him. Let's go!{n}		draft
+S:ms0005:0:12:299	{fast}Rui:{/fast} Everyone here has been brainwashed by Adonis.{n}Nothing we say will get us anywhere!{n}		draft
+S:ms0005:0:12:387	{fast}Sonoda:{/fast} 		draft
+S:ms0005:0:12:401	, never mind him. Let's move on!{n}		draft
+S:ms0005:0:12:434	{fast}Sonoda:{/fast} Everyone here seems to have been brainwashed by Adonis.{n}Nothing we say will get us anywhere.{n}		draft
+S:ms0005:0:12:515	{alt}It seems everyone here has been brainwashed by Adonis.{n}Nothing said to them will get anywhere.{n}		draft
+S:ms0005:0:12:605	 gave up and left the room.{n}		draft
+S:ms0005:0:12:632	{fast}Young Man:{/fast} Wh-whoa!{n}...I told you to leave, did I not?{n}		draft
+S:ms0005:0:12:692	{fast}Young Man:{/fast} I-if you don't do as I say... Adonis-sama will...{n}		draft
+S:ms0005:0:12:745	{alt}The young man gets that much out, shaking, but no more words will come.{n}		draft
+S:ms0005:0:12:820	{fast}Rui:{/fast} Honestly!{n}I told you to leave him alone!{n}		draft
+S:ms0005:0:12:870	{fast}Rui:{/fast} Let's go!!{n}		draft
+S:ms0005:0:12:903	{fast}Sonoda:{/fast} 		draft
+S:ms0005:0:12:917	!{n}Don't waste time on people like this!{n}		draft
+S:ms0005:0:12:951	{fast}Sonoda:{/fast} If they raise the alarm, we're the ones in danger.{n}		draft
+S:ms0005:0:12:992	Leave him, and let's move on before Adonis notices!{n}		draft
+S:ms0005:0:12:1044	{alt}Frighten him any more and it will only bring danger...{n}		draft
+S:ms0005:0:12:1085	 gave up and left the room.{n}		draft
+S:ms0005:0:14:5	{alt}There is no one here...{n}		draft
+S:ms0005:0:14:22	An AK47 has been left lying in the room...{n}		draft
+S:ms0005:0:14:97	Gave up AK47.{n}		draft
+S:ms0005:0:14:136	Obtained AK47.{n}		draft
+S:ms0005:0:19:27	{fast}Young Man:{/fast} 		draft
+S:ms0005:0:19:43	Adonis-sama!{n}You never call for me these da... Whoa!!{n}		draft
+S:ms0005:0:19:105	{fast}Young Man:{/fast} Wh-who are you people?!{n}		draft
+S:ms0005:0:19:148	{fast}Young Man:{/fast} Hah! Th-that's right.{n}I must tell Adonis-sama at once...!!{n}		draft
+S:ms0005:0:19:216	{alt}Shaken as he was, the young man reached for the intercom.{n}		draft
+S:ms0005:0:19:269	{fast}Rui:{/fast} Tch!{n}		draft
+S:ms0005:0:19:294	{alt}In that instant Rui struck, fast, to stop him.{n}		draft
+S:ms0005:0:19:345	{fast}Young Man:{/fast} Wh-whoaah!!{n}		draft
+S:ms0005:0:19:378	{fast}Rui:{/fast} Behave yourself, little boy!{n}We don't mean you any harm.{n}		draft
+S:ms0005:0:19:452	{fast}Young Man:{/fast} ...{n}		draft
+S:ms0005:0:19:475	{fast}Rui:{/fast} That's it. Good boy.{n}Now stay nice and quiet until we've finished our business.{n}		draft
+S:ms0005:0:19:547	{fast}Rui:{/fast} ...Or else you'll be sorry!{n}		draft
+S:ms0005:0:19:590	{fast}Young Man:{/fast} !? ...Ah... ahh...{n}		draft
+S:ms0005:0:19:623	{fast}Rui:{/fast} Come on, leave him. Let's go!{n}		draft
+S:ms0005:0:19:668	{fast}Rui:{/fast} Everyone here has been brainwashed by Adonis.{n}Nothing we say will get us anywhere!{n}		draft
+S:ms0005:0:19:756	{fast}Sonoda:{/fast} Tch!{n}		draft
+S:ms0005:0:19:781	{alt}In that instant Sonoda struck, fast, to stop him.{n}		draft
+S:ms0005:0:19:832	{fast}Young Man:{/fast} Wh-whoaah!!{n}		draft
+S:ms0005:0:19:863	{fast}Sonoda:{/fast} Keep still.{n}We don't mean you people any harm.{n}		draft
+S:ms0005:0:19:927	{fast}Young Man:{/fast} ...{n}		draft
+S:ms0005:0:19:950	{fast}Sonoda:{/fast} Good... A wise choice.{n}Now stay quiet until our business here is done.{n}		draft
+S:ms0005:0:19:1024	{fast}Sonoda:{/fast} ...Otherwise...{n}		draft
+S:ms0005:0:19:1045	I'd have no choice but to make sure you can't do anything foolish.{n}		draft
+S:ms0005:0:19:1114	{fast}Sonoda:{/fast} You understand what that means?{n}		draft
+S:ms0005:0:19:1145	{fast}Young Man:{/fast} !? ...Ah... ahh...{n}		draft
+S:ms0005:0:19:1178	{fast}Sonoda:{/fast} Come on, 		draft
+S:ms0005:0:19:1196	, we've no time to spend on him.{n}		draft
+S:ms0005:0:19:1225	{fast}Sonoda:{/fast} Everyone here has been brainwashed by Adonis...{n}		draft
+S:ms0005:0:19:1272	Taking him down comes first.{n}		draft
+S:ms0005:0:19:1307	{fast}Sonoda:{/fast} Let's go!!{n}		draft
+S:ms0005:0:19:1331	{alt}Shaken as he was, the young man reached for the intercom.{n}{/alt}> What will you do?{n}		draft
+S:ms0005:0:19:1391	{choice}Threaten him!{choice}Leave him be		draft
+S:ms0005:0:19:1425	{fast}Young Man:{/fast} Wh-whoaah!!{n}		draft
+S:ms0005:0:19:1458	{fast}Young Man:{/fast} I'm...		draft
+S:ms0005:0:19:1476	 I'm sorry!!{n}		draft
+S:ms0005:0:19:1497	{fast}Young Man:{/fast} I won't...		draft
+S:ms0005:0:19:1515	 I won't do anything!!{n}		draft
+S:ms0005:0:19:1532	{fast}Young Man:{/fast} Don't kill me!!{n}		draft
+S:ms0005:0:19:1563	{alt}Everyone who lives here has been brainwashed by Adonis...{n}		draft
+S:ms0005:0:19:1604	Nothing said to them will get anywhere.{n}		draft
+S:ms0005:0:19:1639	Taking him down comes first.{n}		draft
+S:ms0005:0:19:1680	 left the room.{n}		draft
+S:ms0005:0:19:1703	{fast}Young Man:{/fast} I... I've done nothing, just as you told me!{n}		draft
+S:ms0005:0:19:1752	{fast}Young Man:{/fast} F-f-forgive me, please!!{n}		draft
+S:ms0005:0:19:1789	{alt}The young man is shaking all over...{n}		draft
+S:ms0005:0:19:1830	{fast}Rui:{/fast} Honestly!{n}I told you to leave him alone!{n}		draft
+S:ms0005:0:19:1880	{fast}Rui:{/fast} Let's go!!{n}		draft
+S:ms0005:0:19:1913	{fast}Sonoda:{/fast} 		draft
+S:ms0005:0:19:1927	!{n}		draft
+S:ms0005:0:19:1936	{fast}Sonoda:{/fast} Everyone here has been brainwashed by Adonis...{n}		draft
+S:ms0005:0:19:1983	Taking him down comes first.{n}		draft
+S:ms0005:0:19:2018	{fast}Sonoda:{/fast} Let's go!!{n}		draft
+S:ms0005:0:19:2042	With things as they are, nothing said to him will get anywhere.{n}		draft
+S:ms0005:0:19:2085	 left the room without a word.{n}		draft
+S:ms0005:0:24:5	{alt}There is no one here...{n}		draft
+S:ms0005:0:24:22	A pair of work gloves has been left in the room...{n}		draft
+S:ms0005:0:24:93	Gave up Hyper Work Gloves.{n}		draft
+S:ms0005:0:24:136	Obtained Hyper Work Gloves.{n}		draft
+S:ms0005:0:26:0	{alt}There is no one here...{n}		draft
+S:ms0005:0:26:27	But a GND Frag and a GND Incendiary lie on the floor.{n}		draft
+S:ms0005:0:26:119	Gave up GND Frag.{n}		draft
+S:ms0005:0:26:165	Obtained GND Frag.{n}		draft
+S:ms0005:0:26:239	Gave up GND Incendiary.{n}		draft
+S:ms0005:0:26:282	Obtained GND Incendiary.{n}		draft
+S:ms0005:0:26:323	A GND Incendiary lies on the floor.{n}		draft
+S:ms0005:0:26:373	A GND Frag lies on the floor.{n}		draft
+S:ms0005:0:31:5	{alt}There is no one here...{n}		draft
+S:ms0005:0:31:22	A pair of boots has been left lying in the room...{n}		draft
+S:ms0005:0:31:95	Gave up Safe Boots.{n}		draft
+S:ms0005:0:31:138	Obtained Safe Boots.{n}		draft
+S:ms0005:0:33:5	{alt}There is no one here...{n}		draft
+S:ms0005:0:33:22	A full-face helmet has been left in the room...{n}		draft
+S:ms0005:0:33:101	Gave up Full-Face.{n}		draft
+S:ms0005:0:33:144	Obtained Full-Face.{n}		draft
+S:ms0005:0:42:5	{alt}There is no one here...{n}		draft
+S:ms0005:0:42:22	The thing lying on the floor turns out to be a Charm Zap Alpha.{n}		draft
+S:ms0005:0:42:124	Gave up Charm Zap Alpha.{n}		draft
+S:ms0005:0:42:159	Obtained Charm Zap Alpha.{n}		draft
+S:ms0005:0:47:27	{fast}Boy:{/fast} 		draft
+S:ms0005:0:47:52	Who are you, misters?{n}Are you the new people Adonis-sama picked?{n}		draft
+S:ms0005:0:47:120	{choice}That's right!{choice}Him? As if!		draft
+S:ms0005:0:47:169	{fast}Boy:{/fast} Hmm...{n}So Adonis-sama's tastes have changed...{n}		draft
+S:ms0005:0:47:232	{fast}Boy:{/fast} Oh, just new servants.{n}		draft
+S:ms0005:0:47:275	{fast}Boy:{/fast} That gave me a start.{n}I thought Adonis-sama's tastes had changed.{n}		draft
+S:ms0005:0:47:349	{fast}Boy:{/fast} Adonis-sama likes light-colored hair...{n}And he hates everything that isn't beautiful.{n}		draft
+S:ms0005:0:47:447	{fast}Boy:{/fast} Beautiful like me, you see!{n}		draft
+S:ms0005:0:49:27	{fast}Boy:{/fast} 		draft
+S:ms0005:0:49:52	Who are you, misters?{n}Are you the new people Adonis-sama picked?{n}		draft
+S:ms0005:0:49:120	{choice}That's right!{choice}Him? As if!		draft
+S:ms0005:0:49:166	{fast}Boy:{/fast} Hmm...{n}You don't look all that pretty to me...{n}		draft
+S:ms0005:0:49:221	{fast}Boy:{/fast} Oh, just new servants.{n}		draft
+S:ms0005:0:49:264	{fast}Boy:{/fast} That gave me a start.{n}I thought Adonis-sama's tastes had changed.{n}		draft
+S:ms0005:0:49:338	{fast}Boy:{/fast} Because Adonis-sama won't let anyone near him{n}unless they're pretty...{n}		draft
+S:ms0005:0:49:413	{fast}Boy:{/fast} Well, servants are another matter.{n}		draft
+S:ms0005:0:54:5	{alt}There is no one here...{n}		draft
+S:ms0005:0:54:22	A glance to the side turns up a pair of Metal Gloves.{n}		draft
+S:ms0005:0:54:113	Gave up Metal Gloves.{n}		draft
+S:ms0005:0:54:156	Obtained Metal Gloves.{n}		draft
+S:ms0005:0:57:27	{fast}Young Man:{/fast} 		draft
+S:ms0005:0:57:43	Who are you people?!{n}Where do you think you are?!{n}		draft
+S:ms0005:0:57:105	{choice}Good question!{choice}So what?		draft
+S:ms0005:0:57:147	{fast}Young Man:{/fast} The one and only heir, chosen by Bael-sama...{n}This is the sacred residence of the great Adonis-sama!!{n}		draft
+S:ms0005:0:57:233	{fast}Young Man:{/fast} Boors like you will leave at once!!{n}		draft
+S:ms0005:0:57:300	{fast}Rui:{/fast} Okaaay! Sorryyy!!{n}		draft
+S:ms0005:0:57:347	{fast}Rui:{/fast} Come on, leave him. Let's go!{n}		draft
+S:ms0005:0:57:392	{fast}Rui:{/fast} Everyone here has been brainwashed by Adonis.{n}Nothing we say will get us anywhere!{n}		draft
+S:ms0005:0:57:480	{fast}Sonoda:{/fast} Well, well...{n}		draft
+S:ms0005:0:57:505	{fast}Sonoda:{/fast} 		draft
+S:ms0005:0:57:519	... Don't bother with people like this.{n}		draft
+S:ms0005:0:57:546	{fast}Sonoda:{/fast} Everyone here has been brainwashed by Adonis...{n}		draft
+S:ms0005:0:57:593	Taking him down comes first.{n}		draft
+S:ms0005:0:57:628	{fast}Sonoda:{/fast} A fuss would only make trouble for us. Let's go!{n}		draft
+S:ms0005:0:57:676	{alt}Everyone who lives here has been brainwashed by Adonis...{n}		draft
+S:ms0005:0:57:717	Nothing said to them will get anywhere.{n}		draft
+S:ms0005:0:57:752	Taking him down comes first.{n}		draft
+S:ms0005:0:57:785	Engaging with them would only cause a fuss, and no good would come of it.{n}		draft
+S:ms0005:0:57:832	With a vague excuse, 		draft
+S:ms0005:0:57:860	 left the room.{n}		draft
+S:ms0005:0:57:883	{fast}Young Man:{/fast} You people are still wandering around?!{n}		draft
+S:ms0005:0:57:938	{fast}Rui:{/fast} Honestly!{n}I told you to leave him alone!{n}		draft
+S:ms0005:0:57:988	{fast}Rui:{/fast} Let's go!!{n}		draft
+S:ms0005:0:57:1021	{fast}Sonoda:{/fast} No, we just lost our way...{n}		draft
+S:ms0005:0:59:27	{fast}Young Man:{/fast} 		draft
+S:ms0005:0:59:43	...Those uniforms... Are you Devil Busters?!{n}		draft
+S:ms0005:0:59:88	{choice}That's right!{choice}Nope!		draft
+S:ms0005:0:59:127	{fast}Young Man:{/fast} Thank goodness... You've come to save us!!{n}		draft
+S:ms0005:0:59:174	{fast}Young Man:{/fast} Please, defeat that Adonis!{n}		draft
+S:ms0005:0:59:219	It seems I have an unusual constitution, so I was unaffected, but...{n}		draft
+S:ms0005:0:59:262	he is using some strange drug to bewitch people!!{n}		draft
+S:ms0005:0:59:305	{fast}Young Man:{/fast} Adonis is on the lowest level!{n}He should not have gone out anywhere yet today...{n}		draft
+S:ms0005:0:59:377	{fast}Young Man:{/fast} Please... I am counting on you!!{n}		draft
+S:ms0005:0:59:419	I see...{n}		draft
+S:ms0005:0:59:438	{fast}Young Man:{/fast} Then get away from here quickly.{n}This is the lair of Adonis, a demon who answers directly to Bael!{n}		draft
+S:ms0005:0:59:520	{fast}Young Man:{/fast} If they find you, you won't get off lightly.{n}Go on, run!{n}		draft
+S:ms0005:0:60:27	{fast}Girl:{/fast} 		draft
+S:ms0005:0:60:43	Oh... And who might you be?{n}I don't believe... I've seen your faces before.{n}		draft
+S:ms0005:0:60:113	{choice}You're imagining it{choice}Really?		draft
+S:ms0005:0:60:153	{fast}Girl:{/fast} Yes... of course.{n}This place is guarded by the demons who serve Adonis-sama, after all.{n}		draft
+S:ms0005:0:60:229	{fast}Girl:{/fast} No one suspicious could ever get this far.{n}		draft
+S:ms0005:0:60:275	Um... Is there something you wanted?{n}		draft
+S:ms0005:0:61:32	{alt}In a lavishly decorated room, Adonis sits attended by beautiful boys.{n}		draft
+S:ms0005:0:61:89	{fast}Adonis:{/fast} I heard there were intruders, but I never imagined it was you.{n}		draft
+S:ms0005:0:61:162	{fast}Adonis:{/fast} Trampling my harem with your filthy feet, ruining my hour{n}of leisure... Those are grave offenses...{n}		draft
+S:ms0005:0:61:254	{fast}Adonis:{/fast} ...		draft
+S:ms0005:0:61:276	-kun.		draft
+S:ms0005:0:61:285	 What a pity that I must fight you.{n}		draft
+S:ms0005:0:61:320	{fast}Adonis:{/fast} And I believed in you...{n}		draft
+S:ms0005:0:61:365	{fast}Adonis:{/fast} Come, then! As one last mercy,{n}I shall kill you beautifully with my own hands!!{n}		draft
+S:ms0005:0:61:506	{fast}Adonis:{/fast} ...Th-this can't be!!{n}Me, beaten a second time!!!{n}		draft
+S:ms0005:0:61:570	{fast}Adonis:{/fast} ...I will repay you for this!!{n}With my own hands, I swear it, 		draft
+S:ms0005:0:61:637	!!{n}		draft
+S:ms0005:0:61:652	{alt}Adonis has vanished...{n}		draft
+S:ms0005:0:62:0	{alt}The elevator is broken...{n}		draft
+S:ms0005:0:63:0	{alt}There is no one here...{n}		draft
+S:ms0005:0:63:17	Freed from Adonis's spell, they all seem to have fled.{n}		draft
+S:ms0005:0:65:0	{alt}Rubble is piled high here. There is no way through...{n}		draft
+S:ms0005:0:66:0	{alt}The way ahead has caved in. There is no going on...{n}		draft
+S:ms0005:0:72:0	{alt}This floor is dead silent. There is no sign of people, or even of demons.{n}But from underfoot... from the floor below, an unspeakably foul air rises.{n}		draft
+S:ms0005:0:72:120	There is no telling what lies in wait ahead.{n}		draft
+S:ms0005:0:72:161	There seemed to be a handy empty room, so the party decided to rest there.{n}		draft
+S:ms0005:0:73:17	> Take a rest?{n}		draft
+S:ms0005:0:73:76	{alt}Feeling human again, the party left the little room...{n}		draft
+S:ms0005:0:75:2	> The current game will be saved.{n} Choose a file to save to.{n}		draft
+S:ms0005:0:75:233	> This will overwrite the data. Is that all right?{n}		draft
+S:ms0005:0:75:328	{alt}> Save complete{n}		draft
+S:ms0005:0:75:350	{alt}> Report: the data could not be saved{n} There is not enough free space{n}		draft

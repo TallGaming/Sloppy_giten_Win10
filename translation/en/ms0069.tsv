@@ -1,0 +1,174 @@
+id	english	fit	status
+S:ms0069:0:0:10	{alt}The body of a demi-human lay there......{n}		draft
+S:ms0069:0:1:35	{fast}Man:{/fast} 		draft
+S:ms0069:0:1:50	The castle in Shinjuku is Bael's, no doubt about it, they say......{n}		draft
+S:ms0069:0:1:93	{fast}Man:{/fast} Don't demons know what it is to perish?{n}Looking at that castle makes you see how fleeting humans are...{n}		draft
+S:ms0069:0:1:189	Yaesu is where there used to be an underground mall.{n}So if you go underground, maybe there's some safe space down there.{n}		draft
+S:ms0069:0:1:275	{fast}Man:{/fast} Well, digging it out would be hard work, I bet.{n}		draft
+S:ms0069:0:1:324	Millennium's head temple in Otemachi has guards called Guardians.{n}In rank they're below even the ordinary believers, it seems.{n}		draft
+S:ms0069:0:1:426	{fast}Man:{/fast} They aren't picked from among the believers, it seems,{n}nor do ordinary believers get demoted into them......{n}		draft
+S:ms0069:0:1:518	{fast}Man:{/fast} What on earth are they, I wonder.{n}		draft
+S:ms0069:0:1:552	This old hotel.......{n}When I came in for a bit the other day, it wasn't this run-down...{n}		draft
+S:ms0069:0:1:618	{fast}Man:{/fast} Why did it go to ruin so fast?{n}		draft
+S:ms0069:0:2:35	{alt}The bodies of demi-humans lay all around.{n}		draft
+S:ms0069:0:2:88	But the bodies showed no wounds;{n}most likely, it could be guessed, their lifespans had simply run out.{n}		draft
+S:ms0069:0:2:166	On the remains of the demi-humans lay a layer of dust, showing that{n}a good deal of time had passed since their lives ran out and they stopped.{n}		draft
+S:ms0069:0:2:278	But Alice's body was beautiful; she looked only as if asleep.{n}		draft
+S:ms0069:0:2:340	At that moment, Kazumi's body stirred faintly.{n}		draft
+S:ms0069:0:2:412	{fast}Kazumi:{/fast} ......Ugh... uhh.......{n}		draft
+S:ms0069:0:2:443	{alt}Kazumi staggered, but got to his feet.......{n}		draft
+S:ms0069:0:2:491	{fast}Sanshiro:{/fast} Hey! Are you all right!?{n}		draft
+S:ms0069:0:2:541	{choice}Are you all right!?{choice}Don't push yourself		draft
+S:ms0069:0:2:587	{fast}Kazumi:{/fast} ......I'm fine... this is nothing......{n}		draft
+S:ms0069:0:2:620	{alt}And Kazumi gazed with sorrowful eyes at Alice's body......{n}		draft
+S:ms0069:0:2:686	{fast}Kazumi:{/fast} Alice....... 		draft
+S:ms0069:0:2:708	No, first I have to patch these two up......{n}		draft
+S:ms0069:0:2:745	{alt}Kazumi began to treat the two......{n}		draft
+S:ms0069:0:2:780	{fast}Kazumi:{/fast} Can't be helped... I'll use this......{n}		draft
+S:ms0069:0:2:926	{fast}Sanshiro:{/fast} ......Ah... I......?{n}		draft
+S:ms0069:0:2:953	Kazumi-kun...? Did you patch me up?{n}		draft
+S:ms0069:0:2:992	{alt}Kazumi nodded silently.{n}		draft
+S:ms0069:0:2:1013	Then he turned his sorrowful eyes to Alice's body.{n}		draft
+S:ms0069:0:2:1058	{fast}Kazumi:{/fast} Alice, too, was a demi-human......{n}		draft
+S:ms0069:0:2:1107	{alt}Kazumi, who had been gazing sadly at Alice's body,{n}		draft
+S:ms0069:0:2:1150	slowly walked over to her side.{n}		draft
+S:ms0069:0:2:1211	{fast}Kazumi:{/fast} I'd half sensed it from the doctor's manner and the way he talked.{n}		draft
+S:ms0069:0:2:1264	{fast}Kazumi:{/fast} Saying she'd left once feelings took root in her, and the like......{n}Sometimes it just didn't sound like the way you'd talk about a human.{n}		draft
+S:ms0069:0:2:1374	{fast}Kazumi:{/fast} The doctor himself tried to hide it, and I couldn't be sure, but...{n}		draft
+S:ms0069:0:2:1433	{fast}Kazumi:{/fast} This place was a world of illusion that Alice's mind created.{n}		draft
+S:ms0069:0:2:1494	{fast}Kazumi:{/fast} The world of a poor, eternal girl who stopped, all alone......{n}		draft
+S:ms0069:0:2:1549	{fast}Kazumi:{/fast} She danced the dance of life... with everything she had.{n}It was a borrowed life, but she danced it to the end, beautifully......{n}		draft
+S:ms0069:0:2:1639	{fast}Kazumi:{/fast} I'll see her body back to Dr. Hirasawa myself.{n}		draft
+S:ms0069:0:2:1706	-kun...... thanks for everything...... I owe you.{n}If we get the chance, let's meet again.{n}		draft
+S:ms0069:0:2:1764	{alt}So saying, Kazumi lifted Alice's body in his arms{n}and quietly left the room......{n}		draft
+S:ms0069:0:2:1878	{alt}The bodies of demi-humans lay all around......{n}		draft
+S:ms0069:0:2:1928	{alt}No one seems to be using this room.......{n}		draft
+S:ms0069:0:2:1992	{fast}Rui:{/fast} This place... looks like it could serve as a base.{n}		draft
+S:ms0069:0:2:2027	Not that it helps, with 		draft
+S:ms0069:0:2:2049	 like this......{n}		draft
+S:ms0069:0:2:2068	{fast}Rui:{/fast} Well, never mind. I'll ask later!{n}		draft
+S:ms0069:0:2:2112	{fast}Rui:{/fast} Hey, why don't we make this place our base?{n}It's big, and it'd be handy in all sorts of ways.{n}		draft
+S:ms0069:0:2:2186	{choice}Sure{choice}Hmm...		draft
+S:ms0069:0:2:2223	{fast}Rui:{/fast} Then it's settled!{n}This is our base!{n}		draft
+S:ms0069:0:2:2278	{fast}Rui:{/fast} ...Oh, I see.{n}		draft
+S:ms0069:0:2:2305	{fast}Rui:{/fast} Well, it's your call, I suppose.......{n}		draft
+S:ms0069:0:2:2349	{alt}Newton seemed to think for a while, then suddenly licked 		draft
+S:ms0069:0:2:2385	's cheek.{n}		draft
+S:ms0069:0:2:2406	But 		draft
+S:ms0069:0:2:2414	 had no way to respond.{n}Newton led 		draft
+S:ms0069:0:2:2449	 out of the room......{n}		draft
+S:ms0069:0:2:2476	It was roomy enough: why not make this place a base?{n}		draft
+S:ms0069:0:2:2529	 was struck by the thought.{n}		draft
+S:ms0069:0:2:2572	{choice}Make it a base{choice}Don't		draft
+S:ms0069:0:2:2621	 decided to make this room a base.{n}		draft
+S:ms0069:0:2:2659	After much thought, 		draft
+S:ms0069:0:2:2679	 decided against making it a base after all.{n}		draft
+S:ms0069:0:2:2764	 and the others set up the personal bio-tank...{n}		draft
+S:ms0069:0:2:2799	{/alt}> What will you do?{n}		draft
+S:ms0069:0:2:2845	{choice}Preserve the parts{choice}Revive 		draft
+S:ms0069:0:2:2869	{choice}Rest{choice}Go out		draft
+S:ms0069:0:2:2932	{choice}Preserve the parts{choice}Rest{choice}Go out		draft
+S:ms0069:0:2:2997	{choice}Rest{choice}Go out		draft
+S:ms0069:0:2:3123	's revival will have to wait: some of the parts have dried up.{n}They must be regenerated at Kusaka's...{n}		draft
+S:ms0069:0:2:3203	> Take all the parts along?{n}		draft
+S:ms0069:0:2:3278	left arm... 		draft
+S:ms0069:0:2:3296	left leg... 		draft
+S:ms0069:0:2:3314	right leg... 		draft
+S:ms0069:0:2:3332	right arm... 		draft
+S:ms0069:0:2:3350	chest... 		draft
+S:ms0069:0:2:3368	abdomen...{n}		draft
+S:ms0069:0:2:3379	{alt}These parts were taken out...{n}		draft
+S:ms0069:0:2:3668	's parts are all lifted carefully out of the bio-tanks.{n}Each one pulses as if it were alive on its own.{n}		draft
+S:ms0069:0:2:3758	Laid gently on the table, the parts are brought close together...{n}		draft
+S:ms0069:0:2:3807	Soon her body gives off a soft, pale light, and the severed edges{n}of the parts knit together at a tremendous rate...{n}		draft
+S:ms0069:0:2:3907	She was once more as beautiful as she had been in the shelter.{n}		draft
+S:ms0069:0:2:3970	 slowly opened her eyes and looked at 		draft
+S:ms0069:0:2:3998	.{n}		draft
+S:ms0069:0:2:4019	's eyes found 		draft
+S:ms0069:0:2:4031	 and filled with joy.{n}		draft
+S:ms0069:0:2:4068	But only for a moment. 		draft
+S:ms0069:0:2:4090	 fainted.{n}It must be because she has no heart.{n}		draft
+S:ms0069:0:2:4130	And yet she responded as she did.{n}It can only be called a miracle.{n}		draft
+S:ms0069:0:2:4208	Rui, who had watched it all from start to finish, spoke...{n}		draft
+S:ms0069:0:2:4251	{fast}Rui:{/fast} Amazing... Even without a heart, look at her...{n}		draft
+S:ms0069:0:2:4298	{fast}Rui:{/fast} She was glad to see you... She remembered, all right.{n}Of course she did... You're the one she loves.{n}		draft
+S:ms0069:0:2:4388	{fast}Rui:{/fast} Even dead, she wouldn't want to forget that...{n}		draft
+S:ms0069:0:2:4435	{alt}Rui turned her back and walked toward the door.{n}There she stopped, turned around, and looked straight at 		draft
+S:ms0069:0:2:4518	.{n}		draft
+S:ms0069:0:2:4553	{fast}Rui:{/fast} Goodbye, 		draft
+S:ms0069:0:2:4575	. Next time, let's meet at Bael's Castle.{n}		draft
+S:ms0069:0:2:4608	{alt}With only that, Rui walked away.{n}		draft
+S:ms0069:0:2:4682	{alt}She cannot be revived yet: some of the parts are not here.{n}The parts must all be brought together in one place...{n}		draft
+S:ms0069:0:2:4768	What is more, some parts have dried up.{n}They must be regenerated at Kusaka's...{n}		draft
+S:ms0069:0:2:4832	> Take along the parts that are here?{n}		draft
+S:ms0069:0:2:4939	left arm...{n}		draft
+S:ms0069:0:2:4995	left leg...{n}		draft
+S:ms0069:0:2:5051	right leg...{n}		draft
+S:ms0069:0:2:5107	right arm...{n}		draft
+S:ms0069:0:2:5163	chest...{n}		draft
+S:ms0069:0:2:5219	abdomen...{n}		draft
+S:ms0069:0:2:5285	 thought of doing so, but was carrying no parts to store.{n}		draft
+S:ms0069:0:2:5367	 stored the parts securely in the bio-tank.{n}		draft
+S:ms0069:0:2:5432	But...{n}		draft
+S:ms0069:0:2:5473	 tried to store the parts, but the ones carried along{n}had dried up.{n}		draft
+S:ms0069:0:2:5570	left arm...{n}		draft
+S:ms0069:0:2:5606	right arm...{n}		draft
+S:ms0069:0:2:5642	left leg...{n}		draft
+S:ms0069:0:2:5678	right leg...{n}		draft
+S:ms0069:0:2:5714	chest...{n}		draft
+S:ms0069:0:2:5744	abdomen...{n}		draft
+S:ms0069:0:2:5749	These parts have dried up.{n}		draft
+S:ms0069:0:2:5788	Something must be done to regenerate them...{n}		draft
+S:ms0069:0:2:5826	{alt}A pleasant drowsiness steals in...{n}		draft
+S:ms0069:0:3:35	{fast}Man:{/fast} 		draft
+S:ms0069:0:3:50	Bael sweeping over Tokyo again....... huh!{n}Makes me think I'd have been better off born a demon!{n}		draft
+S:ms0069:0:3:120	There are lots of orphans in Yaesu, right?{n}Word is there's a demon backing them.{n}		draft
+S:ms0069:0:3:202	{fast}Man:{/fast} "Children are angels," my foot. Right?{n}		draft
+S:ms0069:0:3:248	When I came here the other day.......{n}there was a rabbit in a tuxedo walking upright, and playing-card soldiers...{n}		draft
+S:ms0069:0:3:336	{fast}Man:{/fast} I thought I'd finally gone mad.{n}I ran for it without thinking, me.{n}		draft
+S:ms0069:0:6:35	{fast}Shady Man:{/fast} 		draft
+S:ms0069:0:6:54	The Shinjuku area belongs to the demons now.{n}		draft
+S:ms0069:0:6:93	{fast}Shady Man:{/fast} ...Will it be like before, demons oppressing humans......{n}is that the kind of age we're headed for......{n}		draft
+S:ms0069:0:6:173	There were brats hanging around Yaesu, right?{n}		draft
+S:ms0069:0:6:222	{fast}Shady Man:{/fast} Lately they're living underground, I hear.{n}		draft
+S:ms0069:0:6:285	{fast}Shady Man:{/fast} Brats alone couldn't build homes underground, no way...{n}and there's a rumor there's a demon behind them.{n}Somethin' fishy about it.......{n}		draft
+S:ms0069:0:6:411	Those weird folks who were here vanished all of a sudden.{n}What on earth happened......?{n}		draft
+S:ms0069:0:6:464	Ariake isn't that far, distance-wise.......{n}but the sea's in the way, so you can't get across.{n}		draft
+S:ms0069:0:6:542	{fast}Shady Man:{/fast} If you could fly, you could get there, though.{n}		draft
+S:ms0069:0:8:35	{fast}Half-Demon:{/fast} 		draft
+S:ms0069:0:8:50	As long as we're not persecuted, anything goes.{n}Even if this world becomes Bael's!{n}		draft
+S:ms0069:0:8:116	Millennium says its savior will save everyone,{n}but I don't trust that stuff!{n}		draft
+S:ms0069:0:8:187	Who knew there'd be a good spot out of the rain here.{n}What a find.{n}		draft
+S:ms0069:0:8:243	{fast}Half-Demon:{/fast} But why did everyone leave a nice place like this alone?{n}		draft
+S:ms0069:0:10:35	{fast}Woman Warrior:{/fast} 		draft
+S:ms0069:0:10:52	They say there was a demon behind the head of Mother Venus!{n}		draft
+S:ms0069:0:10:99	{fast}Woman Warrior:{/fast} But they say it was a human who defeated that demon.{n}...Maybe that human could beat the demon in the Tocho, too......{n}		draft
+S:ms0069:0:10:185	Someone's turned up who's uniting the orphans around Yaesu.{n}		draft
+S:ms0069:0:10:250	{fast}Woman Warrior:{/fast} Bringing them together? They're just brats.{n}What's the fun in that!{n}		draft
+S:ms0069:0:10:324	The savior used to heal people by miracles{n}at Millennium's head temple, right?{n}They say that's been called off.{n}		draft
+S:ms0069:0:10:416	{fast}Woman Warrior:{/fast} Has even the savior's power run dry, I wonder?{n}		draft
+S:ms0069:0:10:472	The town of Ueno is dangerous. It's a Baal Soldiers' town.{n}		draft
+S:ms0069:0:10:525	{fast}Woman Warrior:{/fast} Unless you're a devout Baal believer, don't go there.{n}		draft
+S:ms0069:0:13:35	{fast}Half-Demon:{/fast} 		draft
+S:ms0069:0:13:50	When will demons and humans ever live together in one world?{n}		draft
+S:ms0069:0:13:103	{fast}Half-Demon:{/fast} Then we could......{n}		draft
+S:ms0069:0:13:140	The Yaesu brats were up to something:{n}they've built homes underground, it seems.{n}		draft
+S:ms0069:0:13:204	The floors above are mostly pitch-dark; no good for living.{n}...Unless you want a hideout, that is...{n}		draft
+S:ms0069:0:15:35	{fast}Man:{/fast} 		draft
+S:ms0069:0:15:50	So Bael's been revived, huh?{n}		draft
+S:ms0069:0:15:75	{fast}Man:{/fast} Well, that's the end of Tokyo.......{n}All that's left is a world where demons run riot............{n}		draft
+S:ms0069:0:15:149	{fast}Man:{/fast} Humans were never a match for them anyway...... Heh heh heh.......{n}		draft
+S:ms0069:0:15:212	Millennium collapsed...... huh.{n}Things that convenient never happen in this world, after all.......{n}		draft
+S:ms0069:0:15:283	Millennium in Otemachi.......{n}They say the believers live in style, writing poems and painting every day.{n}And after a set time, they rise to a higher rank.{n}		draft
+S:ms0069:0:15:420	{fast}Man:{/fast} Hey, you.{n}Do you think a deal that sweet just comes along that easily......?{n}		draft
+S:ms0069:0:18:35	{fast}Half-Demon:{/fast} Hey, you. Do you know about the magic box?{n}		draft
+S:ms0069:0:18:114	{fast}Half-Demon:{/fast} Oh. You knew.{n}How does that thing work, I wonder?{n}		draft
+S:ms0069:0:18:178	{fast}Half-Demon:{/fast} That's exactly why they call it a magic box, though.{n}		draft
+S:ms0069:0:18:222	{fast}Half-Demon:{/fast} You don't know? Want me to tell you?{n}		draft
+S:ms0069:0:18:301	{fast}Half-Demon:{/fast} Listen. It's usually an empty box, but at the full moon{n}there's a box with a jewel in it.{n}		draft
+S:ms0069:0:18:383	{fast}Half-Demon:{/fast} Sweet deal, right...... Ufufufufu!{n}		draft
+S:ms0069:0:18:430	{alt}As the half-demon laughed, a splendid jewel glittered at her ear......{n}		draft
+S:ms0069:0:18:478	{fast}Half-Demon:{/fast} Hmph. You're no fun at aaall!!{n}Just get out!{n}		draft
+S:ms0069:0:23:3	{alt}The Shinagawa hotel held no trace of Alice or the demi-humans now;{n}people had moved in at will, making it a small living area.......{n}		draft
+S:ms0069:0:23:121	Is someone using Alice's room too, I wonder...?{n}		draft
+S:ms0069:0:23:220	 felt a dull ache somewhere inside......{n}		draft

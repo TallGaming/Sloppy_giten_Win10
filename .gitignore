@@ -1,0 +1,29 @@
+# Everything built from your disc or the Microsoft compiler stays out of the repository:
+# build/ holds the disc's files, the Japanese text dump, the built EXE and the play folder.
+build/
+__pycache__/
+*.pyc
+
+# Never commit game files, disc images or Microsoft files
+*.exe
+*.EXE
+*.dll
+*.DLL
+*.bin
+*.BIN
+*.img
+*.iso
+*.ccd
+*.sub
+*.cue
+*.7z
+*.rar
+*.zip
+*.lzh
+*.dds
+*.mds
+*.MDS
+*.lib
+*.LIB
+tools/toolchain/*
+!tools/toolchain/install_toolchain.py

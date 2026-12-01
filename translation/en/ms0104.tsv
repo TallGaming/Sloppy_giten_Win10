@@ -1,0 +1,25 @@
+id	english	fit	status
+S:ms0104:0:0:0	Is there anything else I can do for you?{n}		draft
+S:ms0104:0:1:0	Oh, 		draft
+S:ms0104:0:1:12	-san. Welcome.{n}What can I do for you?{n}		draft
+S:ms0104:0:2:0	Better safe than sorry! It's all good stuff.{n}Take your time and look around.{n}		draft
+S:ms0104:0:3:0	It looks like you don't have anything we deal in.{n}		draft
+S:ms0104:0:4:0	Which one would you like me to buy?{n}		draft
+S:ms0104:0:5:0	...Um, it looks like you're short on money?{n}		draft
+S:ms0104:0:6:0	So this is what you're buying, correct?{n}		draft
+S:ms0104:0:7:0	You can't carry that many.{n}		draft
+S:ms0104:0:8:0	Nothing good comes of pinching pennies on things like this.{n}		draft
+S:ms0104:0:9:0	Hmm, at that price... This much, at least.{n}		draft
+S:ms0104:0:10:0	All right! It's yours.{n}		draft
+S:ms0104:0:11:0	Thank you very much.{n}Be sure to follow the directions and the dosage.{n}		draft
+S:ms0104:0:12:0	So this is what I'm taking off your hands, correct?{n}		draft
+S:ms0104:0:13:0	That's far too high.{n}...Couldn't you go a little lower?{n}		draft
+S:ms0104:0:14:0	That's a bit high.{n}...Could you come down to about this?{n}		draft
+S:ms0104:0:15:0	Very well. I'll buy it at that price.{n}		draft
+S:ms0104:0:16:0	Thank you very much.{n}		draft
+S:ms0104:0:17:0	Oh... I almost forgot.{n}		draft
+S:ms0104:0:18:0	Thank you very much.{n}Please keep shopping with us.{n}		draft
+S:ms0104:0:19:0	If you have anything else you don't need, bring it by.{n}		draft
+S:ms0104:0:20:6	-san, please don't just window-shop.{n}		draft
+S:ms0104:0:21:2	{fast}Clerk:{/fast} 		draft
+S:ms0104:0:21:18	-san, please use this if you like.{n}It's nothing much.{n}		draft

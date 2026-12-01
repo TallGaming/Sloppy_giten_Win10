@@ -1,0 +1,23 @@
+id	english	fit	status
+S:ms0105:0:0:0	Buying? Selling?{n}		draft
+S:ms0105:0:1:0	Welcome, welcome. Good medicine here.{n}		draft
+S:ms0105:0:2:0	What will you buy? Plenty of good medicine.{n}		draft
+S:ms0105:0:3:0	You have nothing that we deal in, I see.{n}		draft
+S:ms0105:0:4:0	What will you sell?{n}		draft
+S:ms0105:0:5:0	Short of money? That is a problem.{n}		draft
+S:ms0105:0:6:0	That is all you are buying, yes?{n}		draft
+S:ms0105:0:7:0	You carry much too much already.{n}		draft
+S:ms0105:0:8:0	So big a discount is impossible.{n}You want me to hang myself?{n}		draft
+S:ms0105:0:9:0	Hmmm... How about this?{n}		draft
+S:ms0105:0:10:0	Very good! Sold!{n}You drive a hard bargain, friend.{n}		draft
+S:ms0105:0:11:0	Thank you very much.{n}		draft
+S:ms0105:0:12:0	That is all you are selling, yes?{n}		draft
+S:ms0105:0:13:0	I cannot pay so much.{n}You want me to skip town in the night?{n}		draft
+S:ms0105:0:14:0	Hmmm... How about this?{n}		draft
+S:ms0105:0:15:0	Very good! It's a deal!{n}I cannot win against you, friend.{n}		draft
+S:ms0105:0:16:0	Thank you very much.{n}		draft
+S:ms0105:0:17:0	Ah, friend. Wait one moment, please.{n}		draft
+S:ms0105:0:18:0	Thank you, thank you. Still plenty of good medicine.{n}Please buy lots again.{n}		draft
+S:ms0105:0:19:0	Thank you, thank you. Please sell lots again.{n}		draft
+S:ms0105:0:20:0	Thank you, thank you. Next time, please buy something.{n}		draft
+S:ms0105:0:21:0	This is a little extra. With thanks.{n}You should take it.{n}		draft

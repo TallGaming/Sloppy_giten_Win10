@@ -1,0 +1,5 @@
+id	english	fit	status
+S:ms0041:0:0:7	Expressway Entrance{n}		draft
+S:ms0041:0:0:34	{choice}Get on the expressway{choice}Leave		draft
+S:ms0041:0:1:7	Expressway Exit{n}		draft
+S:ms0041:0:1:34	{choice}Get off the expressway{choice}Leave		draft

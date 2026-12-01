@@ -1,0 +1,29 @@
+id	english	fit	status
+S:ms6100:0:0:16	> Out of talking range.{n} Get closer to the one you want to talk to.{n}		draft
+S:ms6100:0:0:84	 tried a computer link{n}with 		draft
+S:ms6100:0:0:92	...{n}		draft
+S:ms6100:0:0:122	The link failed{n}		draft
+S:ms6100:0:0:165	{choice}Enter it{choice}Don't enter it		draft
+S:ms6100:0:0:221	> What will you do?{n}		draft
+S:ms6100:0:0:240	{choice}Retreat for now!{choice}Fight		draft
+S:ms6100:0:0:302	 tried to flee{n}.....{n}But{n}the escape failed!{n}		draft
+S:ms6100:2:0:25	{choice}Enter it{choice}Don't enter it		draft
+S:ms6100:2:0:63	{delay-on}.....{n}{delay-off}		draft
+S:ms6100:2:0:92	> What will you do?{n}		draft
+S:ms6100:2:0:111	{choice}Retreat for now!{choice}Fight		draft
+S:ms6100:2:0:175	 tried to flee{n}		draft
+S:ms6100:2:0:198	{delay-on}.....{n}{delay-off}		draft
+S:ms6100:2:0:215	But{n}the escape failed!{n}{/alt}		draft
+S:ms6100:4:0:0	Please enter your ID code.....{n}		draft
+S:ms6100:4:1:0	Please go through.{n}		draft
+S:ms6100:4:2:0	Your ID does not permit{n}entry into this area.{n}		draft
+S:ms6100:4:2:56	Leave the area immediately!!{n}		draft
+S:ms6100:4:3:0	In the event of resistance, 		draft
+S:ms6100:4:4:0	Failing verification, 		draft
+S:ms6100:4:5:0	Intruder detected! Intruder detected!!{n}		draft
+S:ms6100:4:6:0	Switching to the countermeasure program!{n}		draft
+S:ms6100:4:7:0	Countermeasure program activated!!{n}		draft
+S:ms6100:4:8:0	Starting the repulsion program!!{n}		draft
+S:ms6100:4:9:0	Warning! Warning!!{n}		draft
+S:ms6100:4:10:0	Please verify your ID.{n}Failing verification, switching to the countermeasure program.{n}		draft
+S:ms6100:4:11:0	Repeating.{n}		draft

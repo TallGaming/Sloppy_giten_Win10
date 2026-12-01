@@ -1,0 +1,100 @@
+id	english	fit	status
+S:ms0035:0:0:3	Hatsudai Shelter Entrance{n}		draft
+S:ms0035:0:1:3	Yoyogi Underground Labor Camp Entrance{n}		draft
+S:ms0035:0:2:3	Meiji Jingu Entrance{n}		draft
+S:ms0035:0:3:3	Shinjuku Underground Mall Entrance{n}		draft
+S:ms0035:0:4:3	Shinjuku Underground Mall Entrance{n}		draft
+S:ms0035:0:5:3	Shinjuku Underpass Entrance{n}		draft
+S:ms0035:0:6:3	Shinjuku Underpass Entrance{n}		draft
+S:ms0035:0:7:3	Shinjuku Underpass Entrance{n}		draft
+S:ms0035:0:8:3	Tocho Entrance{n}		draft
+S:ms0035:0:9:3	Tocho Entrance{n}		draft
+S:ms0035:0:10:3	Tocho Entrance{n}		draft
+S:ms0035:0:11:3	Tocho Entrance{n}		draft
+S:ms0035:0:12:3	Tocho Entrance{n}		draft
+S:ms0035:0:13:3	Tocho Entrance{n}		draft
+S:ms0035:0:14:3	My Citee Entrance{n}		draft
+S:ms0035:0:15:3	Keioh Lumine Entrance{n}		draft
+S:ms0035:0:16:3	Keioh Department Store Entrance{n}		draft
+S:ms0035:0:17:3	Odakyu Hulk Entrance{n}		draft
+S:ms0035:0:18:3	Yoyogi Olympic Pool Entrance{n}		draft
+S:ms0035:0:19:3	Yoyogi Olympic Pool Entrance{n}		draft
+S:ms0035:0:20:3	Harajuku Shelter Entrance{n}		draft
+S:ms0035:0:21:3	Millennium Head Temple Entrance{n}		draft
+S:ms0035:0:22:3	Shanshan City Entrance{n}		draft
+S:ms0035:0:23:3	Ichigaya Shelter Entrance{n}		draft
+S:ms0035:0:24:3	Tokyo Tower Entrance{n}		draft
+S:ms0035:0:25:3	Ochanomizu Shelter Entrance{n}		draft
+S:ms0035:0:26:3	Otemachi Underground Entrance{n}		draft
+S:ms0035:0:27:3	Otemachi Underground Entrance{n}		draft
+S:ms0035:0:28:3	Millennium Head Temple Entrance{n}		draft
+S:ms0035:0:29:3	Yaesu Underground Mall Entrance{n}		draft
+S:ms0035:0:30:3	Ginza Underground Mall Entrance{n}		draft
+S:ms0035:0:31:3	Ginza Underground Mall Entrance{n}		draft
+S:ms0035:0:32:3	Ueno Temple Entrance{n}		draft
+S:ms0035:0:33:3	Shinbashi Subway Station Entrance{n}		draft
+S:ms0035:0:34:3	Shinbashi Subway Station Entrance{n}		draft
+S:ms0035:0:35:3	Akihabara Station Building Entrance{n}		draft
+S:ms0035:0:36:3	Baal Cult Headquarters Entrance{n}		draft
+S:ms0035:0:37:3	Ameya Plaza Entrance{n}		draft
+S:ms0035:0:38:3	Ueno Subway Station Entrance{n}		draft
+S:ms0035:0:39:3	Ueno Subway Station Entrance{n}		draft
+S:ms0035:0:40:3	Ohana Yashiki Entrance{n}		draft
+S:ms0035:0:41:3	Ohana Yashiki Entrance{n}		draft
+S:ms0035:0:42:3	Asakusa Subway Building Entrance{n}		draft
+S:ms0035:0:43:3	Kasumigaseki Subway Station Entrance{n}		draft
+S:ms0035:0:44:3	Shibuya Entrance{n}		draft
+S:ms0035:0:45:3	Shinagawa Hotel Entrance{n}		draft
+S:ms0035:0:46:3	Shinagawa Hotel Entrance{n}		draft
+S:ms0035:0:47:3	Roppongi Subway Station Entrance{n}		draft
+S:ms0035:0:48:3	Roppongi Subway Station Entrance{n}		draft
+S:ms0035:0:49:3	Roppongi Subway Station Entrance{n}		draft
+S:ms0035:0:50:3	Grand Pleasure Quarter Entrance{n}		draft
+S:ms0035:0:51:3	Roppongi Entrance{n}		draft
+S:ms0035:0:52:3	Hall of Shadows Entrance{n}		draft
+S:ms0035:0:53:3	Shibuya Entrance{n}		draft
+S:ms0035:0:54:3	Baal Cult Branch Entrance{n}		draft
+S:ms0035:0:55:3	Mother Venus Head Temple Entrance{n}		draft
+S:ms0035:0:56:3	Hammer of Ishtar Head Temple Entrance{n}		draft
+S:ms0035:0:57:3	Ebisu Garden Entrance{n}		draft
+S:ms0035:0:58:3	Ebisu Garden Entrance{n}		draft
+S:ms0035:0:59:3	Ebisu Garden Entrance{n}		draft
+S:ms0035:0:60:3	Ebisu Garden Entrance{n}		draft
+S:ms0035:0:61:3	Higashi-Ikebukuro Subway Station Entrance{n}		draft
+S:ms0035:0:62:3	Higashi-Ikebukuro Subway Station Entrance{n}		draft
+S:ms0035:0:63:3	Gokokuji Subway Station Entrance{n}		draft
+S:ms0035:0:64:3	Gokokuji Subway Station Entrance{n}		draft
+S:ms0035:0:65:3	Iidabashi Subway Station Entrance{n}		draft
+S:ms0035:0:66:3	Meiji-Jingumae Subway Station Entrance{n}		draft
+S:ms0035:0:67:3	Meiji-Jingumae Subway Station Entrance{n}		draft
+S:ms0035:0:68:3	Sendagi Subway Station Entrance{n}		draft
+S:ms0035:0:69:3	Sendagi Subway Station Entrance{n}		draft
+S:ms0035:0:70:3	Minowa Subway Station Entrance{n}		draft
+S:ms0035:0:71:3	Minowa Subway Station Entrance{n}		draft
+S:ms0035:0:72:3	Minowa Subway Station Entrance{n}		draft
+S:ms0035:0:73:3	Shibaura Pier Subway Station Entrance{n}		draft
+S:ms0035:0:74:3	Akihabara Subway Station Entrance{n}		draft
+S:ms0035:0:75:3	Subway Entrance{n}		draft
+S:ms0035:0:76:3	Mejiro Fudo Entrance{n}		draft
+S:ms0035:0:77:3	Meaka Fudo Entrance{n}		draft
+S:ms0035:0:78:3	Meki Fudo Entrance{n}		draft
+S:ms0035:0:79:3	Meguro Fudo Entrance{n}		draft
+S:ms0035:0:80:3	Yasukuni Shrine Entrance{n}		draft
+S:ms0035:0:81:3	Gokokuji Temple Entrance{n}		draft
+S:ms0035:0:82:3	Yoyogi-Koen Subway Station Entrance{n}		draft
+S:ms0035:0:83:3	Yoyogi-Koen Subway Station Entrance{n}		draft
+S:ms0035:0:84:3	Yoyogi-Koen Subway Station Entrance{n}		draft
+S:ms0035:0:85:3	Yoyogi-Koen Subway Station Entrance{n}		draft
+S:ms0035:0:86:3	Toyama Shelter Entrance{n}		draft
+S:ms0035:0:87:3	Millennium General Hospital Entrance{n}		draft
+S:ms0035:0:88:3	Tsukiji Honganji Entrance{n}		draft
+S:ms0035:0:89:3	Rinkai Coliseum Entrance{n}		draft
+S:ms0035:0:90:3	Resistance Forward Base Entrance{n}		draft
+S:ms0035:0:91:3	Shinjuku Labor Camp Entrance{n}		draft
+S:ms0035:0:92:3	Shinjuku Ground Zero Entrance{n}		draft
+S:ms0035:0:93:3	Kishimojin Entrance{n}		draft
+S:ms0035:0:94:3	Ochanomizu Shelter Entrance{n}		draft
+S:ms0035:0:95:3	Kanda Underground Mall Entrance{n}		draft
+S:ms0035:0:96:3	Shanshan City Entrance{n}		draft
+S:ms0035:0:97:3	Togo Shrine Entrance{n}		draft
+S:ms0035:0:98:25	{choice}Go in{choice}Leave		draft

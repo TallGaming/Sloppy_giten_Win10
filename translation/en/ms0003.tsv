@@ -1,0 +1,160 @@
+id	english	fit	status
+S:ms0003:0:0:30	{fast}Sonoda:{/fast} Just a little farther...!{n}		draft
+S:ms0003:0:0:67	{fast}Rui:{/fast} Just a little farther...!{n}		draft
+S:ms0003:0:0:106	{alt}The outside is only a little farther...{n}		draft
+S:ms0003:0:0:270	{fast}Baal Soldier:{/fast} And where would you be going?{n}		draft
+S:ms0003:0:0:305	{fast}Baal Soldier:{/fast} Even one who has received the Initiation{n}is not permitted to go outside at will.{n}		draft
+S:ms0003:0:0:382	{fast}Baal Soldier:{/fast} Now, return to your room!{n}		draft
+S:ms0003:0:0:439	{alt}There is nothing to gain by coming here now.{n}		draft
+S:ms0003:0:0:476	The party left.{n}		draft
+S:ms0003:0:0:510	{fast}Sonoda:{/fast} This is no time to dawdle...!{n}If we don't hurry, they'll catch up with us!{n}		draft
+S:ms0003:0:0:580	{fast}Rui:{/fast} This is no time to dawdle...!{n}Hurry, or they'll be on top of us!{n}		draft
+S:ms0003:0:0:650	{fast}Rui:{/fast} Sonoda-kun said we should make for the Tocho...{n}		draft
+S:ms0003:0:0:697	{fast}Rui:{/fast} For now, we have to get that far...{n}		draft
+S:ms0003:0:0:749	{fast}Sonoda:{/fast} Hey, what are you doing?!{n}Hang around here and they'll catch up with us.{n}		draft
+S:ms0003:0:0:807	{fast}Sonoda:{/fast} Let's get to the Tocho before that happens!!{n}		draft
+S:ms0003:0:0:854	{fast}Rui:{/fast} What are you doing?! We can't hang around!{n}They're right behind us!!{n}		draft
+S:ms0003:0:0:940	{alt}There is no time to lose...{n}The pursuers are closing in.{n}		draft
+S:ms0003:0:1:14	{fast}Rui:{/fast} The exit is just ahead!!{n}		draft
+S:ms0003:0:1:53	{fast}Sonoda:{/fast} The exit's just ahead!!{n}		draft
+S:ms0003:0:1:92	{alt}The air stirs a little differently. The exit must be near...{n}		draft
+S:ms0003:0:2:63	{fast}Baal Soldier:{/fast} You...?!{n}		draft
+S:ms0003:0:2:94	{fast}Baal Soldier:{/fast} Runaways! For runaways there is only death!!{n}		draft
+S:ms0003:0:2:223	{alt}Baal Soldiers' bodies lie sprawled on the floor...{n}		draft
+S:ms0003:0:2:317	{fast}Baal Soldier:{/fast} Hm? Who are you?{n}		draft
+S:ms0003:0:2:354	...One who has received the Initiation, eh...{n}		draft
+S:ms0003:0:2:391	{fast}Baal Soldier:{/fast} This place is under our authority.{n}Outsiders will keep their noses out of it!{n}		draft
+S:ms0003:0:2:525	{alt}The march ended in the torture chamber, where Baal Soldiers held Sonoda.{n}		draft
+S:ms0003:0:2:587	Whip marks were cut cruelly into Sonoda's skin,{n}and told how harsh the flogging had been...{n}		draft
+S:ms0003:0:2:665	{fast}Sonoda:{/fast} A few cuts like these...{n}are a hundred times better... than giving in to Bael...!{n}		draft
+S:ms0003:0:2:724	{fast}Baal Soldier:{/fast} Why, you! Still running your mouth?!{n}		draft
+S:ms0003:0:2:789	{alt}More lashes rained down on Sonoda.{n}		draft
+S:ms0003:0:2:844	{choice}Stop it!{choice}Stay silent		draft
+S:ms0003:0:2:888	 watched in silence as Sonoda was whipped.{n}		draft
+S:ms0003:0:2:929	{fast}Baal Soldier:{/fast} Hmph... The next one is here anyway.{n}I'll let you off with this much for today.{n}		draft
+S:ms0003:0:2:1012	 cried out without thinking.{n}		draft
+S:ms0003:0:2:1033	{fast}Baal Soldier:{/fast} ...So this is what they call friendship... Worthless.{n}		draft
+S:ms0003:0:2:1082	Fine. For this brat's sake, I'll let you off.{n}		draft
+S:ms0003:0:2:1127	{fast}Baal Soldier:{/fast} Take him away!!{n}		draft
+S:ms0003:0:2:1162	{alt}Sonoda was led away by the Baal Soldiers...{n}		draft
+S:ms0003:0:2:1207	{fast}Baal Soldier:{/fast} You'll look just like him soon enough...{n}		draft
+S:ms0003:0:2:1302	 was strung up against the wall and whipped...{n}		draft
+S:ms0003:0:2:1333	Lash after lash cut its mark into the skin...{n}		draft
+S:ms0003:0:2:1410	{fast}Baal Soldier:{/fast} Behave yourself and none of this would happen...{n}		draft
+S:ms0003:0:2:1461	You fool!!{n}		draft
+S:ms0003:0:2:1482	{fast}Baal Soldier:{/fast} Take him away!!{n}		draft
+S:ms0003:0:2:1538	Whip marks crisscrossed Sonoda's skin, painful to look at.{n}		draft
+S:ms0003:0:2:1591	{fast}Sonoda:{/fast} 		draft
+S:ms0003:0:2:1605	... I...		draft
+S:ms0003:0:2:1617	 will never give in...{n}		draft
+S:ms0003:0:2:1642	{fast}Sonoda:{/fast} Don't look at me like that. I'm... fine...{n}		draft
+S:ms0003:0:2:1683	{fast}Baal Soldier:{/fast} Quit your yapping!!{n}		draft
+S:ms0003:0:2:1730	{alt}The Baal Soldier kicked Sonoda in the stomach!{n}		draft
+S:ms0003:0:2:1763	{fast}Sonoda:{/fast} Guh...!{n}		draft
+S:ms0003:0:2:1788	{alt}Sonoda was led away by the Baal Soldiers...{n}		draft
+S:ms0003:0:2:1843	It would be no exaggeration to say that whip marks covered Sonoda's skin.{n}It was a terrible sight.{n}		draft
+S:ms0003:0:2:1908	{fast}Sonoda:{/fast} I... won't... lose...{n}		draft
+S:ms0003:0:2:1943	{fast}Baal Soldier:{/fast} Stubborn wretch!!{n}		draft
+S:ms0003:0:2:1982	{alt}The Baal Soldier brought the whip down across Sonoda's back!!{n}		draft
+S:ms0003:0:2:2021	{fast}Sonoda:{/fast} ...!!! ...{n}		draft
+S:ms0003:0:2:2050	{alt}Sonoda seems to have passed out...{n}		draft
+S:ms0003:0:2:2079	{fast}Baal Soldier:{/fast} Take him away.{n}		draft
+S:ms0003:0:2:2124	{fast}Baal Soldier:{/fast} You're next...{n}		draft
+S:ms0003:0:3:41	{fast}Baal Soldier:{/fast} So you're the runaways!! Prepare yourselves!!{n}		draft
+S:ms0003:0:3:154	{alt}Baal Soldiers' bodies lie sprawled on the floor...{n}		draft
+S:ms0003:0:3:226	{fast}Baal Soldier:{/fast} This is the armory.{n}We Baal Soldiers are issued our weapons here.{n}		draft
+S:ms0003:0:3:294	{fast}Baal Soldier:{/fast} You are not yet cleared for issue, so you get no weapons.{n}Wait a while longer.{n}		draft
+S:ms0003:0:4:63	{fast}Baal Soldier:{/fast} Death to anyone who tries to escape.{n}That is the law here, even for one who has received the Initiation!{n}Now die!!{n}		draft
+S:ms0003:0:4:256	{alt}Baal Soldiers' bodies lie sprawled on the floor...{n}		draft
+S:ms0003:0:4:350	{fast}Baal Soldier:{/fast} I hear you got the Initiation because you worked so hard.{n}		draft
+S:ms0003:0:4:423	{fast}Baal Soldier:{/fast} Nobody rises that fast. Three days, man. Three days!{n}		draft
+S:ms0003:0:5:63	{fast}Baal Soldier:{/fast} You! You've made it this far already...!{n}		draft
+S:ms0003:0:5:106	{fast}Baal Soldier:{/fast} Tch! We stop them here, whatever it takes!{n}		draft
+S:ms0003:0:5:239	{alt}Baal Soldiers' bodies lie sprawled on the floor...{n}		draft
+S:ms0003:0:5:333	{fast}Baal Soldier:{/fast} Hm? What do you want?{n}This place is no concern of yours.{n}		draft
+S:ms0003:0:5:401	{fast}Baal Soldier:{/fast} You will leave!{n}		draft
+S:ms0003:0:6:27	{fast}Sonoda:{/fast} Looks like we've left them a good way behind...{n}Just a little farther...{n}		draft
+S:ms0003:0:6:84	{fast}Sonoda:{/fast} Looks like we've left them a good way behind.{n}		draft
+S:ms0003:0:6:132	{fast}Rui:{/fast} Yes. The surface isn't far now. Let's get out of here, fast!{n}		draft
+S:ms0003:0:6:191	{fast}Sonoda:{/fast} Yeah. You're right.{n}		draft
+S:ms0003:0:6:224	{fast}Sonoda:{/fast} Let's get out of this hole, and fast!{n}		draft
+S:ms0003:0:6:272	{fast}Rui:{/fast} Looks like we've		draft
+S:ms0003:0:6:295	 shaken them off, more or less.{n}		draft
+S:ms0003:0:6:320	{fast}Rui:{/fast} Let's keep ahead of them and get out of this place, fast!{n}		draft
+S:ms0003:0:6:376	 managed to shake them off...{n}		draft
+S:ms0003:0:6:403	{fast}Rui:{/fast} The sooner we're out of a place like this, the better!{n}		draft
+S:ms0003:0:6:456	{alt}The pursuers seem to have fallen well behind.{n}		draft
+S:ms0003:0:6:495	All that remains is to escape.{n}		draft
+S:ms0003:0:6:583	{fast}Sonoda:{/fast} Going back now would be like asking them to catch us...{n}		draft
+S:ms0003:0:6:640	{fast}Sonoda:{/fast} We have to get out, no matter what...!{n}		draft
+S:ms0003:0:6:680	{fast}Sonoda:{/fast} 		draft
+S:ms0003:0:6:694	. Go back now and{n}we might as well ask them to catch us.{n}		draft
+S:ms0003:0:6:757	{fast}Rui:{/fast} The surface isn't far now. Let's hurry!{n}		draft
+S:ms0003:0:6:804	{alt}The surface isn't far now. Let's hurry.{n}		draft
+S:ms0003:0:6:852	{fast}Rui:{/fast} Going back now would be like asking them to catch us.{n}Don't be stupid. Let's just get out of here.{n}		draft
+S:ms0003:0:6:951	{fast}Rui:{/fast} Going back now would be the height of stupidity.{n}We need to get out of here, and fast.{n}		draft
+S:ms0003:0:6:1031	{alt}Going back now would mean walking into the pursuers' arms.{n}		draft
+S:ms0003:0:6:1080	That would be too stupid a choice to make.{n}		draft
+S:ms0003:0:6:1109	 decided to head for the exit.{n}		draft
+S:ms0003:0:7:63	{fast}Baal Soldier:{/fast} Hey, you lot, it isn't mealtime yet...{n}		draft
+S:ms0003:0:7:106	{fast}Baal Soldier:{/fast} !! They're runaways!!{n}		draft
+S:ms0003:0:7:227	{alt}Baal Soldiers' bodies lie sprawled on the floor...{n}		draft
+S:ms0003:0:7:299	{fast}Baal Soldier:{/fast} We eat thanks to Bael-sama.{n}That's the one thing the slaves and we have in common.{n}		draft
+S:ms0003:0:7:387	{alt}The mess hall was full of laborers.{n}All stood in a single line beside the tables, waiting for their rations.{n}		draft
+S:ms0003:0:7:480	Before long, Baal Soldiers appeared, carrying containers of food.{n}		draft
+S:ms0003:0:7:537	{fast}Baal Soldier:{/fast} Whom do you have to thank for this meal?{n}		draft
+S:ms0003:0:7:604	{fast}Laborers:{/fast} We thank Bael-sama!!{n}		draft
+S:ms0003:0:7:641	{fast}Baal Soldier:{/fast} Then praise Bael-sama! Hail him!!{n}		draft
+S:ms0003:0:7:694	{fast}Laborers:{/fast} Hail Bael-sama!!!{n}		draft
+S:ms0003:0:7:729	{fast}Baal Soldier:{/fast} You there! Say it too!!{n}		draft
+S:ms0003:0:7:774	{alt}At that moment, the scene before 		draft
+S:ms0003:0:7:788	's eyes warped.{n}A piercing ringing in the ears, and blinding light engulfed everything...!!!{n}		draft
+S:ms0003:0:7:1132	:{/fast} 		draft
+S:ms0003:0:7:1140	{delay-on}...n't... give... up...{n}		draft
+S:ms0003:0:7:1183	:{/fast} ...		draft
+S:ms0003:0:7:1197	...-ku... n...{n}		draft
+S:ms0003:0:7:1289	{fast}Baal Soldier:{/fast} What are you spacing out for?!{n}		draft
+S:ms0003:0:7:1332	{alt}The Baal Soldier's shove brought 		draft
+S:ms0003:0:7:1364	 back to reality.{n}		draft
+S:ms0003:0:7:1383	What had that been just now...?{n}		draft
+S:ms0003:0:7:1412	{fast}Baal Soldier:{/fast} Now, you praise Bael-sama too!!{n}		draft
+S:ms0003:0:7:1463	{/alt}> What will you do?{n}		draft
+S:ms0003:0:7:1490	{choice}Hail Bael{choice}Refuse		draft
+S:ms0003:0:7:1527	{alt}Today again, the laborers stood in line, waiting for their meal.{n}		draft
+S:ms0003:0:7:1574	And just as yesterday, the Baal Soldiers appeared.{n}		draft
+S:ms0003:0:7:1617	{fast}Baal Soldier:{/fast} Praise Bael-sama! Hail him!!{n}		draft
+S:ms0003:0:7:1669	{fast}Baal Soldier:{/fast} Good! Now for the food. Line up in order!!{n}		draft
+S:ms0003:0:7:1736	A short way off, Sonoda could be seen flatly refusing to hail Bael{n}and being led away by the Baal Soldiers...{n}		draft
+S:ms0003:0:7:1818	 received a small portion of food.{n}		draft
+S:ms0003:0:7:1851	The meal was plain, and tasted somehow stale.{n}Even so, it was welcome to a tired body,{n}and by the last bite it had brought a little peace.{n}		draft
+S:ms0003:0:7:1997	{fast}Baal Soldier:{/fast} Mealtime is over!!{n}		draft
+S:ms0003:0:7:2030	All but the cleanup detail, assemble at the mess hall entrance!!{n}		draft
+S:ms0003:0:7:2077	{alt}The laborers gathered at the mess hall entrance. Watched by Baal Soldiers{n}just as when they came, they went back to their cells in a single group.{n}		draft
+S:ms0003:0:7:2205	Today too, Sonoda refused to hail Bael, and Baal Soldiers led him away...{n}		draft
+S:ms0003:0:7:2264	 received a small portion of food.{n}		draft
+S:ms0003:0:7:2297	Perhaps because of the exhausting labor, the food tasted good{n}and brought some small satisfaction.{n}		draft
+S:ms0003:0:7:2392	Today too, Sonoda refused to hail Bael, and Baal Soldiers led him away...{n}		draft
+S:ms0003:0:7:2458	{fast}Baal Soldier:{/fast} You! How dare you not praise Bael-sama!{n}		draft
+S:ms0003:0:7:2511	{fast}Baal Soldier:{/fast} New here, are you? Every meal you get in this place{n}comes by the mercy of Bael-sama...{n}		draft
+S:ms0003:0:7:2594	{fast}Baal Soldier:{/fast} Those who show Bael-sama no gratitude get no food!{n}		draft
+S:ms0003:0:7:2665	{fast}Sonoda:{/fast} Who'd ever praise the likes of Bael?!{n}		draft
+S:ms0003:0:7:2706	{alt}Sonoda was refusing to praise Bael.{n}		draft
+S:ms0003:0:7:2743	{fast}Baal Soldier:{/fast} Fifty lashes!! Take him to the torture chamber!!{n}		draft
+S:ms0003:0:7:2806	{alt}Sonoda was led away by the Baal Soldiers...{n}		draft
+S:ms0003:0:7:2845	{fast}Baal Soldier:{/fast} ...You had better think hard about where you stand.{n}		draft
+S:ms0003:0:7:2900	If you don't want to end up like him, praise Bael-sama!!{n}		draft
+S:ms0003:0:7:2957	{choice}Hail Bael{choice}Flatly refuse		draft
+S:ms0003:0:7:3020	{fast}Baal Soldier:{/fast} Hmph. A stubborn one... Haul him off!!{n}		draft
+S:ms0003:0:7:3083	 was dragged off to the torture chamber by the Baal Soldiers.{n}		draft
+S:ms0003:0:7:3163	{fast}Baal Soldier:{/fast} You again! Stubborn wretch...!{n}		draft
+S:ms0003:0:7:3212	{fast}Baal Soldier:{/fast} Dig your heels in here and all you'll do is starve...{n}What a fool...{n}		draft
+S:ms0003:0:7:3290	{fast}Baal Soldier:{/fast} I'll give you a chance.{n}Praise Bael-sama now and I'll spare you the whip.{n}Otherwise, it's the lash...{n}		draft
+S:ms0003:0:7:3411	{choice}Hail Bael{choice}Flatly refuse		draft
+S:ms0003:0:7:3447	{fast}Baal Soldier:{/fast} Fine. Starve if you like. It's nothing to us.{n}Take him to the torture chamber!{n}		draft
+S:ms0003:0:8:46	{fast}Voice:{/fast} There they are! This way!{n}		draft
+S:ms0003:0:8:172	{fast}Rui:{/fast} That one's friends will be here any moment!{n}Let's run, quick!!{n}		draft
+S:ms0003:0:8:236	{fast}Sonoda:{/fast} That one's buddies are coming! We have to run, now...!{n}		draft
+S:ms0003:0:8:293	{alt}That Baal Soldier's comrades may come running.{n}		draft
+S:ms0003:0:8:346	The wise thing now is to run.{n}		draft
+S:ms0003:0:9:46	{fast}Baal Soldier:{/fast} Enough of your foolishness!{n}I'll finish you right here!{n}		draft
+S:ms0003:0:10:0	{alt}There is no one here...{n}		draft

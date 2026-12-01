@@ -1,0 +1,25 @@
+id	english	fit	status
+S:ms00d2:0:0:0	NPC font{n}		draft
+S:ms00d2:0:0:19	Enter a font number (ffff to exit)		draft
+S:ms00d2:0:0:98	=		draft
+S:ms00d2:0:0:104	(FC		draft
+S:ms00d2:0:0:113	){n}Enter a palette number		draft
+S:ms00d2:0:0:147	=		draft
+S:ms00d2:0:0:153	{n}Enter a CGEN number		draft
+S:ms00d2:0:0:185	=		draft
+S:ms00d2:0:9:98	0		draft
+S:ms00d2:0:9:101	1		draft
+S:ms00d2:0:9:104	2		draft
+S:ms00d2:0:9:107	3		draft
+S:ms00d2:0:9:110	4		draft
+S:ms00d2:0:9:113	5		draft
+S:ms00d2:0:9:116	6		draft
+S:ms00d2:0:9:119	7		draft
+S:ms00d2:0:9:122	8		draft
+S:ms00d2:0:9:125	9		draft
+S:ms00d2:0:9:128	a		draft
+S:ms00d2:0:9:131	b		draft
+S:ms00d2:0:9:134	c		draft
+S:ms00d2:0:9:137	d		draft
+S:ms00d2:0:9:140	e		draft
+S:ms00d2:0:9:143	f		draft

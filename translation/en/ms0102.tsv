@@ -1,0 +1,23 @@
+id	english	fit	status
+S:ms0102:0:0:0	Is there anything else I can do for you?{n}		draft
+S:ms0102:0:1:0	Welcome. What can I do for you?{n}		draft
+S:ms0102:0:2:0	Is there anything you need?{n}		draft
+S:ms0102:0:3:0	You don't seem to have anything we deal in.{n}		draft
+S:ms0102:0:4:0	Which one shall I buy?{n}		draft
+S:ms0102:0:5:0	...Um, it looks like you're short on money?{n}		draft
+S:ms0102:0:6:0	Is this correct?{n}		draft
+S:ms0102:0:7:0	You can't carry that many.{n}		draft
+S:ms0102:0:8:0	I really can't go that low.{n}		draft
+S:ms0102:0:9:0	I can't really do that price... This much, at least.{n}		draft
+S:ms0102:0:10:0	All right! It's yours.{n}		draft
+S:ms0102:0:11:0	Thank you very much.{n}		draft
+S:ms0102:0:12:0	So this is what I'm taking off your hands, correct?{n}		draft
+S:ms0102:0:13:0	That's far too high.{n}...Couldn't you go a little lower?{n}		draft
+S:ms0102:0:14:0	That's a bit high.{n}...Could you come down to about this?{n}		draft
+S:ms0102:0:15:0	Very well. I'll buy it at that price.{n}		draft
+S:ms0102:0:16:0	Thank you very much.{n}		draft
+S:ms0102:0:17:0	Oh, excuse me!{n}		draft
+S:ms0102:0:18:0	Thank you very much.{n}Please follow the directions and the dosage.{n}		draft
+S:ms0102:0:19:0	If you have anything you don't need, please visit us again.{n}		draft
+S:ms0102:0:20:0	Thank you very much.{n}Please come again any time.{n}		draft
+S:ms0102:0:21:0	This isn't much, but...{n}...here you go.{n}		draft

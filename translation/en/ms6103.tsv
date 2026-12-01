@@ -1,0 +1,33 @@
+id	english	fit	status
+S:ms6103:0:0:54	 began to talk		draft
+S:ms6103:0:0:70	{delay-on}.....{n}{delay-off}		draft
+S:ms6103:0:0:218	{choice}Come on, please{choice}Fine, forget it		draft
+S:ms6103:0:0:351	{choice}For my lover{choice}World peace{choice}World conquest		draft
+S:ms6103:0:0:566	{choice}Yes, you're right{choice}What did you say?!		draft
+S:ms6103:0:0:645	{choice}Understood{choice}Don't be absurd!		draft
+S:ms6103:0:1:67	{choice}Item{choice}MAG{choice}Macca{choice}Your life{choice}Go away		draft
+S:ms6103:0:1:378	 is offering something{n}> Will you take it?{n}		draft
+S:ms6103:0:1:599	{choice}Bring it on{choice}No, thank you		draft
+S:ms6103:0:1:673	{choice}That's right{choice}What did you say?!		draft
+S:ms6103:4:0:18	Spoken like a hypocrite! 		draft
+S:ms6103:4:0:32	How very convenient for you!{n}		draft
+S:ms6103:4:1:18	Filthy hypocrite! 		draft
+S:ms6103:4:1:36	I will beat that attitude out of you!!{n}		draft
+S:ms6103:4:2:18	To a lackey of God, 		draft
+S:ms6103:4:2:34	I have nothing to say!{n}		draft
+S:ms6103:4:3:18	Lackey of God! 		draft
+S:ms6103:4:3:28	I have no business with the likes of you!{n}		draft
+S:ms6103:4:4:18	This one belongs to the accursed God...{n}		draft
+S:ms6103:4:4:51	Bothering with a fool like this{n}would sully our name!{n}		draft
+S:ms6103:4:5:18	Go to your God!{n}		draft
+S:ms6103:4:5:39	Die!!{n}		draft
+S:ms6103:4:6:18	Filthy, foolish servant of God!{n}		draft
+S:ms6103:4:6:47	Blood! Offer me your blood!!{n}		draft
+S:ms6103:4:7:0	Defeat me if you can!{n}		draft
+S:ms6103:4:8:0	To think you do not fear me{n}		draft
+S:ms6103:8:0:46	{choice}Saving my lover{choice}Defeating you{choice}All sorts of things{choice}Hmm...		draft
+S:ms6103:8:0:299	{choice}Say what you like{choice}What?{choice}Attack		draft
+S:ms6103:8:0:431	{choice}None of your business!{choice}Ignore it{choice}Attack		draft
+S:ms6103:8:0:552	{choice}Ignore it{choice}I didn't mean...		draft
+S:ms6103:8:0:734	{choice}Gladly{choice}I'm fine as I am		draft
+S:ms6103:8:0:1075	{choice}Yes{choice}That's not so...		draft

@@ -1,0 +1,157 @@
+id	english	fit	status
+S:ms003e:0:1:25	{fast}Master of the Cathedral:{/fast} ... This is the Cathedral of Shadows.{n}Here we study the forbidden arts.{n}		draft
+S:ms003e:0:1:91	{fast}Master of the Cathedral:{/fast} If you are a demon tamer who seeks new power...{n}we stand ready to lend you our aid.{n}		draft
+S:ms003e:0:1:181	{fast}Master of the Cathedral:{/fast} Offer up your servants, and by our secret art{n}we shall fuse them and have them reborn{n}as a new demon. What say you?{n}		draft
+S:ms003e:0:1:304	{fast}Master of the Cathedral:{/fast} What?		draft
+S:ms003e:0:1:324	 A polite name for test subjects, you say?{n}		draft
+S:ms003e:0:1:363	{fast}Master of the Cathedral:{/fast} ... Heh heh, how sharp of you. Just so.{n}Our technique cannot yet be called perfect.{n}We have need of more data from practice.{n}		draft
+S:ms003e:0:1:478	{fast}Master of the Cathedral:{/fast} Our one aim is to pursue the secret art.{n}So we take no money from you.{n}You are no customer, you see, but a collaborator.{n}		draft
+S:ms003e:0:1:599	{fast}Master of the Cathedral:{/fast} ... We gain our data from practice.{n}You gain a mightier servant... perhaps.{n}Not so bad a bargain, is it?{n}		draft
+S:ms003e:0:1:708	{fast}Master of the Cathedral:{/fast} Well, we have collaborators aplenty besides you.{n}If you are unwilling, we shall not press you.{n}... Now, what will it be?{n}		draft
+S:ms003e:0:1:812	{fast}Master of the Cathedral:{/fast} Have you other business?{n}		draft
+S:ms003e:0:1:846	{fast}Master of the Cathedral:{/fast} 		draft
+S:ms003e:0:1:864	... The Cathedral of Shadows. 		draft
+S:ms003e:0:1:880	State your business.{n}		draft
+S:ms003e:0:1:915	{choice}Two-demon fusion{choice}Triple fusion{choice}Heal demons{choice}Remove cursed gear{choice}Check status{choice}Leave		draft
+S:ms003e:0:2:29	{fast}Master of the Cathedral:{/fast} Why, you have no allies to fuse.{n}... Very well. I shall at least explain.{n}		draft
+S:ms003e:0:2:140	{fast}Master of the Cathedral:{/fast} Why, you have no allies to fuse.{n}		draft
+S:ms003e:0:2:201	{fast}Master of the Cathedral:{/fast} Two-demon fusion is just what it says: the art{n}of fusing two demons into one wholly different demon...{n}		draft
+S:ms003e:0:2:289	{fast}Master of the Cathedral:{/fast} You will choose two from among your allies.{n}As you do, a table of combinations is shown, drawn from{n}the laws of fusion we have found. Let it guide your choice.{n}		draft
+S:ms003e:0:2:420	{fast}Master of the Cathedral:{/fast} With two chosen, the expected result is shown.{n}At times the demon expected is of a higher level than you.{n}Then, for our safety and yours, we do not fuse.{n}		draft
+S:ms003e:0:2:577	{fast}Master of the Cathedral:{/fast} "It got out of hand" will not do for an excuse.{n}		draft
+S:ms003e:0:2:628	{fast}Master of the Cathedral:{/fast} Nor, likewise, can we fuse when the demon expected{n}is already one of your allies.{n}		draft
+S:ms003e:0:2:710	{fast}Master of the Cathedral:{/fast} ... And that is two-demon fusion, more or less.{n}Is that clear?{n}		draft
+S:ms003e:0:2:796	{choice}Once more{choice}That's clear		draft
+S:ms003e:0:2:912	{fast}Master of the Cathedral:{/fast} Choose the allies to be fused.{n}First, the first one...{n}		draft
+S:ms003e:0:2:1057	{fast}Master of the Cathedral:{/fast} No.{n}To use one in so poor a state for fusion...{n}Choose again.{n}		draft
+S:ms003e:0:2:1242	{fast}Master of the Cathedral:{/fast} Now choose the second.{n}		draft
+S:ms003e:0:2:1312	{fast}Master of the Cathedral:{/fast} No.{n}To use one in so poor a state for fusion...{n}Choose again.{n}		draft
+S:ms003e:0:2:1501	{fast}Master of the Cathedral:{/fast} It seems those cannot be fused.{n}		draft
+S:ms003e:0:2:1569	{fast}Master of the Cathedral:{/fast} 		draft
+S:ms003e:0:2:1593	Your level, it seems, is too low.{n}		draft
+S:ms003e:0:2:1631	You already have that ally, it seems.{n}		draft
+S:ms003e:0:2:1657	Will this do?{n}		draft
+S:ms003e:0:3:29	{fast}Master of the Cathedral:{/fast} Why, you have no allies to fuse.{n}... Very well. I shall at least explain.{n}		draft
+S:ms003e:0:3:140	{fast}Master of the Cathedral:{/fast} Why, you have no allies to fuse.{n}		draft
+S:ms003e:0:3:201	{fast}Master of the Cathedral:{/fast} Triple fusion builds on two-demon fusion: three{n}demons are fused to descend anew as one other demon.{n}It is a most advanced art.{n}		draft
+S:ms003e:0:3:309	{fast}Master of the Cathedral:{/fast} You will, of course, choose three of your allies.{n}As you do, a table of combinations is shown, drawn from{n}the laws of fusion we have found. You would do well to use it.{n}		draft
+S:ms003e:0:3:438	{fast}Master of the Cathedral:{/fast} With three chosen, the expected result is shown.{n}At times the demon expected is of a higher level than you.{n}Then we do not fuse. It is for our safety and yours.{n}		draft
+S:ms003e:0:3:599	{fast}Master of the Cathedral:{/fast} "It got out of hand" will not do for an excuse.{n}		draft
+S:ms003e:0:3:652	{fast}Master of the Cathedral:{/fast} Nor, likewise, can we fuse when the demon expected{n}is already one of your allies.{n}		draft
+S:ms003e:0:3:734	{fast}Master of the Cathedral:{/fast} ... And that is triple fusion.{n}Is that clear?{n}		draft
+S:ms003e:0:3:810	{choice}Once more{choice}That's clear		draft
+S:ms003e:0:3:926	{fast}Master of the Cathedral:{/fast} Choose the allies to be fused.{n}First, the first one...{n}		draft
+S:ms003e:0:3:1071	{fast}Master of the Cathedral:{/fast} No.{n}To use one in so poor a state for fusion...{n}Choose again.{n}		draft
+S:ms003e:0:3:1259	{fast}Master of the Cathedral:{/fast} Choose the second.{n}		draft
+S:ms003e:0:3:1325	{fast}Master of the Cathedral:{/fast} No.{n}To use one in so poor a state for fusion...{n}Choose again.{n}		draft
+S:ms003e:0:3:1510	{fast}Master of the Cathedral:{/fast} Now choose the third.{n}		draft
+S:ms003e:0:3:1584	{fast}Master of the Cathedral:{/fast} No.{n}To use one in so poor a state for fusion...{n}Choose again.{n}		draft
+S:ms003e:0:3:1769	{fast}Master of the Cathedral:{/fast} It seems those cannot be fused.{n}		draft
+S:ms003e:0:3:1837	{fast}Master of the Cathedral:{/fast} 		draft
+S:ms003e:0:3:1861	Your level, it seems, is too low.{n}		draft
+S:ms003e:0:3:1899	You already have that ally, it seems.{n}		draft
+S:ms003e:0:3:1925	Will this do?{n}		draft
+S:ms003e:0:4:15	{fast}Master of the Cathedral:{/fast} Why, you have no allies.{n}		draft
+S:ms003e:0:4:101	Allies		draft
+S:ms003e:0:5:4	{alt}... I am 		draft
+S:ms003e:0:5:18	 		draft
+S:ms003e:0:5:25	.{n}Pleased to meet you.{n}		draft
+S:ms003e:0:6:25	{fast}Master of the Cathedral:{/fast} Come again, should you change your mind.{n}		draft
+S:ms003e:0:6:70	{fast}Master of the Cathedral:{/fast} Come again, should you desire new power.{n}		draft
+S:ms003e:0:7:87	{fast}Master of the Cathedral:{/fast} You seem to have no demon in need of healing...{n}... Very well. I shall at least explain.{n}		draft
+S:ms003e:0:7:194	{fast}Master of the Cathedral:{/fast} You seem to have no demon in need of healing.{n}		draft
+S:ms003e:0:7:249	{fast}Master of the Cathedral:{/fast} Besides the rite of fusion, this house also heals{n}wounded demons. One in too poor a state{n}could not endure the rite, after all.{n}		draft
+S:ms003e:0:7:369	{fast}Master of the Cathedral:{/fast} This, however, cannot be done for nothing.{n}You shall pay what the healing costs.{n}The data to be had from healing demons is worth little.{n}		draft
+S:ms003e:0:7:502	{fast}Master of the Cathedral:{/fast} One thing more. We do not heal humans.{n}To us it would be an act wholly without meaning.{n}For safety's sake too, a place of healing for humans is wiser.{n}		draft
+S:ms003e:0:7:623	... Hm, that is about all.{n}Is the explanation clear?{n}		draft
+S:ms003e:0:7:677	{choice}Once more{choice}That's clear		draft
+S:ms003e:0:8:51	{fast}Master of the Cathedral:{/fast} You seem to have no demon in need of healing.{n}		draft
+S:ms003e:0:8:109	{fast}Master of the Cathedral:{/fast} Then choose the demon to be healed.{n}		draft
+S:ms003e:0:8:151	{fast}Master of the Cathedral:{/fast} Choose the demon to be healed.{n}		draft
+S:ms003e:0:8:234	{fast}Master of the Cathedral:{/fast} Did you not hear me? Choose a demon.{n}		draft
+S:ms003e:0:8:444	{fast}Master of the Cathedral:{/fast} Hm, you would stop?{n}		draft
+S:ms003e:0:10:40	Member           Treatment fee		draft
+S:ms003e:0:10:120	          		draft
+S:ms003e:0:10:194	*		draft
+S:ms003e:0:10:251	Sum		draft
+S:ms003e:0:12:62	Begin healing		draft
+S:ms003e:0:12:90	Select all		draft
+S:ms003e:0:12:118	Deselect all		draft
+S:ms003e:0:12:150	Finish		draft
+S:ms003e:0:17:2	{fast}Master of the Cathedral:{/fast} Hm. Then I begin.{n}		draft
+S:ms003e:0:17:238	{fast}Master of the Cathedral:{/fast} That should do.{n}		draft
+S:ms003e:0:26:149	Name's 		draft
+S:ms003e:0:26:168	 		draft
+S:ms003e:0:26:175	, seems like.{n}Good to meet ya.{n}		draft
+S:ms003e:0:26:214	I'm the 		draft
+S:ms003e:0:26:227	 called 		draft
+S:ms003e:0:26:235	, pon!{n}Pleezed 2 meetcha!{n}		draft
+S:ms003e:0:26:279	Humans call me 		draft
+S:ms003e:0:26:299	 		draft
+S:ms003e:0:26:306	, it seems.{n}Well, let's get along...{n}Heh heh heh!!{n}		draft
+S:ms003e:0:26:365	I am the 		draft
+S:ms003e:0:26:378	 called 		draft
+S:ms003e:0:26:387	, so I am.{n}Be good to me, eh?{n}		draft
+S:ms003e:0:26:416	I am 		draft
+S:ms003e:0:26:427	 		draft
+S:ms003e:0:26:434	.{n}From now on. Well met!{n}		draft
+S:ms003e:0:26:468	I'm the 		draft
+S:ms003e:0:26:479	 called 		draft
+S:ms003e:0:26:487	!{n}Nice to meet you, 'kay?{n}		draft
+S:ms003e:0:26:524	I am 		draft
+S:ms003e:0:26:535	 		draft
+S:ms003e:0:26:542	.{n}I do hope we get along.{n}		draft
+S:ms003e:0:26:581	Know that I am 		draft
+S:ms003e:0:26:596	 		draft
+S:ms003e:0:26:603	.{n}I trust you will treat me well.{n}		draft
+S:ms003e:0:26:644	I am 		draft
+S:ms003e:0:26:655	 		draft
+S:ms003e:0:26:662	.{n}I shall take care not to be a burden.{n}I look forward to serving with you.{n}		draft
+S:ms003e:0:26:736	... My name is 		draft
+S:ms003e:0:26:753	 		draft
+S:ms003e:0:26:760	.{n}I am counting on you.{n}		draft
+S:ms003e:0:26:799	I am 		draft
+S:ms003e:0:26:810	 		draft
+S:ms003e:0:26:817	.{n}I look forward to working with you.{n}		draft
+S:ms003e:0:26:856	... M-me... 		draft
+S:ms003e:0:26:876	...{n} 		draft
+S:ms003e:0:26:890	... dat's me.{n}Me... and you... pals.{n}		draft
+S:ms003e:0:26:935	... I'm... 		draft
+S:ms003e:0:26:949	 		draft
+S:ms003e:0:26:956	...{n}Nice to meet you...{n}		draft
+S:ms003e:0:26:997	Beep... 		draft
+S:ms003e:0:26:1009	 registered as master.{n}Beep... I am 		draft
+S:ms003e:0:26:1055	 		draft
+S:ms003e:0:26:1062	.{n}I look forward to serving you.{n}		draft
+S:ms003e:0:26:1113	............{n}(I am 		draft
+S:ms003e:0:26:1136	 		draft
+S:ms003e:0:26:1143	.{n} Pleased to meet you!){n}		draft
+S:ms003e:0:26:1180	... I'm... 		draft
+S:ms003e:0:26:1196	 		draft
+S:ms003e:0:26:1203	...{n}Counting on you...{n}		draft
+S:ms003e:0:26:1240	...I am 		draft
+S:ms003e:0:26:1250	.{n}... Now, a 		draft
+S:ms003e:0:26:1266	... I am.{n}Good to... be wi... th you.{n}		draft
+S:ms003e:0:26:1307	...I am... 		draft
+S:ms003e:0:26:1319	.{n}A 		draft
+S:ms003e:0:26:1329	, so I'm told...{n}Can't be helped, but... nice to meet you...{n}		draft
+S:ms003e:0:26:1368	... I am 		draft
+S:ms003e:0:26:1380	 		draft
+S:ms003e:0:26:1387	.{n}Pleased to meet you.{n}		draft
+S:ms003e:0:27:110	{fast}Master of the Cathedral:{/fast} None of you seems bound by a cursed article...{n}... Very well. I shall at least explain.{n}		draft
+S:ms003e:0:27:223	{fast}Master of the Cathedral:{/fast} None of you seems bound by a cursed article.{n}		draft
+S:ms003e:0:27:284	{fast}Master of the Cathedral:{/fast} ... By our secret art we shall set you free{n}of the bonds of the cursed articles.{n}		draft
+S:ms003e:0:27:366	{fast}Master of the Cathedral:{/fast} But it cannot be done for nothing.{n}You shall pay what the removal costs.{n}The data we seek is not to be had from such work.{n}		draft
+S:ms003e:0:27:487	{fast}Master of the Cathedral:{/fast} And mark this: what we do does not lift a curse.{n}The curse upon the item itself is not wiped away.{n}Put it on, and you will be bound once more.{n}		draft
+S:ms003e:0:27:626	... Hm, that is about all.{n}Is the explanation clear?{n}		draft
+S:ms003e:0:27:680	{choice}Once more{choice}That's clear		draft
+S:ms003e:0:27:760	{fast}Master of the Cathedral:{/fast} ... You are carrying too many items.{n}You had best come back another time.{n}		draft
+S:ms003e:0:30:11	{fast}Master of the Cathedral:{/fast} No one else seems bound by a cursed article.{n}		draft
+S:ms003e:0:30:73	{fast}Master of the Cathedral:{/fast} Who would be freed?{n}		draft
+S:ms003e:0:30:171	{fast}Master of the Cathedral:{/fast} What? You would stop?{n}Well, do as you please.{n}		draft
+S:ms003e:0:31:40	Member		draft
+S:ms003e:0:32:149	{fast}Master of the Cathedral:{/fast} Choose the article to remove.{n}		draft
+S:ms003e:0:34:40	Item               Removal fee		draft
+S:ms003e:0:35:211	{fast}Master of the Cathedral:{/fast} Something is amiss.{n}The number obtained is 		draft
+S:ms003e:0:35:260	.{n}You had best check it.{n}		draft
+S:ms003e:0:35:304	{fast}Master of the Cathedral:{/fast} It has been removed.{n}		draft

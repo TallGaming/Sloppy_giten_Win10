@@ -1,0 +1,160 @@
+id	english	fit	status
+S:ms0051:0:0:49	{fast}Patient:{/fast} Is it true that demons are getting into the shelter?{n}		draft
+S:ms0051:0:0:108	{choice}Mumble{choice}Say it's true{choice}Deny it		draft
+S:ms0051:0:0:158	{fast}Patient:{/fast} 		draft
+S:ms0051:0:0:182	{delay-on} So it's true after all!{n}		draft
+S:ms0051:0:0:216	{fast}Patient:{/fast} 		draft
+S:ms0051:0:0:240	{delay-on} Spare me the transparent comfort!!{n}		draft
+S:ms0051:0:0:284	{fast}Patient:{/fast} Dammit! I don't want to die yet!!{n}		draft
+S:ms0051:0:0:333	{fast}Patient:{/fast} What are the Devil Busters for!{n}		draft
+S:ms0051:0:0:364	Hurry!		draft
+S:ms0051:0:0:374	 Hurry up and do something!!{n}		draft
+S:ms0051:0:0:404	Thanks to advances in cybernetic and gene therapy, even a grave illness{n}often means just a day or two in the hospital.{n}		draft
+S:ms0051:0:0:506	{fast}Patient:{/fast} But for illnesses from a viral infection,{n}there is still no cure-all besides a vaccine.{n}		draft
+S:ms0051:0:0:583	{fast}Patient:{/fast} Life support has come a long way, though. So you get people who{n}spend their whole lives in a hospital bed and die at a fantastic old age.{n}		draft
+S:ms0051:0:1:79	{fast}Girl:{/fast} I'm scared... Mommy!!{n}		draft
+S:ms0051:0:1:116	{fast}Mother:{/fast} It's all right. This shelter could never fall to demons.{n}Isn't that so, dear...?!{n}		draft
+S:ms0051:0:1:192	{fast}Father:{/fast} O-of... 		draft
+S:ms0051:0:1:210	of course it is.{n}This shelter came through the Great Cataclysm and has been kept up{n}ever since. Nothing could possibly happen to it.{n}		draft
+S:ms0051:0:1:295	{fast}Father:{/fast} And look, a Devil Buster has come to us. We're safe now.{n}Stay calm and do as Papa and Mama, the doctors and the Devil Busters say.{n}		draft
+S:ms0051:0:1:403	{fast}Girl:{/fast} But...{n}		draft
+S:ms0051:0:1:457	{fast}Patient:{/fast} Who are you? Don't just walk into my room.{n}I'll call the doctor!{n}		draft
+S:ms0051:0:1:585	{fast}Doctor:{/fast} And who are you?{n}If you want an examination, apply at the reception desk.{n}		draft
+S:ms0051:0:1:672	{fast}Nurse:{/fast} Can I help you?{n}		draft
+S:ms0051:0:1:705	For a prescription, go to the pharmacy counter.{n}For an examination, please ask at the reception desk.{n}		draft
+S:ms0051:0:1:812	{fast}Woman:{/fast} I'm cleaning in here.{n}		draft
+S:ms0051:0:1:843	Go on, you're in the way. Out, out!{n}		draft
+S:ms0051:0:2:101	{fast}Girl:{/fast} No... what's happening...? Sob... sob...{n}		draft
+S:ms0051:0:2:154	{fast}Young Man:{/fast} What on earth is going on?!{n}Demons attacking out of nowhere... Please, do something!!{n}		draft
+S:ms0051:0:2:263	{fast}Patient:{/fast} My stomach's been acting up, so I came to have it checked.{n}But now as ever, tests take forever, don't they?{n}It's enough to make you sick.{n}		draft
+S:ms0051:0:2:446	{fast}Doctor:{/fast} Hm? And who are you?{n}If you are visiting someone, I think you have the wrong room.{n}		draft
+S:ms0051:0:2:533	{fast}Nurse:{/fast} Can I help you?{n}		draft
+S:ms0051:0:2:589	{fast}Woman:{/fast} Cleaning ought to be done by machine, you say? Listen to you.{n}		draft
+S:ms0051:0:2:648	What I clean isn't floors and beds like in the old days.{n}		draft
+S:ms0051:0:2:699	I'll have you know I specialize in precision machinery.{n}		draft
+S:ms0051:0:3:101	{fast}Nurse:{/fast} Everyone, please stay calm!{n}The Devil Busters are doing their utmost right now to find the cause.{n}		draft
+S:ms0051:0:3:189	{fast}Nurse:{/fast} Besides, this medical facility has protective shielding{n}of the same level as the control computer room.{n}		draft
+S:ms0051:0:3:275	{fast}Nurse:{/fast} You are safe here!		draft
+S:ms0051:0:3:303	 Everyone, please stay calm...!!{n}		draft
+S:ms0051:0:3:371	{fast}Patient:{/fast} Mister, are you a Devil Buster?{n}		draft
+S:ms0051:0:3:404	Sooo cool!!{n}		draft
+S:ms0051:0:3:479	{fast}Doctor:{/fast} And who are you? If you have no business here, kindly leave.{n}		draft
+S:ms0051:0:3:555	{fast}Nurse:{/fast} Oh my, are you a Devil Buster?{n}So young, too. How impressive.{n}		draft
+S:ms0051:0:3:636	{fast}Woman:{/fast} They said the ECG was acting up, so I opened it, and what a sight.{n}		draft
+S:ms0051:0:3:695	I don't know where they got in, but cockroaches... you know.{n}		draft
+S:ms0051:0:3:742	Honestly, how do those things manage to hang on so stubbornly?{n}		draft
+S:ms0051:0:4:60	{fast}Doctor:{/fast} 		draft
+S:ms0051:0:4:80	I can't get in touch with Harajuku... what a nuisance.{n}I wanted to ask them about a patient's case...{n}		draft
+S:ms0051:0:4:161	I'm so busy I could lose my mind.{n}		draft
+S:ms0051:0:4:188	I should never have become a doctor. If only I'd gone to the Lab.{n}		draft
+S:ms0051:0:4:266	{fast}Nurse:{/fast} Really, Doctor.{n}Keeping a woman waiting like this... you do know how to tease.{n}		draft
+S:ms0051:0:4:344	{fast}Nurse:{/fast} The other day, Doctor... you were really something.{n}		draft
+S:ms0051:0:4:397	{fast}Nurse:{/fast} With a patient right next door... I'd never had it so wild.{n}		draft
+S:ms0051:0:4:462	{fast}Nurse:{/fast} What's the matter, Doctor?{n}		draft
+S:ms0051:0:4:509	{alt}Talking on without a pause, the nurse came up close to 		draft
+S:ms0051:0:4:541	.{n}An arm around the shoulders, and her lips pressed hard in... Lucky.{n}		draft
+S:ms0051:0:4:638	{fast}Nurse:{/fast} Mm... mmm... you seem younger somehow today, Doctor... ah...{n}		draft
+S:ms0051:0:4:712	Hm?{n}		draft
+S:ms0051:0:4:723	{alt}Perhaps seeing her mistake, the nurse leapt back with startling speed.{n}		draft
+S:ms0051:0:4:808	{fast}Nurse:{/fast} Eeeeeek!!!! Wh-who are you?!{n}		draft
+S:ms0051:0:4:865	{fast}Nurse:{/fast} Oh no, I forgot to put my contacts iiin!{n}		draft
+S:ms0051:0:4:918	{alt}The deep, special kiss of the playful nurse{n}tasted just a little of disinfectant.{n}		draft
+S:ms0051:0:4:1035	{fast}Woman:{/fast} I'm cleaning in here right now.{n}If you want the doctor, try asking at the reception desk.{n}		draft
+S:ms0051:0:5:131	{fast}Doctor:{/fast} Please let us know at once, as soon as you learn the details!{n}We are counting on you!!{n}		draft
+S:ms0051:0:5:245	{fast}Doctor:{/fast} Now where did I put the disk with the chart data?{n}		draft
+S:ms0051:0:5:308	{fast}Doctor:{/fast} Where is it, here? Where is it, there? Where IS it??{n}		draft
+S:ms0051:0:5:395	{fast}Doctor:{/fast} !!!!!!!{n}		draft
+S:ms0051:0:5:426	Why won't it turn uuup!!! Pant, pant, pant...{n}		draft
+S:ms0051:0:5:471	{alt}... Being a doctor looks like hard work, too...{n}		draft
+S:ms0051:0:5:535	{fast}Nurse:{/fast} Welcooome!... 		draft
+S:ms0051:0:5:575	No, that's not it.{n}		draft
+S:ms0051:0:5:586	Oh dear, it seems I still can't shake my waitress habits.{n}When a door opens, I just shout it out.{n}		draft
+S:ms0051:0:5:691	{fast}Woman:{/fast} I'm cleaning in here right now!{n}		draft
+S:ms0051:0:6:135	{fast}Doctor:{/fast} We have taken in those who fled here for now, but at this rate{n}it will hamper us if we have wounded to treat.{n}		draft
+S:ms0051:0:6:243	{fast}Nurse:{/fast} It is hard on the inpatients, too...{n}Could the refuge not be moved to some other area?{n}		draft
+S:ms0051:0:6:341	{fast}Doctor:{/fast} We will help in every way we can. Please look into this at once.{n}		draft
+S:ms0051:0:6:408	{fast}Nurse:{/fast} We beg of you.{n}		draft
+S:ms0051:0:6:477	{fast}Doctor:{/fast} Yes?{n}		draft
+S:ms0051:0:6:500	If you have no business here, kindly do not come wandering in.{n}		draft
+S:ms0051:0:6:566	{fast}Nurse:{/fast} Let me say this up front: 		draft
+S:ms0051:0:6:600	I don't give out my phone number.{n}And on my measurements, no comment.{n}		draft
+S:ms0051:0:6:658	You'd be surprised how many people ask.{n}		draft
+S:ms0051:0:6:718	{fast}Woman:{/fast} If you're visiting someone, haven't you got the wrong room?{n}		draft
+S:ms0051:0:6:771	I'm cleaning in here right now.{n}		draft
+S:ms0051:0:6:844	:{/fast} Thank you, 		draft
+S:ms0051:0:6:858	-kun.{n}I do feel unwell after all... as if I might be sick.{n}		draft
+S:ms0051:0:6:926	 said, her face deathly pale.{n}... And no wonder.{n}		draft
+S:ms0051:0:6:972	{/alt}> What will you do?{n}		draft
+S:ms0051:0:6:999	{choice}Are you okay?{choice}Can I do anything?{choice}Well, I'll be going		draft
+S:ms0051:0:6:1067	:{/fast} I'm all right, I can manage by myself...{n}But I'd like to loosen my clothes a little... I'm sorry, but...{n}		draft
+S:ms0051:0:6:1151	 said, flushing a little and looking away,{n}and then turned her back.{n}		draft
+S:ms0051:0:6:1260	{choice}Oh, sorry...{choice}Well, I'll be going		draft
+S:ms0051:0:6:1317	 is about to take her clothes off.{n}Staying here any longer would only be a bother.{n}		draft
+S:ms0051:0:6:1379	 decided to leave the room.{n}		draft
+S:ms0051:0:6:1410	{choice}Call me if you need anything{choice}Leave without a word		draft
+S:ms0051:0:6:1472	:{/fast} ... Okay.{n}		draft
+S:ms0051:0:6:1499	:{/fast} 		draft
+S:ms0051:0:6:1509	-kun, thank you.{n}		draft
+S:ms0051:0:6:1565	:{/fast} Eek!{n}That's awful, 		draft
+S:ms0051:0:6:1594	-kun. Don't come in...{n}		draft
+S:ms0051:0:6:1625	{alt}On the bed lay 		draft
+S:ms0051:0:6:1647	's tank top, neatly folded.{n}		draft
+S:ms0051:0:6:1698	..Which meant that if she took off her jacket now, she would be topless.{n}		draft
+S:ms0051:0:6:1763	:{/fast} Honestly... I can't move unless you go out.{n}		draft
+S:ms0051:0:6:1812	{alt}Stay any longer and she would only resent it.{n}Best leave the rest to imagination for now, 		draft
+S:ms0051:0:6:1859	 stepped out of the sickroom.{n}		draft
+S:ms0051:0:6:1964	{alt}Inside the sickroom, 		draft
+S:ms0051:0:6:1988	 was treating Emi.{n}		draft
+S:ms0051:0:6:2013	{fast}Hayasaka:{/fast} We're back with the food.{n}		draft
+S:ms0051:0:6:2044	{fast}Emi:{/fast} Good work!{n}		draft
+S:ms0051:0:6:2079	:{/fast} Welcome back!{n}		draft
+S:ms0051:0:6:2102	{fast}Nishino:{/fast} The door is locked, so we are safe for the moment.{n}Once the treatment is done, let us all eat.{n}		draft
+S:ms0051:0:6:2186	{fast}Emi:{/fast} Understood!{n}		draft
+S:ms0051:0:6:2219	:{/fast} There, all done! Emi-san, we're finished.{n}		draft
+S:ms0051:0:6:2262	{fast}Emi:{/fast} 		draft
+S:ms0051:0:6:2276	-chan, you've got good hands.{n}That didn't hurt one bit.{n}		draft
+S:ms0051:0:6:2322	{fast}Hayasaka:{/fast} Emi's treatment hurts more than it needs to, that's why!{n}		draft
+S:ms0051:0:6:2365	{fast}Emi:{/fast} You're the one who can't take pain!{n}		draft
+S:ms0051:0:6:2402	{fast}Nishino:{/fast} Come now, enough noise. Get things ready.{n}		draft
+S:ms0051:0:6:2544	{alt}All of them ate a plain meal from the food brought back.{n}		draft
+S:ms0051:0:6:2591	Everyone took pains to be cheerful, and the mood in the room did ease.{n}		draft
+S:ms0051:0:6:2652	That it was false, everyone knew without a word being said.{n}They simply pretended not to notice, and guarded their moment of peace.{n}		draft
+S:ms0051:0:6:2888	{fast}Nishino:{/fast} Now that we have eaten, I want to work out our next operation.{n}		draft
+S:ms0051:0:6:2945	Agreed?{n}		draft
+S:ms0051:0:6:2962	{fast}Everyone:{/fast} Yes, sir!!{n}		draft
+S:ms0051:0:6:2987	{fast}Nishino:{/fast} First, what we cannot pass over is checking for survivors below.{n}There may well be people who escaped as we did and are hiding somewhere,{n}cut off from any means of contact.{n}		draft
+S:ms0051:0:6:3134	{fast}Nishino:{/fast} There is, moreover, an armory on B8F.{n}Clearing B8F is well worth the effort.{n}		draft
+S:ms0051:0:6:3222	{fast}Emi:{/fast} But the floors below are overrun with zombies.{n}		draft
+S:ms0051:0:6:3265	What do we do?{n}		draft
+S:ms0051:0:6:3284	{fast}Nishino:{/fast} For that, I have a plan.{n}		draft
+S:ms0051:0:6:3323	{fast}Nishino:{/fast} We wipe out the zombies floor by floor, completely,{n}and clear the floors one after another.{n}		draft
+S:ms0051:0:6:3400	{fast}Nishino:{/fast} First, on each floor we go down to, we weld shut every way in.{n}		draft
+S:ms0051:0:6:3471	{fast}Nishino:{/fast} Then, with all coming and going stopped, we set about the zombies.{n}		draft
+S:ms0051:0:6:3538	{fast}Nishino:{/fast} When every zombie is down we check for survivors. Any we find,{n}we protect, and first take to the medical facility for a blood test.{n}		draft
+S:ms0051:0:6:3656	:{/fast} Why a blood test?{n}		draft
+S:ms0051:0:6:3685	{fast}Emi:{/fast} In the blood of anyone a zombie has infected by a bite or a scratch,{n}there's a virus called ZMV.{n}		draft
+S:ms0051:0:6:3791	{fast}Emi:{/fast} If that virus is found, the person dies within hours,{n}and after death turns into a zombie...{n}		draft
+S:ms0051:0:6:3881	{fast}Emi:{/fast} There is a serum for treating it, but some people{n}don't recover even when it's given.{n}		draft
+S:ms0051:0:6:3964	:{/fast} I see...{n}		draft
+S:ms0051:0:6:3987	{fast}Nishino:{/fast} That is right.{n}Anyone found with ZMV is given serum and isolated in this ward for a time.{n}		draft
+S:ms0051:0:6:4071	{fast}Nishino:{/fast} Those who recover go to the Farm. Those who do not...{n}		draft
+S:ms0051:0:6:4126	{fast}Hayasaka:{/fast} ... have to be killed...{n}		draft
+S:ms0051:0:6:4155	{fast}Nishino:{/fast} Regrettably, yes.{n}Only once they have turned, of course.{n}		draft
+S:ms0051:0:6:4215	{fast}Hayasaka:{/fast} So we seal the ways in and wipe out each floor's zombies on{n}that floor, and the floors come clear one at a time.{n}		draft
+S:ms0051:0:6:4325	{fast}Nishino:{/fast} Exactly.{n}		draft
+S:ms0051:0:6:4350	{fast}Hayasaka:{/fast} Understood.{n}		draft
+S:ms0051:0:6:4377	{fast}Nishino:{/fast} Then we must get hold of the supplies we need.{n}The retinal IDs have been changed, so first a door must be broken down.{n}		draft
+S:ms0051:0:6:4467	{fast}Emi:{/fast} Oh, that won't be a problem.{n}		draft
+S:ms0051:0:6:4494	A stairwell door I can handle with the gear I have on me now.{n}		draft
+S:ms0051:0:6:4549	The truth is, I picked some up when I went for the welding gear.{n}		draft
+S:ms0051:0:6:4602	{fast}Nishino:{/fast} Then our operation is to go down by the stairs.{n}		draft
+S:ms0051:0:6:4661	No objections?{n}		draft
+S:ms0051:0:6:4682	{fast}Everyone:{/fast} None, sir!!{n}		draft
+S:ms0051:0:7:43	{fast}Nurse:{/fast} I am sorry, but this room is being kept free for emergencies...{n}		draft
+S:ms0051:0:7:102	Oh, you are with the Devil Busters.{n}		draft
+S:ms0051:0:7:131	{fast}Nurse:{/fast} What on earth has happened outside?{n}We cannot get through to Administration either...{n}		draft
+S:ms0051:0:7:203	And from the elite residential area, with all its complainers,{n}not one report of damage has come in.{n}		draft
+S:ms0051:0:7:272	{fast}Nurse:{/fast} I have a bad feeling about this...{n}		draft
+S:ms0051:0:7:355	{fast}Doctor:{/fast} And who are you?{n}If you want to be examined, go to the reception desk.{n}		draft
+S:ms0051:0:7:438	{fast}Nurse:{/fast} For an examination, please ask at the reception deeesk.{n}		draft
+S:ms0051:0:7:508	{fast}Woman:{/fast} Phew... finished at last!{n}Right, out of the way, excuse me. I've got my next job waiting.{n}		draft

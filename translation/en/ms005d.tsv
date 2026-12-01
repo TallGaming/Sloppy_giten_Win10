@@ -1,0 +1,509 @@
+id	english	fit	status
+S:ms005d:0:0:0	{alt}There is no one here...{n}		draft
+S:ms005d:0:1:0	{fast}Mysterious Man:{/fast} Bael, the big boss, is beaten,{n}and the Tocho, his stronghold, is ours again!{n}		draft
+S:ms005d:0:1:59	{fast}Mysterious Man:{/fast} Whoo-hoo!! Now that's what I call a win!!{n}		draft
+S:ms005d:0:1:110	{fast}Mysterious Man:{/fast} After all this, we've as good as taken Shinjuku{n}back from the demons!!{n}		draft
+S:ms005d:0:2:0	{fast}Man:{/fast} Now that their boss Bael is beaten,{n}the demons that are left are nothing to fear!{n}		draft
+S:ms005d:0:2:75	{fast}Man:{/fast} At last, by our own strength,{n}we humans will be free of demon rule!!{n}		draft
+S:ms005d:0:3:0	{fast}Man:{/fast} They say there's a new forced labor camp in Yoyogi,{n}but there's nothing to worry about.{n}		draft
+S:ms005d:0:3:77	{fast}Man:{/fast} With our strength, freeing it will be child's play!!{n}		draft
+S:ms005d:0:3:136	{fast}Man:{/fast} Ha ha ha!!!{n}		draft
+S:ms005d:0:6:0	{fast}Half-Demon:{/fast} You of Pentagramma freed the Shinjuku Labor Camp and saved us.{n}I'm truly grateful.{n}		draft
+S:ms005d:0:6:82	{fast}Half-Demon:{/fast} That place was truly a hell...{n}		draft
+S:ms005d:0:6:133	{fast}Half-Demon:{/fast} But I'm not free of the nightmare yet.{n}		draft
+S:ms005d:0:6:178	{fast}Half-Demon:{/fast} When I lie down in bed, I remember.{n}Those days when the demons and Bael's soldiers made a plaything of me...{n}		draft
+S:ms005d:0:7:0	{fast}Young Man:{/fast} When it comes down to it, demons are just pesky wild animals!{n}		draft
+S:ms005d:0:7:65	{fast}Young Man:{/fast} Once you learn the knack of hunting them, it's a cinch!!{n}		draft
+S:ms005d:0:8:0	{fast}Woman:{/fast} The siege gave us trouble, but we managed to take the Tocho.{n}From now on, it's bound to go well too!{n}		draft
+S:ms005d:0:8:94	{fast}Woman:{/fast} The age of demons lording it over the surface is over!{n}		draft
+S:ms005d:0:11:0	{fast}Man:{/fast} Nothing beats the mood for raising a toast.{n}		draft
+S:ms005d:0:11:57	{fast}Man:{/fast} The bigger the victory, the better the drink tastes...{n}Ahh, can't beat it!!{n}		draft
+S:ms005d:0:12:0	{fast}Man:{/fast} However they struggle, demons are only demons.{n}		draft
+S:ms005d:0:12:45	{fast}Man:{/fast} When it comes down to it, they were never a match for humans!{n}		draft
+S:ms005d:0:14:0	{fast}Half-Demon:{/fast} I'm still afraid...{n}		draft
+S:ms005d:0:14:37	{fast}Half-Demon:{/fast} Beating Bael was a big thing, I know, but there's no saying{n}a second or third Bael won't appear, is there?{n}		draft
+S:ms005d:0:14:133	{fast}Half-Demon:{/fast} And demons are prouder than you'd think.{n}If they take revenge... oh, how frightening!!{n}		draft
+S:ms005d:0:15:0	{fast}Half-Demon:{/fast} I don't really get the hard stuff, but,{n}		draft
+S:ms005d:0:15:47	with Bael beaten, it's like there's nothing left to be scared of?{n}		draft
+S:ms005d:0:15:92	{fast}Half-Demon:{/fast} Freedom is lovely, isn't it! Hee hee hee!{n}		draft
+S:ms005d:0:16:5	{fast}Man:{/fast} Stay in there and keep quiet!{n}		draft
+S:ms005d:0:16:54	{fast}Sonoda:{/fast} ...What is all this...{n}We nearly died getting out of Yoyogi, and this is what we get.{n}		draft
+S:ms005d:0:16:134	{fast}Sonoda:{/fast} We can't just sit here!{n}If we stay quiet like this, they'll execute us tomorrow!{n}		draft
+S:ms005d:0:16:208	{fast}Sonoda:{/fast} We have to get out somehow...!{n}		draft
+S:ms005d:0:16:250	With Sonoda's help, work began on prying the door open.{n}		draft
+S:ms005d:0:16:288	Sonoda tried every way to pry the door open...{n}		draft
+S:ms005d:0:16:330	But the door, locked from the outside, would not budge.{n}		draft
+S:ms005d:0:16:377	{fast}Sonoda:{/fast} No good...{n}Is there anywhere else we could get out...{n}		draft
+S:ms005d:0:16:427	{alt}A search for some other way out turned up nothing.{n}		draft
+S:ms005d:0:16:491	{fast}Sonoda:{/fast} So that's it... we're out of options...{n}		draft
+S:ms005d:0:16:522	{fast}Sonoda:{/fast} Fine, whatever happens, happens!{n}Let them execute me or whatever they like!{n}		draft
+S:ms005d:0:16:587	{alt}After a desperate escape from the Yoyogi Labor Camp, this is the welcome{n}on coming back...{n}		draft
+S:ms005d:0:16:667	What on earth has happened to the Resistance...{n}		draft
+S:ms005d:0:16:700	Sit tight, and tomorrow morning brings execution for a false charge...{n}		draft
+S:ms005d:0:16:761	That, at least, must be avoided at all costs.{n}		draft
+S:ms005d:0:16:796	{/alt}> What will you do?{n}		draft
+S:ms005d:0:16:817	{choice}Pry the door open{choice}Make a racket{choice}Look for a way out		draft
+S:ms005d:0:16:891	 put everything into prying the door open.{n}		draft
+S:ms005d:0:16:933	But the door, locked from the outside, would not budge.{n}		draft
+S:ms005d:0:16:994	{choice}Make a racket{choice}Look for a way out		draft
+S:ms005d:0:16:1048	 shouted and made a racket!!{n}		draft
+S:ms005d:0:16:1072	But there is no response from outside the door.{n}		draft
+S:ms005d:0:16:1122	 searched every corner of the room for a way out.{n}		draft
+S:ms005d:0:16:1170	But there is nothing of the kind.{n}		draft
+S:ms005d:0:16:1201	The only way out of this room, it seems, is the way in...{n}		draft
+S:ms005d:0:16:1248	{alt}Just then the door opened softly, and someone slipped in.{n}		draft
+S:ms005d:0:16:1400	{fast}Nekomusume:{/fast} I've come to help...{n}Don't make a sound...{n}		draft
+S:ms005d:0:16:1460	{alt}Nekomusume began to speak in a hushed voice...{n}		draft
+S:ms005d:0:16:1495	{fast}Nekomusume:{/fast} Ever since that demon attack, Watanabe seems a changed man...{n}		draft
+S:ms005d:0:16:1564	{fast}Mysterious Man:{/fast} Being taken by surprise by the demons...{n}		draft
+S:ms005d:0:16:1601	maybe that came as a shock to the Leader, but...{n}		draft
+S:ms005d:0:16:1660	{fast}Young Man:{/fast} We've got no wish to turn on the Leader completely.{n}		draft
+S:ms005d:0:16:1707	But we can't just leave you people to it.{n}		draft
+S:ms005d:0:16:1742	{fast}Mysterious Man:{/fast} How could the ones who beat Bael be the demons' lackeys?!{n}		draft
+S:ms005d:0:16:1801	{fast}Mysterious Man:{/fast} Here, drink this.{n}I made it myself. I may not look it, but I know my stuff.{n}		draft
+S:ms005d:0:16:1883	{fast}Young Man:{/fast} It looks awful, but it's a powerful healing medicine.{n}Go on, drink up.{n}		draft
+S:ms005d:0:16:1967	{fast}Mysterious Man:{/fast} Even if you were dead, it'll revive you{n}as long as not much time has passed!{n}		draft
+S:ms005d:0:16:2060	{fast}Young Man:{/fast} There's a jeep standing by outside.{n}Get away in that.{n}		draft
+S:ms005d:0:16:2130	{fast}Nekomusume:{/fast} If you two run off alone,{n}who knows what they'll do to this girl.{n}		draft
+S:ms005d:0:16:2201	{fast}Nekomusume:{/fast} Take her with you!{n}		draft
+S:ms005d:0:16:2240	{fast}Rui:{/fast} Thanks, Nekomusume-san!{n}		draft
+S:ms005d:0:16:2277	{fast}Mysterious Man:{/fast} Now, hurry! I've kept people away from around here.{n}Go while you can!{n}		draft
+S:ms005d:0:16:2353	{fast}Sonoda:{/fast} ...Thank you!{n}		draft
+S:ms005d:0:16:2382	 gave thanks and ran for the outside with Sonoda and Rui...{n}		draft
+S:ms005d:0:16:2635	{fast}Woman:{/fast} This is so boring!{n}Why are we stuck on duty while everyone else is partying?!!{n}		draft
+S:ms005d:0:16:2710	{fast}Man:{/fast} Come on, don't say that. Somebody sent us a little something.{n}		draft
+S:ms005d:0:16:2769	{fast}Man:{/fast} Seriously?!{n}		draft
+S:ms005d:0:16:2800	{fast}Man:{/fast} Yeah, but don't get carried away...{n}		draft
+S:ms005d:0:16:2844	{alt}The room has turned into a wild party...{n}		draft
+S:ms005d:0:16:3035	{fast}Man:{/fast} I feel kind of sick...{n}		draft
+S:ms005d:0:16:3072	{fast}Woman:{/fast} Me too... I think I drank too much yesterday...{n}		draft
+S:ms005d:0:16:3115	{fast}Man:{/fast} If the demons attacked now, who knows what would happen...{n}		draft
+S:ms005d:0:17:22	{fast}Mysterious Man:{/fast} 		draft
+S:ms005d:0:17:40	Oh, you've come at just the right time.{n}This is liquor I've just synthesized.{n}		draft
+S:ms005d:0:17:98	{fast}Mysterious Man:{/fast} Try a taste!{n}		draft
+S:ms005d:0:17:133	It ought to be good!{n}		draft
+S:ms005d:0:17:156	{alt}The man held out a glass of a dubious liquid.{n}		draft
+S:ms005d:0:17:203	But his hands were wet, and he dropped the glass.{n}		draft
+S:ms005d:0:17:248	The glass shattered; the liquid fizzed and bubbled{n}the moment it touched the floor, and evaporated in an instant...{n}		draft
+S:ms005d:0:17:344	{fast}Mysterious Man:{/fast} ...That's odd...{n}Sorry, but the tasting will have to wait for another time.{n}Lucky you didn't drink it.{n}		draft
+S:ms005d:0:17:430	That's odd...{n}Combine this with this, and I should get that...{n}		draft
+S:ms005d:0:18:22	{fast}Man:{/fast} This is the food store.{n}		draft
+S:ms005d:0:18:51	If there's something you need, take it!{n}		draft
+S:ms005d:0:18:88	{fast}Man:{/fast} But... there's a limit on rations for the month.{n}		draft
+S:ms005d:0:18:139	So think well before you carry anything off.{n}		draft
+S:ms005d:0:18:188	{fast}Man:{/fast} Want your rations issued?{n}		draft
+S:ms005d:0:18:271	{fast}Man:{/fast} You've already had your issue for the month.{n}You'll just have to wait till next month.{n}		draft
+S:ms005d:0:18:356	{fast}Man:{/fast} What's this? Your pack's already full!{n}Get too greedy and nothing good comes of it!{n}		draft
+S:ms005d:0:18:435	{fast}Man:{/fast} Here you go. Don't go wasting it!{n}		draft
+S:ms005d:0:18:485	{fast}Man:{/fast} Come back when you need more!{n}		draft
+S:ms005d:0:19:22	{fast}Man:{/fast} 		draft
+S:ms005d:0:19:37	Well, well. Here comes Mr. Hero.{n}		draft
+S:ms005d:0:19:74	{fast}Man:{/fast} Your gear's looking pretty worn.{n}How about it? Want to swap it for something a bit better?{n}		draft
+S:ms005d:0:19:160	{fast}Man:{/fast} Don't worry, it's free.{n}		draft
+S:ms005d:0:19:201	{choice}Yes, please{choice}I'm fine as I am		draft
+S:ms005d:0:19:248	{fast}Man:{/fast} Right, that's the spirit.{n}With this, you're unbeatable!!{n}		draft
+S:ms005d:0:19:441	{fast}Man:{/fast} Come any time if you change your mind!{n}I'll keep the goods for you...{n}		draft
+S:ms005d:0:19:502	Hm? Sorry, I've got nothing better than this here.{n}Wish I could get some in from somewhere.{n}		draft
+S:ms005d:0:20:22	{fast}Man:{/fast} Hey. Come to restock your ammo?{n}		draft
+S:ms005d:0:20:101	{fast}Man:{/fast} 		draft
+S:ms005d:0:20:117	Don't waste it!!{n}		draft
+S:ms005d:0:20:148	You've already had your issue this month, haven't you?{n}No more until next month!{n}		draft
+S:ms005d:0:20:210	{fast}Man:{/fast} The ammo isn't just for you, you know!{n}		draft
+S:ms005d:0:20:252	{fast}Man:{/fast} 		draft
+S:ms005d:0:20:267	I see.{n}If you're running low, restock early.{n}		draft
+S:ms005d:0:20:321	{fast}Man:{/fast} Once you're out, it's too late!{n}		draft
+S:ms005d:0:20:353	I see. Well, you've had this month's issue already.{n}Don't waste it.{n}		draft
+S:ms005d:0:21:0	{fast}Half-Demon:{/fast} Me, I didn't mind life in the labor camp.{n}		draft
+S:ms005d:0:21:53	{fast}Half-Demon:{/fast} Besides, demon or human, what's the difference?{n}As long as I can eat, sleep and have a woman, it's all the same...{n}		draft
+S:ms005d:0:22:0	{fast}Young Man:{/fast} They say there's a spring somewhere where fairies live.{n}		draft
+S:ms005d:0:22:57	{fast}Young Man:{/fast} Mind you, in times like these, I can't see{n}kindly fairies out of old tales turning up.{n}At best you'd get a Pixie or two, wouldn't you?{n}		draft
+S:ms005d:0:23:0	{fast}Woman:{/fast} We sacrificed a lot of comrades, but...{n}From now on we should be able to do much better!{n}		draft
+S:ms005d:0:23:74	{fast}Woman:{/fast} There's nothing at all that we of Pentagramma can't do!{n}		draft
+S:ms005d:0:24:0	{fast}Woman:{/fast} Being able to join forces for a single hope:{n}that's what sets humans apart from demons.{n}		draft
+S:ms005d:0:24:71	{fast}Woman:{/fast} Some demons have a fair bit of wit, but{n}in the end they only ever think of themselves.{n}		draft
+S:ms005d:0:24:169	{fast}Woman:{/fast} That's why they can't beat us humans!{n}		draft
+S:ms005d:0:25:0	{fast}Man:{/fast} That Yoyogi Labor Camp they say just went up:{n}freeing it looks fairly easy.{n}		draft
+S:ms005d:0:25:77	{fast}Man:{/fast} I don't know what they're digging out there for, but a place thrown up{n}in a hurry won't amount to much!{n}		draft
+S:ms005d:0:25:177	{fast}Man:{/fast} Well, just take it easy.{n}		draft
+S:ms005d:0:26:0	{fast}Young Man:{/fast} They may have human blood in them, but those half-demons{n}were more on the demons' side than not, weren't they?{n}		draft
+S:ms005d:0:26:100	{fast}Young Man:{/fast} Why did the Leader ever let that lot into the Tocho...{n}		draft
+S:ms005d:0:26:157	{fast}Young Man:{/fast} The Leader's brilliant, sure, but he seems a bit too trusting...{n}		draft
+S:ms005d:0:26:225	To me, anyway.{n}		draft
+S:ms005d:0:27:0	{fast}Man:{/fast} We took the Tocho from the demons, and we beat Bael.{n}Pentagramma need fear the demons no longer...{n}We've won!!{n}		draft
+S:ms005d:0:30:0	{fast}Half-Demon:{/fast} Tch, playing the good guys...{n}		draft
+S:ms005d:0:30:39	{fast}Half-Demon:{/fast} You rescued us, you say?{n}		draft
+S:ms005d:0:30:72	Hah!!{n}Deep down you've got no love for the likes of us, with demon blood in us!{n}		draft
+S:ms005d:0:30:154	{fast}Half-Demon:{/fast} Don't make me laugh, you hypocrites...!!{n}		draft
+S:ms005d:0:31:21	{fast}Sonoda:{/fast} Well, well, we finally made it back...{n}		draft
+S:ms005d:0:31:70	{fast}Rui:{/fast} ...So this is... the Resistance's new base...{n}		draft
+S:ms005d:0:31:112	{alt}Back at the Tocho at last after all that: 		draft
+S:ms005d:0:31:142	...{n}Relief spreads quietly through the chest...{n}		draft
+S:ms005d:0:31:200	{alt}Resistance members with grim faces appeared before the party.{n}		draft
+S:ms005d:0:31:369	{fast}Man:{/fast} You... you're not a member of Pentagramma, are you...?{n}		draft
+S:ms005d:0:31:416	{fast}Woman:{/fast} !!! Look! It's 		draft
+S:ms005d:0:31:448	 and Sonoda Tetsuya!!{n}		draft
+S:ms005d:0:31:469	{fast}Man:{/fast} Hmm. No use bringing them before the Leader like this...{n}		draft
+S:ms005d:0:31:530	{fast}Man:{/fast} Hey! Patch them up enough that they can talk!{n}		draft
+S:ms005d:0:31:589	{fast}Rui:{/fast} Hold on! I've kept quiet, but what is this?!{n}You're Resistance members, aren't you?{n}		draft
+S:ms005d:0:31:665	{fast}Rui:{/fast} Why...{n}		draft
+S:ms005d:0:31:686	{fast}Man:{/fast} Take this woman too!{n}		draft
+S:ms005d:0:31:721	{fast}Rui:{/fast} What is going on?!{n}		draft
+S:ms005d:0:31:823	{fast}Man:{/fast} 		draft
+S:ms005d:0:31:839	 and Sonoda Tetsuya!{n}You will come before the Leader!{n}		draft
+S:ms005d:0:31:883	{alt}The Resistance members surrounded 		draft
+S:ms005d:0:31:897	 and the others{n}and marched them off to Watanabe's room.{n}		draft
+S:ms005d:0:31:1016	{alt}Inside the Tocho, Nekomusume came to meet the party.{n}		draft
+S:ms005d:0:31:1057	{fast}Nekomusume:{/fast} Long time no see, everyone...{n}The Leader's waiting for you...{n}		draft
+S:ms005d:0:31:1115	is what I'd say, but you'd better get to the treatment room first.{n}		draft
+S:ms005d:0:31:1168	{fast}Nekomusume:{/fast} You can see the Leader after that.{n}		draft
+S:ms005d:0:31:1205	{fast}Nekomusume:{/fast} Everyone! Come here a moment!{n}		draft
+S:ms005d:0:31:1244	{alt}Nekomusume called people over and had the fallen{n}carried to the treatment room.{n}		draft
+S:ms005d:0:31:1303	Then, once treated, the party made for Watanabe's room...{n}		draft
+S:ms005d:0:31:1355	{fast}Emi:{/fast} ...It's finally starting to sink in that we beat Bael.{n}		draft
+S:ms005d:0:31:1414	{fast}Hayasaka:{/fast} Yeah. We really did beat Bael, didn't we.{n}With our own strength.{n}		draft
+S:ms005d:0:31:1478	{fast}Hayasaka:{/fast} If we could beat Bael, the rest of them will be easy, I bet.{n}		draft
+S:ms005d:0:31:1545	{fast}Emi:{/fast} Yeah. Let's beat the rest of the demons too and bring back peace!{n}		draft
+S:ms005d:0:31:1606	{fast}Hayasaka:{/fast} Right.{n}		draft
+S:ms005d:0:31:1649	{fast}Nekomusume:{/fast} Long time no see, everyone.{n}		draft
+S:ms005d:0:31:1688	{fast}Nekomusume:{/fast} ...Not that it's been all that many days.{n}With things changing this much, it feels like months.{n}		draft
+S:ms005d:0:31:1788	{fast}Emi:{/fast} It really does.{n}		draft
+S:ms005d:0:31:1819	{fast}Nekomusume:{/fast} Now, Watanabe-san is waiting. Let's go.{n}		draft
+S:ms005d:0:32:159	{fast}Man:{/fast} Argh! When does the shift change?!{n}		draft
+S:ms005d:0:32:206	{fast}Man:{/fast} Quit grumbling.{n}If demons came at a time like this, we'd be done for.{n}		draft
+S:ms005d:0:32:282	{fast}Woman:{/fast} Right, right. Times like this are when we need to keep a cool head.{n}		draft
+S:ms005d:0:32:495	{fast}Man:{/fast} Ugh... gonna be sick...{n}		draft
+S:ms005d:0:32:524	{fast}Woman:{/fast} Idiot. That's what you get for drinking so much yesterday!{n}		draft
+S:ms005d:0:32:569	{fast}Man:{/fast} Exactly.{n}You knew you were on duty today, didn't you?{n}		draft
+S:ms005d:0:32:627	{fast}Woman:{/fast} But would any demon dare attack Pentagramma,{n}the people who beat Bael?{n}		draft
+S:ms005d:0:32:697	{fast}Man:{/fast} Even with Bael beaten, his power over them doesn't seem to have faded.{n}Better safe than sorry.{n}		draft
+S:ms005d:0:32:943	{fast}Man:{/fast} Demons don't scare me anymore!{n}		draft
+S:ms005d:0:32:982	{fast}Woman:{/fast} Exactly. Humans beat even Bael, the one everyone feared!{n}		draft
+S:ms005d:0:32:1047	{fast}Man:{/fast} There are still plenty of people being worked like slaves!{n}Let's go free them!{n}		draft
+S:ms005d:0:32:1125	{fast}Woman:{/fast} Yes! Let's do our best!{n}		draft
+S:ms005d:0:33:160	{alt}The dining hall was packed.{n}Food may be rationed, but the tables are crowded{n}with dishes made as lavish as possible.{n}		draft
+S:ms005d:0:33:259	{fast}Woman:{/fast} Oh! It's 		draft
+S:ms005d:0:33:283	-san, who took down Bael!{n}		draft
+S:ms005d:0:33:298	{fast}Man:{/fast} To our hero, the vanquisher of Bael: cheers!!{n}		draft
+S:ms005d:0:33:347	{alt}At that signal, everyone in the hall raises a glass at once.{n}		draft
+S:ms005d:0:33:396	 too drained the glass that was handed over.{n}		draft
+S:ms005d:0:33:433	And the hall becomes a cauldron of noise once more...{n}		draft
+S:ms005d:0:33:482	 slipped out of the hall under cover of the din.{n}		draft
+S:ms005d:0:33:516	{alt}The dining hall is as packed as ever...{n}		draft
+S:ms005d:0:34:88	{fast}Man:{/fast} Oh, we can't drink alcohol.{n}		draft
+S:ms005d:0:34:127	{fast}Woman:{/fast} So we're sitting around with juice like this...{n}		draft
+S:ms005d:0:34:174	{fast}Man:{/fast} ...Kind of hollow, isn't it...{n}		draft
+S:ms005d:0:34:209	{fast}Woman:{/fast} Yeah, but it can't be helped.{n}Better than forcing it down and feeling sick.{n}		draft
+S:ms005d:0:35:0	{fast}Young Man:{/fast} Take that, you demons! Serves you right!!{n}		draft
+S:ms005d:0:35:43	{fast}Young Man:{/fast} No way they could ever match us, Pentagramma!{n}		draft
+S:ms005d:0:35:88	{fast}Young Man:{/fast} Right? You think so too, don't you!!{n}		draft
+S:ms005d:0:35:133	{fast}Young Man:{/fast} Long live Pentagramma!!! Whoo-hoo!!{n}		draft
+S:ms005d:0:35:176	{alt}A strong reek of alcohol stung the nose.{n}		draft
+S:ms005d:0:35:215	He seems to be very drunk indeed...{n}		draft
+S:ms005d:0:36:0	{fast}Man:{/fast} Privately, I never dreamed we could retake the Tocho.{n}Yet we have actually done it...{n}		draft
+S:ms005d:0:36:82	{fast}Man:{/fast} We fear the demons no longer.{n}To us as we are now, demons are nothing to be afraid of!{n}		draft
+S:ms005d:0:36:160	{fast}Man:{/fast} After all, we managed to defeat even Bael!!{n}		draft
+S:ms005d:0:37:0	{fast}Woman:{/fast} The Tocho is an amazing building!{n}To put up a thing like this... did people have money to burn{n}before the Great Cataclysm?{n}		draft
+S:ms005d:0:38:0	{fast}Young Man:{/fast} Huh? Whaddaya wan'?{n}I'm feelin' shuper great right now.{n}Don' bother me...{n}		draft
+S:ms005d:0:39:0	{fast}Mysterious Man:{/fast} Ugh, I feel awful...{n}Wh-where's the toilet?!{n}		draft
+S:ms005d:0:40:0	{fast}Man:{/fast} You can't judge people by looks alone.{n}		draft
+S:ms005d:0:40:49	{fast}Man:{/fast} I don't know what road you'll walk from here, but people see{n}into others' true nature more than you'd think.{n}		draft
+S:ms005d:0:40:137	{fast}Man:{/fast} Mind your words and deeds.{n}		draft
+S:ms005d:0:41:0	{fast}Half-Demon:{/fast} It's fine that we got out of the forced labor camp, but...{n}		draft
+S:ms005d:0:41:47	{fast}Half-Demon:{/fast} Will this Pentagramma lot work us to the bone too?{n}		draft
+S:ms005d:0:42:22	{fast}Mysterious Man:{/fast} All this partying means no end of alcohol poisoning!{n}The beds are full, thanks to it!{n}		draft
+S:ms005d:0:43:22	{fast}Mysterious Man:{/fast} The equipment here is better than at the forward base.{n}Developing things has got a lot easier.{n}		draft
+S:ms005d:0:44:88	{fast}Man:{/fast} How about a drink for you too?{n}		draft
+S:ms005d:0:44:121	{alt}A glass of amber liquid was held out.{n}		draft
+S:ms005d:0:44:172	{fast}Woman:{/fast} Heyyy! That's mine!!{n}		draft
+S:ms005d:0:44:213	{fast}Man:{/fast} Oh... sorry, sorry.{n}...Then I'll get another... huh, there's none left.{n}Sorry, but you'll have to get one somewhere else.{n}		draft
+S:ms005d:0:45:88	{fast}Woman:{/fast} So many of our friends died to get us this far...{n}		draft
+S:ms005d:0:45:143	{fast}Man:{/fast} Yeah... that's true...{n}		draft
+S:ms005d:0:45:174	{fast}Man:{/fast} For their sake too, let's win back the peace ourselves.{n}		draft
+S:ms005d:0:45:241	{fast}Woman:{/fast} Yes...{n}		draft
+S:ms005d:0:46:88	{fast}Woman:{/fast} Heeey! We're out of booze! Bring some mooore!{n}		draft
+S:ms005d:0:46:147	{fast}Man:{/fast} Hey... what do we do? She drinks like a fish...{n}		draft
+S:ms005d:0:46:196	{fast}Man:{/fast} What can we do... if the booze runs out she'll go wild...{n}We'll just have to get her good and drunk and wait for her to sleep.{n}		draft
+S:ms005d:0:46:282	{fast}Man:{/fast} Oh, brother... this wasn't how it was supposed to go...{n}		draft
+S:ms005d:0:47:88	{alt}This seems to be a room for those who have drunk themselves senseless.{n}		draft
+S:ms005d:0:48:110	{fast}Woman:{/fast} Number one! Doi Kumiko! I'm taking it off!{n}		draft
+S:ms005d:0:48:159	{fast}Man:{/fast} Yeah! Whoo-hoo!!{n}		draft
+S:ms005d:0:48:200	{fast}Man:{/fast} Number two! Takano Nobuhiko! I'm taking it off!{n}		draft
+S:ms005d:0:48:246	{fast}Everyone:{/fast} Boooo!! Get off!! Don't come back!!{n}		draft
+S:ms005d:0:49:0	{fast}Half-Demon:{/fast} A party like this is like a dream...{n}I thought I'd spend my whole life in that camp.{n}		draft
+S:ms005d:0:50:0	{fast}Young Man:{/fast} Deeemons don't scare me-e-e		draft
+S:ms005d:0:50:36	{n}If they don't scare me, they don't scare me-e-e{n}		draft
+S:ms005d:0:51:0	{fast}Young Man:{/fast} ...? Where was I walking to, again?{n}Uh-oh, I'm pretty drunk...{n}		draft
+S:ms005d:0:52:0	{fast}Woman:{/fast} Once their chief went down, the demons pulled back easily.{n}		draft
+S:ms005d:0:52:63	{fast}Woman:{/fast} But is it really over now, I wonder...{n}		draft
+S:ms005d:0:53:0	{fast}Man:{/fast} Hard to believe this was a battlefield only a few days ago!!{n}		draft
+S:ms005d:0:54:0	{fast}Mysterious Man:{/fast} ...Zzz...{n}		draft
+S:ms005d:0:54:27	{alt}The man is asleep on his feet...{n}		draft
+S:ms005d:0:55:0	{fast}Man:{/fast} So you're the one who beat Bael, eh?{n}		draft
+S:ms005d:0:55:39	{fast}Man:{/fast} Somehow, if you could do it, I reckon I could've beaten him too...{n}		draft
+S:ms005d:0:56:88	{fast}Man:{/fast} Hyahahaha! Drink more!{n}		draft
+S:ms005d:0:56:133	{fast}Woman:{/fast} Demons, go awaaay!{n}		draft
+S:ms005d:0:56:178	{fast}Man:{/fast} We ain't shcared of nothin'!{n}		draft
+S:ms005d:0:56:223	{alt}The room reeks of alcohol.{n}		draft
+S:ms005d:0:56:266	 left the room before getting caught up in it.{n}		draft
+S:ms005d:0:57:88	{fast}Man:{/fast} Here comes the star of the Tocho's recapture!{n}		draft
+S:ms005d:0:57:137	{fast}Woman:{/fast} Eeek! So cool!{n}		draft
+S:ms005d:0:57:174	{fast}Man:{/fast} Honestly... women are always like this.{n}		draft
+S:ms005d:0:57:215	{fast}Woman:{/fast} So what! Women are drawn to strong men!{n}		draft
+S:ms005d:0:57:270	{fast}Man:{/fast} Yeah, yeah...{n}		draft
+S:ms005d:0:58:22	{fast}Man:{/fast} I won't have this sacred meeting room turned into a wild party!{n}		draft
+S:ms005d:0:59:4	{alt}On reaching 3F, all is silent; not even a shadow of a demon in sight.{n}		draft
+S:ms005d:0:59:115	{fast}Man:{/fast} Strange... it was such chaos just a moment ago...{n}		draft
+S:ms005d:0:59:170	{fast}Woman:{/fast} We'll go take a look!{n}You wait here.{n}		draft
+S:ms005d:0:59:242	{alt}With that, the two ran off...{n}		draft
+S:ms005d:0:59:278	{fast}Sonoda:{/fast} They're taking a while...{n}		draft
+S:ms005d:0:59:306	{fast}Sonoda:{/fast} Hey, something's wrong!{n}Whatever happened, they'd at least have sent word.{n}		draft
+S:ms005d:0:59:370	{fast}Sonoda:{/fast} Let's go too!!{n}		draft
+S:ms005d:0:59:405	{alt}In that instant, Adonis suddenly appeared!{n}		draft
+S:ms005d:0:59:489	{fast}Adonis:{/fast} This is for Bael-sama!!!{n}		draft
+S:ms005d:0:59:530	{alt}No sooner said than done, Adonis attacked!{n}		draft
+S:ms005d:0:59:567	But just then, a voice sounded suddenly from behind.{n}		draft
+S:ms005d:0:59:610	{fast}Voice:{/fast} ...I told you to refrain from acting on your own...{n}		draft
+S:ms005d:0:59:655	{alt}The instant that voice was heard, 		draft
+S:ms005d:0:59:679	 and the others{n}could no longer move.{n}		draft
+S:ms005d:0:59:708	{fast}Adonis:{/fast} Who are you?!!{n}		draft
+S:ms005d:0:59:743	{fast}Voice:{/fast} You do not recognize me...?{n}		draft
+S:ms005d:0:59:772	{alt}For an instant, Adonis looked startled.{n}		draft
+S:ms005d:0:59:813	{fast}Adonis:{/fast} You... Baal Hadad...{n}		draft
+S:ms005d:0:59:856	{fast}Baal Hadad:{/fast} Just so...{n}		draft
+S:ms005d:0:59:891	{fast}Baal Hadad:{/fast} You should have no further business in a place like this...{n}Enough of this petty revenge for Bael-sama. Withdraw at once.{n}		draft
+S:ms005d:0:59:1015	{fast}Adonis:{/fast} I refuse!! I have no reason to take orders from you...{n}		draft
+S:ms005d:0:59:1079	{fast}Adonis:{/fast} ...Very well. It can't be helped.{n}		draft
+S:ms005d:0:59:1120	{fast}Baal Hadad:{/fast} If you hate them so much, you may kill them, but why not{n}throw them into the Yoyogi Labor Camp, which is short of hands, as slaves?{n}		draft
+S:ms005d:0:59:1256	{fast}Baal Hadad:{/fast} Work them there, and torment them as you please.{n}		draft
+S:ms005d:0:59:1319	{fast}Baal Hadad:{/fast} I would think that the nobler choice...{n}		draft
+S:ms005d:0:59:1380	{fast}Adonis:{/fast} Hmph! I had thought of that much myself!{n}I meant to rough them up here and then send them to Yoyogi!{n}		draft
+S:ms005d:0:59:1492	{fast}Baal Hadad:{/fast} Heh... Then good.{n}Take them away, then, and be quick about it.{n}		draft
+S:ms005d:0:59:1560	{fast}Adonis:{/fast} I intend to, without being told.{n}		draft
+S:ms005d:0:59:1605	{alt}With that, Adonis took out a perfume bottle{n}and sprayed perfume before 		draft
+S:ms005d:0:59:1653	 and the others.{n}		draft
+S:ms005d:0:59:1684	Unable to move, 		draft
+S:ms005d:0:59:1704	 and the others lost consciousness, helpless...{n}		draft
+S:ms005d:0:60:0	{fast}Young Man:{/fast} Urrrp. I can't drink any mooore!{n}		draft
+S:ms005d:0:61:0	{fast}Man:{/fast} Honestly, young people these days have no backbone...{n}In my youth, a little drink like that never got us drunk.{n}		draft
+S:ms005d:0:61:90	{fast}Man:{/fast} And the drink was far worse than what we have now.{n}		draft
+S:ms005d:0:62:44	{fast}Man:{/fast} This new room's much more comfortable than the forward base.{n}		draft
+S:ms005d:0:62:105	Only... the guy I share it with...{n}		draft
+S:ms005d:0:62:132	{fast}Mysterious Man:{/fast} Heh heh heh... a new type of bomb...		draft
+S:ms005d:0:62:173	{n}...Did you say something?{n}		draft
+S:ms005d:0:62:194	{fast}Man:{/fast} N... no... nothing...{n}		draft
+S:ms005d:0:63:22	{fast}Man:{/fast} This retaking of the Tocho is, for us humankind, one...{n}		draft
+S:ms005d:0:63:75	{alt}Left alone, this speech looks set to go on forever.{n}		draft
+S:ms005d:0:63:120	 quietly slipped out of the room.{n}		draft
+S:ms005d:0:64:44	{fast}Man:{/fast} Whoa? Out of booze already?{n}		draft
+S:ms005d:0:64:85	{fast}Man:{/fast} Go swipe some from somewhere.{n}Relax, with this party going, nobody'll notice one bottle gone.{n}		draft
+S:ms005d:0:65:22	{fast}Man:{/fast} For having lost their commander-in-chief, the demons sure are quiet.{n}They're still up to something...{n}		draft
+S:ms005d:0:66:0	{fast}Woman:{/fast} Lots of the half-demons from the camp have come to the Tocho too...{n}If they rose up in revolt, it'd be scary.{n}		draft
+S:ms005d:0:67:0	{fast}Half-Demon:{/fast} Hee hee...{n}Maybe this time we half-demons should band together and revolt.{n}Hee hee hee hee...{n}		draft
+S:ms005d:0:68:44	{fast}Woman:{/fast} Is it really all right to be partying like this...{n}		draft
+S:ms005d:0:68:85	{fast}Woman:{/fast} It's fine, it's fine! We beat Bael, after all!{n}		draft
+S:ms005d:0:69:22	{fast}Woman:{/fast} 		draft
+S:ms005d:0:69:38	Honestly... can't something be done about that wild party?{n}...Grumble, grumble...{n}		draft
+S:ms005d:0:69:97	Kamikawa-kun, who died when Bael was beaten... poor thing...{n}Even in a world like this, he had a kindness the rest of us don't...{n}		draft
+S:ms005d:0:69:201	{fast}Woman:{/fast} You were his comrade, weren't you?{n}Don't forget the heart he had...{n}		draft
+S:ms005d:0:70:44	{fast}Woman:{/fast} ...You... still look sober...{n}		draft
+S:ms005d:0:70:83	{fast}Woman:{/fast} You gotta get waaay drunker! Kyahahahaha!{n}		draft
+S:ms005d:0:71:22	{fast}Half-Demon:{/fast} Those days in the camp feel like a lie!{n}Now every day is fun!{n}		draft
+S:ms005d:0:72:0	{fast}Young Man:{/fast} They say if you set gems you win from demons{n}into your weapons and armor, it does good things.{n}		draft
+S:ms005d:0:73:0	{fast}Man:{/fast} Even at a time like this, you've got to keep training.{n}Or my trusty gun'll go rusty.{n}		draft
+S:ms005d:0:74:0	{fast}Man:{/fast} We took back the Tocho, and we fear nothiiing!{n}Glory to Pentagramma!!{n}		draft
+S:ms005d:0:75:63	{alt}Suddenly, a mighty demon appeared!{n}		draft
+S:ms005d:0:75:106	{choice}Who are you?!{choice}Attack		draft
+S:ms005d:0:75:156	 lunged at the demon with all possible speed.{n}		draft
+S:ms005d:0:75:217	But just before the blow could land, 		draft
+S:ms005d:0:75:250	 cried out.{n}		draft
+S:ms005d:0:75:267	Before the words were even out, 		draft
+S:ms005d:0:75:303	the demon vanished in an instant...{n}		draft
+S:ms005d:0:75:334	{fast}Sonoda:{/fast} What was that demon just now...?{n}		draft
+S:ms005d:0:75:442	{fast}Man:{/fast} Adonis is attacking head-on with an army of demons!!{n}		draft
+S:ms005d:0:75:499	{fast}Man:{/fast} The floors below are in chaos!!{n}		draft
+S:ms005d:0:75:542	{fast}Sonoda:{/fast} Then the one who was just here...{n}		draft
+S:ms005d:0:75:577	{fast}Man:{/fast} Anyway, we're going straight into the fight!{n}You go to the Leader and get your orders!{n}		draft
+S:ms005d:0:76:44	{fast}Man:{/fast} Now that the Tocho is back in our hands, we've nothing to fear!{n}		draft
+S:ms005d:0:76:107	{fast}Man:{/fast} Let's knock off the other demons just like that, too!{n}		draft
+S:ms005d:0:77:50	{fast}Man:{/fast} If we don't get to the drinking quick, the booze'll be gone.{n}		draft
+S:ms005d:0:77:113	{fast}Man:{/fast} Yeah, right. You lot come quick too.{n}		draft
+S:ms005d:0:77:160	{alt}The men went off.{n}		draft
+S:ms005d:0:78:35	{fast}Nekomusume:{/fast} Here, this is your room.{n}		draft
+S:ms005d:0:78:72	{fast}Nekomusume:{/fast} I've got to show the others around too, so I'll be off.{n}		draft
+S:ms005d:0:78:137	{fast}Nekomusume:{/fast} Oh, yes. Hayasaka-kun and Sonoda-kun's room is the northernmost{n}room on this floor.{n}		draft
+S:ms005d:0:78:206	{fast}Nekomusume:{/fast} Kirishima-san's room is in the south tower, on 38F:{n}the southernmost room.{n}		draft
+S:ms005d:0:78:271	{fast}Nekomusume:{/fast} See you, then.{n}		draft
+S:ms005d:0:78:302	{fast}Hayasaka:{/fast} See you, 		draft
+S:ms005d:0:78:324	. Later!{n}		draft
+S:ms005d:0:78:356	{fast}Sonoda:{/fast} This is no time to go back!! Let's go!!{n}		draft
+S:ms005d:0:78:402	{alt}{/alt}> What will you do?{n}		draft
+S:ms005d:0:78:425	{choice}Rest{choice}Go out		draft
+S:ms005d:0:78:459	{alt}A pleasant drowsiness steals over 		draft
+S:ms005d:0:78:483	...{n}		draft
+S:ms005d:0:78:508	 was soon breathing softly in sleep.{n}		draft
+S:ms005d:0:78:727	{alt}Suddenly, a tremendous blast was heard from below!{n}		draft
+S:ms005d:0:78:772	Out of bed in a rush; just then Sonoda burst into the room.{n}		draft
+S:ms005d:0:78:843	{fast}Sonoda:{/fast} Trouble!! 		draft
+S:ms005d:0:78:869	!!{n}Demons are attacking!{n}		draft
+S:ms005d:0:78:895	{fast}Sonoda:{/fast} Hayasaka and Kirishima-san have gone to fight with the others!{n}Let's hurry too!!{n}		draft
+S:ms005d:0:78:973	 got ready in a rush and dashed out of the room.{n}		draft
+S:ms005d:0:79:55	{fast}Hayasaka:{/fast} Hey, 		draft
+S:ms005d:0:79:75	. How's your room? Comfortable?{n}		draft
+S:ms005d:0:79:110	{fast}Sonoda:{/fast} Compared to the forward base, it's far more comfortable here.{n}		draft
+S:ms005d:0:79:170	{fast}Hayasaka:{/fast} Hey, 		draft
+S:ms005d:0:79:190	. Back again?{n}Don't tell me you want to go drinking?{n}		draft
+S:ms005d:0:79:242	{fast}Sonoda:{/fast} We'll pass today.{n}		draft
+S:ms005d:0:79:296	{fast}Sonoda:{/fast} Hey. Morning, 		draft
+S:ms005d:0:79:322	.{n}		draft
+S:ms005d:0:79:331	{fast}Hayasaka:{/fast} M-morning, 		draft
+S:ms005d:0:79:355	... Ugh... urp{n}		draft
+S:ms005d:0:79:374	{fast}Sonoda:{/fast} Hayasaka went drinking late last night, and look at him.{n}Who knows how much he drank...{n}		draft
+S:ms005d:0:79:457	{fast}Sonoda:{/fast} Hey, you OK, Hayasaka?{n}		draft
+S:ms005d:0:79:486	{fast}Hayasaka:{/fast} Yeah... I'm feeling a lot better now...{n}		draft
+S:ms005d:0:79:534	{fast}Sonoda:{/fast} M-morning, 		draft
+S:ms005d:0:79:567	{fast}Hayasaka:{/fast} This time Sonoda's gone the way I did yesterday.{n}Honestly... that's what you get for drinking whatever you're offered...{n}		draft
+S:ms005d:0:79:645	{fast}Sonoda:{/fast} ...Ha ha... I don't want to hear that from you, Hayasaka...{n}		draft
+S:ms005d:0:79:689	{fast}Hayasaka:{/fast} Still, how long is this party going to go on, I wonder.{n}		draft
+S:ms005d:0:79:736	{fast}Sonoda:{/fast} ...Till the booze runs out, maybe... ha ha ha...{n}		draft
+S:ms005d:0:80:0	{fast}Woman:{/fast} The south tower has the women's rooms.{n}The meeting room is on 45F.{n}		draft
+S:ms005d:0:81:0	{fast}Woman:{/fast} Even one gem is lovely, but really,{n}you want to put them on all your weapons and armor.{n}		draft
+S:ms005d:0:81:77	{fast}Woman:{/fast} And if it's Amethyst, then all Amethyst: the same gem throughout.{n}Coordinating is important, after all!{n}		draft
+S:ms005d:0:82:22	{fast}Woman:{/fast} They say all kinds of things happen when you drink spring water.{n}Not just good things, of course.{n}		draft
+S:ms005d:0:82:118	{fast}Woman:{/fast} I wish there were a spring somewhere that made you beautiful...{n}		draft
+S:ms005d:0:83:50	{fast}Woman:{/fast} Why, the hero who beat Bael. Is there something you want with us?{n}		draft
+S:ms005d:0:83:101	{fast}Woman:{/fast} Could it be... you want us?{n}		draft
+S:ms005d:0:83:156	{choice}Of course!{choice}Not exactly...		draft
+S:ms005d:0:83:200	{fast}Woman:{/fast} Tee hee... you're such a naughty one!{n}		draft
+S:ms005d:0:83:242	{fast}Woman:{/fast} Hee hee... getting shy, how cuuute!{n}		draft
+S:ms005d:0:83:288	Mr. Hero. We're all rooting for you!{n}		draft
+S:ms005d:0:84:44	{fast}Woman:{/fast} Oh my, it's the invincible brave hero.{n}		draft
+S:ms005d:0:84:87	{fast}Woman:{/fast} Brave hero or not, coming into a lady's room{n}without knocking is against the rules.{n}		draft
+S:ms005d:0:85:27	{fast}Emi:{/fast} 		draft
+S:ms005d:0:85:41	We really did beat Bael...{n}Now the demons will quiet down a bit, won't they.{n}		draft
+S:ms005d:0:85:106	Sorry, 		draft
+S:ms005d:0:85:122	-kun.{n}I'd like to be alone for a bit right now.{n}		draft
+S:ms005d:0:85:188	{fast}Emi:{/fast} 		draft
+S:ms005d:0:85:208	-kun, good morning.{n}		draft
+S:ms005d:0:85:227	{fast}Emi:{/fast} Everyone's really fired up, aren't they.{n}Wherever we go, we're treated like heroes...{n}		draft
+S:ms005d:0:85:306	Lots of the others seem to have been drinking all night.{n}		draft
+S:ms005d:0:85:380	{fast}Emi:{/fast} 		draft
+S:ms005d:0:85:394	These last few days have been like a festival.{n}I've never seen it this lively.{n}		draft
+S:ms005d:0:85:457	With this momentum, I feel we could beat demon after demon.{n}		draft
+S:ms005d:0:86:0	{fast}Dog:{/fast} ............{n}		draft
+S:ms005d:0:86:21	{alt}The dog stands there with a resolute air...{n}		draft
+S:ms005d:0:88:0	{fast}Young Man:{/fast} Beyond this door is the Leader's room.{n}		draft
+S:ms005d:0:89:22	{alt}Several gunshots rang out from behind the door!{n}		draft
+S:ms005d:0:89:61	{fast}Sonoda:{/fast} Something's happened to Watanabe-san! Let's go!{n}		draft
+S:ms005d:0:90:5	Go to Bael's castle?{n}		draft
+S:ms005d:0:90:151	{fast}Man:{/fast} I've brought them, sir!!{n}		draft
+S:ms005d:0:90:184	{fast}Watanabe:{/fast} Good. You may withdraw.{n}		draft
+S:ms005d:0:90:227	{fast}Man:{/fast} Sir! By your leave!{n}		draft
+S:ms005d:0:90:264	{fast}Watanabe:{/fast} ...Now then. You have certainly done it this time.{n}		draft
+S:ms005d:0:90:316	{fast}Sonoda:{/fast} ...What do you mean?{n}		draft
+S:ms005d:0:90:360	{choice}What do you mean?{choice}Say nothing		draft
+S:ms005d:0:90:398	{fast}Watanabe:{/fast} Do not play dumb!{n}The demon army's attack the other day was your doing, was it not!{n}		draft
+S:ms005d:0:90:472	{fast}Man:{/fast} And on top of that, plotting to assassinate the Leader!{n}		draft
+S:ms005d:0:90:528	{fast}Sonoda:{/fast} What?! We'd never do such a...!{n}		draft
+S:ms005d:0:90:580	{choice}That's a lie!!{choice}Who said such a thing		draft
+S:ms005d:0:90:624	{fast}Man:{/fast} Silence!! A demon we captured testified to it.{n}		draft
+S:ms005d:0:90:682	{fast}Sonoda:{/fast} That's... absurd...{n}		draft
+S:ms005d:0:90:728	{choice}I'm innocent!{choice}That's absurd!		draft
+S:ms005d:0:90:774	{alt}Watanabe would not listen to 		draft
+S:ms005d:0:90:788	, and went on:{n}		draft
+S:ms005d:0:90:825	{fast}Watanabe:{/fast} 		draft
+S:ms005d:0:90:841	, Sonoda Tetsuya:{n}I sentence you both to death!! The execution is tomorrow,{n}in the underground parking lot!! That is all!{n}		draft
+S:ms005d:0:90:923	{fast}Man:{/fast} And this woman who was with them, sir?{n}		draft
+S:ms005d:0:90:964	{fast}Watanabe:{/fast} The woman is probably not involved,{n}but to be sure		draft
+S:ms005d:0:90:1003	, I will question her myself.{n}		draft
+S:ms005d:0:90:1019	, I will question her after she is treated.{n}		draft
+S:ms005d:0:90:1040	Leave her here.{n}		draft
+S:ms005d:0:90:1075	{fast}Sonoda:{/fast} Rui... thank goodness...{n}		draft
+S:ms005d:0:90:1100	{fast}Watanabe:{/fast} Lock those two in the B1F squad room for now.{n}		draft
+S:ms005d:0:90:1171	{fast}Watanabe:{/fast} Let it be an example. 		draft
+S:ms005d:0:90:1204	Throw that corpse in with them!{n}		draft
+S:ms005d:0:90:1285	Throw the one turned to stone in with them.{n}I will smash it myself at tomorrow's execution!{n}		draft
+S:ms005d:0:90:1387	Put the paralyzed one in with them!{n}There is no need to treat anyone!{n}		draft
+S:ms005d:0:90:1467	Put the frozen one in with them!{n}There is no need to treat anyone!{n}		draft
+S:ms005d:0:90:1542	{fast}Man:{/fast} Yes, sir!!{n}		draft
+S:ms005d:0:90:1567	You lot, come quietly!!{n}		draft
+S:ms005d:0:90:1672	{alt}In the room stands Watanabe; at his feet lies a body whose face has been{n}shot away, past all recognition.{n}		draft
+S:ms005d:0:90:1780	{fast}Sonoda:{/fast} Are you all right?!{n}		draft
+S:ms005d:0:90:1807	{fast}Watanabe:{/fast} ...Yes.{n}		draft
+S:ms005d:0:90:1830	{fast}Sonoda:{/fast} What on earth... what happened here?{n}		draft
+S:ms005d:0:90:1871	{fast}Watanabe:{/fast} A young man possessed by a demon attacked me...{n}		draft
+S:ms005d:0:90:1918	{fast}Sonoda:{/fast} Are you hurt anywhere...?{n}		draft
+S:ms005d:0:90:1951	{fast}Watanabe:{/fast} I am fine. I am not one to fall to the likes of that.{n}		draft
+S:ms005d:0:90:2002	{fast}Watanabe:{/fast} More to the point, I must find out how the fighting stands...{n}		draft
+S:ms005d:0:90:2051	{alt}With that, Watanabe gave 		draft
+S:ms005d:0:90:2077	 and the others not so much as a glance{n}and left the room.{n}		draft
+S:ms005d:0:90:2166	{fast}Woman:{/fast} Oh! There you are!!{n}		draft
+S:ms005d:0:90:2205	{fast}Man:{/fast} The demons have got as far as 3F!{n}We can't hold them off on our own!{n}		draft
+S:ms005d:0:90:2271	{fast}Woman:{/fast} So please, you come too!!{n}		draft
+S:ms005d:0:90:2397	{fast}Nekomusume:{/fast} Leader, I've brought them.{n}		draft
+S:ms005d:0:90:2434	{fast}Watanabe:{/fast} Mm. Good work.{n}		draft
+S:ms005d:0:90:2465	{alt}With that, Watanabe gave 		draft
+S:ms005d:0:90:2491	 and the others his full attention.{n}		draft
+S:ms005d:0:90:2516	{fast}Watanabe:{/fast} Your work this time has been truly splendid.{n}Let me thank you once again.{n}		draft
+S:ms005d:0:90:2592	{fast}Watanabe:{/fast} Bael may be beaten, but there are still enemies we must defeat,{n}Baal Zephon of Yoyogi among them.{n}		draft
+S:ms005d:0:90:2676	{fast}Watanabe:{/fast} We must crush those enemies too.{n}I am counting on your efforts from here on.{n}		draft
+S:ms005d:0:90:2758	{fast}Watanabe:{/fast} Now, I expect you are all still tired.{n}I have had new rooms prepared.{n}		draft
+S:ms005d:0:90:2826	Someone will show you the way.{n}		draft
+S:ms005d:0:90:2845	{fast}Nekomusume:{/fast} I'll show you. Follow me.{n}		draft
+S:ms005d:0:90:2912	{fast}Watanabe:{/fast} What is it?{n}Today, at least, you should rest in your room.{n}		draft
+S:ms005d:0:90:2966	{fast}Watanabe:{/fast} Build up your strength for when the time comes.{n}		draft
+S:ms005d:0:90:3082	{fast}Watanabe:{/fast} Good morning. Did you sleep well?{n}		draft
+S:ms005d:0:90:3157	{fast}Watanabe:{/fast} I see. That is good.{n}		draft
+S:ms005d:0:90:3190	{fast}Watanabe:{/fast} As for me, I		draft
+S:ms005d:0:90:3213	{fast}Watanabe:{/fast} I thought as much.{n}		draft
+S:ms005d:0:90:3244	{fast}Watanabe:{/fast} I too		draft
+S:ms005d:0:90:3260	 got as excited as a boy, at my age.{n}I could hardly get to sleep.{n}		draft
+S:ms005d:0:90:3307	{fast}Watanabe:{/fast} Once everyone has settled down, I mean to hold a meeting{n}to decide our next operation, but...{n}		draft
+S:ms005d:0:90:3443	{fast}Watanabe:{/fast} It is about time we held a briefing{n}on countering Baal Zephon and the others, but{n}everyone is still too full of the victory.{n}		draft
+S:ms005d:0:90:3563	{fast}Watanabe:{/fast} The mood for it simply will not come.{n}		draft
+S:ms005d:0:90:3611	{fast}Watanabe:{/fast} Which demon should we defeat next...{n}		draft
+S:ms005d:0:92:0	{fast}Man:{/fast} With Bael beaten, there's nothing left to fear!{n}The other demons will be a pushover!!{n}		draft
+S:ms005d:0:93:0	{fast}Woman:{/fast} Up here, you can feel as if you rule all of Tokyo...{n}		draft
+S:ms005d:0:93:63	{fast}Woman:{/fast} But below us there are still lots of demons.{n}We have to drive them all out and make a world{n}where no one is tormented by demons.{n}		draft
+S:ms005d:0:93:179	{fast}Woman:{/fast} With our own hands, of course!{n}		draft
+S:ms005d:0:94:0	{fast}Young Man:{/fast} Wow! It feels great up high!{n}		draft
+S:ms005d:0:94:49	{fast}Young Man:{/fast} Hey, what's that look?{n}Bet you're thinking "only fools and smoke go up high," right!{n}		draft
+S:ms005d:0:95:0	{fast}Mysterious Man:{/fast} 		draft
+S:ms005d:0:95:17	Take that, Bael! Serves you right!!{n}		draft
+S:ms005d:0:95:51	Wouldn't a high-rise like this fall over if a quake hit?{n}Some of it must have been damaged in the Great Cataclysm...{n}		draft
+S:ms005d:0:96:10	{fast}Voice:{/fast} And where might you be going?{n}		draft
+S:ms005d:0:96:47	There is no entrance to Bael-sama's castle this way...{n}		draft
+S:ms005d:0:96:88	{fast}Voice:{/fast} No matter.{n}Either way, I cannot simply let you go quietly...{n}		draft
+S:ms005d:0:96:158	Prepare yourself!!{n}		draft
+S:ms005d:0:96:203	{fast}Vampire:{/fast} Guhaaaaaah...!{n}		draft
+S:ms005d:0:96:246	{alt}The Vampire turned to ash and scattered...{n}		draft
+S:ms005d:0:96:316	{fast}Man:{/fast} 		draft
+S:ms005d:0:96:331	As you can see, there is no meeting at present.{n}Everyone is giddy over the victory against Bael.{n}		draft
+S:ms005d:0:96:412	With the likes of Baal Zephon of Yoyogi confirmed to exist,{n}we cannot stay giddy forever, but...{n}		draft
+S:ms005d:0:97:20	{fast}Sonoda:{/fast} 		draft
+S:ms005d:0:97:33	What are you thinking?!{n}We've been banished from here.{n}		draft
+S:ms005d:0:97:79	{fast}Sonoda:{/fast} Stop this foolishness and let's get out of here, fast!{n}		draft
+S:ms005d:0:97:129	What was I thinking, coming here...?{n}I was banished long ago; there's no place for me here...{n}		draft
+S:ms005d:0:97:205	{fast}Sonoda:{/fast} I can't stay like this.{n}I have to leave before someone finds me...{n}		draft
+S:ms005d:0:97:282	{fast}Rui:{/fast} 		draft
+S:ms005d:0:97:295	What are you thinking?!!{n}We got out, and now this? It's like asking to be executed!{n}		draft
+S:ms005d:0:97:375	{fast}Rui:{/fast} Let's get out, quick!!{n}		draft
+S:ms005d:0:97:407	Oh, this is...{n}Ugh. I must have taken a wrong turn.{n}		draft
+S:ms005d:0:97:453	{fast}Rui:{/fast} It'll be trouble if anyone finds me. I have to get out of here...{n}		draft
+S:ms005d:0:97:525	{fast}Emi:{/fast} 		draft
+S:ms005d:0:97:544	-kun, I know how you miss it, but this place is dangerous.{n}Let's get out, quick!{n}		draft
+S:ms005d:0:97:611	Huh, why did I come here...{n}There's no place for me anymore...{n}		draft
+S:ms005d:0:97:669	{fast}Emi:{/fast} I have to hurry... It'll be bad if anyone finds me!{n}		draft
+S:ms005d:0:97:723	{alt}Going in there now would be as good as asking to be killed.{n}		draft
+S:ms005d:0:97:774	And it would let down the people who helped with the escape.{n}		draft
+S:ms005d:0:97:821	 decided to leave before being found.{n}		draft
+S:ms005d:0:97:977	{alt}Leaving now, there is nowhere to go.{n}Better go back.{n}		draft
+S:ms005d:0:98:255	Hmmm. Looks like an error...{n}The ammo standard number coming out as 		draft
+S:ms005d:0:98:302	 is weird, isn't it.{n}		draft
+S:ms005d:0:98:335	Hmmm. Looks like an error...{n}The ammo standard number coming out as 		draft
+S:ms005d:0:98:382	 is weird, isn't it.{n}		draft
+S:ms005d:0:98:448	{fast}Man:{/fast} Hm?{n}		draft
+S:ms005d:0:98:467	That's a lot of stuff you're carrying. Hoarding junk you don't need, I bet?{n}		draft
+S:ms005d:0:98:532	{fast}Man:{/fast} On the battlefield, it's these bullets that keep you alive.{n}Ditch the stuff you don't need!{n}		draft
+S:ms005d:0:98:614	{fast}Man:{/fast} A man's got to be decisive!!{n}		draft
+S:ms005d:0:98:691	{fast}Man:{/fast} Hm?{n}		draft
+S:ms005d:0:98:710	You haven't got a gun equipped.{n}If I don't know what kind of ammo you use, I can't help you.{n}		draft

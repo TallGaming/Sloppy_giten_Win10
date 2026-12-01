@@ -1,0 +1,194 @@
+id	english	fit	status
+S:ms001a:0:0:108	{fast}Hayasaka:{/fast} Captain!! And 		draft
+S:ms001a:0:0:136	 too...{n}		draft
+S:ms001a:0:0:235	{fast}Nishino:{/fast} ...We are now heading for Harajuku Shelter.{n}Saving lives comes first. 		draft
+S:ms001a:0:0:298	Let's go!{n}		draft
+S:ms001a:0:0:313	{fast}All:{/fast} Roger!!{n}		draft
+S:ms001a:0:1:79	{fast}Hayasaka:{/fast} So we're really going outside...{n}		draft
+S:ms001a:0:1:116	{fast}Emi:{/fast} I wonder what's going to become of us now...{n}		draft
+S:ms001a:0:1:159	{fast}Hayasaka:{/fast} No use worrying about it. There's no turning back now.{n}		draft
+S:ms001a:0:1:220	{fast}Emi:{/fast} You're right.{n}		draft
+S:ms001a:0:1:243	{fast}Hayasaka:{/fast} We can probably take off the chemical warfare suits now.{n}		draft
+S:ms001a:0:1:286	We can't go on fighting demons dressed in these things forever!{n}		draft
+S:ms001a:0:1:331	{fast}Emi:{/fast} Wait a moment, let me check the suit's gauge!{n}		draft
+S:ms001a:0:1:382	{fast}Emi:{/fast} By the reading, the poison gas here is below the danger level.{n}		draft
+S:ms001a:0:1:439	It looks safe. Let's take them off!{n}		draft
+S:ms001a:0:1:470	{alt}The party stripped off the chemical warfare suits.{n}		draft
+S:ms001a:0:1:509	Hardly fresh air, but air that is not clammy fills the lungs.{n}		draft
+S:ms001a:0:1:574	{fast}Hayasaka:{/fast} Come on, let's go!!{n}		draft
+S:ms001a:0:1:646	{alt}Newton reached the bulkhead...{n}All he wanted was to get 		draft
+S:ms001a:0:1:683	 to a safe place quickly...{n}		draft
+S:ms001a:0:1:720	Newton opened the shelter's heavy door{n}and took a step into the outer world...{n}		draft
+S:ms001a:0:1:776	{alt}The outside at last...{n}		draft
+S:ms001a:0:1:799	What will happen from here on...?{n}		draft
+S:ms001a:0:1:830	's mind was crossed by a heavy dread that would not lift.{n}		draft
+S:ms001a:0:1:871	But 		draft
+S:ms001a:0:1:877	staying in this place forever is not possible.{n}		draft
+S:ms001a:0:1:924	Nothing is left here anymore.{n}		draft
+S:ms001a:0:1:955	By now... all of it is the past: no more than memories,{n}maddeningly distant, left behind on the far side of time.{n}		draft
+S:ms001a:0:1:1055	{choice}All right, let's go!{choice}Goodbye...{choice}		draft
+S:ms001a:0:1:1119	 murmured this, and opened the shelter's heavy door		draft
+S:ms001a:0:2:346	{fast}Nishino:{/fast} This is Nishino.{n}		draft
+S:ms001a:0:2:381	All members have returned safely.{n}		draft
+S:ms001a:0:2:405	We have just returned.{n}		draft
+S:ms001a:0:2:459	{fast}Yamase:{/fast} 		draft
+S:ms001a:0:2:483	Good to have you back safe, sir.{n}		draft
+S:ms001a:0:2:509	It seems some are badly wounded, but...{n}welcome back, at any rate, sir.{n}		draft
+S:ms001a:0:2:569	{fast}Nishino:{/fast} Has anything come in over the radio?{n}		draft
+S:ms001a:0:2:612	{fast}Yamase:{/fast} Well, about that...{n}		draft
+S:ms001a:0:2:637	A call just came in from Administration.{n}		draft
+S:ms001a:0:2:670	{fast}Yamase:{/fast} "All members sent to Harajuku are to report{n}to Administration at once"... is the message.{n}		draft
+S:ms001a:0:2:740	{fast}Nishino:{/fast} ...Roger.{n}		draft
+S:ms001a:0:2:777	We will now 		draft
+S:ms001a:0:2:790	With the wounded treated, we will 		draft
+S:ms001a:0:2:810	all report to Administration.{n}		draft
+S:ms001a:0:2:833	{fast}Nishino:{/fast} Yamase, you stand by in your room.{n}		draft
+S:ms001a:0:2:886	{fast}Yamase:{/fast} I wish you the best of luck, sir.{n}		draft
+S:ms001a:0:2:925	{fast}Nishino:{/fast} 		draft
+S:ms001a:0:2:949	You all heard that.{n}		draft
+S:ms001a:0:2:970	We are all reporting to Administration now. Let's go!{n}		draft
+S:ms001a:0:2:1007	{fast}Everyone:{/fast} ...Roger.{n}		draft
+S:ms001a:0:2:1049	We treat the wounded first, then report{n}to Administration. Let's go!{n}		draft
+S:ms001a:0:2:1099	First, the badly wounded must be treated, and quickly...{n}		draft
+S:ms001a:0:2:1142	{alt}Nishino hurried first to the medical facility...{n}		draft
+S:ms001a:0:2:1244	{alt}A faint smell of poison gas still lingers.{n}		draft
+S:ms001a:0:2:1283	Going in would be dangerous. There is nothing for it but to turn back.{n}		draft
+S:ms001a:0:3:8	 started toward the elevator down to the lower levels.{n}		draft
+S:ms001a:0:3:57	But even now, there is no telling what may become{n}of Nishino and the others in their plight.{n}		draft
+S:ms001a:0:3:118	 decided to head for the bulkhead...{n}		draft
+S:ms001a:0:4:6	{alt}Once again, 		draft
+S:ms001a:0:4:20	 could be heard talking with Administration.{n}		draft
+S:ms001a:0:4:69	:{/fast} This is Devil Buster Unit 2, 		draft
+S:ms001a:0:4:93	!{n}		draft
+S:ms001a:0:4:100	Administration, please respond!{n}		draft
+S:ms001a:0:4:121	{fast}Operator:{/fast} This is Administration.{n}What is the matter?{n}		draft
+S:ms001a:0:4:173	:{/fast} Has the request for backup been made?!{n}		draft
+S:ms001a:0:4:216	{fast}Operator:{/fast} One moment, please.{n}		draft
+S:ms001a:0:4:265	{delay-on}............{n}		draft
+S:ms001a:0:4:300	{fast}Operator:{/fast} The request for backup has been accepted.{n}		draft
+S:ms001a:0:4:349	{fast}Operator:{/fast} Also, a call is coming in from Unit 1 just now,{n}		draft
+S:ms001a:0:4:412	so I will put it through to you.{n}		draft
+S:ms001a:0:4:437	{fast}Male DB Member:{/fast} This is Nosaka Minoru,{n}captain of Devil Buster Unit 1.{n}		draft
+S:ms001a:0:4:494	{fast}Nosaka:{/fast} We have the request for reinforcements{n}and are now preparing to move out.{n}		draft
+S:ms001a:0:4:557	{fast}Nosaka:{/fast} We expect to head for the bulkhead in about 15 minutes.{n}		draft
+S:ms001a:0:4:616	:{/fast} Please do!{n}		draft
+S:ms001a:0:4:637	Please, hurry!!{n}		draft
+S:ms001a:0:4:664	{fast}Nosaka:{/fast} Roger!{n}		draft
+S:ms001a:0:4:693	{alt}The call ended.{n}		draft
+S:ms001a:0:4:712	Reinforcements are on the way, it seems.{n}But a good deal of time has already gone by.{n}		draft
+S:ms001a:0:4:767	Are Nishino and the others safe?{n}Either way, there is no time to lose...{n}		draft
+S:ms001a:0:5:14	 could be heard talking with Administration.{n}		draft
+S:ms001a:0:5:45	It seems the radio has been left switched ON.{n}		draft
+S:ms001a:0:5:110	:{/fast} This is Devil Buster Unit 2, 		draft
+S:ms001a:0:5:134	!{n}		draft
+S:ms001a:0:5:141	Administration, please respond.{n}		draft
+S:ms001a:0:5:168	{fast}Operator:{/fast} This is Administration.{n}What is the matter?{n}		draft
+S:ms001a:0:5:220	:{/fast} A call came in just now from our members who went{n}to drive the demons from the bulkhead, but something is wrong.{n}		draft
+S:ms001a:0:5:310	{fast}Operator:{/fast} Calm down.{n}		draft
+S:ms001a:0:5:345	Report clearly what the call said.{n}		draft
+S:ms001a:0:5:386	:{/fast} That is the thing: the signal was poor,{n}and I could not make out what was said...{n}		draft
+S:ms001a:0:5:446	{fast}Operator:{/fast} Then report again as soon as{n}you know the situation in detail.{n}		draft
+S:ms001a:0:5:528	:{/fast} Th-there is no time for that!{n}		draft
+S:ms001a:0:5:557	Please send reinforcements at once!{n}		draft
+S:ms001a:0:5:598	{fast}Operator:{/fast} ...Understood.{n}		draft
+S:ms001a:0:5:639	{fast}Operator:{/fast} I will let my superiors know{n}that a report was received.{n}		draft
+S:ms001a:0:5:700	{fast}Operator:{/fast} That is all. Ending the call.{n}		draft
+S:ms001a:0:5:753	:{/fast} Wait, please! Listen...{n}		draft
+S:ms001a:0:5:792	{alt}With a dull click, the call was cut off from the other end,{n}and the radio fell silent again.{n}		draft
+S:ms001a:0:6:59	 collapses on the spot...{n}		draft
+S:ms001a:0:6:86	From far off came the sound of someone running this way...{n}		draft
+S:ms001a:0:6:185	{fast}Nishino:{/fast} Hey! Hold on!{n}I'm getting you to the medical facility right now...{n}		draft
+S:ms001a:0:6:295	{fast}Hayasaka:{/fast} Dammit!{n}Get to the medical facility fast, or... 		draft
+S:ms001a:0:6:346	this'll really be the end!{n}		draft
+S:ms001a:0:6:405	{fast}Emi:{/fast} Eek! Hold on!{n}W-we have to get to the medical facility, quick...{n}		draft
+S:ms001a:0:6:517	:{/fast} Eek! Hold on!{n}W-we must get to the medical facility quickly...{n}		draft
+S:ms001a:0:6:621	{fast}Yamase:{/fast} Hey! Answer me!{n}		draft
+S:ms001a:0:6:656	{fast}Yamase:{/fast} ...This is bad. Gotta get to the medical facility, fast...{n}		draft
+S:ms001a:0:6:755	{fast}Newton:{/fast} Woof! Woof, woof!{n}		draft
+S:ms001a:0:6:800	{alt}Newton carried the badly wounded to the medical facility...{n}		draft
+S:ms001a:0:6:844	{alt}Leaving the hero alone, 		draft
+S:ms001a:0:6:865	Newton had collapsed...{n}		draft
+S:ms001a:0:6:888	Emi had collapsed...{n}		draft
+S:ms001a:0:6:931	Hayasaka had collapsed...{n}		draft
+S:ms001a:0:6:968	everyone else had collapsed...{n}		draft
+S:ms001a:0:6:994	Unless resuscitation is begun at once, it will be too late...{n}		draft
+S:ms001a:0:6:1047	Besides, to leave things as they are and let a death come of it{n}would be a crime.{n}		draft
+S:ms001a:0:6:1125	 decided to head for the medical facility...{n}		draft
+S:ms001a:0:6:1163	{/alt}> What will you do?{n}		draft
+S:ms001a:0:6:1184	{choice}Get them revived{choice}Leave them		draft
+S:ms001a:0:6:1230	 decided to leave the fallen companions as they were for now.{n}		draft
+S:ms001a:0:6:1270	Unless resuscitation is begun at once, it will be too late...{n}		draft
+S:ms001a:0:6:1329	 hurried to the medical facility.{n}		draft
+S:ms001a:0:6:1363	{alt}The party headed for the medical facility...{n}		draft
+S:ms001a:0:8:0	{fast}Hayasaka:{/fast} This is Hayasaka.{n}		draft
+S:ms001a:0:8:19	We have just returned.{n}		draft
+S:ms001a:0:8:73	{fast}Yamase:{/fast} Looks like you've got badly wounded...{n}		draft
+S:ms001a:0:8:110	You okay?{n}		draft
+S:ms001a:0:8:125	{fast}Hayasaka:{/fast} ...It's bad. They need treatment right away.{n}		draft
+S:ms001a:0:8:182	{fast}Yamase:{/fast} Then I'll make it quick.{n}		draft
+S:ms001a:0:8:221	A call came in from Administration just a moment ago.{n}		draft
+S:ms001a:0:8:258	{fast}Yamase:{/fast} "All members sent to Harajuku are to report{n}to Administration at once."{n}		draft
+S:ms001a:0:8:313	So they say.{n}		draft
+S:ms001a:0:8:330	{fast}Hayasaka:{/fast} ...Roger.{n}		draft
+S:ms001a:0:8:351	As soon as the wounded are treated,{n}we'll all report to Administration.{n}		draft
+S:ms001a:0:8:398	{fast}Hayasaka:{/fast} Yamase, you stand by in your room.{n}		draft
+S:ms001a:0:8:453	{fast}Yamase:{/fast} Good luck out there.{n}		draft
+S:ms001a:0:8:488	{fast}Hayasaka:{/fast} 		draft
+S:ms001a:0:8:510	You heard him.{n}We treat the wounded first, then report{n}to Administration. Let's go!{n}		draft
+S:ms001a:0:8:575	First we've got to get the wounded treated, fast...{n}		draft
+S:ms001a:0:8:620	{alt}Hayasaka hurried first to the medical facility...{n}		draft
+S:ms001a:0:9:0	{fast}Emi:{/fast} This is Kirishima.{n}		draft
+S:ms001a:0:9:19	We have just returned.{n}		draft
+S:ms001a:0:9:77	{fast}Yamase:{/fast} Glad you're safe... or not, by the look of it.{n}		draft
+S:ms001a:0:9:120	{fast}Emi:{/fast} Right. We have to get them treated quickly...{n}		draft
+S:ms001a:0:9:157	Any messages?{n}		draft
+S:ms001a:0:9:184	{fast}Yamase:{/fast} A call came in from Administration just now.{n}		draft
+S:ms001a:0:9:225	{fast}Yamase:{/fast} "All members sent to Harajuku are to report{n}to Administration at once."{n}		draft
+S:ms001a:0:9:280	So they say.{n}		draft
+S:ms001a:0:9:297	{fast}Emi:{/fast} ...Roger.{n}		draft
+S:ms001a:0:9:318	Once the wounded are treated,{n}we will all report to Administration.{n}		draft
+S:ms001a:0:9:363	{fast}Emi:{/fast} Yamase, you stand by in your room.{n}		draft
+S:ms001a:0:9:406	{fast}Yamase:{/fast} Good luck...{n}		draft
+S:ms001a:0:9:439	{fast}Emi:{/fast} 		draft
+S:ms001a:0:9:459	We'll treat the wounded first, then report{n}to Administration. Let's go!{n}		draft
+S:ms001a:0:9:513	First we have to get the badly wounded treated, quickly...{n}		draft
+S:ms001a:0:9:556	{alt}Emi hurried first to the medical facility...{n}		draft
+S:ms001a:0:10:8	:{/fast} This is 		draft
+S:ms001a:0:10:20	.{n}		draft
+S:ms001a:0:10:27	We have just returned.{n}		draft
+S:ms001a:0:10:85	{fast}Yamase:{/fast} Glad you're safe... or not, are you?{n}		draft
+S:ms001a:0:10:126	:{/fast} Right. They must be treated quickly...{n}		draft
+S:ms001a:0:10:169	:{/fast} Have there been any messages...?{n}		draft
+S:ms001a:0:10:204	{fast}Yamase:{/fast} Well, about that...{n}		draft
+S:ms001a:0:10:229	A call came in from Administration just now...{n}		draft
+S:ms001a:0:10:260	{fast}Yamase:{/fast} "All members sent to Harajuku are to report{n}to Administration at once."{n}		draft
+S:ms001a:0:10:315	So they say.{n}		draft
+S:ms001a:0:10:340	:{/fast} ...Roger.{n}		draft
+S:ms001a:0:10:357	Once the wounded are treated,{n}we will all report to Administration.{n}		draft
+S:ms001a:0:10:410	:{/fast} Yamase-san, please stand by in your room.{n}		draft
+S:ms001a:0:10:463	{fast}Yamase:{/fast} Roger.{n}I wish you the best of luck.{n}		draft
+S:ms001a:0:10:517	:{/fast} 		draft
+S:ms001a:0:10:531	We will treat the wounded, then report{n}to Administration... Let's go...{n}		draft
+S:ms001a:0:10:585	I have to get everyone treated, quickly...{n}		draft
+S:ms001a:0:10:626	 hurried first to the medical facility...{n}		draft
+S:ms001a:0:11:8	 radioed Yamase, who was standing by in the squad room.{n}		draft
+S:ms001a:0:11:78	{fast}Yamase:{/fast} Glad you're safe... Wait, this looks pretty bad.{n}		draft
+S:ms001a:0:11:127	{fast}Yamase:{/fast} A call just came in from Administration.{n}		draft
+S:ms001a:0:11:170	{fast}Yamase:{/fast} "All members sent to Harajuku are to report{n}to Administration at once."{n}		draft
+S:ms001a:0:11:225	So they say.{n}		draft
+S:ms001a:0:11:250	 said that all would report to Administration once{n}the wounded were treated, and told Yamase to stand by in his room.{n}		draft
+S:ms001a:0:11:338	{fast}Yamase:{/fast} Roger.{n}		draft
+S:ms001a:0:11:359	{fast}Yamase:{/fast} Well then, good luck...{n}		draft
+S:ms001a:0:11:406	 hurried first to the medical facility...{n}		draft
+S:ms001a:0:12:0	{alt}Newton switched radio mode ON and called the B5F squad room.{n}		draft
+S:ms001a:0:12:90	{fast}Yamase:{/fast} Oh? Newton, is that you?{n}Where's everybody else...?{n}		draft
+S:ms001a:0:12:134	{alt}Newton transmitted the action log.{n}		draft
+S:ms001a:0:12:173	{fast}Yamase:{/fast} I see...{n}		draft
+S:ms001a:0:12:198	{fast}Yamase:{/fast} A call came in from Administration just now.{n}		draft
+S:ms001a:0:12:233	{fast}Yamase:{/fast} "All members sent to Harajuku are to report{n}to Administration at once."{n}		draft
+S:ms001a:0:12:288	That's the message.{n}		draft
+S:ms001a:0:12:305	{fast}Yamase:{/fast} Tell the Captain and the others once they're treated.{n}		draft
+S:ms001a:0:12:356	{fast}Newton:{/fast} Woof!{n}		draft
+S:ms001a:0:12:387	{fast}Yamase:{/fast} I'm counting on you, then. See ya.{n}		draft
+S:ms001a:0:12:430	{alt}The call was cut.{n}		draft
+S:ms001a:0:12:453	Newton hurried to the medical facility...{n}		draft

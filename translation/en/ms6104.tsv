@@ -1,0 +1,13 @@
+id	english	fit	status
+S:ms6104:5:0:20	{choice}I'll do it{choice}I'll pass		draft
+S:ms6104:5:0:63	 held out a stone{n}		draft
+S:ms6104:5:0:102	 shattered the stone!{n}		draft
+S:ms6104:5:0:132	{delay-on}.....{delay-off}!!!{n}		draft
+S:ms6104:5:0:155	 shattered the stone!{n}		draft
+S:ms6104:5:0:182	{delay-on}.....{delay-off}The stone did not break{n}		draft
+S:ms6104:5:0:216	 lets fly with an iron fist!!{n}		draft
+S:ms6104:5:0:243	{delay-on}...{delay-off}The stone did not break{delay-on}...{n}{delay-off}		draft
+S:ms6104:5:0:268	...		draft
+S:ms6104:5:0:287	{delay-on}.....{delay-off}!!!{n}The stone did not break{n}		draft
+S:ms6104:5:0:331	 lets fly with an iron fist!!{n}		draft
+S:ms6104:5:0:352	The stone shattered!{n}		draft

@@ -1,0 +1,165 @@
+id	english	fit	status
+S:ms0054:0:0:0	{fast}Woman:{/fast} 		draft
+S:ms0054:0:0:20	A Devil Buster?{n}		draft
+S:ms0054:0:0:29	{fast}Woman:{/fast} I can't be sure it's the person you mean...{n}But someone did get into the elevator a little while ago.{n}		draft
+S:ms0054:0:0:127	{fast}Woman:{/fast} 		draft
+S:ms0054:0:0:142	A tall man, I think it was...{n}		draft
+S:ms0054:0:0:176	A rather small girl, I think it was.{n}		draft
+S:ms0054:0:0:218	Lately I can't get through to Harajuku Shelter at all.{n}And there are no posts from Harajuku people on the forums either...{n}		draft
+S:ms0054:0:0:304	{fast}Woman:{/fast} ...It's strange, isn't it.{n}		draft
+S:ms0054:0:0:340	When on earth will a world without demons ever come, I wonder.{n}		draft
+S:ms0054:0:0:399	I don't think much of women becoming Devil Busters...{n}		draft
+S:ms0054:0:0:436	{fast}Woman:{/fast} Wanting to do such savage work: I can't believe it.{n}		draft
+S:ms0054:0:0:499	My child talks of wanting to go outside the shelter, of all things.{n}I just don't understand children these days.{n}		draft
+S:ms0054:0:0:572	Ahh, how I'd love to live like the elite.{n}		draft
+S:ms0054:0:1:0	{fast}Girl:{/fast} 		draft
+S:ms0054:0:1:20	Huh? Have I seen Hayasaka?{n}		draft
+S:ms0054:0:1:47	{fast}Girl:{/fast} I saw him just now. He drifted out of his room and then{n}went wobbling off toward the elevator.{n}		draft
+S:ms0054:0:1:155	{fast}Girl:{/fast} His eyes made you wonder if he was seeing anything at all,{n}and he was staggering. Like that, he could be taken for a lunatic.{n}		draft
+S:ms0054:0:1:284	Hey. That friend of yours, Hayasaka: isn't he in a bad way?{n}Something's definitely gone wrong with him.{n}		draft
+S:ms0054:0:1:354	{fast}Girl:{/fast} Got confined to quarters, got desperate...{n}and that's what sent him funny, maybe...?{n}		draft
+S:ms0054:0:1:436	Huh? Have I seen Kirishima-san... you say?{n}		draft
+S:ms0054:0:1:471	{fast}Girl:{/fast} I haven't seen her.{n}But she's confined to quarters, so where would she go?{n}The Farm or the dining hall, right?{n}		draft
+S:ms0054:0:1:584	Hey, your unit's confined to quarters right now, isn't it?{n}Should you be wandering around out here like this?{n}		draft
+S:ms0054:0:1:669	They say a new force has appeared on the surface lately:{n}a group calling itself Pentagramma, standing against the demons.{n}		draft
+S:ms0054:0:1:745	{fast}Girl:{/fast} The surface isn't doing so badly either, is it!{n}		draft
+S:ms0054:0:1:794	These days, being a Devil Buster feels like a status symbol{n}and nothing more.{n}		draft
+S:ms0054:0:1:864	{fast}Girl:{/fast} Which shows how peaceful the shelter is, so that's fine.{n}		draft
+S:ms0054:0:1:917	There's a demon stronghold in Shinjuku... the boss is a demon called{n}"Bael" or something... and they catch humans and force them to work.{n}		draft
+S:ms0054:0:1:1035	{fast}Girl:{/fast} It must be unbearable for the people living up there.{n}		draft
+S:ms0054:0:1:1102	{choice}How do you know all that?{choice}Is that true?		draft
+S:ms0054:0:1:1146	{fast}Girl:{/fast} Don't you even go online? You're behind the times.{n}		draft
+S:ms0054:0:1:1193	{fast}Girl:{/fast} Rookie or not, you're a Devil Buster, aren't you?{n}At this rate, I worry about your future.{n}		draft
+S:ms0054:0:1:1262	{fast}Girl:{/fast} It's true.{n}A Devil Buster from Harajuku said so.{n}		draft
+S:ms0054:0:1:1309	Ahh, isn't there a good man anywhere...{n}		draft
+S:ms0054:0:1:1348	{choice}Right here!{choice}You're just a kid!		draft
+S:ms0054:0:1:1398	{fast}Girl:{/fast} ...Well, you're not bad.{n}		draft
+S:ms0054:0:1:1437	{fast}Girl:{/fast} But I'm not into old men.{n}Sorry.{n}		draft
+S:ms0054:0:1:1504	{fast}Girl:{/fast} Unbelievable!{n}		draft
+S:ms0054:0:1:1537	{fast}Girl:{/fast} A woman is a "woman" from the day she's born!{n}		draft
+S:ms0054:0:1:1584	If you don't even know that, you'll never be popular with girls!{n}		draft
+S:ms0054:0:1:1632	{fast}Girl:{/fast} Well, you're better than your friend Hayasaka, I'd say.{n}		draft
+S:ms0054:0:1:1690	{fast}Girl:{/fast} Your friend Hayasaka said the same thing you did.{n}How does a guy like that even have a girlfriend!{n}		draft
+S:ms0054:0:1:1784	{choice}How's Hayasaka doing?{choice}Mind your own business		draft
+S:ms0054:0:1:1826	{fast}Girl:{/fast} Lazing around at home, I bet.{n}That unit seems to be off duty today.{n}		draft
+S:ms0054:0:1:1901	{fast}Girl:{/fast} Oh, okay. See you.{n}		draft
+S:ms0054:0:2:18	{alt}It is Chita, only son of Nishino Yoshio, captain of Devil Buster Unit 2.{n}		draft
+S:ms0054:0:2:63	Nishino once served under 		draft
+S:ms0054:0:2:81	's father.{n}Ever since 		draft
+S:ms0054:0:2:111	's father died in the line of duty,{n}		draft
+S:ms0054:0:2:136	 has found a second father in Nishino, and a family in his.{n}		draft
+S:ms0054:0:2:193	So to Chita, 		draft
+S:ms0054:0:2:211	 is a much-loved big brother in all but name.{n}		draft
+S:ms0054:0:2:244	{fast}Nishino Chita:{/fast} Oh, it's 		draft
+S:ms0054:0:2:266	-oniichan!!{n}		draft
+S:ms0054:0:2:290	{fast}Nishino Chita:{/fast} 		draft
+S:ms0054:0:2:308	-oniichan, I hope you get to be a Devil Buster soon too!{n}		draft
+S:ms0054:0:2:361	{fast}Chita:{/fast} 		draft
+S:ms0054:0:2:377	-oniichan, you get to be a Devil Buster, right?{n}Congratulations!!{n}		draft
+S:ms0054:0:2:429	{fast}Chita:{/fast} I heard you saved Daddy and everybody, Onii-chan!{n}So coooool!{n}		draft
+S:ms0054:0:2:500	{fast}Chita:{/fast} 		draft
+S:ms0054:0:2:516	-oniichan! Play with me, play with meee!{n}		draft
+S:ms0054:0:2:563	{choice}What shall we play?{choice}Sorry. I'm busy now		draft
+S:ms0054:0:2:613	{fast}Chita:{/fast} Ummm, then... 		draft
+S:ms0054:0:2:651	Let's play Devil Busters!{n}		draft
+S:ms0054:0:2:676	 played Devil Busters with Chita		draft
+S:ms0054:0:2:695	Let's play catch!!{n}		draft
+S:ms0054:0:2:726	 played catch with Chita		draft
+S:ms0054:0:2:748	 for a while.{n}		draft
+S:ms0054:0:2:774	{fast}Chita:{/fast} Aww. No fun!{n}		draft
+S:ms0054:0:3:0	{fast}Laborer:{/fast} 		draft
+S:ms0054:0:3:24	Ahh, the privileged elite have it good.{n}I wish I'd been born into an elite family too.{n}		draft
+S:ms0054:0:3:108	Hey! What the hell is going on out there!?{n}		draft
+S:ms0054:0:3:147	The main dining hall on B6F!{n}		draft
+S:ms0054:0:3:170	{fast}Laborer:{/fast} The waitress's boobs there are what I live for these days!!{n}		draft
+S:ms0054:0:3:253	I dreamed of being a Devil Buster too, as a kid.{n}In the end I was too dumb even to sit the exam, though.{n}		draft
+S:ms0054:0:3:324	Who came up with a stupid thing like the class system, anyway?{n}Elite by birth: it couldn't be more unfair.{n}		draft
+S:ms0054:0:4:0	{fast}Patient:{/fast} 		draft
+S:ms0054:0:4:22	Waiting for test results makes you want to be doing something{n}more than usual, doesn't it?{n}		draft
+S:ms0054:0:4:91	Oh no... what on earth has happened to this shelter...{n}		draft
+S:ms0054:0:4:136	A doctor told me the other day.{n}Zombies come from a virus infection, apparently!{n}		draft
+S:ms0054:0:4:196	{fast}Patient:{/fast} The virus is called ZMV or something, I was told.{n}		draft
+S:ms0054:0:4:253	A Devil Buster's work must be hard too.{n}		draft
+S:ms0054:0:4:285	Shelter life is secure, but somehow it isn't quite enough.{n}		draft
+S:ms0054:0:5:0	{fast}Nurse:{/fast} 		draft
+S:ms0054:0:5:24	If you want an examination, please go to the reception desk.{n}		draft
+S:ms0054:0:5:75	Please stay calm!! Until the cause is found...{n}		draft
+S:ms0054:0:5:114	{fast}Nurse:{/fast} Oh, you are a Devil Buster.{n}Please, find the cause quickly...!{n}		draft
+S:ms0054:0:5:178	Meal rations are free, but medicine alone has to be paid for.{n}		draft
+S:ms0054:0:5:223	{fast}Nurse:{/fast} That's because the medical facility isn't fully self-sufficient.{n}We even buy cyber parts and medical instruments from other shelters.{n}		draft
+S:ms0054:0:5:331	I do admire Devil Busters.{n}But seeing them carried into the operating room, I can't help thinking...{n}		draft
+S:ms0054:0:5:395	I'm fine being a nurse.{n}		draft
+S:ms0054:0:5:425	Before the Great Cataclysm there were all kinds of diseases, I hear.{n}The progress of medicine is a wonderful thing.{n}		draft
+S:ms0054:0:6:0	{fast}Doctor:{/fast} 		draft
+S:ms0054:0:6:20	The price of cyber parts just keeps climbing; it's a real problem.{n}Ordinary people can't hope to afford them.{n}		draft
+S:ms0054:0:6:110	If this goes on for long, the patients' condition will...{n}		draft
+S:ms0054:0:6:159	As a doctor, I can't approve of reckless work like a Devil Buster's.{n}		draft
+S:ms0054:0:6:218	You passed for the Devil Busters?{n}Dear me, so that's one more regular customer for us.{n}		draft
+S:ms0054:0:7:0	{fast}Man:{/fast} 		draft
+S:ms0054:0:7:20	Calls to Harajuku Shelter haven't been going through lately.{n}Maybe they're doing some big maintenance job...{n}		draft
+S:ms0054:0:7:102	{fast}Man:{/fast} Even so, you'd think they'd at least send a notice...{n}		draft
+S:ms0054:0:7:160	They say demons on the surface enslave humans for forced labor.{n}		draft
+S:ms0054:0:7:215	{fast}Man:{/fast} It's simply unforgivable!{n}		draft
+S:ms0054:0:7:258	I hear there's a new religion on the surface that worships demons.{n}They say it has many human believers. An absolute outrage, I call it!{n}		draft
+S:ms0054:0:7:362	The demons gone from this world, and we humans free to live{n}on the surface again, heads held high...{n}		draft
+S:ms0054:0:7:423	{fast}Man:{/fast} I dearly wish we could leave our children a future like that.{n}		draft
+S:ms0054:0:7:483	Word is the demons have been getting stronger and stronger lately.{n}Is the shelter really safe, I wonder.{n}		draft
+S:ms0054:0:8:0	{fast}DB Member:{/fast} 		draft
+S:ms0054:0:8:26	I hear a new force opposing the demons, called the Resistance,{n}has appeared on the surface.{n}		draft
+S:ms0054:0:8:81	{fast}DB Member:{/fast} Up there, people live day after day fighting demons{n}and living alongside them, and yet...{n}		draft
+S:ms0054:0:8:160	{fast}DB Member:{/fast} That we Devil Busters stay holed up underground, snug and{n}safe, doesn't sit right with me.{n}One day I mean to go up to the surface.{n}		draft
+S:ms0054:0:8:287	Failing the entrance exam is no reason to lose heart.{n}I only passed on my second try myself.{n}		draft
+S:ms0054:0:8:383	I hear you're a full-fledged Devil Buster now.{n}Congratulations!{n}		draft
+S:ms0054:0:8:427	I hear Unit 2 got itself confined to quarters.{n}		draft
+S:ms0054:0:8:466	{fast}DB Member:{/fast} Administration is what it is, but I for one think{n}Unit 2 did the right thing.{n}		draft
+S:ms0054:0:9:0	{fast}Woman:{/fast} 		draft
+S:ms0054:0:9:22	Oh my, are you elite class?{n}Jeans are terribly expensive, aren't they.{n}Especially ones from before the Cataclysm, I hear...{n}		draft
+S:ms0054:0:9:123	{fast}Woman:{/fast} My son wants a pair, but they're far beyond our means.{n}		draft
+S:ms0054:0:9:184	In the shelter, apart from the elite class,{n}the ones who count are the Devil Busters, after all.{n}		draft
+S:ms0054:0:9:239	{fast}Woman:{/fast} I wonder if my son wouldn't become a Devil Buster too.{n}		draft
+S:ms0054:0:9:294	They say the shelter in Harajuku is bigger than this one{n}and better appointed too.{n}		draft
+S:ms0054:0:9:357	{fast}Woman:{/fast} ...Perhaps I'll put in an application to move.{n}		draft
+S:ms0054:0:9:401	We were really lucky to get to live in a shelter.{n}		draft
+S:ms0054:0:9:440	It's all thanks to my grandfather being a politician before the Cataclysm.{n}		draft
+S:ms0054:0:9:487	Life on the surface, with demons prowling about? I can't imagine it.{n}		draft
+S:ms0054:0:10:40	{alt}The elevator car is locked...{n}		draft
+S:ms0054:0:11:40	{alt}The elevator car is locked...{n}		draft
+S:ms0054:0:12:0	{fast}Doctor:{/fast} How on earth... demons, in the shelter...{n}		draft
+S:ms0054:0:13:0	{fast}Man:{/fast} How on earth... demons, in the shelter...{n}		draft
+S:ms0054:0:14:0	{fast}Woman:{/fast} ...Demons, in the shelter... No... it's all over!{n}		draft
+S:ms0054:0:15:0	{fast}Nurse:{/fast} Everyone! Please stay calm...!{n}		draft
+S:ms0054:0:16:0	{fast}Nurse:{/fast} Everyone! Please stay calm...!{n}		draft
+S:ms0054:0:17:0	{fast}Young Man:{/fast} The shelter's barrier... was supposed to be completely safe...{n}		draft
+S:ms0054:0:18:0	{fast}Young Man:{/fast} ...A demon... I've never seen one before...{n}		draft
+S:ms0054:0:21:0	{fast}Woman:{/fast} 		draft
+S:ms0054:0:21:20	Oh? Hayasaka-san, the Devil Buster?{n}I cannot say whether it was really he, but I did see a tall man{n}in a DB jacket getting into the elevator.{n}		draft
+S:ms0054:0:21:159	{fast}Woman:{/fast} He seemed somewhat unsteady on his feet, though...{n}		draft
+S:ms0054:0:21:223	Kirishima-san, the Devil Buster? 		draft
+S:ms0054:0:21:245	The girl just now, perhaps...{n}		draft
+S:ms0054:0:21:266	{fast}Woman:{/fast} She walked off muttering as if in a delirium.{n}I could not quite catch it, but I think she said "a meal..." or some such.{n}		draft
+S:ms0054:0:21:398	{fast}Woman:{/fast} And her step seemed somehow to be floating...{n}Is she quite all right?{n}		draft
+S:ms0054:0:21:476	My child has been grumbling lately:{n}calls to Harajuku Shelter will not go through...{n}		draft
+S:ms0054:0:21:542	{fast}Woman:{/fast} Even for maintenance, the line has been down far too long...{n}What on earth can the engineers in Harajuku be doing?{n}		draft
+S:ms0054:0:21:646	Oh my, you passed the Devil Buster entrance exam?{n}		draft
+S:ms0054:0:21:689	{fast}Woman:{/fast} How splendid... a Devil Buster, and so young.{n}It is the most glamorous of professions, after all.{n}		draft
+S:ms0054:0:21:753	{fast}Woman:{/fast} My own child has a weak constitution...{n}Still, being an excellent student, my child now does research in the Lab.{n}		draft
+S:ms0054:0:21:844	That is a very old style of DB Blouson you are wearing.{n}Why, it is the style from when I was still a little girl.{n}		draft
+S:ms0054:0:21:930	{fast}Woman:{/fast} Was one of your parents a Devil Buster, perhaps?{n}		draft
+S:ms0054:0:22:0	{fast}Man:{/fast} 		draft
+S:ms0054:0:22:20	Hayasaka-san?{n}		draft
+S:ms0054:0:22:33	I saw Hayasaka-san getting on the elevator just now.{n}It stopped at B6F, so I guess he got off there.{n}		draft
+S:ms0054:0:22:123	{fast}Man:{/fast} He looked pretty far gone. Did something happen?{n}		draft
+S:ms0054:0:22:187	Kirishima-san?{n}Looks like she took the elevator to B6F just now...{n}		draft
+S:ms0054:0:22:247	{fast}Man:{/fast} She seemed kind of out of it... 		draft
+S:ms0054:0:22:289	Is she okay?{n}		draft
+S:ms0054:0:22:310	My right shoulder's felt heavy lately, for some reason...{n}Did I do anything that would make it that heavy...?{n}		draft
+S:ms0054:0:22:391	You failed the Devil Buster exam?{n}		draft
+S:ms0054:0:22:414	{fast}Man:{/fast} That was your first try, wasn't it?{n}		draft
+S:ms0054:0:22:455	The Devil Buster entrance exam is famous for being hard.{n}Don't get so down over failing once.{n}		draft
+S:ms0054:0:22:528	I've been working on my fitness lately.{n}		draft
+S:ms0054:0:22:563	{fast}Man:{/fast} I make sure to train on the Virtual Trainer at least once a day.{n}A man can't get by without stamina, right!{n}		draft
+S:ms0054:0:22:675	{fast}Man:{/fast} You've applied to resit the exam too, haven't you?{n}You should toughen up on the Virtual Trainer.{n}		draft
+S:ms0054:0:22:766	You passed the Devil Buster entrance exam!?{n}Amazing! You're amazing, man!!{n}		draft
+S:ms0054:0:22:819	So? How's life as a Devil Buster?{n}		draft
+S:ms0054:0:22:843	Devil Busters really are cool, you know!{n}		draft
+S:ms0054:0:22:880	{fast}Man:{/fast} Ahh. I'd love to pass the entrance exam and see some action...{n}But I... just don't have the stamina...{n}		draft

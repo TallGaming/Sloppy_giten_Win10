@@ -1,0 +1,301 @@
+id	english	fit	status
+S:ms002b:0:0:10	{fast}Voice:{/fast} ...So at last... you've come this far... 		draft
+S:ms002b:0:0:48	...{n}		draft
+S:ms002b:0:0:79	{fast}Rui:{/fast} 		draft
+S:ms002b:0:0:92	Here, you have to choose...{n}		draft
+S:ms002b:0:0:125	Now, stand up...{n}		draft
+S:ms002b:0:0:160	's body was wrapped in light!{n}		draft
+S:ms002b:0:0:221	 was completely healed!!{n}		draft
+S:ms002b:0:0:238	{fast}Rui:{/fast} 		draft
+S:ms002b:0:0:252	. 		draft
+S:ms002b:0:0:260	's heart is inside me.{n}I tore her apart... and ate it...{n}		draft
+S:ms002b:0:0:360	{fast}Astarte:{/fast} There's no halfway answer to this.{n}		draft
+S:ms002b:0:0:411	{fast}Astarte:{/fast} Choose her, and I die. Choose me, and she dies.{n}There's no way but to choose one.{n}		draft
+S:ms002b:0:0:507	{fast}Astarte:{/fast} Well, what will it be? Choose!!{n}		draft
+S:ms002b:0:0:572	{choice}Rui		draft
+S:ms002b:0:0:607	 gently drew 		draft
+S:ms002b:0:0:619	 close.{n}		draft
+S:ms002b:0:0:663	{fast}Astarte:{/fast} I see...{n}		draft
+S:ms002b:0:0:696	{fast}Astarte:{/fast} I'll be... inside that girl...{n}		draft
+S:ms002b:0:0:733	...watching... always...{n}		draft
+S:ms002b:0:0:754	{alt}Astarte slowly drew near to 		draft
+S:ms002b:0:0:784	...{n}		draft
+S:ms002b:0:0:801	The moment their bodies touched, a dazzling light filled the place!{n}Dazzled by the light, 		draft
+S:ms002b:0:0:862	 saw one last thing: Astarte and 		draft
+S:ms002b:0:0:900	,{n}their bodies merging into one...{n}		draft
+S:ms002b:0:0:990	The light faded. 		draft
+S:ms002b:0:0:1016	 opened both eyes, and a goddess stood there.{n}		draft
+S:ms002b:0:0:1051	{fast}Ishtar:{/fast} 		draft
+S:ms002b:0:0:1073	... I am Ishtar...{n}You have done well to revive me...{n}		draft
+S:ms002b:0:0:1131	{fast}Ishtar:{/fast} Come... it is time for the final step...{n}Let us go together to where Baal waits...{n}		draft
+S:ms002b:0:0:1302	{fast}Astarte:{/fast} I knew it! Then I have no more use for you.{n}		draft
+S:ms002b:0:0:1413	{fast}Astarte:{/fast} ...Aaaaaah!! Me... of all...!{n}		draft
+S:ms002b:0:0:1472	{fast}Astarte:{/fast} Ngh!! This thing... this thing...!{n}If only... I didn't have this...!{n}		draft
+S:ms002b:0:0:1546	{alt}Astarte thrust a hand into her breast and dragged out her own heart!!{n}		draft
+S:ms002b:0:0:1615	{fast}Astarte:{/fast} Now the source... of all my suffering... is...{n}		draft
+S:ms002b:0:0:1670	{alt}Astarte breathed her last...{n}		draft
+S:ms002b:0:0:1701	The heart Astarte drew from her own breast...{n}		draft
+S:ms002b:0:0:1748	Slowly, it was drawn into 		draft
+S:ms002b:0:0:1768	's breast...{n}		draft
+S:ms002b:0:0:1843	And 		draft
+S:ms002b:0:0:1855	's form changed into that of the goddess Ishtar...{n}		draft
+S:ms002b:0:0:1902	{fast}Ishtar:{/fast} I... ah... I remember now...{n}Yes, I... was Ishtar...{n}		draft
+S:ms002b:0:0:1982	{fast}Ishtar:{/fast} Come, let us go together to Baal...{n}There we shall bring this ancient fate to its end...{n}		draft
+S:ms002b:0:0:2166	{fast}Astarte:{/fast} Of course... that's how it is... I... knew it all along...{n}		draft
+S:ms002b:0:0:2227	{fast}Astarte:{/fast} Then... at the very end, at least...!{n}		draft
+S:ms002b:0:0:2272	{alt}Astarte thrust a hand into her breast and dragged out her own heart!!{n}		draft
+S:ms002b:0:0:2341	{fast}Astarte:{/fast} I... no... it's nothing...{n}		draft
+S:ms002b:0:0:2384	This... is... how... it should be...{n}		draft
+S:ms002b:0:0:2431	 silently held out a hand to Astarte, who had been Rui.{n}		draft
+S:ms002b:0:0:2499	{fast}Astarte:{/fast} ...Thank you... 		draft
+S:ms002b:0:0:2527	...{n}		draft
+S:ms002b:0:0:2538	{alt}In that instant, 		draft
+S:ms002b:0:0:2554	's body went limp and collapsed to the floor.{n}		draft
+S:ms002b:0:0:2601	{fast}Astarte:{/fast} Now... with that girl...{n}		draft
+S:ms002b:0:0:2642	{alt}Astarte slowly drew near to 		draft
+S:ms002b:0:0:2672	...{n}		draft
+S:ms002b:0:0:2689	The moment their bodies touched, a dazzling light filled the place!{n}		draft
+S:ms002b:0:0:2736	Dazzled by the light, 		draft
+S:ms002b:0:0:2750	 saw one last thing: Astarte and 		draft
+S:ms002b:0:0:2788	,{n}their bodies merging into one...{n}		draft
+S:ms002b:0:0:2878	The light faded. 		draft
+S:ms002b:0:0:2904	 opened both eyes, and a goddess stood there.{n}		draft
+S:ms002b:0:0:2939	The goddess bore a strong likeness to Rui...{n}		draft
+S:ms002b:0:0:2976	{fast}Ishtar:{/fast} 		draft
+S:ms002b:0:0:2998	... I am Ishtar...{n}You have done well to revive me...{n}		draft
+S:ms002b:0:0:3056	{fast}Ishtar:{/fast} Come... it is time for the final step...{n}Let us go together to where Baal waits...{n}		draft
+S:ms002b:0:0:3228	{fast}Astarte:{/fast} You fool.{n}		draft
+S:ms002b:0:0:3267	{alt}Astarte slapped aside 		draft
+S:ms002b:0:0:3297	's outstretched hand and moved in a flash:{n}		draft
+S:ms002b:0:0:3348	, standing behind, was caught fast in her arms.{n}		draft
+S:ms002b:0:0:3379	{fast}Astarte:{/fast} You mean nothing to me.{n}All I need is this woman... the body that was Ishtar's!!{n}		draft
+S:ms002b:0:0:3473	{fast}Astarte:{/fast} I know I've put you through a lot. But that's all.{n}		draft
+S:ms002b:0:0:3540	{fast}Astarte:{/fast} But don't worry. You'll have your reward.{n}		draft
+S:ms002b:0:0:3585	You'll be killed by me here, and live on inside me forever...{n}		draft
+S:ms002b:0:0:3704	:{/fast} Uh... ugh... aaaah!{n}		draft
+S:ms002b:0:0:3733	{alt}Suddenly, 		draft
+S:ms002b:0:0:3747	 began to writhe in pain!{n}		draft
+S:ms002b:0:0:3820	's form became that of the goddess.{n}		draft
+S:ms002b:0:0:3845	But deep in her empty eyes lies hatred for 		draft
+S:ms002b:0:0:3869	.{n}		draft
+S:ms002b:0:0:3894	Ishtar attacked!!{n}		draft
+S:ms002b:0:0:3978	{fast}Ishtar:{/fast} ...Aaaaaaah...!{n}		draft
+S:ms002b:0:0:4054	{alt}With a scream Ishtar died, and her body turned to dust...{n}		draft
+S:ms002b:0:0:4134	{fast}Astarte:{/fast} 		draft
+S:ms002b:0:0:4156	... you really chose me...{n}		draft
+S:ms002b:0:0:4179	Thank you...{n}		draft
+S:ms002b:0:0:4192	{fast}Astarte:{/fast} Come on, let's go.{n}The two of us are going to finish this fight!{n}		draft
+S:ms002b:0:0:4351	:{/fast} 		draft
+S:ms002b:0:0:4361	-kun...{n}I... will watch over you from inside her...{n}		draft
+S:ms002b:0:0:4411	{alt}With that, 		draft
+S:ms002b:0:0:4429	 held out a hand to Astarte...{n}		draft
+S:ms002b:0:0:4466	The moment their hands touched, a dazzling light filled the place!{n}		draft
+S:ms002b:0:1:32	{alt}There is no sign of anyone in the room.{n}Only the party's own presence.{n}		draft
+S:ms002b:0:1:92	On a great platter rests 		draft
+S:ms002b:0:1:114	's head.{n}A device above keeps blood dripping onto it without cease.{n}		draft
+S:ms002b:0:1:178	A hand reaches out, fearfully, to the blood-soaked head.{n}Warm blood drips onto it...{n}		draft
+S:ms002b:0:1:254	's cheek is faintly warm; the fresh blood may be why.{n}		draft
+S:ms002b:0:1:318	 slowly lifted the head down from the pedestal.{n}		draft
+S:ms002b:0:1:360	{fast}Rui:{/fast} Hurry!!{n}		draft
+S:ms002b:0:1:385	{alt}Rui's hushed voice rings out...{n}		draft
+S:ms002b:0:1:416	{fast}Rui:{/fast} If we don't hurry, other demons will come!!{n}		draft
+S:ms002b:0:1:473	 quickly stowed the head and followed Rui out of the room.{n}		draft
+S:ms002b:0:1:529	 quickly stowed the head.{n}Linger, and Bael, the master of this room, might well come back.{n}		draft
+S:ms002b:0:1:610	There is no time to lose in getting out...{n}		draft
+S:ms002b:0:1:639	Rui slowly lifted the head down from the pedestal.{n}		draft
+S:ms002b:0:1:678	{fast}Rui:{/fast} With this head... she can be revived...?{n}But the heart...{n}		draft
+S:ms002b:0:1:740	{alt}Rui said that much and shook her head.{n}		draft
+S:ms002b:0:1:777	{fast}Rui:{/fast} No, this is no time to think about that...{n}I have to get out of here, fast...{n}		draft
+S:ms002b:0:1:848	Deft with his forepaws, Newton carefully lifted the head{n}down from the pedestal.{n}		draft
+S:ms002b:0:1:901	Then, the head carefully stowed, Newton left the room at once.{n}		draft
+S:ms002b:0:2:46	{fast}Baal:{/fast} 		draft
+S:ms002b:0:2:63	You have done well to come... Ishtar, my wife...{n}and my son, 		draft
+S:ms002b:0:2:116	...{n}		draft
+S:ms002b:0:2:161	{alt}Ishtar, who had followed meekly until then, changed in an instant.{n}The face was Astarte's... Rui's...{n}		draft
+S:ms002b:0:2:257	{fast}Astarte:{/fast} How dare you... how dare you betray me!{n}		draft
+S:ms002b:0:2:314	{choice}You were just a fling{choice}You're the one after all		draft
+S:ms002b:0:2:372	{fast}Astarte:{/fast} What did you say!!! That's horrible!!{n}		draft
+S:ms002b:0:2:425	{fast}Astarte:{/fast} Then die for me, and prove it!{n}		draft
+S:ms002b:0:2:476	{alt}With that, Astarte threw a sword down at 		draft
+S:ms002b:0:2:506	's feet.{n}		draft
+S:ms002b:0:2:547	{choice}Die for her{choice}Not a chance		draft
+S:ms002b:0:2:597	 took the sword, set its edge to the throat, and began to press.{n}		draft
+S:ms002b:0:2:642	Ishtar... no, Astarte... looked on.{n}		draft
+S:ms002b:0:2:696	{fast}Astarte:{/fast} Stop!{n}Please, stop it...!{n}		draft
+S:ms002b:0:2:752	{fast}Astarte:{/fast} I was only testing you!{n}		draft
+S:ms002b:0:2:787	{fast}Astarte:{/fast} I understand... how you feel now...{n}		draft
+S:ms002b:0:2:832	So... 		draft
+S:ms002b:0:2:844	I'm going with you...{n}		draft
+S:ms002b:0:2:867	{fast}Astarte:{/fast} I'll fight him, at your side!!{n}		draft
+S:ms002b:0:2:920	{fast}Baal:{/fast} ...Curse you...! You dare betray me...!{n}		draft
+S:ms002b:0:2:967	{fast}Baal:{/fast} I shall cast you both into the darkness of the underworld!!{n}		draft
+S:ms002b:0:2:1029	{fast}Astarte:{/fast} Then I've no more use for the likes of you!{n}		draft
+S:ms002b:0:2:1101	{fast}Ishtar:{/fast} Oh... Baal, my lord...{n}		draft
+S:ms002b:0:2:1150	{fast}Baal:{/fast} Now, Ishtar, Mother Goddess: atone for your sin{n}with the blood of your son!!{n}		draft
+S:ms002b:0:2:1233	{alt}Ishtar's face turned cold and cruel, utterly unlike before.{n}		draft
+S:ms002b:0:2:1292	{fast}Ishtar:{/fast} Baal, my lord... it shall be as you command!{n}		draft
+S:ms002b:0:2:1351	{fast}Ishtar:{/fast} Hee hee... 		draft
+S:ms002b:0:2:1388	This is goodbye...{n}		draft
+S:ms002b:0:2:1416	{fast}Ishtar:{/fast} That means nothing to me.{n}		draft
+S:ms002b:0:2:1453	{fast}Baal:{/fast} What!?{n}		draft
+S:ms002b:0:2:1480	{fast}Ishtar:{/fast} I am going with 		draft
+S:ms002b:0:2:1506	.{n}And together, the two of us will strike you down!{n}		draft
+S:ms002b:0:2:1567	You have done well to come... my son, 		draft
+S:ms002b:0:2:1591	...{n}		draft
+S:ms002b:0:2:1602	{fast}Baal:{/fast} Astarte... you have served well.{n}		draft
+S:ms002b:0:2:1649	What has become of my wife's body?{n}		draft
+S:ms002b:0:2:1676	{fast}Astarte:{/fast} The body of your beloved Ishtar is no longer in this world.{n}		draft
+S:ms002b:0:2:1751	{fast}Baal:{/fast} What!? What... do you mean...?{n}		draft
+S:ms002b:0:2:1796	{fast}Astarte:{/fast} 		draft
+S:ms002b:0:2:1818	 chose me over Ishtar...{n}And then Ishtar, with no heart, attacked 		draft
+S:ms002b:0:2:1885	.{n}		draft
+S:ms002b:0:2:1906	{fast}Astarte:{/fast} So she was struck down in turn.{n}		draft
+S:ms002b:0:2:1957	{fast}Baal:{/fast} Ohhhh... what have you done!!{n}		draft
+S:ms002b:0:2:2006	{fast}Baal:{/fast} 		draft
+S:ms002b:0:2:2024	... I will not forgive this!!!{n}Astarte!! Tear his body apart!!{n}		draft
+S:ms002b:0:2:2090	{fast}Astarte:{/fast} I'm going with 		draft
+S:ms002b:0:2:2116	.{n}So I won't obey an order like that!!{n}		draft
+S:ms002b:0:2:2165	You have done well to come... Ishtar, my wife...{n}and my son, 		draft
+S:ms002b:0:2:2216	...{n}		draft
+S:ms002b:0:2:2227	{fast}Baal:{/fast} Now, Ishtar, Mother Goddess: awaken, and atone for{n}your sin with the blood of your son!!{n}		draft
+S:ms002b:0:2:2346	{alt}Ishtar slowly opened her eyes, and her lips moved.{n}		draft
+S:ms002b:0:2:2413	{fast}Ishtar:{/fast} Oh, Baal, my lord... it shall be as you say.{n}		draft
+S:ms002b:0:2:2483	{fast}Ishtar:{/fast} I refuse. And in this life, I am not your wife.{n}		draft
+S:ms002b:0:2:2546	{fast}Baal:{/fast} Ishtar, awaken! And answer my love!{n}		draft
+S:ms002b:0:2:2617	{fast}Ishtar:{/fast} You defiled me with the blood of fear and hatred,{n}and now you would take even the one I love...{n}You fallen thing!{n}		draft
+S:ms002b:0:2:2715	{fast}Ishtar:{/fast} Die by my hand, and go to the place that befits you!{n}		draft
+S:ms002b:0:2:3013	{fast}Ishtar:{/fast} ...What... have I... been doing...?{n}		draft
+S:ms002b:0:2:3062	{fast}Ishtar:{/fast} ...!{n}		draft
+S:ms002b:0:2:3095	!! What have I done...!{n}		draft
+S:ms002b:0:2:3150	{fast}Ishtar:{/fast} ...Baal... I am... your wife no longer...{n}		draft
+S:ms002b:0:2:3230	{fast}Ishtar:{/fast} Aaaaaah!!{n}		draft
+S:ms002b:0:2:3294	{fast}Baal:{/fast} Curse you, 		draft
+S:ms002b:0:2:3322	!!!{n}How dare you... my wife...!{n}		draft
+S:ms002b:0:2:3354	{fast}Baal:{/fast} I will not forgive this!!{n}		draft
+S:ms002b:0:2:3450	{fast}Baal:{/fast} 		draft
+S:ms002b:0:2:3480	Ohhhhhhh!!{n}Impossible... by my own son...{n}		draft
+S:ms002b:0:2:3536	{fast}Baal:{/fast} ...This... power...{n}Graaaaaagh!!{n}		draft
+S:ms002b:0:2:3594	{alt}And then, 		draft
+S:ms002b:0:2:3605	My son... I acknowledge my defeat.{n}As the slayers of kings did in ancient days, take my flesh and blood,{n}become a demon lord, and reign over this imperial capital.{n}		draft
+S:ms002b:0:2:3724	{choice}Accept{choice}Refuse		draft
+S:ms002b:0:2:3887	{fast}Baal:{/fast} Then at least, for the final blow, will you pierce my heart{n}with my treasure, the "Storm-Calling Sword"?{n}		draft
+S:ms002b:0:2:3970	{choice}Very well{choice}Refuse		draft
+S:ms002b:0:2:4002	{alt}As the sword sank into Baal's breast, 		draft
+S:ms002b:0:2:4042	's mind went dark...{n}		draft
+S:ms002b:0:2:4076	{alt}Baal's form suddenly vanished, and where he had been sat a single toad.{n}		draft
+S:ms002b:0:2:4151	{choice}Pick it up{choice}Crush it		draft
+S:ms002b:0:2:4191	 picked the toad up and slipped it into a pocket.{n}		draft
+S:ms002b:0:2:4223	{alt}The toad was crushed, with a cry no one would take for a demon lord's.{n}		draft
+S:ms002b:0:3:32	{fast}Dantalian:{/fast} So you have come after all...{n}		draft
+S:ms002b:0:3:63	I knew that once this castle's guard grew thin{n}you would surely come to take that head... and so you have!!{n}		draft
+S:ms002b:0:3:155	{fast}Dantalian:{/fast} 		draft
+S:ms002b:0:3:169	... now, at last, I shall have my revenge...{n}		draft
+S:ms002b:0:3:210	{fast}Dantalian:{/fast} Die with the head of your beloved in your arms!!{n}		draft
+S:ms002b:0:3:287	{fast}Dantalian:{/fast} ...Urgh... aaaargh... ah...{n}		draft
+S:ms002b:0:3:330	{fast}Dantalian:{/fast} ...As expected... of...{n}		draft
+S:ms002b:0:3:396	{fast}Murmur:{/fast} 		draft
+S:ms002b:0:3:420	... it has been a long time... I have been waiting.{n}		draft
+S:ms002b:0:3:453	{fast}Murmur:{/fast} The puny boy of no account has grown strong indeed.{n}There is no telling with humans...{n}		draft
+S:ms002b:0:3:545	{fast}Murmur:{/fast} But your luck ends here... There is no need to trouble{n}that great one's hands.{n}		draft
+S:ms002b:0:3:618	I shall teach you that you are, in the end, only an insect!!{n}		draft
+S:ms002b:0:3:695	{fast}Murmur:{/fast} ...Impossible... that I... to one such as you...!!!{n}		draft
+S:ms002b:0:4:27	{fast}Adonis:{/fast} The barrier vanishes, and in you stroll? I can't say I approve...{n}		draft
+S:ms002b:0:4:96	-kun.{n}		draft
+S:ms002b:0:4:107	{fast}Adonis:{/fast} It is hardly what a clever person would do...{n}		draft
+S:ms002b:0:4:164	{fast}Adonis:{/fast} Yes...{n}		draft
+S:ms002b:0:4:189	You are the dear friend who has humiliated me time and again,{n}so I shall tell you this as a special favor...{n}		draft
+S:ms002b:0:4:273	{fast}Adonis:{/fast} I am not the man I was before... do you understand?{n}		draft
+S:ms002b:0:4:330	{fast}Adonis:{/fast} Ahh... when I close my eyes like this...{n}		draft
+S:ms002b:0:4:377	{fast}Adonis:{/fast} I can see you, faced with my true strength,{n}clinging to me and begging forgiveness!!{n}		draft
+S:ms002b:0:4:458	{fast}Adonis:{/fast} This time, this time for certain,{n}I shall end your life with my own hands...{n}		draft
+S:ms002b:0:4:535	{fast}Adonis:{/fast} Heh heh heh heh heh heh...!!{n}		draft
+S:ms002b:0:4:610	{fast}Adonis:{/fast} Why... 		draft
+S:ms002b:0:4:636	why... 		draft
+S:ms002b:0:4:646	can I never bea... 		draft
+S:ms002b:0:4:664	t you...		draft
+S:ms002b:0:5:46	{fast}Rui:{/fast} 		draft
+S:ms002b:0:5:59	So now you have all of your sweetheart's parts?{n}...Then all that's left... is to revive her...{n}		draft
+S:ms002b:0:5:129	{fast}Rui:{/fast} And once she's revived... 		draft
+S:ms002b:0:5:153	no, it's nothing.{n}Let's get out of here. If we don't hurry, they'll be after us!{n}		draft
+S:ms002b:0:5:224	Hey! You mean to break in again!?{n}		draft
+S:ms002b:0:5:263	{fast}Rui:{/fast} Are you stupid!? Go back in and you're a perfect target.{n}		draft
+S:ms002b:0:5:316	{fast}Rui:{/fast} Anyway! Go and revive the owner of that head, right now!{n}		draft
+S:ms002b:0:5:385	{fast}Rui:{/fast} 		draft
+S:ms002b:0:5:398	So now 		draft
+S:ms002b:0:5:410	's body is all here...{n}Except for the heart...{n}		draft
+S:ms002b:0:5:456	{fast}Rui:{/fast} ............{n}		draft
+S:ms002b:0:5:475	...I can't stay in a place like this forever.{n}I have to get away, fast.{n}		draft
+S:ms002b:0:5:528	...Going in there now would be dying for nothing.{n}What was I thinking...?{n}		draft
+S:ms002b:0:5:602	Now all of 		draft
+S:ms002b:0:5:624	's body is gathered, but for the heart...{n}All that remains is to bring 		draft
+S:ms002b:0:5:651	's body together{n}in one place and revive her.{n}		draft
+S:ms002b:0:5:698	Linger too long, and the pursuers will catch up.{n}The party decided to leave this place without delay.{n}		draft
+S:ms002b:0:5:767	To enter Bael's Castle now would be far too dangerous.{n}Better to get away from here quickly.{n}		draft
+S:ms002b:0:5:906	{fast}Rui:{/fast} 		draft
+S:ms002b:0:5:919	Hey!! Don't tell me you've lost your nerve now!?{n}		draft
+S:ms002b:0:5:962	{fast}Rui:{/fast} Miss this, and there'll never be a chance like it again.{n}Right now, all we can do is go!{n}		draft
+S:ms002b:0:5:1036	{fast}Rui:{/fast} Think of me, risking my life to guide you!{n}		draft
+S:ms002b:0:5:1086	Turn back now, and everything so far is wasted.{n}And it was my idea...{n}		draft
+S:ms002b:0:5:1146	{fast}Rui:{/fast} No, there's nothing for it but to go...{n}		draft
+S:ms002b:0:5:1188	{alt}To turn back now would be to lose this chance in a thousand.{n}Come what may, 		draft
+S:ms002b:0:5:1253	's head must be stolen away.{n}		draft
+S:ms002b:0:5:1342	{fast}Rui:{/fast} 		draft
+S:ms002b:0:5:1355	From here on, do exactly as I say.{n}		draft
+S:ms002b:0:5:1388	{fast}Rui:{/fast} Don't go the way I tell you, and who knows what will happen!{n}Well, you'd lose your life, I expect!{n}		draft
+S:ms002b:0:5:1470	{fast}Rui:{/fast} First, go through the door straight ahead of where we came in,{n}then turn left. Right, here we go!!{n}		draft
+S:ms002b:0:5:1551	Now then...{n}From here on, I can't afford a wasted step.{n}		draft
+S:ms002b:0:5:1603	{fast}Rui:{/fast} First, through the door facing the entrance, then left...{n}		draft
+S:ms002b:0:5:1657	{alt}No step can be wasted now: 		draft
+S:ms002b:0:5:1693	's head must be stolen quickly.{n}		draft
+S:ms002b:0:5:1726	Rui has described the route in outline.{n}		draft
+S:ms002b:0:5:1759	First: through the door that faced the entrance, then left.{n}		draft
+S:ms002b:0:6:13	{fast}Rui:{/fast} 		draft
+S:ms002b:0:6:27	What are you doing! We can't hang around in a place like this!!{n}We're getting out, now!!{n}		draft
+S:ms002b:0:6:94	What are you doing, right from the start!{n}Through the door and left, I told you!?{n}		draft
+S:ms002b:0:6:154	{fast}Rui:{/fast} 		draft
+S:ms002b:0:6:168	The exit is right there... I can't hang around in a place like this!{n}		draft
+S:ms002b:0:6:212	Not this way... I have to hurry...!{n}		draft
+S:ms002b:0:6:248	The exit is close at hand. This is no place to dawdle.{n}		draft
+S:ms002b:0:6:296	This way would take far too long.{n}Better to go by the other side.{n}		draft
+S:ms002b:0:7:13	{fast}Rui:{/fast} Not this way. The door on the other side.{n}You do know your left from your right?{n}		draft
+S:ms002b:0:7:79	{fast}Rui:{/fast} Um... not this way, the door on the other side...{n}I have to hurry...{n}		draft
+S:ms002b:0:7:142	{alt}Not this way: the door on the other side.{n}There is no time to lose...{n}		draft
+S:ms002b:0:8:19	{fast}Rui:{/fast} What's the use of going back now!!{n}		draft
+S:ms002b:0:8:54	{fast}Rui:{/fast} Get caught now and all our trouble goes up in smoke! All of it!{n}		draft
+S:ms002b:0:8:111	{fast}Rui:{/fast} Get caught now and all my trouble goes up in smoke.{n}I have to keep moving...{n}		draft
+S:ms002b:0:8:176	{alt}To go back now and be caught would throw away everything done so far.{n}Better to slip quietly out.{n}		draft
+S:ms002b:0:8:282	{fast}Rui:{/fast} A little way on, there's a door in the right-hand wall. Go in.{n}		draft
+S:ms002b:0:8:343	{fast}Rui:{/fast} Farther on you come out into a dark zone.{n}Don't panic: just turn left and go straight ahead, and you're OK.{n}		draft
+S:ms002b:0:8:445	{fast}Rui:{/fast} A little way on, in through the door in the right-hand wall...{n}then on into the dark zone, turn left, and straight ahead. That's it...{n}		draft
+S:ms002b:0:8:562	{alt}In through the door in the right-hand wall ahead, into the dark zone{n}beyond it, then a turn to the left and straight on: that should be the way.{n}		draft
+S:ms002b:0:8:680	{fast}Rui:{/fast} Hey! Where are you going?{n}Nothing good comes of turning back now. All we can do is go on.{n}		draft
+S:ms002b:0:8:764	{fast}Rui:{/fast} There's no point going back now...{n}I have to think about getting ahead...{n}		draft
+S:ms002b:0:8:831	{alt}To go back now would only lose the chance to steal 		draft
+S:ms002b:0:8:849	's head.{n}The thing is to press on...{n}		draft
+S:ms002b:0:9:19	{fast}Rui:{/fast} Let's use the pitfall up ahead as a shortcut.{n}Otherwise there's no telling who we'll run into, or when.{n}		draft
+S:ms002b:0:9:105	{fast}Rui:{/fast} Better to use the pitfall ahead as a shortcut to the exit...{n}		draft
+S:ms002b:0:9:163	{alt}Better to use the pitfall ahead as a shortcut to the exit.{n}		draft
+S:ms002b:0:9:227	{fast}Rui:{/fast} Keep going this way and there's a pitfall.{n}It's a shortcut to the exit, but this isn't the time to take it.{n}		draft
+S:ms002b:0:9:311	{fast}Rui:{/fast} The pitfall's up ahead...{n}No use going there now. Back I go.{n}		draft
+S:ms002b:0:9:370	{alt}Ahead lies a pitfall.{n}Dropping through it is a shortcut to the exit, but this is not the time.{n}		draft
+S:ms002b:0:10:19	{fast}Rui:{/fast} Through this room, then the elevator beyond it{n}takes us straight to the top floor.{n}		draft
+S:ms002b:0:10:92	{fast}Rui:{/fast} And then his room is right in front of us!{n}		draft
+S:ms002b:0:10:135	{fast}Rui:{/fast} Through this room, then the elevator beyond it,{n}straight to the top floor...{n}		draft
+S:ms002b:0:10:204	{fast}Rui:{/fast} And that takes me right to the door of his room.{n}		draft
+S:ms002b:0:10:256	{alt}Through this room, and the elevator beyond it straight to the top floor:{n}then Bael's room is close at hand.{n}		draft
+S:ms002b:0:10:358	{fast}Rui:{/fast} Not this way.{n}Go through here and we lose a huge amount of time.{n}		draft
+S:ms002b:0:10:432	{fast}Rui:{/fast} We take the pitfall as a shortcut!{n}		draft
+S:ms002b:0:10:477	{fast}Rui:{/fast} This way loses too much time.{n}Better to take the pitfall as a shortcut here...{n}		draft
+S:ms002b:0:10:558	{alt}This way would lose far too much time.{n}Better to take the pitfall as a shortcut here.{n}		draft
+S:ms002b:0:10:657	{fast}Rui:{/fast} There's no time. We can't afford to go back!{n}		draft
+S:ms002b:0:10:706	{fast}Rui:{/fast} I can't afford to go back. I have to hurry!{n}		draft
+S:ms002b:0:10:748	{alt}There is no time now to go back.{n}Quickly: 		draft
+S:ms002b:0:10:787	's head must be stolen away...{n}		draft
+S:ms002b:0:11:3	{fast}Rui:{/fast} 		draft
+S:ms002b:0:11:27	{fast}Rui:{/fast} You mean to dawdle down the stairs!?{n}		draft
+S:ms002b:0:11:68	{fast}Rui:{/fast} Go straight down and it's a den of demons!{n}Let's take the secret way and get out fast!!{n}		draft
+S:ms002b:0:11:156	{fast}Rui:{/fast} The stairs... no, there's no time for that.{n}I have to take the secret way and get out fast...{n}		draft
+S:ms002b:0:11:227	{alt}The stairs would take far too long.{n}The thing to do is take the secret way and get out fast.{n}		draft
+S:ms002b:0:11:324	{fast}Rui:{/fast} Bael's room is on the other side.{n}Let's get it done quickly and get out.{n}		draft
+S:ms002b:0:11:396	{fast}Rui:{/fast} Bael's room is... oops, not this way.{n}What am I thinking?{n}		draft
+S:ms002b:0:11:463	{alt}Bael's room is on the opposite side.{n}There is no going back now.{n}		draft

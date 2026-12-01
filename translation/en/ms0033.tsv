@@ -1,0 +1,16 @@
+id	english	fit	status
+S:ms0033:0:1:5	{alt}There is no one here...{n}		draft
+S:ms0033:0:15:40	Member           Treatment fee		draft
+S:ms0033:0:15:120	        		draft
+S:ms0033:0:15:192	*		draft
+S:ms0033:0:15:249	Sum		draft
+S:ms0033:0:17:40	Member           Treatment fee		draft
+S:ms0033:0:17:120	        		draft
+S:ms0033:0:17:192	*		draft
+S:ms0033:0:17:249	Sum		draft
+S:ms0033:0:18:12	Are you calling off the treatment?{n}		draft
+S:ms0033:0:20:40	Member           Treatment fee		draft
+S:ms0033:0:20:120	        		draft
+S:ms0033:0:20:239	Sum		draft
+S:ms0033:0:29:62	's damage was healed{n}		draft
+S:ms0033:0:30:227	's condition was restored{n}		draft

@@ -1,0 +1,51 @@
+id	english	fit	status
+S:ms0037:0:0:28	{alt}A treasure chest sits here.{n}		draft
+S:ms0037:0:1:32	{alt}A lavishly ornamented chest sits here.{n}		draft
+S:ms0037:0:4:17	Who will open it?{n}		draft
+S:ms0037:0:4:102	{delay-on}.{n}.{n}.{n}{delay-off}		draft
+S:ms0037:0:4:251	The chest was trapped!{n}		draft
+S:ms0037:0:4:291	 found a trap.{n}Should 		draft
+S:ms0037:0:4:320	 go ahead and disarm it?{n}		draft
+S:ms0037:0:4:355	{choice}Go ahead and disarm it{choice}Have another disarm it{choice}Give up on the chest		draft
+S:ms0037:0:4:423	Who will disarm the trap?{n}		draft
+S:ms0037:0:4:458	{delay-on}.{n}.{n}.{n}{delay-off}		draft
+S:ms0037:0:4:549	 disarmed the trap.{n}		draft
+S:ms0037:0:4:577	The trap went off!{n}		draft
+S:ms0037:0:4:663	Demons appeared!{n}		draft
+S:ms0037:0:5:149	 and the others gave up on the chest.{n}		draft
+S:ms0037:0:5:262	 is unable to act.{n}		draft
+S:ms0037:0:6:40	Member		draft
+S:ms0037:0:7:63	An explosion trap!{n}		draft
+S:ms0037:0:7:184	... but by good luck, it was dodged.{n}		draft
+S:ms0037:0:7:212	Pricked by a poison needle!{n}		draft
+S:ms0037:0:7:249	... but by good luck, it was dodged.{n}		draft
+S:ms0037:0:7:277	Pricked by a poison needle!{n}		draft
+S:ms0037:0:7:303	Gas burst out!{n}		draft
+S:ms0037:0:7:425	... but by good luck, it was dodged.{n}		draft
+S:ms0037:0:7:482	Cursed!{n}		draft
+S:ms0037:0:8:81	There is nothing in the chest.{n}		draft
+S:ms0037:0:8:115	 and the others obtained 		draft
+S:ms0037:0:8:123	 Macca.{n}		draft
+S:ms0037:0:8:151	 and the others obtained{n}		draft
+S:ms0037:0:8:178	 MAG of living Magnetite.{n}		draft
+S:ms0037:0:13:11	There was nothing inside.{n}		draft
+S:ms0037:0:15:38	 and the others found 		draft
+S:ms0037:0:15:55	.{n}		draft
+S:ms0037:0:15:69	 x		draft
+S:ms0037:0:15:75	.{n}		draft
+S:ms0037:0:15:113	 left 		draft
+S:ms0037:0:15:135	 of the 		draft
+S:ms0037:0:15:152	 in the chest.{n}		draft
+S:ms0037:0:15:166	 behind.{n}		draft
+S:ms0037:0:15:191	 discarded 		draft
+S:ms0037:0:15:198	 and obtained 		draft
+S:ms0037:0:15:245	 x		draft
+S:ms0037:0:15:251	.{n}		draft
+S:ms0037:0:15:266	There are still 		draft
+S:ms0037:0:15:276	 more{n}		draft
+S:ms0037:0:15:286	 left.{n}		draft
+S:ms0037:0:15:300	.{n}		draft
+S:ms0037:0:15:327	 and the others obtained 		draft
+S:ms0037:0:15:344	 x		draft
+S:ms0037:0:15:350	.{n}		draft
+S:ms0037:0:15:364	.{n}		draft

@@ -1,0 +1,22 @@
+#ifndef GITEN_GAME_CHARACTERPOOLS_H
+#define GITEN_GAME_CHARACTERPOOLS_H
+
+#include <EnumDomain.h>
+#include <Enums.h>
+#include <Util/CurMax.h>
+
+// clang-format off
+GZ_ENUM_FLAGS_BEGIN(CharacterPoolMask, u8)
+    POOL_MASK_NONE = 0,
+    POOL_MASK_HP = 1,
+    POOL_MASK_MP = 2,
+    POOL_MASK_BOTH = POOL_MASK_HP | POOL_MASK_MP
+} CharacterPoolMask;;
+// clang-format on
+
+typedef struct CharacterPools {
+    CurMax hp;
+    CurMax mp;
+} CharacterPools;
+
+#endif

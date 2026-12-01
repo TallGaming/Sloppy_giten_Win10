@@ -1,0 +1,139 @@
+id	english	fit	status
+S:ms0057:0:0:84	:{/fast} 		draft
+S:ms0057:0:0:94	-kun.{n}This is no time for detours!{n}		draft
+S:ms0057:0:0:148	:{/fast} Look at the time. We really will be late.{n}We can be issued weapons later.{n}Let's just get to the squad room!{n}		draft
+S:ms0057:0:0:268	:{/fast} We're in the middle of the lecture.		draft
+S:ms0057:0:0:297	{n}We have to get to Emi-san's room, quickly.{n}		draft
+S:ms0057:0:0:354	{n}Let's hurry back to the squad room.{n}		draft
+S:ms0057:0:0:400	{fast}Old Man:{/fast} This is the armory.{n}		draft
+S:ms0057:0:0:431	You want weapons issued?{n}		draft
+S:ms0057:0:0:466	{d4:0=> What will you do?{d2:31}{choice}Yes{choice}No}{fast}Old Man:{/fast} Weapon issue is strictly limited by rank and ability.{n}Being a Devil Buster doesn't mean you can get anything you like.{n}You understand that?{n}		draft
+S:ms0057:0:0:579	{fast}Old Man:{/fast} Well, never mind. I'll check your allowance.{n}Plug your terminal in here.{n}		draft
+S:ms0057:0:0:659	{alt}The armory clerk began checking 		draft
+S:ms0057:0:0:683	's Devil Buster rank{n}against the computer.{n}		draft
+S:ms0057:0:0:728	{fast}Old Man:{/fast} Come back if you need anything!{n}		draft
+S:ms0057:0:0:766	{fast}Old Man:{/fast} Weapon issue is strictly limited by rank and ability.{n}Being a Devil Buster doesn't mean you can get anything you like.{n}		draft
+S:ms0057:0:0:858	{fast}Old Man:{/fast} But anything you're cleared to carry is issued free.{n}Ammo too, of course. There's a limit on quantity, mind.{n}		draft
+S:ms0057:0:0:954	{fast}Old Man:{/fast} Well then, come back if you need anything!{n}		draft
+S:ms0057:0:0:1070	{alt}One step into the armory, and...{n}		draft
+S:ms0057:0:0:1107	{fast}Worker:{/fast} Don't move! Move, and I slit this guy's throat!{n}		draft
+S:ms0057:0:0:1168	{alt}A Devil Buster lies on the floor.{n}		draft
+S:ms0057:0:0:1197	Beyond, a worker stands holding the armory's keeper hostage.{n}		draft
+S:ms0057:0:0:1258	{fast}DB Member:{/fast} R-run... it's dangerous!{n}He's possessed by a demon... Ngh...!{n}		draft
+S:ms0057:0:0:1330	{fast}Worker:{/fast} Hyaa ha ha ha!! That's right, greenhorn, you stay out of it!{n}		draft
+S:ms0057:0:0:1397	> What will you do?{n}		draft
+S:ms0057:0:0:1420	{choice}Run{choice}Call to the old man{choice}Look around		draft
+S:ms0057:0:0:1494	 ran for it...{n}		draft
+S:ms0057:0:0:1518	{fast}Voice:{/fast} Candidate No. 0916, 		draft
+S:ms0057:0:0:1550	{n}That concludes the exam. Stand by in your room.{n}		draft
+S:ms0057:0:0:1611	:{/fast} ...Old man...!{n}		draft
+S:ms0057:0:0:1638	{fast}Worker:{/fast} Whoa there! Don't try anything funny!{n}Raise your voice like that once more...{n}		draft
+S:ms0057:0:0:1716	{fast}Worker:{/fast} and this guy's head goes flying! Hyaa ha ha ha ha!!{n}		draft
+S:ms0057:0:0:1778	{alt}Better not to risk shouting again...{n}		draft
+S:ms0057:0:0:1831	Besides, calling the old man would plainly not help much...{n}		draft
+S:ms0057:0:0:1905	> What will you do?{n}		draft
+S:ms0057:0:0:1930	{choice}Run{choice}Look around		draft
+S:ms0057:0:0:1978	{alt}Look at what?{n}		draft
+S:ms0057:0:0:2003	{choice}The possessed worker{choice}The hostage{choice}The weapons there{choice}The fallen DB{choice}Stop looking		draft
+S:ms0057:0:0:2097	{alt}The worker is pressed close against the hostage, a knife at the throat.{n}...There is no opening.{n}		draft
+S:ms0057:0:0:2188	{alt}The hostage is scared out of his wits...{n}		draft
+S:ms0057:0:0:2218	{fast}Worker:{/fast} Whoooa there! Don't go getting ideas!{n}I'll slit this guy's throat!{n}		draft
+S:ms0057:0:0:2294	{alt}With that, the culprit nicked the hostage's cheek.{n}		draft
+S:ms0057:0:0:2341	{fast}Hostage:{/fast} Yeeeagh!{n}		draft
+S:ms0057:0:0:2378	{alt}The Devil Buster is wounded.{n}And with a hostage taken, there is nothing to be done.{n}		draft
+S:ms0057:0:0:2448	{alt}Beside the Devil Buster's body, on the near side, where the culprit{n}can hardly see it, lies a gun...{n}		draft
+S:ms0057:0:0:2520	{/alt}> What will you do?{n}		draft
+S:ms0057:0:0:2541	{choice}Pick up the gun{choice}Talk to him{choice}Do nothing		draft
+S:ms0057:0:0:2591	{fast}Worker:{/fast} Hm? Don't you go getting ideas!{n}I'll slit this guy's throat! Keh heh heh heh!!{n}		draft
+S:ms0057:0:0:2681	{alt}With that, the culprit nicked the hostage's cheek.{n}		draft
+S:ms0057:0:0:2728	{fast}Hostage:{/fast} Yeeeagh!{n}		draft
+S:ms0057:0:0:2768	 spoke to him.{n}		draft
+S:ms0057:0:0:2785	{fast}Worker:{/fast} Ready to listen at last, are you?{n}		draft
+S:ms0057:0:0:2828	{fast}Worker:{/fast} All right then, here's what I want...{n}		draft
+S:ms0057:0:0:2879	{alt}The culprit began to state his demands...{n}		draft
+S:ms0057:0:0:2912	For a moment, the culprit's guard is down!{n}		draft
+S:ms0057:0:0:2955	{choice}Pick up the gun{choice}Run		draft
+S:ms0057:0:0:3035	{alt}No! The grab for the gun failed!{n}		draft
+S:ms0057:0:0:3063	{alt}Picked up the gun!{n}		draft
+S:ms0057:0:0:3080	{/alt}> What will you do?{n}		draft
+S:ms0057:0:0:3101	{choice}Shoot{choice}Demand the hostage's release		draft
+S:ms0057:0:0:3154	{fast}Voice:{/fast} Candidate No. 0916, 		draft
+S:ms0057:0:0:3193	{fast}Voice:{/fast} Projected trajectory: the round 		draft
+S:ms0057:0:0:3263	hits the enemy. Enemy demon dead.{n}		draft
+S:ms0057:0:0:3321	hits the rear wall.{n}The culprit, enraged, kills the hostage...{n}		draft
+S:ms0057:0:0:3382	hits the hostage. Hostage dead.{n}		draft
+S:ms0057:0:0:3411	{fast}Voice:{/fast} 		draft
+S:ms0057:0:0:3424	{fast}Voice:{/fast} Candidate No. 0916, 		draft
+S:ms0057:0:0:3456	.{n}		draft
+S:ms0057:0:0:3459	That concludes the exam. Stand by in your room.{n}		draft
+S:ms0057:0:0:3503	{alt}At that, the Devil Buster who had been lying there got up.{n}		draft
+S:ms0057:0:0:3566	{fast}DB Member:{/fast} Surprised? This was part of the exam too.{n}		draft
+S:ms0057:0:0:3623	{fast}DB Member:{/fast} No wonder if you are angry.{n}But how one acts when faced with an emergency matters a great deal.{n}Someone who falls into a panic is not fit for the job.{n}		draft
+S:ms0057:0:0:3752	{fast}DB Member:{/fast} Now, this time the exam really is over in full.{n}Go back to your room and wait for the result.{n}		draft
+S:ms0057:0:0:3886	 and the others, led by Nishino, came to the armory for weapons.{n}		draft
+S:ms0057:0:0:3961	{fast}Nishino:{/fast} 		draft
+S:ms0057:0:0:3975	, you watch the entrance!{n}I will go and look!{n}		draft
+S:ms0057:0:0:4021	{alt}With that, Nishino disappeared into the back of the armory.{n}		draft
+S:ms0057:0:0:4091	{fast}Nishino:{/fast} Good, this will do.{n}		draft
+S:ms0057:0:0:4215	{fast}Hayasaka:{/fast} Captain! The doors are welded!{n}		draft
+S:ms0057:0:0:4256	{fast}Newton:{/fast} Woof!!{n}		draft
+S:ms0057:0:0:4283	{fast}Nishino:{/fast} Good, well done!{n}Take these, all of you: new weapons. Equip them at once!{n}		draft
+S:ms0057:0:0:4357	{fast}Nishino:{/fast} As soon as we are equipped, we set about wiping out the zombies!{n}		draft
+S:ms0057:0:0:4410	{fast}Everyone:{/fast} Roger!{n}		draft
+S:ms0057:0:0:4451	{alt}They all equipped the new weapons Nishino handed out.{n}		draft
+S:ms0057:0:0:4623	{fast}Hayasaka:{/fast} I'll pick out the strongest stuff we can handle.{n}You two wait here.{n}		draft
+S:ms0057:0:0:4739	{alt}Hayasaka disappeared into the back of the armory.{n}		draft
+S:ms0057:0:0:4804	From the back comes the sound of things being roughly rummaged through.{n}Emi and 		draft
+S:ms0057:0:0:4865	 waited for Hayasaka to come back.{n}		draft
+S:ms0057:0:0:4919	{fast}Hayasaka:{/fast} Sorry for the wait!{n}Well, this is about the best we can do.{n}		draft
+S:ms0057:0:0:4983	{fast}Hayasaka:{/fast} Come on, let's gear up and be done with it!{n}		draft
+S:ms0057:0:0:5037	 and the others geared up in silence.{n}		draft
+S:ms0057:0:0:5066	{fast}Hayasaka:{/fast} Right, shall we go?{n}		draft
+S:ms0057:0:0:5111	{alt}There are no more weapons here that the party could handle...{n}And carrying any more would only get in the way.{n}		draft
+S:ms0057:0:0:5199	 left the armory.{n}		draft
+S:ms0057:0:0:5253	{fast}Emi:{/fast} There's nothing left here that we could handle.{n}And any more would just be dead weight.{n}		draft
+S:ms0057:0:0:5362	{alt}Newton came to the armory and, in readiness for the escape,{n}changed 		draft
+S:ms0057:0:0:5400	's armament.{n}		draft
+S:ms0057:0:0:5501	{alt}There is no knowing how long the wandering outside the shelter will last.{n}Without these rounds, the gun cannot be used.{n}		draft
+S:ms0057:0:0:5589	Better safe than sorry...{n}		draft
+S:ms0057:0:0:5618	Newton set about sorting the load.{n}		draft
+S:ms0057:0:0:5704	{alt}There is no knowing how long the wandering outside the shelter will last.{n}Without these cartridges, Newton's own gun cannot be used.{n}		draft
+S:ms0057:0:0:5804	Better safe than sorry...{n}		draft
+S:ms0057:0:0:5833	Newton set about sorting the load.{n}		draft
+S:ms0057:0:0:5886	 came to the armory.{n}		draft
+S:ms0057:0:0:5909	Take as much as can be carried without getting in the way...{n}		draft
+S:ms0057:0:0:5956	With that firmly in mind, 		draft
+S:ms0057:0:0:5986	 set about gathering weapons.{n}		draft
+S:ms0057:0:0:6013	Open the stacked crates, pick through them, check how each thing works.{n}		draft
+S:ms0057:0:0:6070	After much deliberation, 		draft
+S:ms0057:0:0:6090	 laid out on the counter{n}the weapons that looked manageable.{n}		draft
+S:ms0057:0:0:6148	{alt}The weapons chosen, 		draft
+S:ms0057:0:0:6170	 left the armory.{n}		draft
+S:ms0057:0:0:6198	{alt}Nothing manageable is left here now...{n}		draft
+S:ms0057:0:0:6239	Thinking better of it, 		draft
+S:ms0057:0:0:6259	 left the armory.{n}		draft
+S:ms0057:0:1:0	{fast}Old Man:{/fast} ...Weapons you're cleared to carry... 		draft
+S:ms0057:0:1:255	None, it looks like.{n}		draft
+S:ms0057:0:1:278	These, that's about it.{n}		draft
+S:ms0057:0:1:345	{fast}Old Man:{/fast} You sure? Better take what you can get.{n}Well, don't push yourself too hard.{n}		draft
+S:ms0057:0:1:470	{fast}Old Man:{/fast} 		draft
+S:ms0057:0:1:487	, eh?{n}Here, take good care of it.{n}		draft
+S:ms0057:0:1:606	 obtained.{n}		draft
+S:ms0057:0:1:629	{fast}Old Man:{/fast} Anything else you need?{n}		draft
+S:ms0057:0:2:40	Item		draft
+S:ms0057:0:3:419	{fast}Nishino:{/fast} Without E-Cartridges, Newton's gun is useless.{n}He is a fine fighter in his own right. We must at least give him{n}spare cartridges to carry.{n}		draft
+S:ms0057:0:3:604	{fast}Nishino:{/fast} We are about to set about wiping out the zombies.{n}We take all the ammunition we can carry!{n}		draft
+S:ms0057:0:4:110	{alt}There will be a good many demons even on the way to the surface.{n}And once out on the surface, there will be no safety either...{n}		draft
+S:ms0057:0:4:202	Take all the ammunition that can be carried...{n}		draft
+S:ms0057:0:4:353	{alt}There will be a good many demons even on the way to the surface.{n}And once out on the surface, there will be no safety either...{n}		draft
+S:ms0057:0:4:445	Take all the ammunition that can be carried...{n}		draft
+S:ms0057:0:5:0	{alt}Equip which weapon?{n}{/alt}		draft
+S:ms0057:0:5:35	{choice}Uzi{choice}Mossberg M500		draft
+S:ms0057:0:5:139	{alt}There will be a good many demons even on the way to the surface.{n}And once out on the surface, there will be no safety either...{n}		draft
+S:ms0057:0:5:231	Take all the ammunition that can be carried...{n}		draft
+S:ms0057:0:5:344	{alt}There will be a good many demons even on the way to the surface.{n}And once out on the surface, there will be no safety either...{n}		draft
+S:ms0057:0:5:436	Take all the ammunition that can be carried...{n}		draft
+S:ms0057:0:5:524	 equipped.{n}		draft
+S:ms0057:0:5:596	{alt}There is no knowing how long the wandering outside the shelter will last.{n}Without these cartridges, Newton cannot use his gun.{n}		draft
+S:ms0057:0:5:688	Better safe than sorry...{n}		draft
+S:ms0057:0:5:723	 set about sorting the load.{n}		draft

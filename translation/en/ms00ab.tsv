@@ -1,0 +1,10 @@
+id	english	fit	status
+S:ms00ab:0:1:0	> Welcome to Roppongi Terminal{n}		draft
+S:ms00ab:0:3:0	Please wait		draft
+S:ms00ab:0:3:14	{delay-on}...{n}{delay-off}		draft
+S:ms00ab:0:3:27	> AMS map data found.{n}  Starting the download.{n}		draft
+S:ms00ab:0:3:91	{choice}Execute{choice}Cancel		draft
+S:ms00ab:0:3:123	Downloading		draft
+S:ms00ab:0:3:141	{delay-on}...{n}{delay-off}		draft
+S:ms00ab:0:3:158	> Download completed normally.{n}		draft
+S:ms00ab:0:3:195	> Canceling the download.{n}		draft

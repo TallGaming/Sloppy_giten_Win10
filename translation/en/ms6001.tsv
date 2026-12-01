@@ -1,0 +1,390 @@
+id	english	fit	status
+S:ms6001:0:1:38	{choice}You're strong{choice}You're beautiful{choice}Fusion material		draft
+S:ms6001:0:2:24	{choice}I'm begging you{choice}Fair enough		draft
+S:ms6001:0:2:84	But...{n}		draft
+S:ms6001:0:2:101	But...{n}		draft
+S:ms6001:0:4:13	 seems to have taken offense{n}		draft
+S:ms6001:0:4:49	{choice}I'll give you 1UP{choice}Flatter		draft
+S:ms6001:0:4:115	{choice}Push harder{choice}Wait and see		draft
+S:ms6001:0:8:6	 is hesitating{n}		draft
+S:ms6001:0:8:21	{delay-on}.....{n}{delay-off}		draft
+S:ms6001:0:8:46	{choice}Push harder{choice}Big deal: 2UP{choice}Wait and see		draft
+S:ms6001:0:12:8	> What will you do?{n}		draft
+S:ms6001:0:12:27	{choice}An ally{choice}Restore HP{choice}Cure conditions{choice}Want money{choice}Want MAG		draft
+S:ms6001:0:12:110	{delay-on}.....{n}{delay-off}		draft
+S:ms6001:0:12:150	{delay-on}..........{n}{delay-off}		draft
+S:ms6001:0:12:187	Nothing happened!{n}		draft
+S:ms6001:0:12:220	{delay-on}..........{n}{delay-off}		draft
+S:ms6001:0:12:305	{delay-on}..........{n}{delay-off}		draft
+S:ms6001:0:17:94	{choice}Yeah{choice}I lied		draft
+S:ms6001:0:18:115	{delay-on}.....{n}{delay-off}		draft
+S:ms6001:0:22:31	{choice}Threaten{choice}Attack		draft
+S:ms6001:0:25:0	Why me?{n}		draft
+S:ms6001:0:26:0	You say you will not rely on salvation?{n}		draft
+S:ms6001:0:27:0	I will not be deceived!{n}		draft
+S:ms6001:0:28:0	You have no need of my help, it seems.{n}		draft
+S:ms6001:0:29:0	That is... I meant it for that One!{n}		draft
+S:ms6001:0:30:0	How touchingly earnest.{n}		draft
+S:ms6001:0:31:0	Do not get any strange ideas.{n}		draft
+S:ms6001:0:32:0	I shall give you a chance.{n}		draft
+S:ms6001:0:33:0	You frail creature.{n}		draft
+S:ms6001:1:1:17	{choice}Apologize{choice}Leave it be		draft
+S:ms6001:1:1:78	{choice}That's right{choice}That's not true		draft
+S:ms6001:1:1:250	{choice}Gladly{choice}If I must{choice}Not for the likes of you		draft
+S:ms6001:1:1:429	{choice}That's right{choice}That's not true		draft
+S:ms6001:1:3:0	Your defiled eyes cannot see us, it seems!{n}		draft
+S:ms6001:1:4:0	Ngh...{n}		draft
+S:ms6001:1:5:0	Your eyes are shining.{n}		draft
+S:ms6001:1:6:0	It seems you still have some discernment.{n}		draft
+S:ms6001:1:7:0	But you still have doubts, do you not?{n}		draft
+S:ms6001:1:8:0	We shall guide you!{n}		draft
+S:ms6001:1:9:0	Into the presence of our great God!{n}		draft
+S:ms6001:1:10:0	You need someone to show you the way!{n}		draft
+S:ms6001:1:11:0	I see a cloud in your eyes.{n}		draft
+S:ms6001:1:12:0	Submit to the will of God!{n}		draft
+S:ms6001:1:13:0	Do not grow arrogant!{n}		draft
+S:ms6001:1:14:0	Do you mean to blaspheme against us, and against God?{n}		draft
+S:ms6001:1:15:0	It is people like you who listened to the demons' temptation{n}and led this world into corruption!{n}		draft
+S:ms6001:1:16:0	For what you have done... 		draft
+S:ms6001:1:17:0	You shall atone!{n}		draft
+S:ms6001:2:0:159	{choice}Hunting demons{choice}Taking a walk		draft
+S:ms6001:2:0:197	!{n}		draft
+S:ms6001:2:0:239	{choice}For peace{choice}For myself		draft
+S:ms6001:2:0:360	{choice}I guess{choice}Not really		draft
+S:ms6001:2:4:17	{choice}What do you mean?{choice}Not my problem{choice}Attack		draft
+S:ms6001:2:4:75	...		draft
+S:ms6001:2:4:215	{delay-on}.....{n}{delay-off}		draft
+S:ms6001:2:4:321	 dodged at the last second!{n}		draft
+S:ms6001:2:6:0	You fool, who will not heed the teachings of God!{n}		draft
+S:ms6001:2:7:0	Would you kindly let me pass?{n}		draft
+S:ms6001:2:8:0	Then by force!{n}		draft
+S:ms6001:2:9:6	, is it not?{n}		draft
+S:ms6001:2:10:0	That is good to hear.{n}		draft
+S:ms6001:2:11:0	What are you doing in a place like this?{n}		draft
+S:ms6001:2:12:0	There are times when fighting becomes necessary.{n}		draft
+S:ms6001:2:13:0	How very carefree.{n}		draft
+S:ms6001:2:14:0	You seem to be in trouble.{n}		draft
+S:ms6001:2:15:0	I shall lend you my strength.{n}		draft
+S:ms6001:2:16:0	That is commendable.{n}		draft
+S:ms6001:3:0:22	{choice}Great!{choice}So-so		draft
+S:ms6001:3:0:123	{delay-on}.....{n}{delay-off}		draft
+S:ms6001:3:0:154	{delay-on}.....{delay-off}		draft
+S:ms6001:3:0:170	's HP was restored!{n}		draft
+S:ms6001:3:0:221	{delay-on}.....{n}{delay-off}		draft
+S:ms6001:3:0:279	's HP was restored!{n}		draft
+S:ms6001:3:0:320	But nothing happened{n}		draft
+S:ms6001:3:1:25	{choice}That's how it is{choice}Comfort		draft
+S:ms6001:3:1:59	...{n}		draft
+S:ms6001:3:1:195	{delay-on}...{n}{delay-off}A long sermon followed!{n}		draft
+S:ms6001:3:2:0	Perhaps my strength is lacking...{n}		draft
+S:ms6001:3:3:0	Oh, how terrible.{n}		draft
+S:ms6001:3:4:0	My heart is at peace.{n}		draft
+S:ms6001:3:5:0	As I thought...{n}		draft
+S:ms6001:3:6:0	People will not listen to the teachings of God.{n}		draft
+S:ms6001:3:7:0	I too must learn from the Lord's teachings every day{n}and strive to answer the Lord's heart.{n}		draft
+S:ms6001:4:0:0	Who are you?{n}		draft
+S:ms6001:4:1:0	You wish me to fight at your side?{n}		draft
+S:ms6001:4:2:0	Well then...{n}		draft
+S:ms6001:4:3:0	Do you desire something?{n}		draft
+S:ms6001:4:4:0	I see.{n}		draft
+S:ms6001:4:5:0	Then I shall take my leave.{n}		draft
+S:ms6001:4:6:0	What is it you desire?{n}		draft
+S:ms6001:4:7:0	I am 		draft
+S:ms6001:4:7:12	 		draft
+S:ms6001:4:7:20	.{n}I look forward to working with you.{n}		draft
+S:ms6001:4:8:0	I shall bestow this upon you.{n}		draft
+S:ms6001:4:9:0	Forgive me, but...{n}		draft
+S:ms6001:4:10:0	I seem to have nothing with me now.{n}		draft
+S:ms6001:4:11:0	In its place...{n}		draft
+S:ms6001:4:12:0	You would make me an offering?{n}		draft
+S:ms6001:4:13:0	I am not confident I could walk the righteous path with you.{n}		draft
+S:ms6001:4:14:0	I refuse.{n}		draft
+S:ms6001:4:15:0	I was wrong.{n}		draft
+S:ms6001:4:16:0	Do you have some business with me?{n}		draft
+S:ms6001:4:17:0	You still have business with me?{n}		draft
+S:ms6001:4:18:0	How selfish you are!{n}		draft
+S:ms6001:4:19:0	I have had enough of you.{n}		draft
+S:ms6001:4:20:0	Very well.{n}		draft
+S:ms6001:4:21:0	I shall set your foolish heart right!{n}		draft
+S:ms6001:4:22:0	How naive!{n}		draft
+S:ms6001:4:23:0	What are you doing?!{n}		draft
+S:ms6001:4:24:0	Stop this!{n}		draft
+S:ms6001:4:25:0	This jest has gone too far!{n}		draft
+S:ms6001:4:26:0	I have nothing to say to you!{n}		draft
+S:ms6001:4:27:0	You only wanted to talk with me?{n}		draft
+S:ms6001:4:28:0	To turn your blade on me, an angel,{n}is the same as turning against God!{n}		draft
+S:ms6001:4:28:56	If you think you can do so,{n}then try!!{n}		draft
+S:ms6001:4:29:0	Wha		draft
+S:ms6001:4:29:6	{delay-on}..{delay-off} How fearsome!{n}		draft
+S:ms6001:4:30:0	I will do as you wish,{n}so please, forgive me.{n}		draft
+S:ms6001:4:31:0	Remember this!{n}		draft
+S:ms6001:4:32:0	Thank you.{n}		draft
+S:ms6001:4:33:0	Yet...{n}		draft
+S:ms6001:4:34:0	I shall tell you.{n}		draft
+S:ms6001:4:35:0	Something good... 		draft
+S:ms6001:4:36:0	How meaningless!{n}		draft
+S:ms6001:4:37:0	It seems one of my brethren is with you.{n}		draft
+S:ms6001:4:38:0	One of my brethren appears to be unwell.{n}		draft
+S:ms6001:4:39:0	Oh! My brethren!!{n}		draft
+S:ms6001:4:40:0	I cannot let this pass!!{n}		draft
+S:ms6001:4:41:0	I shall heal my brethren.{n}		draft
+S:ms6001:4:42:0	Please, give them proper care.{n}		draft
+S:ms6001:4:43:0	Please give my regards to my brethren.{n}		draft
+S:ms6001:4:44:0	I cannot betray my brethren... no, I cannot betray God.{n}		draft
+S:ms6001:4:45:0	Your company seems to be full...{n}Will someone change places with me?{n}		draft
+S:ms6001:4:46:0	What an amusing person you are.{n}		draft
+S:ms6001:4:47:0	I shall take your soul!{n}		draft
+S:ms6001:4:48:0	I will not forget you.{n}		draft
+S:ms6001:4:49:0	I have no business with the likes of you!{n}		draft
+S:ms6001:4:50:6	: offer me that much.{n}		draft
+S:ms6001:4:51:6	: offer me that much.{n}		draft
+S:ms6001:4:52:0	Offer me a magic stone.{n}		draft
+S:ms6001:4:53:0	Offer me a Gem.{n}		draft
+S:ms6001:4:54:0	Even speaking with such a one defiles me.{n}		draft
+S:ms6001:4:55:0	Brethren, let us depart at once!{n}		draft
+S:ms6001:4:56:0	So it is you! The one who defies us angels{n}and blasphemes against God!!{n}		draft
+S:ms6001:4:57:0	How dare you ignore me!{n}		draft
+S:ms6001:4:58:0	I cannot trust you.{n}		draft
+S:ms6001:4:59:0	For some time now you have talked only with 		draft
+S:ms6001:4:59:10	.{n}Am I of no importance to you, then?{n}		draft
+S:ms6001:4:60:0	It seems I am in the way.{n}		draft
+S:ms6001:4:61:0	Show me your sincerity.{n}		draft
+S:ms6001:4:62:0	You are a good person.{n}		draft
+S:ms6001:4:63:0	This is utterly unpleasant!{n}		draft
+S:ms6001:4:64:0	That is quite enough!{n}		draft
+S:ms6001:4:65:0	Please do not say such things.{n}		draft
+S:ms6001:4:66:0	I will call my brethren!{n}		draft
+S:ms6001:4:67:0	I return this to you.{n}		draft
+S:ms6001:4:68:0	Now that it has come to this, I have no choice!{n}		draft
+S:ms6001:4:69:0	What did you say?!{n}		draft
+S:ms6001:4:70:0	But you do not have it!{n}		draft
+S:ms6001:4:71:0	You say you lack the MAG?{n}		draft
+S:ms6001:4:72:0	You say you lack the Macca?{n}		draft
+S:ms6001:4:73:0	It cannot be helped.{n}		draft
+S:ms6001:4:74:0	Enough...{n}		draft
+S:ms6001:4:75:0	This time...{n}		draft
+S:ms6001:4:76:0	This is still not enough.{n}		draft
+S:ms6001:4:77:0	One more...{n}		draft
+S:ms6001:4:78:0	I cannot go on speaking with one who has no compassion.{n}		draft
+S:ms6001:4:79:0	Please let me fight at your side.{n}		draft
+S:ms6001:4:80:0	I understand.{n}		draft
+S:ms6001:4:81:0	You intend to slay me, an angel?{n}		draft
+S:ms6001:4:82:0	I will join you,{n}so please, forgive me.{n}		draft
+S:ms6001:4:83:0	You fool!{n}		draft
+S:ms6001:4:84:0	At least take this.{n}		draft
+S:ms6001:4:85:0	You say you have no will to fight?{n}		draft
+S:ms6001:4:86:0	You would have me turn against God?{n}		draft
+S:ms6001:4:87:0	I shall bestow this upon you,{n}so please, forgive me.{n}		draft
+S:ms6001:4:88:0	What are you saying, at this late stage?{n}		draft
+S:ms6001:4:89:0	Let us put the past behind us.{n}		draft
+S:ms6001:4:90:0	I will hear you out.{n}		draft
+S:ms6001:4:91:0	You betrayed me!{n}		draft
+S:ms6001:4:92:0	I have heard of you.{n}		draft
+S:ms6001:4:93:0	Hmm, I do not recall hearing of you.{n}		draft
+S:ms6001:4:94:0	How rude you are!{n}		draft
+S:ms6001:4:95:0	I shall remember that.{n}		draft
+S:ms6001:4:96:0	So I do not matter to you.{n}		draft
+S:ms6001:4:97:0	Someone like you?{n}		draft
+S:ms6001:4:98:0	Can you defeat me?{n}		draft
+S:ms6001:4:99:0	I shall forgive you.{n}		draft
+S:ms6001:4:100:0	Filthy hypocrite!{n}		draft
+S:ms6001:4:101:0	What a pitiful person you are.{n}		draft
+S:ms6001:4:102:0	This is pointless.{n}		draft
+S:ms6001:4:103:0	Well, do try your best.{n}		draft
+S:ms6001:4:104:0	However...{n}		draft
+S:ms6001:4:105:0	Just as the rumors say...{n}		draft
+S:ms6001:4:106:0	How cruel you are.{n}		draft
+S:ms6001:4:107:0	Have you lost your memory?{n}		draft
+S:ms6001:4:108:0	Oh...?{n}		draft
+S:ms6001:4:109:0	You make me laugh.{n}		draft
+S:ms6001:4:110:0	Then take this!{n}		draft
+S:ms6001:4:111:0	Do not speak falsehoods!{n}		draft
+S:ms6001:4:112:0	Is that true?{n}		draft
+S:ms6001:4:113:0	I shall trust you.{n}		draft
+S:ms6001:4:114:0	First...{n}		draft
+S:ms6001:4:115:0	By the way...{n}		draft
+S:ms6001:4:116:0	How unfortunate.{n}		draft
+S:ms6001:4:117:0	So it was you...{n}		draft
+S:ms6001:4:118:0	You are nothing special.{n}		draft
+S:ms6001:4:119:0	Will you not take me with you?{n}		draft
+S:ms6001:4:120:0	Do you have enough companions?{n}		draft
+S:ms6001:4:121:0	Until we meet again.{n}		draft
+S:ms6001:4:122:0	You have entertained me.{n}		draft
+S:ms6001:4:123:0	Perish!{n}		draft
+S:ms6001:4:124:0	I shall give you alms.{n}		draft
+S:ms6001:4:125:0	You are who you are, and that is good.{n}		draft
+S:ms6001:4:126:0	Would you put that filthy killing machine{n}somewhere out of my sight?{n}		draft
+S:ms6001:4:127:0	Why not come closer?{n}		draft
+S:ms6001:4:128:0	I shall come to you.{n}		draft
+S:ms6001:4:129:0	How candid of you.{n}		draft
+S:ms6001:4:130:0	To be told this by a mere human like you...{n}		draft
+S:ms6001:4:131:0	Now we can talk properly.{n}		draft
+S:ms6001:4:132:0	So you say you cannot trust me.{n}		draft
+S:ms6001:4:133:0	Our brethren will not stand for this.{n}		draft
+S:ms6001:4:134:0	Is that what you want?{n}		draft
+S:ms6001:4:135:0	What kind of person are you!{n}		draft
+S:ms6001:4:136:0	Yes, that is fine.{n}		draft
+S:ms6001:4:137:0	You have some nerve.{n}		draft
+S:ms6001:4:138:0	I thought it might be something like that.{n}		draft
+S:ms6001:4:139:0	I may consider it.{n}		draft
+S:ms6001:4:140:0	I have no time for that.{n}		draft
+S:ms6001:4:141:0	That is none of your concern.{n}		draft
+S:ms6001:4:142:0	Surely you do not mean to make me material{n}for that abominable demon fusion?{n}		draft
+S:ms6001:4:143:0	Are you truly in such dire need?{n}		draft
+S:ms6001:4:144:0	Why should I, for one such as you...{n}		draft
+S:ms6001:4:145:0	Heh heh...{n}		draft
+S:ms6001:4:146:0	That is not enough.{n}Show me more sincerity.{n}		draft
+S:ms6001:4:147:0	Loathsome murderer!{n}		draft
+S:ms6001:4:148:6	, is it not?{n}How have things been going since?{n}		draft
+S:ms6001:4:149:0	Please do not come near me!{n}		draft
+S:ms6001:4:150:0	I shall let you go.{n}		draft
+S:ms6001:4:151:0	I shall show you true power!{n}		draft
+S:ms6001:4:152:0	On an evening such as this, a sacrifice is needed.{n}Come, offer your blood and soul to God!{n}		draft
+S:ms6001:4:153:0	On a night like this, living Magnetite drains away quickly,{n}and it is hard to keep a physical form on earth.{n}		draft
+S:ms6001:4:153:84	And so even my mind grows hazy...{n}		draft
+S:ms6001:4:154:0	I need no charity.{n}		draft
+S:ms6001:4:155:0	What a wonderful moonlit night.{n}		draft
+S:ms6001:4:156:0	I want no pity from you.{n}		draft
+S:ms6001:4:157:0	I will hear nothing from your mouth!{n}		draft
+S:ms6001:4:158:0	Earlier...{n}		draft
+S:ms6001:4:159:0	I will not be swayed by such a thing.{n}		draft
+S:ms6001:5:0:78	{choice}Join me{choice}Give me something{choice}Nothing...		draft
+S:ms6001:5:0:511	{choice}Item{choice}Life Stone{choice}MAG{choice}Macca		draft
+S:ms6001:5:0:725	 seems to be waiting for your move{n}> What will you do?{n}		draft
+S:ms6001:5:0:767	{choice}Crack a gag{choice}Sing{choice}Dance{choice}Persuade{choice}Use your charm{choice}Give gifts		draft
+S:ms6001:5:0:859	 pulled a painfully corny gag!{n}		draft
+S:ms6001:5:0:931	 sang with heart and soul!{n}		draft
+S:ms6001:5:0:974	 did not seem pleased{n}> What will you do?{n}		draft
+S:ms6001:5:0:1012	{choice}Give up{choice}Persuade{choice}Give gifts		draft
+S:ms6001:5:0:1174	 danced with heart and soul!{n}		draft
+S:ms6001:5:0:1233	{delay-on}.....{n}{delay-off}		draft
+S:ms6001:5:0:1354	 smiled{n}		draft
+S:ms6001:5:0:1372	{delay-on}.....{delay-off}		draft
+S:ms6001:5:0:1507	{choice}Give me something{choice}Just heal something		draft
+S:ms6001:5:0:1580	{delay-on}.....{n}{delay-off}		draft
+S:ms6001:5:1:0	Going on with this senseless slaughter{n}has no meaning at all.{n}		draft
+S:ms6001:5:2:0	Let us talk with each other.{n}		draft
+S:ms6001:5:3:0	I can do no more than this.{n}		draft
+S:ms6001:5:4:0	You, a mere child of man...{n}		draft
+S:ms6001:5:5:0	Depending on the circumstances...{n}		draft
+S:ms6001:5:6:0	Your prayer has been heard.{n}		draft
+S:ms6001:6:0:25	{choice}That's right{choice}Get angry{choice}Attack		draft
+S:ms6001:6:0:75	{delay-on}.....{n}{delay-off}		draft
+S:ms6001:6:0:94	 is sneering{n}		draft
+S:ms6001:6:0:119	{choice}Stay silent{choice}Attack		draft
+S:ms6001:6:0:340	{choice}Soothe{choice}Glare{choice}Ignore		draft
+S:ms6001:6:0:455	...{n}		draft
+S:ms6001:6:0:522	{choice}Ignore{choice}Apologize		draft
+S:ms6001:6:0:780	{choice}All right{choice}Stay back!		draft
+S:ms6001:6:1:51	 seems very agitated{n}> What will you do?{n}		draft
+S:ms6001:6:1:90	{choice}Leave it be{choice}Soothe{choice}Apologize		draft
+S:ms6001:6:1:219	{choice}I guess so{choice}No way		draft
+S:ms6001:6:1:307	 is glaring{n}> What will you do?{n}		draft
+S:ms6001:6:1:337	{choice}Persuade{choice}Get angry		draft
+S:ms6001:6:1:482	 had to sit through a long sermon!{n}		draft
+S:ms6001:6:1:598	...{n}		draft
+S:ms6001:6:1:634	{choice}Exactly!{choice}No		draft
+S:ms6001:6:1:692	{choice}Join me{choice}Give me something{choice}I refuse!		draft
+S:ms6001:6:1:748	{delay-on}.......{n}{delay-off}		draft
+S:ms6001:6:1:767	 is hesitating{n}> What will you do?{n}		draft
+S:ms6001:6:1:797	{choice}Offer something{choice}Persuade		draft
+S:ms6001:6:1:887	{choice}All right{choice}I refuse!		draft
+S:ms6001:6:1:1219	{choice}Play dumb{choice}Apologize		draft
+S:ms6001:6:1:1266	...		draft
+S:ms6001:6:1:1347	{choice}Apologize profusely{choice}Get defiant		draft
+S:ms6001:6:3:14	{choice}Join me{choice}Give me something{choice}Go away		draft
+S:ms6001:6:4:17	{choice}Soothe{choice}Try it		draft
+S:ms6001:6:4:130	 was cowed{n}		draft
+S:ms6001:6:4:139	 was too much to stand up to!{n}		draft
+S:ms6001:7:0:18	 is looking at you with pleading eyes{n}> What will you do?{n}		draft
+S:ms6001:7:0:58	{choice}Then join me{choice}Give me something{choice}Get lost{choice}No need for that!		draft
+S:ms6001:7:0:156	{choice}Oh, fine{choice}Never{choice}Then give me something		draft
+S:ms6001:7:0:424	{choice}Oh, fine{choice}Never{choice}Then give me something		draft
+S:ms6001:7:0:510	{choice}Oh, fine{choice}Never, ever		draft
+S:ms6001:7:0:613	{choice}Item{choice}Money{choice}MAG{choice}Life Stone{choice}Jewel		draft
+S:ms6001:7:0:1087	{choice}Get angry{choice}Apologize		draft
+S:ms6001:7:0:1181	{choice}Glare{choice}Warning shots		draft
+S:ms6001:7:0:1231	The staring contest goes on...{n}		draft
+S:ms6001:7:0:1263	But there's no gun equipped!{n}		draft
+S:ms6001:7:0:1808	{choice}That's right{choice}No!		draft
+S:ms6001:8:1:0	But 		draft
+S:ms6001:8:6:17	{choice}I guess{choice}Don't need it!		draft
+S:ms6001:8:6:64	{delay-on}.....{delay-off}		draft
+S:ms6001:8:6:95	's HP was restored!{n}		draft
+S:ms6001:8:6:146	{delay-on}.....{delay-off}A long sermon followed!{n}		draft
+S:ms6001:8:6:200	Nothing happened!{n}		draft
+S:ms6001:8:6:243	{delay-on}.....{delay-off}A long sermon followed!{n}		draft
+S:ms6001:8:7:0	Lord, guide this lost lamb!{n}		draft
+S:ms6001:8:8:0	You are not yet worthy{n}of my protection.{n}		draft
+S:ms6001:8:9:0	So that you may answer the will of our great God...{n}pray, and strive.{n}		draft
+S:ms6001:8:10:0	God knows all that you have done.{n}		draft
+S:ms6001:8:11:0	Your deeds are unforgivable.{n}		draft
+S:ms6001:8:12:0	God will surely{n}look kindly on your deeds.{n}		draft
+S:ms6001:8:13:0	Divine punishment will fall upon you one day.{n}		draft
+S:ms6001:8:14:0	I have high hopes for your work.{n}		draft
+S:ms6001:8:15:0	You are not worthy of it!{n}		draft
+S:ms6001:8:16:0	Though you are not yet of the caliber...{n}		draft
+S:ms6001:8:17:0	You mean to annihilate the unclean?{n}		draft
+S:ms6001:8:18:0	But you must not use it in the wrong way.{n}		draft
+S:ms6001:9:0:44	{delay-on}.....{delay-off}		draft
+S:ms6001:9:0:75	's HP was restored!{n}		draft
+S:ms6001:9:0:124	{delay-on}.....{delay-off}A long sermon followed!{n}		draft
+S:ms6001:9:0:178	Nothing happened!{n}		draft
+S:ms6001:9:1:37	{delay-on}.....{delay-off}		draft
+S:ms6001:9:1:75	's HP was restored!{n}		draft
+S:ms6001:9:1:116	Nothing happened!{n}		draft
+S:ms6001:9:2:20	{choice}Got it{choice}Shut up		draft
+S:ms6001:9:3:0	Repent.{n}		draft
+S:ms6001:9:4:0	At least... God's heart, God's teachings...{n}		draft
+S:ms6001:9:5:0	Then let us pray together.{n}		draft
+S:ms6001:9:6:0	Your prayer was not heartfelt enough.{n}		draft
+S:ms6001:9:7:0	This is the word of God.{n}		draft
+S:ms6001:9:8:0	I am glad for you.{n}		draft
+S:ms6001:9:9:0	You are not being honest...{n}		draft
+S:ms6001:9:9:25	Deep in your heart,{n}are you not seeking salvation?{n}		draft
+S:ms6001:9:10:0	Do you seek salvation?{n}		draft
+S:ms6001:10:0:38	 came closer{n}Wide open!{n}		draft
+S:ms6001:10:0:64	> Attack?{n}		draft
+S:ms6001:10:0:142	 suddenly closed in!{n}		draft
+S:ms6001:10:0:198	...{n}		draft
+S:ms6001:10:1:0	Deplorable.{n}		draft
+S:ms6001:10:2:0	Do you believe me now?{n}		draft
+S:ms6001:10:3:0	You wish to save someone dear to you?{n}		draft
+S:ms6001:11:0:6	 is hesitating		draft
+S:ms6001:11:0:20	{delay-on}.....{n}{delay-off}		draft
+S:ms6001:11:0:45	{choice}Persuade{choice}Wait		draft
+S:ms6001:11:1:2	> What will you do?{n}		draft
+S:ms6001:11:1:21	{choice}I'll make you stronger{choice}I'll give you what you like{choice}Explain		draft
+S:ms6001:11:1:141	 is hesitating{delay-on}.....{n}{delay-off}		draft
+S:ms6001:11:1:176	{choice}Push harder{choice}Wait		draft
+S:ms6001:11:1:286	{delay-on}.....{n}{delay-off}		draft
+S:ms6001:11:2:14	 is still hesitating{delay-on}.....{n}{delay-off}		draft
+S:ms6001:11:2:51	{choice}Persuade{choice}Wait		draft
+S:ms6001:13:0:37	{choice}No!{choice}That's right		draft
+S:ms6001:13:0:103	...{n}		draft
+S:ms6001:13:0:127	{choice}Yes{choice}I refuse!		draft
+S:ms6001:13:0:417	...{n}		draft
+S:ms6001:13:0:445	{choice}All right{choice}I refuse		draft
+S:ms6001:13:0:552	{choice}All right{choice}I refuse!		draft
+S:ms6001:13:0:603	 prayed{n}		draft
+S:ms6001:13:0:616	{delay-on}..........{n}{delay-off}		draft
+S:ms6001:13:0:649	Nothing happened{n}		draft
+S:ms6001:13:0:716	{choice}That's right{choice}Absolutely not		draft
+S:ms6001:13:0:781	{choice}None of your business{choice}I suppose so		draft
+S:ms6001:13:0:881	...{n}		draft
+S:ms6001:13:0:903	{choice}None of your business{choice}Maybe so		draft
+S:ms6001:13:1:0	Do you believe some sacrifice is unavoidable{n}if you are to follow the path you believe in?{n}		draft
+S:ms6001:13:2:0	So as long as you are all right, nothing else matters?{n}		draft
+S:ms6001:13:3:0	For the sake of justice,{n}you would even accept losing someone you love?{n}		draft
+S:ms6001:13:4:0	Believe in God, and pray.{n}		draft
+S:ms6001:13:5:0	Then the way will open of itself.{n}		draft
+S:ms6001:13:6:0	Would you not shrink even from sacrificing yourself?{n}		draft
+S:ms6001:13:7:0	There is something I would like to ask you.{n}		draft
+S:ms6001:13:8:0	Such foolishness...{n}You shall learn it the hard way!!{n}		draft
+S:ms6001:14:0:20	{choice}I just use them{choice}Of course!		draft
+S:ms6001:14:0:86	{choice}Of course!{choice}Well...		draft
+S:ms6001:14:0:167	{choice}I guess{choice}That's not it		draft
+S:ms6001:14:1:0	You seem to fight alongside demons.{n}Do you trust them?{n}		draft
+S:ms6001:14:2:0	Demons, too, have feelings and hearts.{n}		draft
+S:ms6001:14:2:25	Do you mean you use them{n}no differently than tools?{n}		draft
+S:ms6001:14:3:0	I see. How very reassuring.{n}		draft

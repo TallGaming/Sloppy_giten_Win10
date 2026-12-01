@@ -1,0 +1,32 @@
+id	english
+B:0:37	YES
+B:0:38	NO
+B:1:8	...
+B:1:9	...
+B:2:4	You
+B:3:0	cast {skill}!{n}
+B:3:3	{ally:actor}{name:actor}{else}{race:actor} {name:actor}{/ally}
+B:3:5	{ally:target}{name:target}{else}{race:target} {name:target}{/ally}
+B:3:7	{ally:target}{name:target}{else}the enemy{/ally}
+B:3:8	{name:actor} used {action}
+B:3:27	{ally:target}{name:target}{else}The enemy{/ally}
+B:3:28	{ally:target}your party{else}the enemies{/ally}
+B:3:29	{ally:target}Your party{else}The enemies{/ally}
+B:3:30	{name:actor} gave {action} to 
+B:3:31	{name:actor} brandished {action}
+B:3:32	{name:actor} threw {action}
+B:3:33	{name:actor} fired {action}
+B:3:34	{name:actor} sounded {action}
+B:3:35	{name:actor} scattered {action}
+B:3:36	{name:actor} broke {action}
+B:3:37	{name:actor} clutched {action} tightly
+B:3:38	{ally:target}{/ally}
+B:3:39	{ally:actor}{ally:target}, for {else} {/ally}{else} {/ally}
+B:4:16	{d3:4} ran away{n}{op:1E10010214}
+B:4:17	Couldn't get away!{n}{op:1E10010214}
+B:7:38	Yes
+B:7:39	No
+B:7:79	 and the others
+B:7:114	...
+B:7:145	There are stairs leading up.
+B:7:146	There are stairs leading down.

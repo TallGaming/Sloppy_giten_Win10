@@ -1,0 +1,559 @@
+id	english	fit	status
+S:ms005c:0:0:0	{alt}There is no one here...{n}		draft
+S:ms005c:0:1:0	{alt}Bodies have been left lying here...{n}		draft
+S:ms005c:0:2:14	{fast}Hayasaka:{/fast} If we go back now, the operation is sure to fail...!{n}We've got to keep going!{n}		draft
+S:ms005c:0:2:82	{fast}Sonoda:{/fast} If we go back now, the operation is sure to fail...!{n}We have to keep going!{n}		draft
+S:ms005c:0:2:150	{fast}Kamikawa:{/fast} If we go back now, the operation is sure to fail...!{n}We must keep going!{n}		draft
+S:ms005c:0:2:216	{fast}Emi:{/fast} If we go back now, the operation is sure to fail...!{n}We have to keep going!{n}		draft
+S:ms005c:0:2:285	{alt}Turning back here would mean certain failure for the operation.{n}There is a part to play, and it must be played.{n}		draft
+S:ms005c:0:2:379	 turned back.{n}		draft
+S:ms005c:0:2:425	{alt}The plan is to meet a half-demon waiting ahead as cover,{n}cross the camp's pleasure quarter, and enter the passage{n}north of the pleasure quarter area.{n}		draft
+S:ms005c:0:2:556	By now, there is no other survivor...{n}But there is no going back.{n}		draft
+S:ms005c:0:2:628	 decided to press on...{n}		draft
+S:ms005c:0:2:672	{fast}Sonoda:{/fast} The plan says we meet a half-demon up ahead for cover,{n}then get through the camp's pleasure quarter, but...{n}		draft
+S:ms005c:0:2:770	{fast}Sonoda:{/fast} I'm already the only one left... But there's no going back...{n}Going back wouldn't change anything anyway... I have to go on...{n}		draft
+S:ms005c:0:2:885	{fast}Kamikawa:{/fast} The plan was to meet the half-demon woman waiting ahead{n}and use her as cover, but...{n}		draft
+S:ms005c:0:2:971	{fast}Kamikawa:{/fast} With only me left alive, cover is the least of it...{n}But going back won't change anything either...{n}		draft
+S:ms005c:0:2:1061	{fast}Kamikawa:{/fast} I suppose I have no choice but to go on...{n}		draft
+S:ms005c:0:2:1107	{fast}Hayasaka:{/fast} Let's see, the plan says we meet a half-demon ahead for cover,{n}then get into the passage north of the camp's pleasure quarter, but...{n}		draft
+S:ms005c:0:2:1225	{fast}Hayasaka:{/fast} Me being the only one left alive... that's bad...{n}But there's no way left except forward...{n}		draft
+S:ms005c:0:2:1316	{fast}Emi:{/fast} ...By the map, the pleasure quarter is ahead... Get through it{n}and reach the passage to the north, and we're past the first hurdle.{n}		draft
+S:ms005c:0:2:1434	{fast}Emi:{/fast} There should be a half-demon waiting to give us cover, but...{n}With only me left alive, there's no cover to speak of.{n}		draft
+S:ms005c:0:2:1552	{fast}Emi:{/fast} But I can't go back, either...{n}I have to go on...{n}		draft
+S:ms005c:0:2:1612	{fast}Sonoda:{/fast} There are a lot of eyes ahead. Let's go over the plan here.{n}		draft
+S:ms005c:0:2:1674	{fast}Hayasaka:{/fast} Right.{n}		draft
+S:ms005c:0:2:1703	{fast}Kamikawa:{/fast} Yes, let's.{n}		draft
+S:ms005c:0:2:1734	{fast}Emi:{/fast} Sure.{n}		draft
+S:ms005c:0:2:1755	{fast}Sonoda:{/fast} First, up ahead, we meet the half-demon waiting to give us cover.{n}		draft
+S:ms005c:0:2:1826	{fast}Sonoda:{/fast} North of the next area, a passage runs to the science plant{n}and other places. Get that far, and we're home free!{n}		draft
+S:ms005c:0:2:1931	{fast}Kamikawa:{/fast} Let's go!{n}		draft
+S:ms005c:0:2:1962	{fast}Hayasaka:{/fast} All right, let's go!{n}		draft
+S:ms005c:0:2:2001	{fast}Emi:{/fast} Let's go!{n}		draft
+S:ms005c:0:2:2037	 nodded without a word.{n}		draft
+S:ms005c:0:2:2064	{fast}Kamikawa:{/fast} There are many eyes ahead, so let's go over the plan here.{n}		draft
+S:ms005c:0:2:2130	{fast}Hayasaka:{/fast} Right.{n}		draft
+S:ms005c:0:2:2159	{fast}Emi:{/fast} Sure.{n}		draft
+S:ms005c:0:2:2180	{fast}Kamikawa:{/fast} First, up ahead, we meet the half-demon waiting to give us cover.{n}		draft
+S:ms005c:0:2:2253	{fast}Kamikawa:{/fast} North of the next area, a passage runs to the science plant{n}and other places... Get that far, and we're home free!{n}		draft
+S:ms005c:0:2:2366	{fast}Hayasaka:{/fast} All right, let's go!{n}		draft
+S:ms005c:0:2:2405	{fast}Emi:{/fast} Let's go!{n}		draft
+S:ms005c:0:2:2441	 nodded without a word.{n}		draft
+S:ms005c:0:2:2468	{fast}Hayasaka:{/fast} Lots of eyes ahead. Let's go over the plan here.{n}		draft
+S:ms005c:0:2:2534	{fast}Emi:{/fast} Sure.{n}		draft
+S:ms005c:0:2:2555	{fast}Hayasaka:{/fast} First, up ahead, we meet the half-demon waiting to give us cover.{n}		draft
+S:ms005c:0:2:2626	{fast}Hayasaka:{/fast} North of the next area, a passage runs to the science plant{n}and other places. Get that far, and we're home free!{n}		draft
+S:ms005c:0:2:2733	{fast}Emi:{/fast} Let's go!{n}		draft
+S:ms005c:0:2:2769	 nodded without a word.{n}		draft
+S:ms005c:0:2:2796	{fast}Emi:{/fast} Lots of eyes ahead. Let's go over the plan here.{n}		draft
+S:ms005c:0:2:2861	{fast}Emi:{/fast} Um, first, up ahead, we meet the half-demon waiting to give us cover.{n}		draft
+S:ms005c:0:2:2934	{fast}Emi:{/fast} Then, north of the next area, a passage runs to the science plant{n}and other places, so once we get that far, we're home free.{n}		draft
+S:ms005c:0:2:3042	{fast}Emi:{/fast} Let's go!{n}		draft
+S:ms005c:0:3:7	{fast}Man:{/fast} ...Everyone here?{n}		draft
+S:ms005c:0:3:34	Then from here on, each of you will carry out the mission you were given.{n}		draft
+S:ms005c:0:3:85	{alt}Just then the old man from the food deliveries, done unloading, broke in.{n}		draft
+S:ms005c:0:3:158	{fast}Old Man:{/fast} Hey, you people...{n}I-I can go now, right?{n}		draft
+S:ms005c:0:3:208	{fast}Old Man:{/fast} Look, the load's all off already...{n}		draft
+S:ms005c:0:3:257	{fast}Man:{/fast} ...All right. Off you go.{n}		draft
+S:ms005c:0:3:292	{fast}Woman:{/fast} And don't make anyone suspicious!{n}		draft
+S:ms005c:0:3:333	{alt}At that, the old man dashed to his trailer, jumped in{n}and drove off in a hurry.{n}		draft
+S:ms005c:0:3:437	Behind it, only the dust the trailer kicked up remains in sight...{n}		draft
+S:ms005c:0:3:598	{fast}Man:{/fast} Then we'll be off to blow the ammunition depot...{n}		draft
+S:ms005c:0:3:775	{fast}Man:{/fast} ...We'll secure the way in...{n}		draft
+S:ms005c:0:3:844	{alt}Then a half-demon appeared.{n}		draft
+S:ms005c:0:3:903	{fast}Nekomusume:{/fast} All here, I see.{n}		draft
+S:ms005c:0:3:936	{fast}Man:{/fast} Well? How do things stand?{n}		draft
+S:ms005c:0:3:973	{fast}Nekomusume:{/fast} Not bad.{n}		draft
+S:ms005c:0:3:1021	{fast}Nekomusume:{/fast} Oh? Here's a team in a sorry state.{n}Is Pentagramma short of people, too?{n}		draft
+S:ms005c:0:3:1103	{fast}Nekomusume:{/fast} Oh, well, it can't be helped...{n}		draft
+S:ms005c:0:3:1136	{alt}Nekomusume drew a small vial from the fold of her clothes{n}and gave its liquid to the fallen.{n}		draft
+S:ms005c:0:3:1204	{fast}Nekomusume:{/fast} There, that'll do.{n}		draft
+S:ms005c:0:3:1231	{fast}Nekomusume:{/fast} On an operation this tight, being short-handed{n}from the very start just won't do.{n}		draft
+S:ms005c:0:3:1304	{fast}Nekomusume:{/fast} That aside...{n}		draft
+S:ms005c:0:3:1337	{fast}Nekomusume:{/fast} Here: the clothes for your disguises.{n}		draft
+S:ms005c:0:3:1376	{fast}Man:{/fast} Good work. Everyone, change into these!{n}		draft
+S:ms005c:0:3:1417	{alt}Nekomusume handed the disguises round.{n}Everyone quickly begins to change.{n}		draft
+S:ms005c:0:3:1487	...But there are none for 		draft
+S:ms005c:0:3:1499	 and the others.{n}		draft
+S:ms005c:0:3:1520	{fast}Nekomusume:{/fast} Oh... right. Sorry, you lot.{n}		draft
+S:ms005c:0:3:1561	{fast}Nekomusume:{/fast} I was supposed to get hold of yours too, really...{n}but I nearly got found out on the way, so I couldn't.{n}		draft
+S:ms005c:0:3:1663	{fast}Nekomusume:{/fast} But I did manage this prostitute's dress in a human size,{n}and a page-boy outfit. The dress goes to the girl there, no question.{n}		draft
+S:ms005c:0:3:1771	{fast}Nekomusume:{/fast} And this page-boy outfit...{n}		draft
+S:ms005c:0:3:1810	{fast}Nekomusume:{/fast} You're the cutest, after all, so you should wear it.{n}		draft
+S:ms005c:0:3:1875	{fast}Kamikawa:{/fast} Whaaat!! M-me?!{n}		draft
+S:ms005c:0:3:1920	{fast}Sonoda:{/fast} ...It can't be helped. It's for the success of the operation.{n}		draft
+S:ms005c:0:3:1967	{fast}Kamikawa:{/fast} Oh, brother...{n}		draft
+S:ms005c:0:3:1992	{fast}Sonoda:{/fast} Those two are fine, but what about us?{n}The plan was for us to go disguised as Baal Soldiers.{n}		draft
+S:ms005c:0:3:2074	{fast}Nekomusume:{/fast} Of course, and so you shall.{n}Only you'll have to get the clothes yourselves.{n}		draft
+S:ms005c:0:3:2150	{fast}Nekomusume:{/fast} Up ahead is the soldiers' guardroom.{n}Deal with the soldiers there and take the clothes by force.{n}		draft
+S:ms005c:0:3:2242	{fast}Hayasaka:{/fast} Isn't that what they call "breaking in"...{n}		draft
+S:ms005c:0:3:2287	{fast}Nekomusume:{/fast} Did you say something?{n}		draft
+S:ms005c:0:3:2326	{fast}Hayasaka:{/fast} No... nothing...{n}		draft
+S:ms005c:0:3:2381	{fast}Man:{/fast} Then let's put the operation into action.{n}		draft
+S:ms005c:0:3:2424	{alt}The leader of this operation turned to 		draft
+S:ms005c:0:3:2444	 and the others and added:{n}		draft
+S:ms005c:0:3:2481	{fast}Man:{/fast} You lot especially!{n}If you foul up at the start, the whole operation fails.{n}		draft
+S:ms005c:0:3:2553	{fast}Man:{/fast} Do it right!{n}		draft
+S:ms005c:0:3:2592	 and the others nodded without a word.{n}		draft
+S:ms005c:0:3:2615	{fast}Man:{/fast} The operation begins now!{n}		draft
+S:ms005c:0:3:2648	Good luck, everyone!{n}		draft
+S:ms005c:0:3:2675	{alt}The group nodded in silence and scattered, each to play its part.{n}		draft
+S:ms005c:0:3:2754	{fast}Nekomusume:{/fast} Now then, you lot, I'll take you to the soldiers' guardroom.{n}		draft
+S:ms005c:0:3:2803	Stay right behind me.{n}		draft
+S:ms005c:0:4:14	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:4:27	This way only takes us back!{n}		draft
+S:ms005c:0:4:54	! Get a grip!{n}		draft
+S:ms005c:0:4:78	This way only leads back.{n}We have to press on...{n}		draft
+S:ms005c:0:4:138	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:4:151	This way only takes us back!{n}		draft
+S:ms005c:0:4:182	-san! Let's hurry on ahead!{n}		draft
+S:ms005c:0:4:212	We can't go back...{n}We have to hurry on...{n}		draft
+S:ms005c:0:4:264	{fast}Emi:{/fast} 		draft
+S:ms005c:0:4:283	-kun, not this way!{n}Let's hurry on ahead!{n}		draft
+S:ms005c:0:4:326	This way only leads back.{n}We have to turn around.{n}		draft
+S:ms005c:0:4:371	{alt}This way only leads back.{n}Going back would change nothing.{n}		draft
+S:ms005c:0:4:431	 decided to turn around.{n}		draft
+S:ms005c:0:4:467	{fast}Nekomusume:{/fast} The guardroom is up ahead.{n}From here on, not a sound.{n}		draft
+S:ms005c:0:5:5	{fast}Nekomusume:{/fast} This is the guardroom.{n}Off you go, then. Do your best.{n}		draft
+S:ms005c:0:5:87	{fast}Emi:{/fast} 		draft
+S:ms005c:0:5:106	-kun! There's no point going back!{n}We can't afford to lose time... Let's go on!!{n}		draft
+S:ms005c:0:5:167	We can't afford to lose time...		draft
+S:ms005c:0:5:189	 There's no time to go back!{n}		draft
+S:ms005c:0:5:214	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:5:233	. We can't afford to lose time.{n}Let's go!{n}		draft
+S:ms005c:0:5:268	We can't afford to lose time...		draft
+S:ms005c:0:5:292	 We have to go...{n}		draft
+S:ms005c:0:5:323	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:5:342	-san! We can't afford to lose time!{n}Let's hurry!{n}		draft
+S:ms005c:0:5:389	We can't afford to lose time...		draft
+S:ms005c:0:5:413	 We have to hurry!{n}		draft
+S:ms005c:0:5:433	{alt}The operation is tight to begin with. Above all, no time may be lost.{n}		draft
+S:ms005c:0:5:496	 turned back...{n}		draft
+S:ms005c:0:6:21	 and the others burst into the guardroom!{n}		draft
+S:ms005c:0:6:92	{fast}Baal Soldier:{/fast} Wh-who are you?!{n}		draft
+S:ms005c:0:6:195	The party downed the Baal Soldiers, took their clothes and changed.{n}		draft
+S:ms005c:0:6:535	{fast}Hayasaka:{/fast} ...I feel kind of jittery in this...{n}		draft
+S:ms005c:0:6:572	{fast}Emi:{/fast} What are you on about, Tatsuya? It's better than mine, isn't it?{n}		draft
+S:ms005c:0:6:619	{fast}Kamikawa:{/fast} She's right, Hayasaka-san. It's dozens of times better than mine.{n}		draft
+S:ms005c:0:6:674	{fast}Hayasaka:{/fast} ...Sorry I said anything...{n}		draft
+S:ms005c:0:6:710	{alt}In Baal Soldiers' uniforms, the party felt an unease beyond words...{n}		draft
+S:ms005c:0:6:827	{fast}Nekomusume:{/fast} The raid worked, then.{n}		draft
+S:ms005c:0:6:856	{fast}Nekomusume:{/fast} Well, I'll be off.{n}If I stay here any longer, they'll get suspicious of me too.{n}		draft
+S:ms005c:0:6:924	{fast}Nekomusume:{/fast} Besides, that Dantalian should be about finished{n}with the rite of Initiation by now.{n}		draft
+S:ms005c:0:6:997	{fast}Nekomusume:{/fast} We can't have him poking around during the operation.{n}I'll hold him in his room somehow until you get there.{n}		draft
+S:ms005c:0:6:1113	{fast}Nekomusume:{/fast} So come quickly!{n}		draft
+S:ms005c:0:6:1156	{alt}With that, Nekomusume hurried away.{n}		draft
+S:ms005c:0:6:1202	{fast}Sonoda:{/fast} Come on, we'd better hurry too!!{n}		draft
+S:ms005c:0:6:1241	{fast}Kamikawa:{/fast} Let's hurry too!{n}		draft
+S:ms005c:0:6:1274	{fast}Hayasaka:{/fast} Come on, we'd better hurry too!!{n}		draft
+S:ms005c:0:6:1313	{fast}Emi:{/fast} We'd better hurry too!!{n}		draft
+S:ms005c:0:6:1345	{alt}There is little time left.{n}		draft
+S:ms005c:0:6:1376	 hurried out of the room.{n}		draft
+S:ms005c:0:6:1396	{alt}Baal Soldiers' bodies lie sprawled on the floor...{n}		draft
+S:ms005c:0:7:0	{fast}Half-Demon:{/fast} Come on in! Everything's on special today!{n}You gents too, take your time and enjoy yourselves!{n}		draft
+S:ms005c:0:8:0	{fast}Baal Soldier:{/fast} I-I'm not here to have fun, y-you know.{n}This is a b-bona fide patrol, I'll have you know...{n}		draft
+S:ms005c:0:9:0	{fast}Half-Demon:{/fast} Oh! Barbara-oneesama!{n}You're as beautiful as ever!{n}		draft
+S:ms005c:0:9:64	{fast}Barbara:{/fast} Hee hee. Thank you. You're cute too.{n}		draft
+S:ms005c:0:9:113	{fast}Half-Demon:{/fast} Eeek! I'm so happy! Hearing that from Barbara-oneesama...{n}I'm gonna give it my all!{n}		draft
+S:ms005c:0:10:0	{fast}Baal Soldier:{/fast} You lot! Don't get too carried away!{n}		draft
+S:ms005c:0:11:3	{fast}Demon:{/fast} 		draft
+S:ms005c:0:11:21	Oh! That boy you've got with you is cute.{n}		draft
+S:ms005c:0:11:64	Let me borrow him a while, eh?{n}		draft
+S:ms005c:0:11:95	{alt}Kamikawa hid behind Sonoda.{n}		draft
+S:ms005c:0:11:124	{fast}Demon:{/fast} Shy, too. I like that.{n}Keep me company next time, cutie!{n}		draft
+S:ms005c:0:11:213	Ooh! You... you're cute...{n}		draft
+S:ms005c:0:11:248	{fast}Kamikawa:{/fast} Uh... I... I'm...{n}		draft
+S:ms005c:0:11:279	{alt}Kamikawa fidgets awkwardly...{n}		draft
+S:ms005c:0:11:309	Any cute boys around, I wonder...{n}		draft
+S:ms005c:0:12:0	{fast}Demon:{/fast} Aaah, Eris-chan.{n}		draft
+S:ms005c:0:12:33	You could've given me a little more time...{n}		draft
+S:ms005c:0:12:66	{fast}Demon:{/fast} Am I really that unattractive?{n}		draft
+S:ms005c:0:12:113	{choice}I think you've got charm{choice}You've got none!		draft
+S:ms005c:0:12:149	{fast}Demon:{/fast} Really? All right, time for another go at her!{n}		draft
+S:ms005c:0:12:207	{fast}Demon:{/fast} I see...{n}		draft
+S:ms005c:0:12:228	But I can't give her up!{n}		draft
+S:ms005c:0:12:257	{fast}Demon:{/fast} My little cutie-pieeeee{n}		draft
+S:ms005c:0:13:0	{fast}Half-Demon:{/fast} Sigh. All that serving wears a girl out.{n}		draft
+S:ms005c:0:14:0	{fast}Half-Demon:{/fast} Gentlemen, how about me?{n}I'll give you the full treatment.{n}		draft
+S:ms005c:0:15:3	{alt}A half-demon prostitute is waiting.{n}		draft
+S:ms005c:0:15:60	{fast}Barbara:{/fast} So you're the ones Nee-san told me about.{n}		draft
+S:ms005c:0:15:113	{fast}Barbara:{/fast} I'm Barbara. Nice to meet you, little boy.{n}		draft
+S:ms005c:0:15:185	{fast}Barbara:{/fast} Oh? Someone's down already?!{n}		draft
+S:ms005c:0:15:242	{fast}Barbara:{/fast} Oh, honestly...{n}Good thing I brought this along, just in case.{n}		draft
+S:ms005c:0:15:324	{alt}Barbara gave the fallen the liquid from the small vial she carried.{n}		draft
+S:ms005c:0:15:413	{fast}Barbara:{/fast} The rest is for you: a mouthful each. It'll perk you up.{n}		draft
+S:ms005c:0:15:488	{fast}Barbara:{/fast} Now then, whose partner shall I be?{n}		draft
+S:ms005c:0:15:555	{alt}At that, Emi hastily took Hayasaka's arm and pressed close to him.{n}		draft
+S:ms005c:0:15:628	Seeing that, Barbara gave a little giggle and turned to 		draft
+S:ms005c:0:15:668	.{n}		draft
+S:ms005c:0:15:691	{fast}Barbara:{/fast} I'll take you. You're just my type...{n}		draft
+S:ms005c:0:15:746	{fast}Sonoda:{/fast} ...Which means... I'm with Kamikawa...{n}		draft
+S:ms005c:0:15:783	{fast}Kamikawa:{/fast} ...Sonoda-san... It's all for the operation... Oh, brother.{n}		draft
+S:ms005c:0:16:14	{fast}Kamikawa:{/fast} Where are you going?{n}There's no point going back now.{n}		draft
+S:ms005c:0:16:78	{fast}Sonoda:{/fast} Where are you going?{n}Going back now is completely pointless.{n}		draft
+S:ms005c:0:16:140	{fast}Hayasaka:{/fast} Where do you think you're going?{n}Going back now isn't just pointless, it's a waste of time!{n}		draft
+S:ms005c:0:16:228	{fast}Emi:{/fast} There's no use going back now.{n}Let's go.{n}		draft
+S:ms005c:0:16:273	{alt}Going back now would only waste what little time there is.{n}		draft
+S:ms005c:0:16:324	 decided to turn around.{n}		draft
+S:ms005c:0:16:360	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:16:380	Keep heading north, and 		draft
+S:ms005c:0:16:407	Off to our left, 		draft
+S:ms005c:0:16:428	Behind us, 		draft
+S:ms005c:0:16:451	Off to our right, 		draft
+S:ms005c:0:16:463	there's a door into the back passage...{n}Once we get there, we're home free!{n}		draft
+S:ms005c:0:16:531	The door's to the north! 		draft
+S:ms005c:0:16:552	The door's off to the left. 		draft
+S:ms005c:0:16:577	The door's behind us. 		draft
+S:ms005c:0:16:598	The door's off to the right. 		draft
+S:ms005c:0:16:614	Let's go!{n}		draft
+S:ms005c:0:16:637	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:16:657	Straight on from here, 		draft
+S:ms005c:0:16:686	Here, off to the left, 		draft
+S:ms005c:0:16:709	Behind us, 		draft
+S:ms005c:0:16:736	Here, off to the right, 		draft
+S:ms005c:0:16:750	there's a door to the back passage...{n}Once we get there, we're home free.{n}		draft
+S:ms005c:0:16:824	Straight ahead,		draft
+S:ms005c:0:16:847	To the left,		draft
+S:ms005c:0:16:864	Behind us,		draft
+S:ms005c:0:16:885	To the right,		draft
+S:ms005c:0:16:893	 there's the door... Let's hurry...{n}		draft
+S:ms005c:0:16:932	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:16:948	{fast}Emi:{/fast} 		draft
+S:ms005c:0:16:968	Go straight on, and 		draft
+S:ms005c:0:16:993	Left of where we are, 		draft
+S:ms005c:0:16:1018	Behind us, 		draft
+S:ms005c:0:16:1045	Right of where we are, 		draft
+S:ms005c:0:16:1061	there should be a door into the back.{n}Once we're through, we're home free.{n}		draft
+S:ms005c:0:16:1127	The door's to the north. 		draft
+S:ms005c:0:16:1154	The door's off to the left from here. 		draft
+S:ms005c:0:16:1185	The door's behind us. 		draft
+S:ms005c:0:16:1216	The door's off to the right from here. 		draft
+S:ms005c:0:16:1238	Let's hurry.{n}		draft
+S:ms005c:0:16:1270	By the map, a door to the north should lead further in.{n}Once there, all should be well.{n}		draft
+S:ms005c:0:16:1354	The door further in... 		draft
+S:ms005c:0:16:1374	Straight ahead,		draft
+S:ms005c:0:16:1397	Off to the left,		draft
+S:ms005c:0:16:1416	To the rear,		draft
+S:ms005c:0:16:1431	Off to the right,		draft
+S:ms005c:0:16:1441	 there it is...{n}		draft
+S:ms005c:0:16:1454	Time is short. There can be no dawdling.{n}		draft
+S:ms005c:0:17:111	{alt}A Baal Soldier and a half-demon prostitute are canoodling.{n}		draft
+S:ms005c:0:17:160	{fast}Baal Soldier:{/fast} Oh, you lot are having a good time too, eh?{n}		draft
+S:ms005c:0:17:213	{fast}Linda:{/fast} Oh, Barbara-oneesama.{n}What a cute one you've brought along today.{n}		draft
+S:ms005c:0:17:291	{fast}Baal Soldier:{/fast} ...But you... go easy on the page boys, eh?{n}		draft
+S:ms005c:0:17:357	{fast}Baal Soldier:{/fast} We meet again. Man, Linda-chan's something else today.{n}		draft
+S:ms005c:0:17:422	{fast}Linda:{/fast} Oh, stop. I'm the same as always.{n}		draft
+S:ms005c:0:18:15	{alt}The party slipped into a narrow passage.{n}		draft
+S:ms005c:0:18:66	This far in, there should be no more trouble.{n}		draft
+S:ms005c:0:18:97	Now the way should simply be to the left here.{n}		draft
+S:ms005c:0:18:134	But to be honest, alone there is little that can be done...{n}		draft
+S:ms005c:0:18:192	{fast}Sonoda:{/fast} So now I just head left here...{n}		draft
+S:ms005c:0:18:237	{fast}Sonoda:{/fast} But there's nothing I can do on my own...{n}		draft
+S:ms005c:0:18:299	{fast}Kamikawa:{/fast} So now I just head left here...{n}		draft
+S:ms005c:0:18:344	{fast}Kamikawa:{/fast} But on my own, there's nothing I can do...{n}		draft
+S:ms005c:0:18:406	{fast}Hayasaka:{/fast} So now I just head left here...{n}		draft
+S:ms005c:0:18:451	{fast}Hayasaka:{/fast} But there's nothing I can do on my own...{n}		draft
+S:ms005c:0:18:513	{fast}Emi:{/fast} Now I just have to go left here, right...{n}But on my own... what am I supposed to do...{n}		draft
+S:ms005c:0:18:597	{fast}Sonoda:{/fast} Right, now that we've come this far, we're home free.{n}		draft
+S:ms005c:0:18:651	{fast}Hayasaka:{/fast} We go left here, right?{n}		draft
+S:ms005c:0:18:696	{fast}Kamikawa:{/fast} Now we just go left here, don't we?{n}		draft
+S:ms005c:0:18:749	{fast}Emi:{/fast} Now we just go left here, right?{n}		draft
+S:ms005c:0:18:795	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:18:803	Now we just go left here.{n}		draft
+S:ms005c:0:18:837	{fast}Sonoda:{/fast} Yeah.{n}		draft
+S:ms005c:0:18:866	{fast}Hayasaka:{/fast} Right, now that we've come this far, we're home free.{n}		draft
+S:ms005c:0:18:920	{fast}Kamikawa:{/fast} Now we just go left here, don't we?{n}		draft
+S:ms005c:0:18:973	{fast}Emi:{/fast} Now we just go left here, right?{n}		draft
+S:ms005c:0:18:1019	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:18:1030	{fast}Hayasaka:{/fast} Yeah.{n}		draft
+S:ms005c:0:18:1059	{fast}Kamikawa:{/fast} Having come this far, we're safe for the moment, aren't we?{n}		draft
+S:ms005c:0:18:1109	{fast}Emi:{/fast} Now we just go left here, right?{n}		draft
+S:ms005c:0:18:1155	{fast}Kamikawa:{/fast} Now we just go left here.{n}		draft
+S:ms005c:0:18:1195	{fast}Kamikawa:{/fast} That's right.{n}		draft
+S:ms005c:0:18:1226	{fast}Emi:{/fast} Getting this far means stage one is done.{n}Next, we go left here...{n}		draft
+S:ms005c:0:18:1300	{fast}Emi:{/fast} But with this few of us...{n}		draft
+S:ms005c:0:18:1329	{fast}Barbara:{/fast} Take this...{n}		draft
+S:ms005c:0:18:1358	{alt}Barbara took out a small vial.{n}		draft
+S:ms005c:0:18:1395	{fast}Barbara:{/fast} You've a long way to go. Drink this and get your strength back...{n}		draft
+S:ms005c:0:18:1486	 and the others were healed!!{n}		draft
+S:ms005c:0:18:1509	{fast}Barbara:{/fast} Well, I'll be going.{n}		draft
+S:ms005c:0:18:1546	{fast}Barbara:{/fast} Bye now, 		draft
+S:ms005c:0:18:1574	-kun.{n}If we meet again, I'll do something nice for you.{n}		draft
+S:ms005c:0:18:1616	{alt}With those words, Barbara left.{n}		draft
+S:ms005c:0:18:1655	{fast}Hayasaka:{/fast} All right! 		draft
+S:ms005c:0:18:1677	, let's go!{n}		draft
+S:ms005c:0:18:1699	{fast}Sonoda:{/fast} We go left here. Let's hurry.{n}		draft
+S:ms005c:0:18:1748	{fast}Kamikawa:{/fast} We go left here. Let's hurry.{n}		draft
+S:ms005c:0:18:1797	{fast}Hayasaka:{/fast} Left here. Let's hurry.{n}		draft
+S:ms005c:0:18:1836	{fast}Emi:{/fast} We go left here. Let's go.{n}		draft
+S:ms005c:0:18:1884	{alt}The way should be to the left here.{n}There is little time. Must hurry...{n}		draft
+S:ms005c:0:18:1959	{fast}Sonoda:{/fast} Straight on from here!{n}		draft
+S:ms005c:0:18:2000	{fast}Kamikawa:{/fast} Straight on from here!{n}		draft
+S:ms005c:0:18:2037	{fast}Hayasaka:{/fast} Straight on from here!{n}		draft
+S:ms005c:0:18:2078	{fast}Emi:{/fast} Straight on from here!{n}		draft
+S:ms005c:0:18:2110	{alt}The way should be straight on from here.{n}		draft
+S:ms005c:0:18:2147	 quickened the pace...{n}		draft
+S:ms005c:0:18:2183	{fast}Sonoda:{/fast} What are you thinking?!{n}We don't have time. We can't be going back!{n}		draft
+S:ms005c:0:18:2259	{fast}Kamikawa:{/fast} We don't have time. This is no time to go back.{n}		draft
+S:ms005c:0:18:2316	{fast}Hayasaka:{/fast} We don't have time! This is no time to go back!{n}		draft
+S:ms005c:0:18:2377	{fast}Emi:{/fast} We're out of time. This is no time to go back!!{n}		draft
+S:ms005c:0:18:2425	{alt}There is simply no time. There can be no going back.{n}		draft
+S:ms005c:0:19:14	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:19:36	From here on it's a maze of sorts...{n}		draft
+S:ms005c:0:19:69	{fast}Sonoda:{/fast} I'll have to be careful...{n}		draft
+S:ms005c:0:19:95	Ahead it's something of a maze.{n}		draft
+S:ms005c:0:19:124	I'll lead the way.{n}		draft
+S:ms005c:0:19:154	{fast}Hayasaka:{/fast} Right! We're counting on you.{n}		draft
+S:ms005c:0:19:189	{fast}Emi:{/fast} Please do!{n}		draft
+S:ms005c:0:19:220	{fast}Kamikawa:{/fast} Please do!{n}		draft
+S:ms005c:0:19:249	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:19:269	...Ahead it's a maze of sorts...{n}		draft
+S:ms005c:0:19:302	Even if I'm alone... I have to go...!{n}		draft
+S:ms005c:0:19:334	Ahead it's something of a maze.{n}		draft
+S:ms005c:0:19:363	I'll take the lead.{n}		draft
+S:ms005c:0:19:389	{fast}Emi:{/fast} Please do!{n}		draft
+S:ms005c:0:19:420	{fast}Kamikawa:{/fast} Please do!{n}		draft
+S:ms005c:0:19:449	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:19:467	So the area ahead is a real tangle...{n}Even on my own... I must go...!{n}		draft
+S:ms005c:0:19:536	Ahead is a kind of maze.{n}I'll lead the way.{n}		draft
+S:ms005c:0:19:583	{fast}Emi:{/fast} Please do!{n}		draft
+S:ms005c:0:19:614	{fast}Emi:{/fast} 		draft
+S:ms005c:0:19:627	The area ahead is practically a maze.{n}I'll lead the way.{n}		draft
+S:ms005c:0:19:686	Ahead is a kind of maze, isn't it...{n}I'm scared on my own, but... I have to go!{n}		draft
+S:ms005c:0:19:755	{alt}Ahead should be a maze of sorts.{n}Care is needed, so that no time is lost...{n}		draft
+S:ms005c:0:19:846	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:19:859	If we go back now, the operation fails!{n}This is no time to be going back!{n}		draft
+S:ms005c:0:19:915	, if we go back now, the operation fails!{n}I don't know what you're hung up on, but this is no time to go back!{n}		draft
+S:ms005c:0:19:999	{fast}Sonoda:{/fast} Go back now and the operation fails!{n}We've got no choice but to go forward!{n}		draft
+S:ms005c:0:19:1061	{fast}Kamikawa:{/fast} This is no time to go back! We have to hurry...!{n}		draft
+S:ms005c:0:19:1118	{fast}Emi:{/fast} We can't go back! Let's go!{n}		draft
+S:ms005c:0:19:1164	{alt}To go back now is to fail the operation.{n}And a failed operation means death as well.{n}		draft
+S:ms005c:0:19:1234	There is no way but forward...{n}		draft
+S:ms005c:0:20:14	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:20:22	Keep heading straight west from here.{n}		draft
+S:ms005c:0:20:69	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:20:85	{fast}Kamikawa:{/fast} Keep heading west and we can get into the next floor...{n}		draft
+S:ms005c:0:20:150	{fast}Emi:{/fast} Just keep heading west.{n}		draft
+S:ms005c:0:20:188	{alt}The way should be on to the west...{n}		draft
+S:ms005c:0:20:278	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:20:291	Not this way! I said left, didn't I?{n}		draft
+S:ms005c:0:20:327	This way isn't our assignment. Let's go back.{n}		draft
+S:ms005c:0:20:379	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:20:392	Not this way! The other way!{n}		draft
+S:ms005c:0:20:437	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:20:450	Um... not this way. It's the other side.{n}		draft
+S:ms005c:0:20:488	This way isn't our assignment. I have to go back...{n}		draft
+S:ms005c:0:20:540	{fast}Emi:{/fast} 		draft
+S:ms005c:0:20:553	Not this way! It's the other side!{n}		draft
+S:ms005c:0:20:587	This way isn't our assignment... I have to go back...{n}		draft
+S:ms005c:0:20:638	{alt}This side, if memory serves, is not part of the assignment.{n}		draft
+S:ms005c:0:20:685	There is no room for side trips. Must go back...{n}		draft
+S:ms005c:0:21:14	{fast}Kamikawa:{/fast} We don't have time. Let's hurry.{n}From here it's simple. 		draft
+S:ms005c:0:21:59	Keep going left,		draft
+S:ms005c:0:21:86	Go right,		draft
+S:ms005c:0:21:105	Head west,		draft
+S:ms005c:0:21:126	Straight ahead,		draft
+S:ms005c:0:21:140	 and we should be fine!{n}		draft
+S:ms005c:0:21:161	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:21:169	No time. Let's hurry.{n}From here it's simple. 		draft
+S:ms005c:0:21:200	Keep going left,		draft
+S:ms005c:0:21:227	Go right,		draft
+S:ms005c:0:21:246	Head west,		draft
+S:ms005c:0:21:267	Straight ahead,		draft
+S:ms005c:0:21:281	 and we should be fine!{n}		draft
+S:ms005c:0:21:302	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:21:318	{fast}Emi:{/fast} There's no time. Let's hurry.{n}From here it's simple. 		draft
+S:ms005c:0:21:361	Keep going left,		draft
+S:ms005c:0:21:388	Go right,		draft
+S:ms005c:0:21:407	Head west,		draft
+S:ms005c:0:21:428	Straight ahead,		draft
+S:ms005c:0:21:442	 and we should be fine!{n}		draft
+S:ms005c:0:21:458	{alt}There is no time. Must hurry...{n}The passage is simple. 		draft
+S:ms005c:0:21:497	Keep going left,		draft
+S:ms005c:0:21:524	Go right,		draft
+S:ms005c:0:21:543	Head west,		draft
+S:ms005c:0:21:564	Straight ahead,		draft
+S:ms005c:0:21:578	 and that should be the way.{n}		draft
+S:ms005c:0:21:615	{alt}The science plant lies ahead...{n}		draft
+S:ms005c:0:21:654	{fast}Sonoda:{/fast} The science plant is ahead.{n}		draft
+S:ms005c:0:21:697	...just what are you up to?{n}		draft
+S:ms005c:0:21:727	{fast}Emi:{/fast} 		draft
+S:ms005c:0:21:741	-kun... let's go back.{n}		draft
+S:ms005c:0:21:770	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:21:784	-san... shouldn't we go back?{n}		draft
+S:ms005c:0:21:813	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:21:827	. Let's go back.{n}		draft
+S:ms005c:0:21:847	{fast}Sonoda:{/fast} This isn't our assignment. Let's go back.{n}		draft
+S:ms005c:0:21:900	{fast}Hayasaka:{/fast} Hey, 		draft
+S:ms005c:0:21:920	.{n}Keep going this way and you'll hit the science plant.{n}		draft
+S:ms005c:0:21:976	{fast}Hayasaka:{/fast} This isn't our assignment... Let's go back.{n}		draft
+S:ms005c:0:21:1035	{fast}Kamikawa:{/fast} Keep going this way and it's the science plant.{n}Going to the plant isn't what we're here for.{n}		draft
+S:ms005c:0:21:1129	{fast}Emi:{/fast} 		draft
+S:ms005c:0:21:1143	-kun... keep going and it's the science plant.{n}What are you planning to do...?{n}		draft
+S:ms005c:0:21:1199	{fast}Emi:{/fast} That isn't our assignment... Let's go back.{n}		draft
+S:ms005c:0:22:18	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:22:38	, another unit should be handling this place.{n}There's no part in it for us. Let's go back.{n}		draft
+S:ms005c:0:22:101	What are you thinking?{n}What good is getting in another unit's way?!{n}		draft
+S:ms005c:0:22:161	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:22:177	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:22:197	-san. Another unit should be handling this place.{n}There's no part in it for us. Let's go back.{n}		draft
+S:ms005c:0:22:276	-san...{n}We cannot get in another unit's way!{n}		draft
+S:ms005c:0:22:328	{fast}Emi:{/fast} 		draft
+S:ms005c:0:22:348	-kun. Another unit should be handling this place.{n}There's no part in it for us. Let's go back.{n}		draft
+S:ms005c:0:22:425	-kun...{n}We can't get in another unit's way!{n}		draft
+S:ms005c:0:22:484	The science plant...{n}		draft
+S:ms005c:0:22:505	Another unit should be handling this place.{n}		draft
+S:ms005c:0:22:544	 could do nothing at all here...{n}		draft
+S:ms005c:0:22:587	 left.{n}		draft
+S:ms005c:0:22:603	Wandering around any longer would only get in another unit's way.{n}		draft
+S:ms005c:0:22:658	 left.{n}		draft
+S:ms005c:0:24:54	{fast}Baal Soldier:{/fast} Huh? Who are you? Don't bother us.{n}		draft
+S:ms005c:0:24:113	{fast}Prostitute:{/fast} Awww! Just when it was getting good!{n}		draft
+S:ms005c:0:25:32	{fast}Baal Soldier:{/fast} Oh, where's my Charlotte-chan?!{n}Right now she's with some other guy... Arrrgh!!!{n}		draft
+S:ms005c:0:26:32	{fast}Prostitute:{/fast} Sorry, hon, every room's taken right now.{n}		draft
+S:ms005c:0:26:77	{fast}Prostitute:{/fast} Sorry, but you'll have to take it somewhere else.{n}		draft
+S:ms005c:0:28:14	{fast}Sonoda:{/fast} Turn right here!{n}		draft
+S:ms005c:0:28:45	{fast}Hayasaka:{/fast} We go right here!{n}		draft
+S:ms005c:0:28:82	{fast}Kamikawa:{/fast} We turn right here!{n}		draft
+S:ms005c:0:28:113	{fast}Emi:{/fast} We go right here!{n}		draft
+S:ms005c:0:28:147	{alt}...The way should be to the right here...{n}		draft
+S:ms005c:0:28:190	{fast}Sonoda:{/fast} There's no time to go places that don't concern us!{n}		draft
+S:ms005c:0:28:239	{fast}Hayasaka:{/fast} This is no time to wander off where we're not needed!{n}		draft
+S:ms005c:0:28:290	{fast}Kamikawa:{/fast} We have no time to go places that don't concern us!{n}		draft
+S:ms005c:0:28:341	{fast}Emi:{/fast} We've got no time to go wandering off!{n}		draft
+S:ms005c:0:28:389	{alt}Neither time nor the plan allows for detours...{n}		draft
+S:ms005c:0:28:444	 retraced the last few steps.{n}		draft
+S:ms005c:0:28:485	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:28:499	To the right		draft
+S:ms005c:0:28:510	To the left		draft
+S:ms005c:0:28:521	To the rear		draft
+S:ms005c:0:28:534	Through this door and straight on! Let's go!{n}		draft
+S:ms005c:0:28:584	: through that door, then straight on!{n}		draft
+S:ms005c:0:28:629	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:28:645	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:28:659	To the right		draft
+S:ms005c:0:28:670	To the left		draft
+S:ms005c:0:28:681	To the rear		draft
+S:ms005c:0:28:694	Through this door and straight on, and we're OK! Let's go!{n}		draft
+S:ms005c:0:28:748	: through that door, then straight on!{n}		draft
+S:ms005c:0:28:789	{fast}Emi:{/fast} 		draft
+S:ms005c:0:28:803	To the right		draft
+S:ms005c:0:28:814	To the left		draft
+S:ms005c:0:28:825	To the rear		draft
+S:ms005c:0:28:838	Through this door and straight on. Let's go!{n}		draft
+S:ms005c:0:28:888	: through that door, then straight on!{n}		draft
+S:ms005c:0:28:936	To the right		draft
+S:ms005c:0:28:947	To the left		draft
+S:ms005c:0:28:958	To the rear		draft
+S:ms005c:0:28:971	The way should be through this door and straight on.{n}		draft
+S:ms005c:0:28:1015	: the way should be through that door and straight on.{n}		draft
+S:ms005c:0:29:14	{fast}Sonoda:{/fast} We go left down the passage ahead!{n}		draft
+S:ms005c:0:29:61	{fast}Hayasaka:{/fast} Left down the passage ahead!{n}		draft
+S:ms005c:0:29:102	{fast}Kamikawa:{/fast} Left down the passage ahead!{n}		draft
+S:ms005c:0:29:141	{fast}Emi:{/fast} We go left down the passage ahead!{n}		draft
+S:ms005c:0:29:183	{alt}By the map, the way seems to be left down the passage ahead...{n}		draft
+S:ms005c:0:29:253	{fast}Sonoda:{/fast} Not this way. It's open ground ahead, and dangerous.{n}Let's go back.{n}		draft
+S:ms005c:0:29:319	{fast}Hayasaka:{/fast} Not this way. It opens out ahead.{n}It's dangerous. Let's go back.{n}		draft
+S:ms005c:0:29:385	{fast}Kamikawa:{/fast} It's open ahead, and dangerous. Let's go back.{n}		draft
+S:ms005c:0:29:440	{fast}Emi:{/fast} Not this way. It's dangerous ahead...{n}We'd better go back.{n}		draft
+S:ms005c:0:29:505	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:29:519	! Not this way!{n}		draft
+S:ms005c:0:29:556	{fast}Hayasaka:{/fast} It's fairly open ground, with plenty of danger...{n}		draft
+S:ms005c:0:29:599	Have you got something in mind...?{n}		draft
+S:ms005c:0:29:632	{fast}Emi:{/fast} It's a bit open here, it's dangerous!{n}		draft
+S:ms005c:0:29:680	{fast}Sonoda:{/fast} Have you got something in mind?{n}		draft
+S:ms005c:0:29:717	{fast}Kamikawa:{/fast} Do you have some idea in mind?{n}		draft
+S:ms005c:0:29:753	{fast}Emi:{/fast} Have you got some idea?{n}		draft
+S:ms005c:0:29:791	{fast}Sonoda:{/fast} Ahead it opens out a little. It's dangerous!{n}		draft
+S:ms005c:0:29:852	{fast}Sonoda:{/fast} Or is there some idea behind this?{n}		draft
+S:ms005c:0:29:904	{fast}Kamikawa:{/fast} Ahead it opens out a little; it's dangerous!{n}...Do you have something in mind...?{n}		draft
+S:ms005c:0:29:981	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:29:995	! Not this way!{n}		draft
+S:ms005c:0:29:1023	{fast}Emi:{/fast} It's a bit open here, it's dangerous!{n}		draft
+S:ms005c:0:29:1074	{fast}Sonoda:{/fast} Have you got some idea?{n}		draft
+S:ms005c:0:29:1125	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:29:1139	-san! Not this way!{n}		draft
+S:ms005c:0:29:1173	{fast}Emi:{/fast} It's a bit open here, it's dangerous!{n}		draft
+S:ms005c:0:29:1216	{fast}Emi:{/fast} ...Or have you got something in mind...?{n}		draft
+S:ms005c:0:29:1258	{fast}Kamikawa:{/fast} It opens out a bit ahead; it's dangerous.{n}		draft
+S:ms005c:0:29:1299	Or do you have something in mind?{n}		draft
+S:ms005c:0:29:1341	{fast}Emi:{/fast} 		draft
+S:ms005c:0:29:1355	-kun! Not this way!{n}		draft
+S:ms005c:0:29:1384	{fast}Emi:{/fast} It's open ground ahead, so it's dangerous!{n}		draft
+S:ms005c:0:29:1425	Or have you got something in mind...?{n}		draft
+S:ms005c:0:30:13	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:30:21	We can't go this way. It's the demons' living quarters!{n}Let's turn back!{n}		draft
+S:ms005c:0:30:81	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:30:97	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:30:105	Ahead are the demons' living quarters...!{n}We have to turn back...!{n}		draft
+S:ms005c:0:30:167	{fast}Emi:{/fast} 		draft
+S:ms005c:0:30:186	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:30:200	, we can't go this way.{n}We'd end up in the demons' living quarters.{n}		draft
+S:ms005c:0:30:257	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:30:265	I don't know what you're thinking, but we're turning back!{n}		draft
+S:ms005c:0:30:314	{fast}Kamikawa:{/fast} Let's turn back, quickly!{n}		draft
+S:ms005c:0:30:353	{fast}Emi:{/fast} We have to turn back, quick!{n}		draft
+S:ms005c:0:30:391	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:30:410	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:30:424	, we can't go this way.{n}We'd end up in the demons' living quarters.{n}		draft
+S:ms005c:0:30:492	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:30:511	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:30:525	-san. Ahead are the demons' living quarters!{n}		draft
+S:ms005c:0:30:585	{fast}Emi:{/fast} Hey, 		draft
+S:ms005c:0:30:607	-kun!{n}Ahead are the demons' living quarters!{n}		draft
+S:ms005c:0:31:8	{fast}Sonoda:{/fast} 		draft
+S:ms005c:0:31:28	Go right here, 		draft
+S:ms005c:0:31:51	Go left here, 		draft
+S:ms005c:0:31:74	Go straight on, 		draft
+S:ms005c:0:31:97	Take the stairs down at the rear!{n}		draft
+S:ms005c:0:31:141	Are you all right, 		draft
+S:ms005c:0:31:151	?{n}You haven't got a bad sense of direction, have you?{n}		draft
+S:ms005c:0:31:181	then down the stairs at the far end!{n}		draft
+S:ms005c:0:31:226	What are you doing, 		draft
+S:ms005c:0:31:240	!{n}There's no time to go back!!{n}		draft
+S:ms005c:0:31:269	There's no time to go back! Let's hurry!{n}		draft
+S:ms005c:0:31:319	The stairs off to the right		draft
+S:ms005c:0:31:344	The stairs off to the left		draft
+S:ms005c:0:31:369	Straight ahead. The stairs down		draft
+S:ms005c:0:31:404	The stairs down at the rear		draft
+S:ms005c:0:31:426	 take us into B1F.{n}		draft
+S:ms005c:0:31:458	{fast}Hayasaka:{/fast} 		draft
+S:ms005c:0:31:474	{fast}Kamikawa:{/fast} 		draft
+S:ms005c:0:31:494	Go right here, 		draft
+S:ms005c:0:31:517	Go left here, 		draft
+S:ms005c:0:31:540	Go straight on, 		draft
+S:ms005c:0:31:563	We take the stairs down at the rear!{n}		draft
+S:ms005c:0:31:609	Are you all right, 		draft
+S:ms005c:0:31:625	-san?{n}Surely you don't have a bad sense of direction?{n}		draft
+S:ms005c:0:31:660	then down the stairs at the far end!{n}		draft
+S:ms005c:0:31:713	-san!{n}We really have no time to go back!!{n}		draft
+S:ms005c:0:31:752	There's no time to go back! Let's hurry!{n}		draft
+S:ms005c:0:31:804	The stairs off to the right		draft
+S:ms005c:0:31:829	The stairs off to the left		draft
+S:ms005c:0:31:854	Straight ahead. The stairs down		draft
+S:ms005c:0:31:889	The stairs down at the rear		draft
+S:ms005c:0:31:911	 take us into B1F.{n}		draft
+S:ms005c:0:31:945	{fast}Emi:{/fast} 		draft
+S:ms005c:0:31:965	Go right here, 		draft
+S:ms005c:0:31:988	Go left here, 		draft
+S:ms005c:0:31:1011	Go straight on, 		draft
+S:ms005c:0:31:1034	We take the stairs down at the rear!{n}		draft
+S:ms005c:0:31:1086	-kun. Don't tell me... a bad sense of direction?{n}		draft
+S:ms005c:0:31:1112	then down the stairs at the far end!{n}		draft
+S:ms005c:0:31:1165	-kun!{n}There really is no time to go back!!{n}		draft
+S:ms005c:0:31:1206	There's no time to go back! Let's hurry!{n}		draft
+S:ms005c:0:31:1260	The stairs off to the right		draft
+S:ms005c:0:31:1285	The stairs off to the left		draft
+S:ms005c:0:31:1310	Straight ahead. The stairs down		draft
+S:ms005c:0:31:1345	The stairs down at the rear		draft
+S:ms005c:0:31:1367	 take us into B1F.{n}		draft
+S:ms005c:0:31:1410	Go right here, 		draft
+S:ms005c:0:31:1433	Go left here, 		draft
+S:ms005c:0:31:1456	Go straight on, 		draft
+S:ms005c:0:31:1479	The plan: down the stairs at the rear, into B1F.{n}		draft
+S:ms005c:0:31:1535	then the stairs at the far end to B1F, as arranged.{n}		draft
+S:ms005c:0:31:1591	There is no time to go back...{n}Even now, the other units must be steadily getting their work done.{n}		draft
+S:ms005c:0:31:1680	The stairs off to the right		draft
+S:ms005c:0:31:1705	The stairs off to the left		draft
+S:ms005c:0:31:1730	Straight ahead. The stairs down		draft
+S:ms005c:0:31:1765	The stairs down at the rear		draft
+S:ms005c:0:31:1787	 are the way to B1F, as arranged.{n}		draft

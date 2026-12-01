@@ -1,0 +1,379 @@
+id	english	fit	status
+S:ms0027:0:0:53	:{/fast} W-wait a minute! 		draft
+S:ms0027:0:0:79	-kun!{n}It's a mess in here right now, you can't come in!!{n}		draft
+S:ms0027:0:0:125	:{/fast} A-and besides, this is no time for that.{n}		draft
+S:ms0027:0:0:174	We have to get to the squad room!{n}		draft
+S:ms0027:0:0:220	We have to get to Emi-san's room!{n}		draft
+S:ms0027:0:0:272	Let's hurry back to the squad room!{n}		draft
+S:ms0027:0:0:403	:{/fast} Oh, 		draft
+S:ms0027:0:0:417	-kun.{n}From tomorrow, we'll be together.{n}		draft
+S:ms0027:0:0:455	:{/fast} I know it's wrong of me to say so,{n}after what the Captain and the others went through, but...{n}		draft
+S:ms0027:0:0:508	I'm happy.{n}		draft
+S:ms0027:0:0:537	:{/fast} Because if that hadn't happened, 		draft
+S:ms0027:0:0:567	-kun, you{n}wouldn't have become a Devil Buster until much later, would you?{n}		draft
+S:ms0027:0:0:611	So I'm happy.{n}		draft
+S:ms0027:0:0:644	:{/fast} 		draft
+S:ms0027:0:0:654	-kun. Let's do our best together from tomorrow.{n}		draft
+S:ms0027:0:0:728	:{/fast} 		draft
+S:ms0027:0:0:738	-kun. Have you had the official notice?{n}		draft
+S:ms0027:0:0:772	Not yet?{n}		draft
+S:ms0027:0:0:793	:{/fast} I'm sure it's coming in right about now, don't you think?{n}		draft
+S:ms0027:0:0:964	:{/fast} Why, 		draft
+S:ms0027:0:0:980	-kun. Did you want me for something?{n}		draft
+S:ms0027:0:0:1040	...{n}A girl whose father is a leading figure in Administration...{n}		draft
+S:ms0027:0:0:1078	She lives apart from her elite-class family, here in the general{n}residential area, working to become a Devil Buster.{n}		draft
+S:ms0027:0:0:1159	:{/fast} 		draft
+S:ms0027:0:0:1169	-kun! I got my exam eligibility!{n}The exam is tomorrow, they say... I'll never sleep tonight!{n}		draft
+S:ms0027:0:0:1260	:{/fast} Oh, 		draft
+S:ms0027:0:0:1274	-kun. When you get your eligibility, let me know too.{n}		draft
+S:ms0027:0:0:1340	:{/fast} 		draft
+S:ms0027:0:0:1356	-kun, you got your eligibility too!{n}Let's both do our best.{n}		draft
+S:ms0027:0:0:1408	Let's both do our best on the exam.{n}		draft
+S:ms0027:0:0:1470	:{/fast} 		draft
+S:ms0027:0:0:1485	-kun!{n}Let's do our best together from tomorrow!{n}		draft
+S:ms0027:0:0:1531	Ah... 		draft
+S:ms0027:0:0:1541	-kun...{n}		draft
+S:ms0027:0:0:1562	:{/fast} Um... y-you'll still have another chance, so...{n}		draft
+S:ms0027:0:0:1602	Anyway, keep at it!{n}		draft
+S:ms0027:0:0:1649	I wonder when the notice of the results will come...{n}		draft
+S:ms0027:0:0:1723	:{/fast} 		draft
+S:ms0027:0:0:1733	Administration... I can't believe them.{n}		draft
+S:ms0027:0:0:1770	:{/fast} So many people are in danger...{n}and why... is that... the only response they can manage...?{n}		draft
+S:ms0027:0:0:1850	{alt}With that, 		draft
+S:ms0027:0:0:1870	 looked down...{n}Her shoulders are trembling faintly...{n}		draft
+S:ms0027:0:0:1922	{choice}Gently draw her close{choice}Say something comforting{choice}Leave her be		draft
+S:ms0027:0:0:1998	 put an arm around 		draft
+S:ms0027:0:0:2006	's faintly trembling shoulders{n}and gently drew her close.{n}		draft
+S:ms0027:0:0:2063	 stiffened for an instant, but soon leaned into 		draft
+S:ms0027:0:0:2101	's arms{n}and began to sob...{n}		draft
+S:ms0027:0:0:2168	{alt}...How long did they stay that way?{n}		draft
+S:ms0027:0:0:2203	 slowly drew away from 		draft
+S:ms0027:0:0:2221	.{n}		draft
+S:ms0027:0:0:2250	:{/fast} ...I'm sorry...{n}...I... I just...{n}		draft
+S:ms0027:0:0:2296	:{/fast} 		draft
+S:ms0027:0:0:2300	It's... not certain yet that Harajuku can't be saved, is it?{n}I have to pull myself together.{n}		draft
+S:ms0027:0:0:2372	:{/fast} But I... I just can't forgive the way Administration does things...{n}		draft
+S:ms0027:0:0:2422	 chose words with care and spoke some comfort to 		draft
+S:ms0027:0:0:2448	.{n}		draft
+S:ms0027:0:0:2483	:{/fast} Thank you... 		draft
+S:ms0027:0:0:2497	-kun.{n}		draft
+S:ms0027:0:0:2517	, judging that a clumsy move would do no good,{n}simply watched over 		draft
+S:ms0027:0:0:2557	...{n}		draft
+S:ms0027:0:0:2582	 sobbed for a while, then raised her face with an awkward look.{n}		draft
+S:ms0027:0:0:2645	:{/fast} ...I'm sorry, 		draft
+S:ms0027:0:0:2669	-kun...{n}Bursting into tears like that...{n}		draft
+S:ms0027:0:0:2719	:{/fast} I've put you in a difficult spot... I'm sorry.{n}		draft
+S:ms0027:0:0:2764	{choice}Gently draw her close{choice}Nod in silence		draft
+S:ms0027:0:0:2816	 gently drew 		draft
+S:ms0027:0:0:2826	 close.{n}		draft
+S:ms0027:0:0:2861	:{/fast} 		draft
+S:ms0027:0:0:2871	-kun...{n}		draft
+S:ms0027:0:0:2894	 let herself sink into 		draft
+S:ms0027:0:0:2902	's arms...{n}		draft
+S:ms0027:0:0:2952	{alt}...How long did they stay that way?{n}		draft
+S:ms0027:0:0:2987	 slowly drew away from 		draft
+S:ms0027:0:0:3005	.{n}		draft
+S:ms0027:0:0:3034	:{/fast} Thank you... 		draft
+S:ms0027:0:0:3054	-kun.{n}		draft
+S:ms0027:0:0:3075	:{/fast} ...I think I'm a little calmer now...{n}		draft
+S:ms0027:0:0:3122	:{/fast} 		draft
+S:ms0027:0:0:3139	 nodded slowly, saying nothing.{n}		draft
+S:ms0027:0:0:3176	:{/fast} I really am sorry...{n}		draft
+S:ms0027:0:0:3210	Oh, 		draft
+S:ms0027:0:0:3220	-kun... I'm sorry about before.{n}		draft
+S:ms0027:0:0:3255	:{/fast} It's just, so much has happened all at once...{n}and so...{n}		draft
+S:ms0027:0:0:3325	:{/fast} I really am sorry.{n}		draft
+S:ms0027:0:0:3390	:{/fast} Please... 		draft
+S:ms0027:0:0:3408	-kun...{n}		draft
+S:ms0027:0:0:3421	Stay with me... I feel so alone...{n}		draft
+S:ms0027:0:0:3454	{alt}The forlorn face of 		draft
+S:ms0027:0:0:3476	...{n}		draft
+S:ms0027:0:0:3487	It was not something that could simply be left alone.{n}		draft
+S:ms0027:0:0:3530	 did as asked and went over to 		draft
+S:ms0027:0:0:3548	.{n}		draft
+S:ms0027:0:0:3582	{alt}Just then someone threw open the door and came running in.{n}...It was Emi.{n}		draft
+S:ms0027:0:0:3666	{fast}Emi:{/fast} 		draft
+S:ms0027:0:0:3680	-kun, it's terrible! Tatsuya! Tatsuya is...{n}		draft
+S:ms0027:0:0:3717	{alt}Emi was distraught beyond anything ordinary.{n}Her face was pale and her knees were shaking,{n}and tears looked ready to spill from her eyes at any moment.{n}		draft
+S:ms0027:0:0:3834	:{/fast} Emi-san, please, get hold of yourself!{n}What on earth has happened to Hayasaka-san?!{n}		draft
+S:ms0027:0:0:3900	{fast}Emi:{/fast} ...After Miri-chan's funeral, I was worried about Tatsuya,{n}so I went to see how he was.{n}		draft
+S:ms0027:0:0:3992	{fast}Emi:{/fast} I didn't notice at first, but then I happened to glance{n}at his feet, and on Tatsuya's shoes...{n}		draft
+S:ms0027:0:0:4056	there was soil caked on them...{n}		draft
+S:ms0027:0:0:4093	:{/fast} ............{n}		draft
+S:ms0027:0:0:4110	{fast}Emi:{/fast} The only place in the shelter where you could pick up soil{n}is the Farm!{n}		draft
+S:ms0027:0:0:4181	{fast}Emi:{/fast} I'm sorry, I'm so sorry... 		draft
+S:ms0027:0:0:4213	-chan...{n}I knew something was wrong with Tatsuya, and I... I never reported{n}him to Administration... and now this...{n}		draft
+S:ms0027:0:0:4298	{alt}Frozen in shock until then, 		draft
+S:ms0027:0:0:4330	 started at Emi's words{n}and began to speak, gently but firmly.{n}		draft
+S:ms0027:0:0:4406	:{/fast} Emi-san.{n}Hayasaka-san killing Miri? I can't believe such a thing.{n}What motive could there possibly be?{n}		draft
+S:ms0027:0:0:4497	{fast}Emi:{/fast} ............{n}		draft
+S:ms0027:0:0:4526	:{/fast} The soil is strange, I agree, but couldn't it be a sign{n}that Hayasaka-san has been caught up in this himself?{n}		draft
+S:ms0027:0:0:4628	{fast}Emi:{/fast} 		draft
+S:ms0027:0:0:4642	-chan...{n}		draft
+S:ms0027:0:0:4667	:{/fast} 		draft
+S:ms0027:0:0:4677	-kun, you think so too, don't you?{n}		draft
+S:ms0027:0:0:4722	{choice}Exactly!{choice}Hmm...		draft
+S:ms0027:0:0:4762	{fast}Emi:{/fast} Thank you for standing up for Tatsuya, 		draft
+S:ms0027:0:0:4796	-chan.{n}		draft
+S:ms0027:0:0:4812	{fast}Emi:{/fast} Thank you... 		draft
+S:ms0027:0:0:4830	-kun, 		draft
+S:ms0027:0:0:4842	-chan.{n}		draft
+S:ms0027:0:0:4855	But you see, Tatsuya himself thinks he may be the one who did it.{n}		draft
+S:ms0027:0:0:4918	:{/fast} May be...? But why?{n}		draft
+S:ms0027:0:0:4949	{fast}Emi:{/fast} Tatsuya's memory of the last few days is hazy...{n}and it seems there's quite a lot he doesn't remember at all.{n}		draft
+S:ms0027:0:0:5037	{fast}Emi:{/fast} He says that after he took the "Demon Repulsion Program"{n}and decompressed it, his mind clouded over and he stopped being himself...{n}		draft
+S:ms0027:0:0:5141	:{/fast} Emi-san... how long have you known about this?{n}		draft
+S:ms0027:0:0:5188	{fast}Emi:{/fast} I only heard it just now, for the first time.{n}Tatsuya now isn't the Tatsuya of the past few days.{n}He's as normal as the old Tatsuya ever was.{n}		draft
+S:ms0027:0:0:5285	{fast}Emi:{/fast} So I don't think he's lying.{n}		draft
+S:ms0027:0:0:5336	:{/fast} Emi-san...{n}		draft
+S:ms0027:0:0:5353	Could the data Hayasaka-san analyzed have been D.D.M.?{n}		draft
+S:ms0027:0:0:5410	{fast}Emi:{/fast} ...Digital... Devil... Mail...{n}		draft
+S:ms0027:0:0:5449	{fast}Emi:{/fast} How could I not have seen that until now!!{n}		draft
+S:ms0027:0:0:5488	{fast}Emi:{/fast} That's it!{n}The "Demon Repulsion Program" had a demon in it, turned into data!{n}		draft
+S:ms0027:0:0:5552	{fast}Emi:{/fast} Then Tatsuya was possessed by that demon...{n}		draft
+S:ms0027:0:0:5603	:{/fast} Let's talk to the Captain.{n}The Captain will surely help us.{n}		draft
+S:ms0027:0:0:5659	{fast}Emi:{/fast} You're right.{n}The Captain might be able to find some good way through this.{n}		draft
+S:ms0027:0:0:5731	:{/fast} Um... shall I make the call?{n}		draft
+S:ms0027:0:0:5768	{fast}Emi:{/fast} No, it's all right.{n}It's about Tatsuya. I should be the one to explain.{n}		draft
+S:ms0027:0:0:5857	{fast}Emi:{/fast} Come in, this is Kirishima Emi.{n}Captain, please respond!{n}		draft
+S:ms0027:0:0:5911	{fast}Nishino:{/fast} Nishino here. What is it, Kirishima-kun?{n}		draft
+S:ms0027:0:0:5950	{fast}Emi:{/fast} Um... it's about Hayasaka. I need your advice, urgently...{n}		draft
+S:ms0027:0:0:6049	{fast}Nishino:{/fast} Sorry, Kirishima. I seem to have a phone call.{n}Hold on as you are for a moment.{n}		draft
+S:ms0027:0:0:6119	{fast}Emi:{/fast} Understood...{n}		draft
+S:ms0027:0:0:6146	{alt}Holding their impatience in check, they all waited{n}with bated breath for Nishino's call to end.{n}		draft
+S:ms0027:0:0:6263	{fast}Nishino:{/fast} Hello. Sorry to keep you waiting.{n}		draft
+S:ms0027:0:0:6296	{fast}Nishino:{/fast} I am sorry to do this after making you wait, but...{n}		draft
+S:ms0027:0:0:6337	{fast}Nishino:{/fast} A top-level meeting starts at Administration{n}in 10 minutes, and I have now been called to attend it.{n}		draft
+S:ms0027:0:0:6419	{fast}Nishino:{/fast} And the business of the meeting is a thorny one.{n}		draft
+S:ms0027:0:0:6466	{fast}Nishino:{/fast} It will probably take up the whole of today.{n}		draft
+S:ms0027:0:0:6521	{fast}Emi:{/fast} Oh no...{n}		draft
+S:ms0027:0:0:6542	{fast}Emi:{/fast} Captain! This is urgent, and it's serious!{n}		draft
+S:ms0027:0:0:6597	{fast}Emi:{/fast} Please... can't you spare us even a little time?{n}		draft
+S:ms0027:0:0:6656	{fast}Nishino:{/fast} ...All right. I can spare a little time.{n}Come to my home at once.{n}		draft
+S:ms0027:0:0:6728	{fast}Emi:{/fast} We have to hurry to the Captain's home. There isn't much time.{n}		draft
+S:ms0027:0:0:6801	:{/fast} Yes...{n}		draft
+S:ms0027:0:0:6824	{alt}Resolute until a moment ago, 		draft
+S:ms0027:0:0:6860	 now looked pale,{n}yet seemed to be trying hard to hide it.{n}		draft
+S:ms0027:0:0:6918	{fast}Emi:{/fast} ...		draft
+S:ms0027:0:0:6934	-chan.{n}		draft
+S:ms0027:0:0:6947	The one who's hurting most is you, 		draft
+S:ms0027:0:0:6963	-chan.{n}		draft
+S:ms0027:0:0:6988	{fast}Emi:{/fast} After what happened to your sister, and now,		draft
+S:ms0027:0:0:7028	{n}learning that it was Tatsuya who did it after all.{n}		draft
+S:ms0027:0:0:7073	:{/fast} We don't know yet that Hayasaka-san did it...{n}		draft
+S:ms0027:0:0:7108	{fast}Emi:{/fast} It's all right.{n}		draft
+S:ms0027:0:0:7135	-chan, you know it too, don't you?{n}		draft
+S:ms0027:0:0:7168	{fast}Emi:{/fast} What was done to Miri-chan... no human could do that.{n}But a human possessed by a demon, say... could.{n}		draft
+S:ms0027:0:0:7268	:{/fast} Emi-san...{n}		draft
+S:ms0027:0:0:7289	{fast}Emi:{/fast} 		draft
+S:ms0027:0:0:7303	-chan, don't push yourself. Stay here.{n}		draft
+S:ms0027:0:0:7342	-kun, you stay with 		draft
+S:ms0027:0:0:7356	-chan.{n}		draft
+S:ms0027:0:0:7397	:{/fast} 		draft
+S:ms0027:0:0:7407	-kun, I'll be all right.{n}		draft
+S:ms0027:0:0:7430	Besides, I'd like a little time to think on my own...{n}So go with Emi-san to see the Captain.		draft
+S:ms0027:0:0:7506	 Please.{n}		draft
+S:ms0027:0:0:7529	's eyes held some strong will{n}that made the request impossible to refuse.{n}		draft
+S:ms0027:0:0:7599	{fast}Emi:{/fast} Thank you... 		draft
+S:ms0027:0:0:7617	-chan.{n}		draft
+S:ms0027:0:0:7632	{fast}Emi:{/fast} Then, 		draft
+S:ms0027:0:0:7652	-kun, let's hurry.{n}		draft
+S:ms0027:0:0:7708	{alt}Just then someone threw open the door and came running in.{n}...It was Hayasaka.{n}		draft
+S:ms0027:0:0:7792	{fast}Hayasaka:{/fast} 		draft
+S:ms0027:0:0:7806	, it's bad! Emi! Emi is...{n}		draft
+S:ms0027:0:0:7841	{alt}Hayasaka was distraught beyond anything ordinary.{n}His face was drained of color and his clenched hands were shaking.{n}Gripped so hard, his fingertips had already gone white.{n}		draft
+S:ms0027:0:0:7968	:{/fast} Hayasaka-san, are you all right?{n}What on earth has happened to Emi-san?{n}		draft
+S:ms0027:0:0:8026	{fast}Hayasaka:{/fast} ...After the funeral I was worried about Emi,{n}so I went to her room to see how she was.{n}		draft
+S:ms0027:0:0:8108	{fast}Hayasaka:{/fast} I didn't notice at first, but then I happened{n}to glance at her feet, and on Emi's shoes...{n}		draft
+S:ms0027:0:0:8172	there was soil caked on them!{n}		draft
+S:ms0027:0:0:8209	:{/fast} ............{n}		draft
+S:ms0027:0:0:8226	{fast}Hayasaka:{/fast} The only place in this shelter where you could{n}pick up soil is the Farm!{n}		draft
+S:ms0027:0:0:8299	{fast}Hayasaka:{/fast} I knew something was wrong with Emi, but she means{n}too much to me, and I never reported it to Administration...{n}		draft
+S:ms0027:0:0:8391	{fast}Hayasaka:{/fast} 		draft
+S:ms0027:0:0:8405	-san... I'm so sorry!!!{n}		draft
+S:ms0027:0:0:8432	I know apologizing now is meaningless.{n}		draft
+S:ms0027:0:0:8473	But what Emi has done is my responsibility too...{n}		draft
+S:ms0027:0:0:8512	{alt}Frozen in shock until then, 		draft
+S:ms0027:0:0:8546	 started at Hayasaka's words{n}and began to speak, gently but firmly.{n}		draft
+S:ms0027:0:0:8622	:{/fast} Hayasaka-san.{n}		draft
+S:ms0027:0:0:8639	Emi-san killing Miri? I can't believe such a thing.{n}		draft
+S:ms0027:0:0:8684	What motive could there possibly be?{n}		draft
+S:ms0027:0:0:8721	{fast}Hayasaka:{/fast} ............{n}		draft
+S:ms0027:0:0:8750	:{/fast} The soil is strange, I agree, but couldn't it be a sign{n}that Emi-san has been caught up in this herself?{n}		draft
+S:ms0027:0:0:8854	{fast}Hayasaka:{/fast} 		draft
+S:ms0027:0:0:8868	-san...{n}		draft
+S:ms0027:0:0:8891	:{/fast} 		draft
+S:ms0027:0:0:8901	-kun, you think so too, don't you?{n}		draft
+S:ms0027:0:0:8946	{choice}Exactly!{choice}Hmm...		draft
+S:ms0027:0:0:8986	{fast}Hayasaka:{/fast} Thank you for standing up for Emi, 		draft
+S:ms0027:0:0:9020	-san.{n}		draft
+S:ms0027:0:0:9034	{fast}Hayasaka:{/fast} Thank you... 		draft
+S:ms0027:0:0:9052	, 		draft
+S:ms0027:0:0:9060	-san.{n}		draft
+S:ms0027:0:0:9074	But Emi herself thinks she may be the one who did it.{n}		draft
+S:ms0027:0:0:9139	:{/fast} May be...? But why?{n}		draft
+S:ms0027:0:0:9170	{fast}Hayasaka:{/fast} Emi's memory of the last few days is hazy...{n}and it seems there's quite a lot she doesn't remember at all.{n}		draft
+S:ms0027:0:0:9260	{fast}Hayasaka:{/fast} She says that after she took the "Demon Repulsion{n}Program" and decompressed it, her mind clouded over and she stopped{n}being herself.{n}		draft
+S:ms0027:0:0:9366	:{/fast} Hayasaka-san... how long have you known about this?{n}		draft
+S:ms0027:0:0:9413	{fast}Hayasaka:{/fast} Only just now... I heard it just now for the first time.{n}		draft
+S:ms0027:0:0:9456	{fast}Hayasaka:{/fast} Emi now isn't the Emi of the past few days.{n}She's as normal as the old Emi ever was. She's sane.{n}		draft
+S:ms0027:0:0:9544	{fast}Hayasaka:{/fast} So I don't think she's lying.{n}		draft
+S:ms0027:0:0:9595	:{/fast} Hayasaka-san...{n}		draft
+S:ms0027:0:0:9612	Could the data Emi-san analyzed have been D.D.M.?{n}		draft
+S:ms0027:0:0:9669	{fast}Hayasaka:{/fast} ...Digital... Devil... Mail...{n}		draft
+S:ms0027:0:0:9708	{fast}Hayasaka:{/fast} Yamase told me about that once... So that's what it was!{n}		draft
+S:ms0027:0:0:9765	{fast}Hayasaka:{/fast} That "Demon Repulsion Program" had a demon in it,{n}turned into data.{n}		draft
+S:ms0027:0:0:9822	{fast}Hayasaka:{/fast} And Emi analyzed it, and that demon possessed her...{n}		draft
+S:ms0027:0:0:9883	:{/fast} Let's talk to the Captain.{n}The Captain will surely help us.{n}		draft
+S:ms0027:0:0:9939	{fast}Hayasaka:{/fast} ...You're right.{n}		draft
+S:ms0027:0:0:9960	The Captain might be able to find some good way through this.{n}		draft
+S:ms0027:0:0:10013	:{/fast} Um... shall I make the call?{n}		draft
+S:ms0027:0:0:10050	{fast}Hayasaka:{/fast} No, it's all right.{n}It's about Emi. I should be the one to explain.{n}		draft
+S:ms0027:0:0:10136	{fast}Hayasaka:{/fast} Come in, this is Hayasaka Tatsuya.{n}		draft
+S:ms0027:0:0:10161	Captain, please respond!{n}		draft
+S:ms0027:0:0:10194	{fast}Nishino:{/fast} Nishino here. What is it, Hayasaka? Something wrong?{n}		draft
+S:ms0027:0:0:10241	{fast}Hayasaka:{/fast} ...It's about Kirishima. I need your advice, urgently.{n}		draft
+S:ms0027:0:0:10347	{fast}Nishino:{/fast} Sorry, Hayasaka. I seem to have a phone call.{n}		draft
+S:ms0027:0:0:10390	{fast}Nishino:{/fast} Hold on as you are for a moment.{n}		draft
+S:ms0027:0:0:10431	{fast}Hayasaka:{/fast} Roger.{n}		draft
+S:ms0027:0:0:10452	{alt}Holding their impatience in check, they all waited{n}with bated breath for Nishino's call to end.{n}		draft
+S:ms0027:0:0:10571	{fast}Nishino:{/fast} Hello. Sorry to keep you waiting.{n}		draft
+S:ms0027:0:0:10604	{fast}Nishino:{/fast} I am sorry to do this after making you wait, but{n}		draft
+S:ms0027:0:0:10647	{fast}Nishino:{/fast} A top-level meeting starts at Administration{n}in 10 minutes, and I have now been called to attend it.{n}		draft
+S:ms0027:0:0:10729	{fast}Nishino:{/fast} And the business of the meeting is a thorny one.{n}		draft
+S:ms0027:0:0:10776	{fast}Nishino:{/fast} It will probably take up the whole of today.{n}		draft
+S:ms0027:0:0:10827	{fast}Hayasaka:{/fast} No...{n}		draft
+S:ms0027:0:0:10850	{fast}Hayasaka:{/fast} Captain! This is urgent, and it's serious!{n}Please... can't you spare us even a little time!{n}		draft
+S:ms0027:0:0:10952	{fast}Nishino:{/fast} ...All right. I can spare a little time.{n}Come to my home at once.{n}		draft
+S:ms0027:0:0:11024	{fast}Hayasaka:{/fast} We have to hurry to the Captain's home. There isn't much time.{n}		draft
+S:ms0027:0:0:11097	:{/fast} Yes...{n}		draft
+S:ms0027:0:0:11120	{alt}Resolute until a moment ago, 		draft
+S:ms0027:0:0:11156	 now looked pale,{n}yet seemed to be trying hard to hide it.{n}		draft
+S:ms0027:0:0:11214	{fast}Hayasaka:{/fast} ...		draft
+S:ms0027:0:0:11230	-san.{n}		draft
+S:ms0027:0:0:11241	I'm sorry. The one who's hurting most is you, 		draft
+S:ms0027:0:0:11265	-san.{n}		draft
+S:ms0027:0:0:11286	{fast}Hayasaka:{/fast} After what happened to your sister, and now,{n}		draft
+S:ms0027:0:0:11344	learning that it was Emi who did it after all...{n}		draft
+S:ms0027:0:0:11377	:{/fast} We don't know yet that Emi-san did it...{n}		draft
+S:ms0027:0:0:11412	{fast}Hayasaka:{/fast} It's all right, 		draft
+S:ms0027:0:0:11434	-san.{n}		draft
+S:ms0027:0:0:11445	You must know it too.{n}		draft
+S:ms0027:0:0:11474	{fast}Hayasaka:{/fast} What was done to Miri-chan... no human could do that.{n}		draft
+S:ms0027:0:0:11527	But a human possessed by a demon, say... could.{n}		draft
+S:ms0027:0:0:11584	:{/fast} Hayasaka-san...{n}		draft
+S:ms0027:0:0:11605	{fast}Hayasaka:{/fast} 		draft
+S:ms0027:0:0:11619	-san, don't push yourself any further. Stay here.{n}		draft
+S:ms0027:0:0:11662	, you stay with 		draft
+S:ms0027:0:0:11672	-san.{n}		draft
+S:ms0027:0:0:11711	:{/fast} 		draft
+S:ms0027:0:0:11721	-kun, I'll be all right.{n}		draft
+S:ms0027:0:0:11744	Besides, I'd like a little time to think on my own...{n}So go with Hayasaka-san to see the Captain.		draft
+S:ms0027:0:0:11822	 Please.{n}		draft
+S:ms0027:0:0:11845	's eyes held some strong will{n}that made the request impossible to refuse.{n}		draft
+S:ms0027:0:0:11915	{fast}Hayasaka:{/fast} Thank you... 		draft
+S:ms0027:0:0:11933	-san.{n}		draft
+S:ms0027:0:0:11946	{fast}Hayasaka:{/fast} Right, 		draft
+S:ms0027:0:0:11966	. Let's hurry!{n}		draft
+S:ms0027:0:0:12062	:{/fast} 		draft
+S:ms0027:0:0:12072	-kun...{n}		draft
+S:ms0027:0:0:12083	How did the talk with the Captain go?{n}		draft
+S:ms0027:0:0:12124	 asked, her face pale and anxious.{n}		draft
+S:ms0027:0:0:12173	 told 		draft
+S:ms0027:0:0:12183	 everything that had been said with Nishino.{n}		draft
+S:ms0027:0:0:12232	:{/fast} So that's... how it was...{n}		draft
+S:ms0027:0:0:12251	Then Harajuku Shelter really is...{n}		draft
+S:ms0027:0:0:12294	 learned that her mother's survival was beyond hope;{n}the last faint expectation gone, her face turned paler still.{n}		draft
+S:ms0027:0:0:12384	:{/fast} I'd be no use even if I came...{n}I'll accept the Captain's kindness and stay quietly in my room.{n}		draft
+S:ms0027:0:0:12480	:{/fast} I'll be praying that everything ends safely tomorrow.{n}		draft
+S:ms0027:0:0:12547	:{/fast} 		draft
+S:ms0027:0:0:12557	-kun... please...{n}		draft
+S:ms0027:0:0:12578	Stay here... until tomorrow...{n}		draft
+S:ms0027:0:0:12611	:{/fast} I'm... scared... I'm so uneasy...{n}		draft
+S:ms0027:0:0:12644	{alt}With that, 		draft
+S:ms0027:0:0:12662	 clung to 		draft
+S:ms0027:0:0:12670	.{n}		draft
+S:ms0027:0:0:12697	 gently stroked the hair of 		draft
+S:ms0027:0:0:12737	,{n}who clung close with her shoulders shaking,{n}		draft
+S:ms0027:0:0:12760	and held her...{n}		draft
+S:ms0027:0:1:30	:{/fast} 		draft
+S:ms0027:0:1:45	Ah... 		draft
+S:ms0027:0:1:55	-kun...{n}		draft
+S:ms0027:0:1:78	:{/fast} ...Harajuku... what has become of Harajuku Shelter...?{n}		draft
+S:ms0027:0:1:129	{choice}Tell her about the program{choice}...		draft
+S:ms0027:0:1:180	 told her about the program sent from Harajuku.{n}		draft
+S:ms0027:0:1:227	:{/fast} ...What...!{n}...There's such a thing...!!{n}		draft
+S:ms0027:0:1:273	:{/fast} Then... 		draft
+S:ms0027:0:1:287	then Harajuku is safe now!{n}		draft
+S:ms0027:0:1:314	Thank goodness...{n}		draft
+S:ms0027:0:1:334	:{/fast} ...I'm sorry.{n}		draft
+S:ms0027:0:1:359	-kun, you couldn't possibly know that either.{n}		draft
+S:ms0027:0:1:394	Harajuku must be safe now!{n}		draft
+S:ms0027:0:1:419	Thank goodness...{n}		draft
+S:ms0027:0:1:429	I wonder if any word has come in from Harajuku...{n}		draft
+S:ms0027:0:1:474	What... 		draft
+S:ms0027:0:1:485	Hayasaka		draft
+S:ms0027:0:1:495	Emi		draft
+S:ms0027:0:1:497	-san isn't in the room?{n}		draft
+S:ms0027:0:1:532	:{/fast} No, I haven't seen anyone at all...{n}		draft
+S:ms0027:0:1:569	:{/fast} Maybe out for a change of air...?{n}		draft
+S:ms0027:0:1:626	Emi-san, and 		draft
+S:ms0027:0:1:642	-kun...{n}How is Hayasaka-san doing?{n}		draft
+S:ms0027:0:1:683	Oh, 		draft
+S:ms0027:0:1:693	-kun.{n}Have you seen Hayasaka-san today?{n}		draft
+S:ms0027:0:1:735	{choice}Yes{choice}Not yet		draft
+S:ms0027:0:1:773	:{/fast} Tell me, 		draft
+S:ms0027:0:1:789	-kun.{n}What do you think has happened to Hayasaka-san?{n}		draft
+S:ms0027:0:1:839	:{/fast} For someone so earnest to change so completely...{n}However you look at it, it isn't normal.{n}		draft
+S:ms0027:0:1:919	:{/fast} And I heard a strange story too, about bloody finger marks{n}left in the morgue... Nothing but strange things keep happening,{n}and it makes me uneasy.{n}		draft
+S:ms0027:0:1:1085	:{/fast} I can't help feeling something even worse is coming...{n}		draft
+S:ms0027:0:1:1138	{choice}It'll be fine{choice}I think so too		draft
+S:ms0027:0:1:1202	:{/fast} ...Thank you, 		draft
+S:ms0027:0:1:1218	-kun.{n}		draft
+S:ms0027:0:1:1239	:{/fast} ...Listen to me, worrying on and on. It's no good.{n}		draft
+S:ms0027:0:1:1324	:{/fast} Everyone's here, after all. It'll surely be all right.{n}		draft
+S:ms0027:0:1:1359	{alt}With that, 		draft
+S:ms0027:0:1:1377	 smiled.{n}But this must not be a fear so easily wiped away.{n}Somewhere in the smile, a shadow of unease flickers...{n}		draft
+S:ms0027:0:1:1478	{choice}I'll protect you{choice}Cheer up		draft
+S:ms0027:0:1:1540	:{/fast} ...What...{n}		draft
+S:ms0027:0:1:1567	 looked taken aback.{n}Yet in that look, a glimmer of "happiness" comes and goes.{n}		draft
+S:ms0027:0:1:1641	:{/fast} I'm sorry, 		draft
+S:ms0027:0:1:1661	-kun.{n}I've made you worry over nothing...{n}		draft
+S:ms0027:0:1:1695	{alt}Then she added, in a small voice:{n}		draft
+S:ms0027:0:1:1738	:{/fast} ...But it made me happy...{n}		draft
+S:ms0027:0:1:1775	:{/fast} Thank you, truly, 		draft
+S:ms0027:0:1:1797	-kun.{n}		draft
+S:ms0027:0:1:1844	:{/fast} I'm all right now...{n}		draft
+S:ms0027:0:1:1879	:{/fast} I really am sorry. Making you worry over nothing...{n}		draft
+S:ms0027:0:1:1938	:{/fast} Besides, with 		draft
+S:ms0027:0:1:1955	Hayasaka		draft
+S:ms0027:0:1:1960	Emi		draft
+S:ms0027:0:1:1962	-san in that state, 		draft
+S:ms0027:0:1:1987	Emi		draft
+S:ms0027:0:1:1992	Hayasaka		draft
+S:ms0027:0:1:1994	-san{n}must be having a hard time.{n}I wish I could be of some help myself, but...{n}		draft
+S:ms0027:0:1:2070	:{/fast} So, 		draft
+S:ms0027:0:1:2086	-kun, please go too.{n}There may be something you can do to help...{n}		draft
+S:ms0027:0:1:2151	:{/fast} Thank you, 		draft
+S:ms0027:0:1:2165	-kun.{n}		draft
+S:ms0027:0:1:2216	:{/fast} I'm all right now.{n}I'm sorry I made you worry over nothing.{n}		draft
+S:ms0027:0:1:2279	:{/fast} I know I'm reading too much into it...{n}It's just... what happened to Harajuku has shaken me. That must be it.{n}		draft
+S:ms0027:0:1:2376	:{/fast} Hayasaka-san seems to have become a different person{n}these last few days...{n}		draft
+S:ms0027:0:1:2429	:{/fast} Yesterday when I called, it was "I'm analyzing data,"{n}and then I was cut off curtly...{n}Even the tone wasn't like Hayasaka-san.{n}		draft
+S:ms0027:0:1:2552	:{/fast} And today there's no answer at all...{n}		draft
+S:ms0027:0:1:2592	Oh, 		draft
+S:ms0027:0:1:2602	-kun. You came again.{n}I'm all right now...{n}		draft
+S:ms0027:0:1:2664	Hayasaka-san, and 		draft
+S:ms0027:0:1:2680	-kun...{n}How is Emi-san doing?{n}		draft
+S:ms0027:0:1:2721	Oh, 		draft
+S:ms0027:0:1:2731	-kun.{n}Have you seen Emi-san today?{n}		draft
+S:ms0027:0:1:2773	{choice}Yes{choice}Not yet		draft
+S:ms0027:0:1:2811	:{/fast} She was analyzing the program sent from Harajuku, wasn't she?{n}I can't imagine someone like Emi-san having that much trouble with it...{n}		draft
+S:ms0027:0:1:2911	:{/fast} Tell me, 		draft
+S:ms0027:0:1:2927	-kun.{n}What do you think has happened to Emi-san?{n}		draft
+S:ms0027:0:1:2982	:{/fast} Emi-san seems to have become a different person lately...{n}		draft
+S:ms0027:0:1:3031	:{/fast} Yesterday when I called, it was "I'm analyzing data,"{n}and then I was cut off curtly...{n}Even the tone wasn't like Emi-san.{n}		draft
+S:ms0027:0:1:3152	:{/fast} And today there's no answer at all...{n}		draft
+S:ms0027:0:1:3209	Hayasaka		draft
+S:ms0027:0:1:3214	Emi		draft
+S:ms0027:0:1:3216	-san... I wonder if all is well there.{n}Something seemed a little off.{n}		draft

@@ -1,0 +1,20 @@
+id	english	fit	status
+S:ms0043:0:0:0	{alt}There is a computer terminal here.{n}Connect the Arm Terminal?{n}		draft
+S:ms0043:0:0:60	{choice}Connect{choice}Leave		draft
+S:ms0043:0:1:6	{/alt}Analyzing		draft
+S:ms0043:0:1:20	{delay-on}...{n}{delay-off}		draft
+S:ms0043:0:1:37	> Link to the terminal line confirmed.{n} Personal data can be managed.{n}		draft
+S:ms0043:0:1:111	{choice}Execute{choice}Cancel		draft
+S:ms0043:0:2:16	{choice}Save data{choice}Load data{choice}End the game{choice}Cancel		draft
+S:ms0043:0:3:2	> The current game will be saved.{n} Choose a file to save to.{n}		draft
+S:ms0043:0:3:208	> This will overwrite the data. Is that all right?{n}		draft
+S:ms0043:0:3:299	{alt}> Save complete{n}		draft
+S:ms0043:0:3:323	{alt}> Report: the data could not be saved{n} There is not enough free space{n}		draft
+S:ms0043:0:4:40	 Player name      LEVEL Save point		draft
+S:ms0043:0:4:132	 ---------------- ----- ------------------		draft
+S:ms0043:0:5:2	> The data will be loaded.{n} Choose a file to load.{n}		draft
+S:ms0043:0:5:167	> This will load the data. Is that all right?{n}		draft
+S:ms0043:0:5:260	> Report: the data could not be loaded{n} The save data is damaged{n}		draft
+S:ms0043:0:6:40	 Player name      LEVEL Save point		draft
+S:ms0043:0:6:132	 ---------------- ----- ------------------		draft
+S:ms0043:0:7:2	> This will end the game. Is that all right?{n}		draft

@@ -1,0 +1,10 @@
+id	english	fit	status
+S:ms00d8:0:10:0	But no more items can be carried.{n}Throw something away?{n}		draft
+S:ms00d8:0:10:102	: give it up?{n}		draft
+S:ms00d8:0:10:166	 x		draft
+S:ms00d8:0:10:190	 will be discarded.{n}		draft
+S:ms00d8:0:11:23	<Choose an item to discard>		draft
+S:ms00d8:0:11:129	*		draft
+S:ms00d8:0:11:145	 		draft
+S:ms00d8:0:14:21	Target member		draft
+S:ms00d8:0:16:21	Member		draft

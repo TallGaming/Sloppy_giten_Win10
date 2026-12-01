@@ -1,0 +1,347 @@
+id	english	fit	status
+S:ms006a:0:0:7	{alt}A connection was attempted,{n}but the communication system was completely silent......{n}		draft
+S:ms006a:0:0:105	Connect OK....{n}		draft
+S:ms006a:0:0:132	Welcome to Shelter-Server "ADAM-23"{n}{n}		draft
+S:ms006a:0:0:175	 Copyright (C) 2012{n} by University Network System{n} All Rights Reserved{n}{n}{n}		draft
+S:ms006a:0:0:253	Shelter-Server "ADAM-23"     TOP{n}{n} 1. Guide / Mail to Center    2. E-mail{n} 3. Information             4. DB Hotline{n} 5. Network Room <grid>      6. End Access{n}		draft
+S:ms006a:0:0:428	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:589	== Guide / Mail to Center =={n}{n} 1. Service Guide             2. Mail to Center{n} 3. End Guide / Mail to Center{n} {n}		draft
+S:ms006a:0:0:708	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:844	== Service Guide =={n}{n} 1. Mail to Center            2. E-mail{n} 3. Information             4. DB Hotline{n} 5. Network Room <grid>      6. End Guide{n}		draft
+S:ms006a:0:0:1003	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:1164	* Mail to Center: Overview{n}{n}You can send mail to the center of each shelter.{n}{n}Select a number from the top menu and follow the{n}voice instructions.{n}{n}How long a reply from the center takes{n}depends on its importance.{n}		draft
+S:ms006a:0:0:1357	* Mail: Overview{n}{n}Send and receive e-mail with individuals living in each{n}shelter and with generally approved shops.{n}{n}Select a number from the top menu and follow the{n}voice instructions.{n}		draft
+S:ms006a:0:0:1515	* Information: Overview{n}{n}The center manages and sends out news of conditions{n}inside and outside the shelters, and other useful information.{n}{n}Select a number from the top menu and follow the{n}voice instructions.{n}		draft
+S:ms006a:0:0:1669	* DB Hotline: Overview{n}{n}A communication service that only regular Devil Busters{n}can use. General users cannot use it or view its information.{n}		draft
+S:ms006a:0:0:1789	* Network: Overview{n}{n}A communication system linking the shelters. You can talk{n}online, in real time, with individuals living in a shelter.{n}{n}Select a number from the top menu and follow the{n}voice instructions.{n}		draft
+S:ms006a:0:0:1986	{fast}Synthetic Voice:{/fast} Ending the process.{n}		draft
+S:ms006a:0:0:2044	== Mail to Center =={n}{n} 1. Send to an outside shelter{n} 2. Send to the internal center{n} 3. Cancel mail to center{n}		draft
+S:ms006a:0:0:2141	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:2273	{fast}Synthetic Voice:{/fast} Please upload the data.{n}		draft
+S:ms006a:0:0:2323	> Select the data to upload.{n}		draft
+S:ms006a:0:0:2366	{choice}---- No data ----		draft
+S:ms006a:0:0:2399	> What will you do?{n}		draft
+S:ms006a:0:0:2424	{choice}Write mail{choice}End the session{choice}Back to start		draft
+S:ms006a:0:0:2489	> Where will you write to?{n}		draft
+S:ms006a:0:0:2530	{choice}Harajuku Shelter{choice}Ochanomizu Shelter{choice}Stop		draft
+S:ms006a:0:0:2578	> About what?{n}		draft
+S:ms006a:0:0:2613	{choice}Reply to the Mayday{choice}Small talk{choice}Stop		draft
+S:ms006a:0:0:2675	> About what?{n}		draft
+S:ms006a:0:0:2710	{choice}Ask how they are{choice}Small talk{choice}Stop		draft
+S:ms006a:0:0:2772	 wrote a mail to Harajuku Shelter saying the Mayday had been received,{n}and sent it.{n}		draft
+S:ms006a:0:0:2848	With the mail sent, a thought crossed 		draft
+S:ms006a:0:0:2870	's mind.{n}		draft
+S:ms006a:0:0:2917	{choice}Just in case{choice}Was that rash?		draft
+S:ms006a:0:0:2959	Doing a thing like this on one's own, without even being a Devil Buster...{n}it may have been rash.{n}		draft
+S:ms006a:0:0:3024	With the mail sent, a thought crossed 		draft
+S:ms006a:0:0:3046	's mind.{n}		draft
+S:ms006a:0:0:3093	{choice}Just in case{choice}Was that careless?		draft
+S:ms006a:0:0:3135	Perhaps it was no use any more.......{n}		draft
+S:ms006a:0:0:3181	 wrote a mail to Ochanomizu Shelter asking how things were inside,{n}and sent it.{n}		draft
+S:ms006a:0:0:3259	With the mail sent, a thought crossed 		draft
+S:ms006a:0:0:3281	's mind.{n}		draft
+S:ms006a:0:0:3328	{choice}It's useless{choice}Just in case{choice}Was that careless?		draft
+S:ms006a:0:0:3384	A mail like this from someone who isn't even a Devil Buster{n}probably won't be taken seriously.{n}		draft
+S:ms006a:0:0:3465	Just in case: it's better than doing nothing.{n}		draft
+S:ms006a:0:0:3505	Doing this on one's own may have been careless.......{n}		draft
+S:ms006a:0:0:3555	 turned back to the screen with these thoughts in mind.{n}		draft
+S:ms006a:0:0:3607	With the mail sent, a thought crossed 		draft
+S:ms006a:0:0:3629	's mind.{n}		draft
+S:ms006a:0:0:3676	{choice}It's useless{choice}Just in case{choice}Was that careless?		draft
+S:ms006a:0:0:3740	 wrote a trivial mail to the center and sent it.{n}		draft
+S:ms006a:0:0:3799	Only a bad aftertaste remained.......{n}		draft
+S:ms006a:0:0:3833	 decided to end the session.{n}		draft
+S:ms006a:0:0:3869	{fast}Synthetic Voice:{/fast} Please upload the data.{n}		draft
+S:ms006a:0:0:3914	> Select the data to upload.{n}		draft
+S:ms006a:0:0:3957	{choice}---- No data ----		draft
+S:ms006a:0:0:3991	{fast}Synthetic Voice:{/fast} Canceling the upload.{n}		draft
+S:ms006a:0:0:4039	== E-mail =={n}{n} ( 1. Receive  2. Send  3. Mail BOX  4. End ){n} {n} {n}		draft
+S:ms006a:0:0:4116	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:4268	* Receive Mail{n}{n}- There is no mail for you -{n}		draft
+S:ms006a:0:0:4324	* Receive Mail{n}{n}- The mail now waiting for you is as follows -{n}		draft
+S:ms006a:0:0:4385	0. End{n}		draft
+S:ms006a:0:0:4400	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:4626	* Send Mail{n}{n}- Body (up to 3000 lines; type /END at the start of a line to finish) -{n} {n} {n}		draft
+S:ms006a:0:0:4694	{fast}Synthetic Voice:{/fast} Please enter the body text......{n}		draft
+S:ms006a:0:0:4737	> Whom will you write to?{n}		draft
+S:ms006a:0:0:4780	{choice}Hayasaka{choice}Emi{choice}Nishino{choice}Yamase		draft
+S:ms006a:0:0:4828	> What kind of mail will you write?{n}		draft
+S:ms006a:0:0:4865	{choice}Love letter{choice}Today's events{choice}Nothing really{choice}A prank		draft
+S:ms006a:0:0:4945	 wrote 		draft
+S:ms006a:0:0:4953	 a love letter!{n}		draft
+S:ms006a:0:0:4993	{n}.................. Upload successful!{n}		draft
+S:ms006a:0:0:5031	- Confirm -{n}{n}Send to: Hatsudai Shelter{n}     To: VEN40501{n}   Name: 		draft
+S:ms006a:0:0:5094	{n}Send?{n}		draft
+S:ms006a:0:0:5124	{choice}OK{choice}Cancel		draft
+S:ms006a:0:0:5158	Mail sent.{n}		draft
+S:ms006a:0:0:5196	Canceling the mail....{n}		draft
+S:ms006a:0:0:5242	 wrote to 		draft
+S:ms006a:0:0:5250	 about what had happened that day.{n}		draft
+S:ms006a:0:0:5306	 noticed there was nothing in particular to write,{n}and stopped sending the mail.{n}		draft
+S:ms006a:0:0:5382	 thought of writing 		draft
+S:ms006a:0:0:5390	 a prank mail, but nothing came to mind, so the idea was dropped.{n}		draft
+S:ms006a:0:0:5466	> What kind of mail will you write?{n}		draft
+S:ms006a:0:0:5503	{choice}About games{choice}Today's events{choice}Nothing really{choice}A prank		draft
+S:ms006a:0:0:5583	 wrote Hayasaka a mail about the game of the moment.{n}		draft
+S:ms006a:0:0:5647	{n}.................. Upload successful!{n}		draft
+S:ms006a:0:0:5685	- Confirm -{n}{n}Send to: Hatsudai Shelter{n}     To: SCR03586{n}   Name: Hayasaka Tatsuya{n}		draft
+S:ms006a:0:0:5744	{n}Send?{n}		draft
+S:ms006a:0:0:5774	{choice}OK{choice}Cancel		draft
+S:ms006a:0:0:5814	 wrote Hayasaka about what had happened that day.{n}		draft
+S:ms006a:0:0:5874	 thought of writing Hayasaka a prank mail,{n}but it would only earn a punch, so the idea was dropped.{n}		draft
+S:ms006a:0:0:5954	> What kind of mail will you write?{n}		draft
+S:ms006a:0:0:5991	{choice}About programs{choice}Today's events{choice}Nothing really{choice}A prank		draft
+S:ms006a:0:0:6067	 wrote Emi a mail about programming.{n}		draft
+S:ms006a:0:0:6116	{n}.................. Upload successful!{n}		draft
+S:ms006a:0:0:6154	- Confirm -{n}{n}Send to: Hatsudai Shelter{n}     To: CCL01335{n}   Name: Kirishima Emi{n}		draft
+S:ms006a:0:0:6213	{n}Send?{n}		draft
+S:ms006a:0:0:6243	{choice}OK{choice}Cancel		draft
+S:ms006a:0:0:6283	 wrote Emi about what had happened that day.{n}		draft
+S:ms006a:0:0:6343	 thought of writing Emi a prank mail,{n}but it would only earn a slap, so the idea was dropped.{n}		draft
+S:ms006a:0:0:6425	> What kind of mail will you write?{n}		draft
+S:ms006a:0:0:6462	{choice}Something serious{choice}Today's events{choice}Nothing really{choice}A prank		draft
+S:ms006a:0:0:6542	 wrote Nishino a serious mail.{n}		draft
+S:ms006a:0:0:6593	{n}.................. Upload successful!{n}		draft
+S:ms006a:0:0:6631	- Confirm -{n}{n}Send to: Hatsudai Shelter{n}     To: XRZ00724{n}   Name: Nishino Yoshio{n}		draft
+S:ms006a:0:0:6690	{n}Send?{n}		draft
+S:ms006a:0:0:6720	{choice}OK{choice}Cancel		draft
+S:ms006a:0:0:6760	 wrote Nishino about what had happened that day.{n}		draft
+S:ms006a:0:0:6820	 thought of writing Nishino a prank mail,{n}but it would mean a terrible scolding later, so the idea was dropped.{n}		draft
+S:ms006a:0:0:6919	> What kind of mail will you write?{n}		draft
+S:ms006a:0:0:6956	{choice}About guns{choice}Today's events{choice}Nothing really{choice}A prank		draft
+S:ms006a:0:0:7032	 wrote Yamase a mail about guns.{n}		draft
+S:ms006a:0:0:7082	{n}.................. Upload successful!{n}		draft
+S:ms006a:0:0:7120	- Confirm -{n}{n}Send to: Hatsudai Shelter{n}     To: HKC01574{n}   Name: Yamase Isamu{n}		draft
+S:ms006a:0:0:7179	{n}Send?{n}		draft
+S:ms006a:0:0:7209	{choice}OK{choice}Cancel		draft
+S:ms006a:0:0:7249	 wrote Yamase about what had happened that day.{n}		draft
+S:ms006a:0:0:7307	 thought of writing Yamase a prank mail, but there was no telling{n}what he would do afterward, so the idea was dropped.{n}		draft
+S:ms006a:0:0:7411	* Mail BOX{n}{n}- There is no mail in the Mail BOX now -{n}		draft
+S:ms006a:0:0:7479	* Mail BOX{n}{n}- The mail in the BOX now is as follows -{n}		draft
+S:ms006a:0:0:7546	0. End{n}		draft
+S:ms006a:0:0:7561	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:7790	== General Information =={n}{n}No.  Title{n}  1   [Harajuku] Report on a new species of demon-world plant{n}  2   [Hatsudai] Demon forces and the Resistance{n}  3   [Kanda] Latest report on cybernetic medicine{n}  4   [Shibuya] Concerns over holy-land worship{n}  5   [Akihabara] Latest product news{n}  6   [Ichigaya] Demand for organs and body parts{n}  7   [Ochanomizu] Rethinking food production{n}  8   End{n}{n}There are 7 posts in all.{n}		draft
+S:ms006a:0:0:8107	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:8288	{alt}1   [Harajuku] Report on a new species of demon-world plant{n}{/alt}{n}		draft
+S:ms006a:0:0:8334	A group of plants wholly unknown on Earth has suddenly{n}appeared in Tokyo.{n} {n}		draft
+S:ms006a:0:0:8393	These plants sometimes attack humans; great caution is needed.{n}Like the demons, they are probably an invasion from the demon world.{n} {n}		draft
+S:ms006a:0:0:8495	If this goes on, Tokyo will be turned into a demon-world ecosystem.{n} {n}		draft
+S:ms006a:0:0:8548	The demon-world plants threaten the Jingu woods in particular, but some{n}attack people who try to cut them down, and demons appear as if to guard{n}them; the work is making almost no progress.{n}		draft
+S:ms006a:0:0:8686	{alt}2   [Hatsudai] Demon forces and the Resistance{n} {n}		draft
+S:ms006a:0:0:8718	{/alt}Movements resisting demon rule above ground have been seen for some time.{n}Such groups were called the Resistance, but lately a Resistance group{n}calling itself Pentagramma has appeared.{n} {n}		draft
+S:ms006a:0:0:8838	They have secured a foothold in western Tokyo, and last month began{n}military operations in the old city center. Their leader is a man named{n}Watanabe Nobuaki, but details are unknown.{n}		draft
+S:ms006a:0:0:8953	 {n}		draft
+S:ms006a:0:0:8960	Against them stands the Baal Cult, based in Shinjuku, the western gate{n}of the city center.{n}The outcome of the fighting is impossible to predict.{n}		draft
+S:ms006a:0:0:9074	{alt}3   [Kanda] Latest report on cybernetic medicine{n}{n}		draft
+S:ms006a:0:0:9124	{/alt}One new possibility that may dramatically advance cybernetic medicine{n}today is the effective use of new strains of virus isolated from{n}demons' bodies.{n} {n}		draft
+S:ms006a:0:0:9264	Among residents of settlements scattered above ground, there are reports{n}of a growing number of enhanced humans who use illegal drugs made from{n}these viruses, but far too much about their effects on the body{n}is still unknown.{n} {n}		draft
+S:ms006a:0:0:9448	However, it has been established that demons' changes of form, their{n}shapeshifting, and their cells that multiply abnormally and never die off{n}are the work of several viruses isolated and extracted from these demons.{n}		draft
+S:ms006a:0:0:9575	 {n}		draft
+S:ms006a:0:0:9582	If this research advances, cybernetic medicine will one day rely not on{n}machine parts but on using and strengthening the immune system through{n}viruses, gaining self-repair functions and so on: making the most of{n}the body's own abilities and acquiring new ones as well...{n}and so helping to find a new form for humankind.{n}		draft
+S:ms006a:0:0:9838	{alt}4   [Shibuya] Concerns over holy-land worship{n}{/alt} {n}		draft
+S:ms006a:0:0:9878	The making of Shibuya into a holy land by the ideological group "Elseilam,"{n}led by Take Katsumi, has produced worshippers of the holy land in great{n}numbers and, as a result, is stoking the fear of demons that those living{n}above ground have always had.{n} {n}		draft
+S:ms006a:0:0:10035	Refugees, determined somehow to get into the holy land of Shibuya, are{n}gathering in the nearby area of Ebisu, and small riots among the refugees{n}there have been reported.{n} {n}		draft
+S:ms006a:0:0:10155	If Elseilam takes no measures for these refugees and keeps shutting{n}itself inside the barrier, there is concern that the rising tension{n}could spread in waves into a large-scale refugee riot.{n} {n}		draft
+S:ms006a:0:0:10320	We too must keep a close watch on what happens next.{n}{n}		draft
+S:ms006a:0:0:10373	5   [Akihabara] Latest product news{n}{n}		draft
+S:ms006a:0:0:10405	{/alt}Here is this month's latest product news, brought to you{n}from Akihabara!!{n} {n}		draft
+S:ms006a:0:0:10470	- DCS Buddy-kun{n}      Long out of stock due to huge demand,{n}      it is back in stock at last.{n}      An improved model. For shelter residents, a special offer:{n}      the price stays the same!!{n} {n}		draft
+S:ms006a:0:0:10652	- Devil Eraser{n}      We are very sorry, but no restock date has been set.{n}      We apologize for the inconvenience to all of you;{n}      please wait a while longer.{n} {n}		draft
+S:ms006a:0:0:10787	- Saver I{n}      The new arrival you've been waiting for!{n}      With this, even vicious computer viruses{n}      hold no fear. Be prepared, and never worry!{n}      A popular product Akihabara recommends!!{n}		draft
+S:ms006a:0:0:10945	6   [Ichigaya] Demand for organs and body parts{n} {n}		draft
+S:ms006a:0:0:10991	{/alt}Ichigaya Shelter is seeking donors of parts{n}of all kinds for organ transplants.{n} {n}		draft
+S:ms006a:0:0:11060	We take full responsibility for testing each organ for Creutzfeldt-Jakob{n}disease and the like, so no troublesome procedures are needed.{n} {n}		draft
+S:ms006a:0:0:11161	We look forward to your cooperation.{n}		draft
+S:ms006a:0:0:11207	7   [Ochanomizu] Rethinking food production{n}		draft
+S:ms006a:0:0:11249	{/alt}With the shelter population growing year by year, it cannot be denied{n}that food production and self-sufficiency inside the shelter are reaching{n}a dead end.{n} {n}		draft
+S:ms006a:0:0:11355	We at Ochanomizu Shelter have begun this year to order part of our food{n}from outside the shelter, and we believe that making good use of labor{n}above ground and building production plants outside are measures{n}of great promise.{n} {n}		draft
+S:ms006a:0:0:11516	We are therefore inviting opinions from the general public.{n}{n}		draft
+S:ms006a:0:0:11569	For a bright and certain future, and a better life in the shelter,{n}please send us your opinions.{n}		draft
+S:ms006a:0:0:11674	== DB Hotline =={n}{n}This service cannot be used by anyone{n}other than regular Devil Buster members.{n} {n}		draft
+S:ms006a:0:0:11760	== DB Hotline =={n}{n}		draft
+S:ms006a:0:0:11788	......		draft
+S:ms006a:0:0:11797	{n}Citizen class Special B{n}		draft
+S:ms006a:0:0:11823	Hatsudai Shelter, Devil Buster Unit 2...... 		draft
+S:ms006a:0:0:11856	Confirmed.{n}		draft
+S:ms006a:0:0:11877	== DB Hotline =={n}{n} 1. Information / Outside Conditions   2. Program Information{n} 3. End{n} {n}		draft
+S:ms006a:0:0:11955	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:12079	* Public Information{n}{n}No.  Title{n}  1   [Demons] Bael's forces: expansion and distribution{n}  2   [Demons] Forced labor camp{n}  3   [Religion] The Baal Cult{n}  4   [Religion] Elseilam, the holy land of Shibuya{n}  5   [Religion] Hammer of Ishtar / Mother Venus{n}  6   [Groups] A new force: the "Resistance"{n}  7   [Areas] The Roppongi pleasure quarter{n}		draft
+S:ms006a:0:0:12319	  8   [Areas] Kanda academic research city{n}  9   [Areas] Ikebukuro Shanshan City Prison{n} 10   End{n}{n}There are 9 posts in all.{n}		draft
+S:ms006a:0:0:12448	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:12651	{alt}1   [Demons] Bael's forces: expansion and distribution{n}{n}		draft
+S:ms006a:0:0:12689	{/alt}Outside reports confirm that the demon army led by the demon lord Bael{n}is spreading at a great rate across all Tokyo, and its main base has been{n}found to be around the Tocho in Shinjuku.{n} {n}		draft
+S:ms006a:0:0:12823	There is also word that near old Kabukicho, in the Shinjuku area, there is{n}a forced labor camp run by the demons that puts captured humans to work.{n} {n}		draft
+S:ms006a:0:0:12929	In the residential areas, a destructive cult calling itself the Baal Cult,{n}reminiscent of Bael, has appeared.{n} {n}		draft
+S:ms006a:0:0:13008	Its future movements are being watched.{n}		draft
+S:ms006a:0:0:13042	{alt}2   [Demons] Forced labor camp{n} {n}		draft
+S:ms006a:0:0:13072	{/alt}The facility that suddenly appeared in Kabukicho, in the Shinjuku area,{n}apparently run by demons, has been found to be a forced labor camp that{n}captures humans, drugs them to work, and works them until they are broken.{n} {n}		draft
+S:ms006a:0:0:13229	Estimated capacity: 200 people.{n}Its purpose is still unknown, but from outside it appears that{n}the digging has gone quite deep underground.{n} {n}		draft
+S:ms006a:0:0:13333	Details of its ties to Bael's camp are unknown.{n}New information will be reported as soon as it comes in.{n}		draft
+S:ms006a:0:0:13414	{alt}3   [Religion] The Baal Cult{n}{/alt}The Baal Cult, active from its base in Ueno, is the armed group now seen{n}as the most dangerous, but the details of its doctrine are unclear,{n}and where its funds come from is entirely unknown.{n} {n}		draft
+S:ms006a:0:0:13575	Ties with the demon forces are feared; unofficial reports say many Baal{n}cultists have joined the Shinjuku labor camp, and it is rumored that{n}the Roppongi pleasure quarter is a major source of funds.{n} {n}		draft
+S:ms006a:0:0:13740	Among the armed groups above ground, this extremely dangerous Baal Cult{n}is without doubt something the shelters can no longer overlook; it must{n}be kept under constant watch, with the utmost care.{n} {n}		draft
+S:ms006a:0:0:13928	{alt}4   [Religion] Elseilam, the holy land of Shibuya{n} {n}		draft
+S:ms006a:0:0:13972	{/alt}A new religious force based in Shibuya, centered on a civilian woman{n}who calls herself Take Katsumi.{n} {n}		draft
+S:ms006a:0:0:14055	A barrier has been raised around Shibuya and entry is impossible; but since{n}an attribute test of the barrier showed its base power to be LIGHT, it has{n}been downgraded on the list of danger targets from the red zone{n}to the green zone.{n} {n}		draft
+S:ms006a:0:0:14249	In the neighboring area, the ruins of Ebisu Garden, civilians called{n}refugees have been reported gathering from all over and settling in great{n}numbers, determined somehow to get into Shibuya, now a holy land.{n} {n}		draft
+S:ms006a:0:0:14400	Though it has been downgraded from the red zone, given the tension among{n}the Ebisu refugees, close attention to developments will be needed.{n}		draft
+S:ms006a:0:0:14524	{alt}5   [Religion] Hammer of Ishtar / Mother Venus{n}{n}		draft
+S:ms006a:0:0:14568	{/alt}Two huge religious groups based in Ginza.{n}These two groups, which worship the goddess Ishtar, both have as their{n}founder a youth calling himself Tsunoo Kazusa.{n} {n}		draft
+S:ms006a:0:0:14700	The Hammer of Ishtar has armed believers, while Mother Venus is organized{n}as a group of women called priestesses, led by Tsunoo Shizuna,{n}Tsunoo Kazusa's mother.{n} {n}		draft
+S:ms006a:0:0:14830	Their activities and doctrine are still unknown, but besides having armed{n}believers they are feared to have ties with the Baal Cult, headquartered{n}in Ueno, and their existence is now a matter of great concern.{n}		draft
+S:ms006a:0:0:14980	{alt}6   [Groups] A new force: the "Resistance"{n} {n}		draft
+S:ms006a:0:0:15014	{/alt}A militia newly arisen above ground to fight the demons.{n}Based at the ruins of a water purification plant, it has grown{n}into a considerable force across all Tokyo.{n} {n}		draft
+S:ms006a:0:0:15126	Rumors of unofficial aid from the US military are going around,{n}but the details of its activities are unknown.{n}		draft
+S:ms006a:0:0:15199	{alt}7   [Groups] The Roppongi pleasure quarter{n} {n}		draft
+S:ms006a:0:0:15233	{/alt}In Roppongi there is a great pleasure quarter run by demons.{n}Its main source of income is prostitution.{n} {n}		draft
+S:ms006a:0:0:15308	At present no notable movement has been seen.{n}For that reason, though there are moral problems,{n}it is not considered particularly dangerous.{n}		draft
+S:ms006a:0:0:15420	{alt}8   [Areas] Kanda academic research city{n} {n}		draft
+S:ms006a:0:0:15460	{/alt}The leading area of cybernetic research, headed by a man calling{n}himself Louis Cyphre and run by many mutants.{n} {n}		draft
+S:ms006a:0:0:15580	The information on Mr. Louis Cyphre's identity is accurate,{n}and no problems at all have been found.{n} {n}		draft
+S:ms006a:0:0:15655	Some of its research is dangerous, but the government gives this facility{n}financial aid and special protection, and it is not a target for caution.{n} {n}		draft
+S:ms006a:0:0:15771	And since it has no profit motive at all, its research results are{n}freely sent out to every shelter.{n}		draft
+S:ms006a:0:0:15860	{alt}9   [Areas] Ikebukuro Shanshan City Prison{n} {n}		draft
+S:ms006a:0:0:15916	{/alt}According to unconfirmed information, outside collaborators report that{n}a huge prison built by the demon side has appeared on the ruins of{n}Shanshan City, in the Ikebukuro area.{n} {n}		draft
+S:ms006a:0:0:16058	Whether this is true is now under investigation.{n}It will be posted as soon as information comes in.{n}		draft
+S:ms006a:0:0:16121	* Program Information{n}{n}No.  Title{n}  1   [Hatsudai Lab] DDC latest news{n}  2   [Hatsudai Lab] DDS latest news{n}  3   [Harajuku Lab] DAS latest news{n}  4   [Ochanomizu Lab] Map system latest news{n}  5   End{n}{n}There are 4 posts in all.{n}		draft
+S:ms006a:0:0:16341	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:16489	{alt}1   [Hatsudai Lab] DDC latest news{n}		draft
+S:ms006a:0:0:16529	 {n}		draft
+S:ms006a:0:0:16536	{/alt}DDC [Digital Devil Communicator]{n} {n}		draft
+S:ms006a:0:0:16590	Communication with demons is dangerous.{n}Any demon, in direct conversation with a human, is sure to do serious{n}harm to the human mind.{n} {n}		draft
+S:ms006a:0:0:16714	In the past, only high-ranking ascetics could barely manage{n}a safe conversation with demons.{n} {n}		draft
+S:ms006a:0:0:16791	But the arrival of this DDC has made safe conversation{n}with demons possible for anyone.{n} {n}		draft
+S:ms006a:0:0:16869	By not synchronizing with them, the demons recognize humans as beings{n}of meaning, and for the first time can talk with them as equals.{n} {n}		draft
+S:ms006a:0:0:16971	What is more, through such conversation it has become possible{n}to make demons into servants: allies.{n} {n}		draft
+S:ms006a:0:0:17036	The generation data of a demon ally can be recorded and saved{n}to the HD as a digital devil.{n} {n}		draft
+S:ms006a:0:0:17113	It is truly a groundbreaking system.{n}But using it to the full also demands a certain strength of mind{n}and intelligence.{n} {n}		draft
+S:ms006a:0:0:17212	{alt}2   [Hatsudai Lab] DDS latest news{n}		draft
+S:ms006a:0:0:17252	 {n}		draft
+S:ms006a:0:0:17259	{/alt}DDS [Digital Devil Summoner]{n} {n}		draft
+S:ms006a:0:0:17305	Summoning a demon used to require rituals with complicated procedures,{n}and sacrifices.{n} {n}		draft
+S:ms006a:0:0:17366	But this DDS performs such procedures in an instant in virtual space,{n}making it possible to summon demons safely and surely.{n} {n}		draft
+S:ms006a:0:0:17477	The demon's generation data is digitally processed in advance and saved{n}on the summoner's HD. So summoning a demon is like calling up a file.{n} {n}		draft
+S:ms006a:0:0:17608	{alt}3   [Harajuku Lab] DAS latest news{n}{/alt} {n}		draft
+S:ms006a:0:0:17652	DAS [Devil Analyze System]{n}		draft
+S:ms006a:0:0:17687	 {n}		draft
+S:ms006a:0:0:17694	Analyzes a demon that appears before you, in an instant.{n}DAS can identify a demon's name and race.{n} {n}		draft
+S:ms006a:0:0:17772	With the latest version, 2.0, you can learn even a demon's HP and MP{n}and its state of mind.{n} {n}		draft
+S:ms006a:0:0:17851	Defeat one once in battle and its detailed data can be analyzed too;{n}software that DB work cannot do without.{n} {n}		draft
+S:ms006a:0:0:17941	{alt}4   [Ochanomizu Lab] Auto-mapping latest news{n}{/alt} {n}		draft
+S:ms006a:0:0:17997	There are two lines of auto-mapping.{n}One is the navigation system, the ANS{n}[Auto Navigation System].{n} {n}		draft
+S:ms006a:0:0:18133	This system records the route you have taken.{n}What is more, if you obtain the map of a place, it analyzes it{n}automatically and displays it over your route.{n} {n}		draft
+S:ms006a:0:0:18253	So-called auto-mapping.{n}		draft
+S:ms006a:0:0:18290	 {n}		draft
+S:ms006a:0:0:18297	The upgraded version can also sense humans nearby{n}and show them on the map.{n} {n}		draft
+S:ms006a:0:0:18380	The other system is called the mapper:{n}the AMS [Auto Map Scanner].{n} {n}		draft
+S:ms006a:0:0:18466	It scans the walls around the user and shows them{n}as a map at all times.{n} {n}		draft
+S:ms006a:0:0:18537	The upgraded version can sense animals nearby, humans included,{n}and show them. A system that senses and shows demons{n}is also now under intensive development.{n} {n}		draft
+S:ms006a:0:0:18689	== Network Room <grid> =={n}{n}*1. Thought / Philosophy      *2. Cybernetic Medicine{n} 3. Lifestyle                 4. End{n} {n}		draft
+S:ms006a:0:0:18806	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:18945	* Thought / Philosophy{n}{n}		draft
+S:ms006a:0:0:18963	Sorry, your citizen class does not permit you{n}to use this forum.{n}{n}Please use a forum suited to your citizen class.{n}		draft
+S:ms006a:0:0:19074	* Cybernetic Medicine / Technology{n}{n}		draft
+S:ms006a:0:0:19104	Sorry, your occupation code does not permit you{n}to use this forum.{n}{n}Please use a forum suited to your occupation.{n}		draft
+S:ms006a:0:0:19221	* Lifestyle{n}{n} 1. Forum Guide               *2. Old-Era Culture{n} 3. Neophilic                  4. End{n} {n}		draft
+S:ms006a:0:0:19328	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:19465	* Forum Guide{n}{n}This forum is a place to pursue the culture of the former era{n}and a humane way of life in closed spaces.{n}{n}Our motto is an open place where all shelter residents can take part{n}freely, with no distinctions of class or the like.{n}{n}Please feel free to join in.{n}		draft
+S:ms006a:0:0:19688	* Old-Era Culture{n}{n}This forum is temporarily closed for maintenance.{n}{n}We are very sorry for the inconvenience to everyone,{n}and ask for your understanding.{n}		draft
+S:ms006a:0:0:19848	* Neophilic{n}{n}Welcome, 		draft
+S:ms006a:0:0:19880	-san.{n}You have 15872 unread posts this year alone.{n}Please start with the newest posts.{n}{n}The unread data will be sent to you by mail later.{n}{n}{n}		draft
+S:ms006a:0:0:20002	* Neophilic{n}{n} 1. Post List / Read          *2. Member Info{n}*3. Comments                   4. Join{n} 5. End{n}		draft
+S:ms006a:0:0:20117	{fast}Synthetic Voice:{/fast} Please select a number......{n}		draft
+S:ms006a:0:0:20263	No.  Title{n} 1  Kitsune / Nice to meet you, everyone!{n} 2  NORA / Twilight of the Gods: "Incest"{n} 3  Ranpo / Who was the real Jack the Ripper?{n} 4  Sasuke / The Tokarev's true performance!!{n} 5  NORA / Hi there, Kitsune-san!{n} 6  Ranpo / A channeler, you say?{n} 7  Luca / Speaking of channelers...{n} 8  Naruya / Naruya of Harajuku here.{n} 9  Kitsune / Nice to meet you, Naruya-san!{n}10  NORA / Naruya-san... (lol){n}11  Naruya / Re: Naruya-san... (lol){n}12  Kitsune / The Baal Cult seems bad news.{n}13  Ranpo / Linked to Bael?{n}14  Naruya / Rumors of a forced labor camp...{n}15  NORA / What are the Devil Busters doing?{n}16  Kitsune / Actually, I... (^^;){n}17  NORA / Whaaaat, amaziiing!!!{n}18  Naruya / So you were a DB! >Kitsune-san{n} 0  End{n}{n}There are 18 posts in all.{n}		draft
+S:ms006a:0:0:20912	{fast}Synthetic Voice:{/fast} Please enter a number......{n}		draft
+S:ms006a:0:0:21203	{alt} 1  Kitsune / Nice to meet you, everyone!{n}{/alt} {n}		draft
+S:ms006a:0:0:21249	Nice to meet you all.{n}I'm Kitsune, and I live in Ochanomizu Shelter.{n} {n}		draft
+S:ms006a:0:0:21308	People around me say I have a channeler's temperament,{n}but hey, it's fun, so why not. (^^;){n} {n}Anyway, that's me; I hope we'll get along.{n}{n}		draft
+S:ms006a:0:0:21439	{alt} 2  NORA / Twilight of the Gods: "Incest"{n}{/alt}{n}		draft
+S:ms006a:0:0:21483	Delve into myths and legends, and you notice with astonishment one motif{n}that appears very often. That motif is "incest."{n}{n}		draft
+S:ms006a:0:0:21607	In Japanese myth, and in all the myths of the world's regions, the Greek{n}and the Old Testament first among them, this motif is embedded as if it{n}were the norm, common to every mythic world.{n}{n}		draft
+S:ms006a:0:0:21770	What is more, incest in myth plays the part of giving rise to the world or{n}the universe itself, at times to humankind, and to key elements{n}of the systems that make up culture.{n}{n}		draft
+S:ms006a:0:0:21913	What is this "incest" of the mythic world, which so very often carries{n}important meaning and roles......?{n}{n}		draft
+S:ms006a:0:0:22000	This is one of the themes that won't let go of me lately...{n}wait, what am I writing? (wry grin){n}{n}		draft
+S:ms006a:0:0:22080	{alt} 3  Ranpo / Who was the real Jack the Ripper?{n}{/alt} {n}		draft
+S:ms006a:0:0:22124	What's with the latest interpretations?{n}They make Jack out to be some kind of hero.{n}He hated prostitutes, so that makes him a moralist?{n}Give me a break. (- -;{n} {n}		draft
+S:ms006a:0:0:22248	They say Jack was a doctor or whatever, but I found documents{n}on a pretty strong candidate.{n} {n}They even found a silver watch, and on the hidden part of the back{n}it's engraved "I am Jack"!!{n} {n}		draft
+S:ms006a:0:0:22414	If you're interested, send me a private mail.{n}I'll tell you on the quiet. (^-^){n}{n}		draft
+S:ms006a:0:0:22500	{alt} 4  Sasuke / The Tokarev's true performance!!{n}{/alt} {n}		draft
+S:ms006a:0:0:22544	The Tokarev is actually a really good gun.{n} {n}		draft
+S:ms006a:0:0:22590	Apparently you only ever see copies, and that goes back to before the{n}destruction, but the genuine article was a scary piece with craaazy{n}penetrating power.{n} {n}		draft
+S:ms006a:0:0:22718	Being military, its part count and structure were sophisticated too.{n}And its accuracy wasn't that bad either.{n} {n}		draft
+S:ms006a:0:0:22816	Everybody laughs at the Tokarev, but I like it.{n}Besides, that shape is cool.{n}{n}		draft
+S:ms006a:0:0:22906	{alt} 5  NORA / Hi there, Kitsune-san!{n}{/alt} {n}		draft
+S:ms006a:0:0:22948	Sorry for the slow reply!{n}Welcome, Kitsune-san. (^^)V{n} {n}		draft
+S:ms006a:0:0:23014	This place is one big hardcore geek gossip-at-the-well session (that's{n}what they called everyone chattering together, before the destruction),{n}but don't be scared: jump right in.{n} {n}		draft
+S:ms006a:0:0:23140	...so says NORA, acting like the host.{n}{n}		draft
+S:ms006a:0:0:23193	{alt} 6  Ranpo / A channeler, you say?{n}{/alt} {n}		draft
+S:ms006a:0:0:23231	Speaking of channelers, it'd be Atlantis, or Lemuria or whatnot,{n}right? (laughs){n} {n}		draft
+S:ms006a:0:0:23318	But you're very welcome. >Kitsune-san{n}With our boss NORA-san saying so too, keep posting.{n}Looking forward to it. (^-^){n}{n}		draft
+S:ms006a:0:0:23435	{alt} 7  Luca / Speaking of channelers...{n}{/alt} {n}		draft
+S:ms006a:0:0:23478	The famous channeler before the destruction was Edgar Cayce.{n} {n}		draft
+S:ms006a:0:0:23545	Cayce's ability was called readings, it seems, and most of it{n}was apparently shown while he was asleep.{n} {n}		draft
+S:ms006a:0:0:23641	Still, Japan may not have sunk, but it sure got destroyed{n}spectacularly, didn't it.{n} {n}		draft
+S:ms006a:0:0:23712	By the hand of his own country...... (wry grin).{n}{n}		draft
+S:ms006a:0:0:23759	{alt} 8  Naruya / Naruya of Harajuku here.{n}{/alt} {n}		draft
+S:ms006a:0:0:23799	Hiii. Nice to meet you all.{n}I'm Naruya, and I live in Harajuku Shelter.{n} {n}		draft
+S:ms006a:0:0:23864	I'd wanted to post for ages, but I just never had the time....{n} {n}		draft
+S:ms006a:0:0:23927	Oh, but what did your past lives come out as, everyone?{n}Mine says my past life was a Green Dragon......{n}Does that mean I was a demon?? {n} {n}		draft
+S:ms006a:0:0:24026	That's kind of harsh. (;_;){n}But I won't let it get me down.{n}Please be nice to me from now on, everyone!{n}{n}		draft
+S:ms006a:0:0:24118	{alt} 9  Kitsune / Nice to meet you, Naruya-san!{n}{/alt} {n}		draft
+S:ms006a:0:0:24164	Yay, a fellow fiend! A fellow fiend! (wry grin){n}Me, I got judged to be a samurai fleeing defeat in my past life. (^^;){n} {n}		draft
+S:ms006a:0:0:24257	It's just a kind of joke, I'm sure, but if you think about it (or even{n}if you don't), it's a bit much, isn't it.{n} {n}		draft
+S:ms006a:0:0:24346	Let's both hang in there and not get discouraged. (laughs){n}{n}		draft
+S:ms006a:0:0:24395	{alt}10  NORA / Naruya-san... (lol){n}{/alt}{n}		draft
+S:ms006a:0:0:24437	Ohhh, so Naruya-san was a Green Dragon. (^^;{n} {n}		draft
+S:ms006a:0:0:24508	Well, that's one of the better ones.{n}Me, I was a novelist before the Great Cataclysm: unhealthy{n}and petty-bourgeois, somehow. (laughs){n} {n}		draft
+S:ms006a:0:0:24616	Still, what with Kitsune-san and Naruya-san, the newbies lately{n}sure feel demonic.{n} {n}		draft
+S:ms006a:0:0:24693	So cool. (^^){n}{n}		draft
+S:ms006a:0:0:24730	{alt}11  Naruya / Re: Naruya-san... (lol){n}{/alt} {n}		draft
+S:ms006a:0:0:24777	Is that so~?{n}I see, hmm hmm, then I shall forgive you.{n}...Forgive who? (^^;{n} {n}		draft
+S:ms006a:0:0:24850	But a novelist is nice, isn't it?{n}I think that sounds kind of lovely....{n} {n}		draft
+S:ms006a:0:0:24925	Kitsune-san's fleeing samurai is pretty amazing too.{n}Like, what's that even like... (laughs){n}{n}		draft
+S:ms006a:0:0:25013	{alt}12  Kitsune / The Baal Cult seems bad news.{n}{/alt} {n}		draft
+S:ms006a:0:0:25067	The Baal Cult has its headquarters in Ueno, and apparently a branch{n}in Ginza, the mecca of religion, but they seem to be doing some pretty{n}terrible things.{n} {n}		draft
+S:ms006a:0:0:25187	And not only that: rumor has it they're linked to the demon lord Bael,{n}so I think it's pretty bad. (^^;){n} {n}		draft
+S:ms006a:0:0:25292	At the very least, they seem bound to have some kind of tie{n}to the demon side.{n} {n}		draft
+S:ms006a:0:0:25367	The world's become a dangerous place.{n}...says I, trying to sound sensible. (laughs){n} {n}		draft
+S:ms006a:0:0:25432	Yep, that wraps it up. (laughs){n}Well, I have duty, so see you.{n}{n}		draft
+S:ms006a:0:0:25492	{alt}13  Ranpo / Linked to Bael?{n}{/alt} {n}		draft
+S:ms006a:0:0:25528	Oh, so they ARE linked to Bael? >The Baal Cult{n} {n}		draft
+S:ms006a:0:0:25572	But knowing info like that... could it be, just maybe,{n}that Kitsune-san is.........{n} {n}		draft
+S:ms006a:0:0:25639	Hmmm, suspicious. (laughs){n}{n}		draft
+S:ms006a:0:0:25676	{alt}14  Naruya / Rumors of a forced labor camp...{n}{/alt} {n}		draft
+S:ms006a:0:0:25720	There's a rumor of a forced labor camp in Shinjuku run by demons;{n}is it true?{n} {n}		draft
+S:ms006a:0:0:25791	They say they're desperately digging underground......{n} {n}		draft
+S:ms006a:0:0:25829	But if it's true, why would demons dig underground?{n} {n}		draft
+S:ms006a:0:0:25896	Creepy.....{n}{n}		draft
+S:ms006a:0:0:25925	{alt}15  NORA / What are the Devil Busters doing?{n}{/alt} {n}		draft
+S:ms006a:0:0:25963	I've been thinking: what exactly do the DBs do for us?{n} {n}		draft
+S:ms006a:0:0:26028	If they're demon hunters, why not get out and fight, instead of staying{n}shut up in shelters with perfect anti-demon defenses?{n} {n}		draft
+S:ms006a:0:0:26134	However many levels they gain in virtual reality, if they never actually{n}fight, they don't deserve the name Devil Buster.{n} {n}		draft
+S:ms006a:0:0:26226	Whoops, guess they already don't. (^^;{n}{n}		draft
+S:ms006a:0:0:26269	{alt}16  Kitsune / Actually, I... (^^;){n}{/alt} {n}		draft
+S:ms006a:0:0:26306	Ranpo-san seems to have noticed, but actually I'm a DB.......{n}On active duty, of course.{n} {n}		draft
+S:ms006a:0:0:26373	No, NORA-san has a point.{n}In fact, plenty of DB members have their doubts too.{n}I'm one of them myself, mind you. (wry grin){n} {n}		draft
+S:ms006a:0:0:26506	After all, having become a Devil Buster,{n}I want to fight demons for real.{n} {n}		draft
+S:ms006a:0:0:26563	Whether that's good or bad aside, that is. (^^){n}{n}		draft
+S:ms006a:0:0:26614	{alt}17  NORA / Whaaaat, amaziiing!!!{n}{/alt}{n}		draft
+S:ms006a:0:0:26664	Noooo waaaay!!!{n}Kitsune-san, you were a DB!!{n} {n}		draft
+S:ms006a:0:0:26737	How amazing.....{n}You seem barely any different in age from me, and a DB......{n}that's, that's... ultra cool, isn't it?{n} {n}		draft
+S:ms006a:0:0:26854	I'm all, like, eeeee. (^^;{n}{n}		draft
+S:ms006a:0:0:26901	{alt}18  Naruya / So you were a DB! >Kitsune-san{n}{/alt} {n}		draft
+S:ms006a:0:0:26953	I had a feeling. But wow, amazing.{n}The Devil Buster entrance exam is super tough, isn't it? I respect you.{n} {n}		draft
+S:ms006a:0:0:27043	I dreamed of being a Devil Buster too when I was little.{n}In the end my parents were against it, so all I could do was aim{n}to work at a medical facility......{n} {n}		draft
+S:ms006a:0:0:27137	Aah, what nostalgic memories. (laughs){n}{n}		draft
+S:ms006a:0:0:27185	* Member Info{n}{n}You are not a member of this forum, so you cannot view member info.{n}{n}We recommend that you join.{n}		draft
+S:ms006a:0:0:27296	* Member Info{n}{n}You are not a member of this forum, so you cannot write comments.{n}{n}We recommend that you join.{n}{n}Non-members can still read the posts.{n}Please feel free to browse.{n}		draft
+S:ms006a:0:0:27472	* Join{n}{n}Join this forum?{n} {n} {n}		draft
+S:ms006a:0:0:27564	* Join{n}{n}We will search your personal information and, under the forum's rules{n}for joining, appraise your past life.{n}{n}You cannot be registered as a full member until the appraisal is done.{n}{n}As soon as it is complete you will be registered as a full member, and at{n}the same time the data on your past life will be sent to you by e-mail.{n}{n}Please look forward to it.{n}		draft
+S:ms006a:0:0:27831	{n}Carry out the joining procedure?{n}		draft
+S:ms006a:0:0:27902	* Join{n}{n}Your application has already been accepted.{n}		draft
+S:ms006a:0:0:27955	{n}Cancel the procedure?{n}		draft
+S:ms006a:0:0:28028	{n}The joining procedure is complete.{n}{n}It will take about 10 days to be registered as a full member.{n}{n}Please be aware of this in advance.{n}		draft
+S:ms006a:0:0:28147	{n}Canceling the joining procedure....{n}		draft
+S:ms006a:0:0:28194	> LOG OUT{n}{n}		draft
+S:ms006a:0:0:28210	Clear PAD{n}Host requested clearing the call{n}{n}		draft
+S:ms006a:0:0:28259	Ending communication.{n}		draft
