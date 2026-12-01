@@ -23,8 +23,10 @@ Usage:
   python3 -I tools/text/giten_picture_patch.py apply PATCH_DIR FC_DIR OUT_DIR
       writes the patched FCxxxx.BIN copies to OUT_DIR (FC_DIR: the disc's FC folder)
   python3 -I tools/text/giten_picture_patch.py make FC_DIR NEW_FC_DIR PATCH_DIR
-      writes a patch for each picture of giten_win_pictures.PICTURES, comparing the disc's
-      FC files with the English copies giten_win_pictures.py wrote to NEW_FC_DIR
+      compares each FCxxxx.BIN in NEW_FC_DIR (your edited copies) with the disc's file of the
+      same name in FC_DIR and writes a patch for every image of its chain that differs, named
+      after the sprite number when it is one of the 10 known pictures (SPRITES), else
+      FCxxxx-K.gwp (K = the image's number in the chain)
 """
 import hashlib
 import struct
@@ -33,6 +35,24 @@ import zlib
 from pathlib import Path
 
 MAGIC = b"GWP1"
+
+# The 10 English pictures by (FC file, image number) -> the sprite number their patch is named
+# after (the N64 port numbers the game's pictures in disc order; it names the redrawn PNGs so)
+SPRITES = {
+    ("FC3000.BIN", 0): 1631, ("FC40FF.BIN", 0): 2055, ("FC507D.BIN", 0): 2203,
+    ("FC507E.BIN", 0): 2204, ("FC50F1.BIN", 0): 2509, ("FC50F2.BIN", 0): 2510,
+    ("FC50F3.BIN", 0): 2511, ("FC50F4.BIN", 0): 2512, ("FC50F5.BIN", 0): 2513,
+    ("FC50F6.BIN", 0): 2514,
+}
+
+
+def chain_length(data):
+    """How many BMPs a FC file's chain holds."""
+    pos = count = 0
+    while pos + 54 <= len(data) and data[pos:pos + 2] == b"BM":
+        pos += struct.unpack_from("<I", data, pos + 2)[0]
+        count += 1
+    return count
 
 
 def chain_image(data, k):
@@ -129,14 +149,20 @@ def main(argv):
                 failed += 1
         return 1 if failed else 0
     if len(argv) == 5 and argv[1] == "make":
-        sys.path.insert(0, str(Path(__file__).resolve().parent))  # python3 -I leaves this folder out
-        import giten_win_pictures
         fc_dir, new_dir, patches = Path(argv[2]), Path(argv[3]), Path(argv[4])
         patches.mkdir(parents=True, exist_ok=True)
-        for sprite, (name, k) in sorted(giten_win_pictures.PICTURES.items()):
-            patch = make_patch(name, k, (fc_dir / name).read_bytes(), (new_dir / name).read_bytes())
-            (patches / ("%05d.gwp" % sprite)).write_bytes(patch)
-            print("%05d.gwp: %s image %d, %d bytes" % (sprite, name, k, len(patch)))
+        for new_path in sorted(new_dir.glob("*.BIN")) + sorted(new_dir.glob("*.bin")):
+            name = new_path.name.upper()
+            old, new = (fc_dir / new_path.name).read_bytes(), new_path.read_bytes()
+            for k in range(chain_length(old)):
+                start, width, height = chain_image(old, k)
+                if rows_top_down(old, start, width, height) == rows_top_down(new, start, width, height):
+                    continue  # this image is unchanged
+                patch = make_patch(name, k, old, new)
+                sprite = SPRITES.get((name, k))
+                out = "%05d.gwp" % sprite if sprite else "%s-%d.gwp" % (name[:-4], k)
+                (patches / out).write_bytes(patch)
+                print("%s: %s image %d, %d bytes" % (out, name, k, len(patch)))
         return 0
     print(__doc__)
     return 2

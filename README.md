@@ -126,6 +126,11 @@ It writes `toolchain/` beside itself; pass that folder to `--toolchain`. Never c
 | **Real Windows 10** | Not tested yet: the window, Alt+Tab, saving and loading, and longer play. Please report what you find. |
 | **Quit question** | In the window, dxwrapper can't show it over the game's own picture, so it appears over a black window. |
 
+## Working on it
+
+- [`docs/CHANGES.md`](docs/CHANGES.md) lists every change made to the game's code, build and data, with where and why.
+- [`docs/HANDOFF.md`](docs/HANDOFF.md) gives the current state, the rules, how to test in Wine (`tools/test/wine_play.sh`), and where to start for each kind of change.
+
 ## Licence
 
 - **Source code:** CC0 1.0, like the decompilation it comes from. This covers `src/`, `include/`, `build.py`, the tools and the scripts. See `LICENSE`.
