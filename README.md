@@ -12,7 +12,7 @@ An English translation of **Giten Megami Tensei: Tokyo Mokushiroku** (偽典・�
   - Saves go in the game's own folder.
 - **Window or full screen:** the game plays in a 1280x960 window through [dxwrapper](https://github.com/elishacloud/dxwrapper) (optional), or 640x480 full screen as the 1999 game did.
 
-**This repository holds no game files.** Not the game's data, its pictures, its Japanese text or its EXE. You build the game from **your own copy of the Windows disc**. The translation here is English only, and the English title pictures are stored as patches (the changed pixels only), applied to the pictures on your disc.
+**This repository holds no game files.** Not the game's data, its pictures, its Japanese script or its EXE (the translator's documents in `docs/translation/` list Japanese names and terms beside their English, never the game's lines). You build the game from **your own copy of the Windows disc**. The translation here is English only, and the English title pictures are stored as patches (the changed pixels only), applied to the pictures on your disc.
 
 ## What you need
 
@@ -130,10 +130,11 @@ It writes `toolchain/` beside itself; pass that folder to `--toolchain`. Never c
 
 - [`docs/CHANGES.md`](docs/CHANGES.md) lists every change made to the game's code, build and data, with where and why.
 - [`docs/HANDOFF.md`](docs/HANDOFF.md) gives the current state, the rules, how to test in Wine (`tools/test/wine_play.sh`), and where to start for each kind of change.
+- [`docs/translation/`](docs/translation/README.md) holds the translator's documents: the style guide, the name index, the untranslated lines, the workspace guide, and the research behind them.
 
 ## Licence
 
 - **Source code:** CC0 1.0, like the decompilation it comes from. This covers `src/`, `include/`, `build.py`, the tools and the scripts. See `LICENSE`.
-- **Translation and picture patches:** `translation/` and `patches/` were made for this project. `translation/` holds only ids and English text. `patches/` holds only the pixels redrawn for the English writing; the rest of each picture comes from your disc.
+- **Translation, translator's documents and picture patches:** `translation/`, `docs/translation/` and `patches/` were made for this project. `translation/` holds only ids and English text. `patches/` holds only the pixels redrawn for the English writing; the rest of each picture comes from your disc.
 - **dxwrapper:** by Elisha Riedlinger, under the zlib licence. It is downloaded at build time, not stored here.
 - **The game:** © 1995-1999 ATLUS / SHIPS / Aya Nishitani / ASCII Corp. This project is not affiliated with them. You need your own copy of the game.

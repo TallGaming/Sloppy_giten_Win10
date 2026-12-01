@@ -116,6 +116,8 @@ On the N64, the item, skill, equipment and fusion lists are wider, so whole Engl
 
 The translation was written in the workspace of the N64 port of this game (a separate, private project), where the full tables with the Japanese live. This repository's `translation/en` is exported from there by the port's `tools/text/en_export.py`. That tool keeps only `id english fit status`, refuses non-ASCII, and re-keys the program-string ids to the current source.
 
+The translator's own documents (style guide, name index, untranslated lines, workspace guide, research) are copied into [`translation/`](translation/README.md) beside this file. Follow the style guide and the name index for any English you change here.
+
 - **Small fixes:** edit `translation/en` here directly.
 - **New translation work in the workspace:** re-export it over `translation/en`, and check the result with a build and the `grep` in "The rules".
 
