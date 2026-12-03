@@ -2,7 +2,7 @@
 
 For the next person or agent who changes this project. It says where things stand, how to build and test, and where to start for each kind of change. What was changed and why is in [CHANGES.md](CHANGES.md); read that first.
 
-**Last updated:** 2026-11-30, first commit.
+**Last updated:** 2026-12-02: the window can be dragged (`KeepWindowPlace`, CHANGES.md section 2).
 
 ## Where it stands
 
@@ -10,7 +10,8 @@ For the next person or agent who changes this project. It says where things stan
 |---|---|
 | **Builds** | `./build_english.sh` makes the play folder from a disc image in about a minute. A fresh clone reproduces the tested build file for file; only the EXE's 2-byte link timestamp differs. |
 | **Tested in Wine, as an English-language Windows** | Title screen, NEW GAME, the opening mail and questions, the shelter's menus and the first dungeon walk, in a 640x480 window, a 1280x960 window and full screen. In full screen, the walk frame is pixel-identical before and after the Windows 10 changes. |
-| **Not tested** | Real Windows 10: the window, Alt+Tab, display scaling, saving and loading, battles, and anything past the first dungeon. Do this first if you can. |
+| **Tested on real Windows 10** | The 1280x960 window on a 250% scaled 4K desktop: it opens, its title bar can be dragged and the window stays put, and clicks reach the game at the new place (NEW GAME into the shelter). Full screen (ddraw.dll renamed) was checked in Wine only. Until 2026-12-02 a drag threw the window to the screen's top-left corner. |
+| **Not tested** | Real Windows 10: Alt+Tab, saving and loading, battles, and anything past the first scenes. |
 | **Translation** | Every script line is in English. A few hundred lone dictionary words print from the game's English dictionary. The skill and fusion lists have not been seen on screen yet. |
 | **Known issues** | In the window, the ESC/close "Quit the game?" box shows over a black window, because dxwrapper has no `FlipToGDISurface`. In the item, skill, equipment and fusion lists, long names are cut short (see "Widening the lists"). |
 

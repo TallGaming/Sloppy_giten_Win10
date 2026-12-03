@@ -2529,6 +2529,65 @@ LRESULT CALLBACK MainWindowProc(HWND window, UINT message, WPARAM wparam, LPARAM
     return DefWindowProc(window, message, wparam, lparam);
 }
 
+#ifdef GITEN_WIN10
+// D164: a window that stays where it is dragged under dxwrapper (D157).
+//
+// dxwrapper (v1.9.8700.25) puts its own window procedure in front of MainWindowProc when the
+// game asks for exclusive mode. For every WM_WINDOWPOSCHANGING that carries a size (no
+// SWP_NOSIZE) it compares the window's outer size with its back buffer (CheckFixWindowPos in
+// its IDirectDrawX.cpp), and when they differ it rewrites the message to put the window at the
+// screen's top-left corner. With a title bar the outer size is always the back buffer plus the
+// border, so they always differ, and Windows' title-bar drag moves the window with such a
+// message: the window snapped back to the corner. dxwrapper itself marks a message whose size
+// equals the window's present size as SWP_NOSIZE, but only after that check.
+//
+// The game's procedure below goes in front of dxwrapper's and marks such a pure move
+// SWP_NOSIZE first (it is one: the size does not change). dxwrapper then leaves the position
+// alone; a real size change still reaches it unchanged. It is installed only when the window
+// has a title bar (a wrapper's window): in fullscreen the window is the original captionless
+// 640x480 popup, nothing can drag it, and nothing is installed.
+
+// The procedure that was in front before KeepWindowPlaceProc (dxwrapper's), as GetWindowLong
+// returns it. Old headers without STRICT declare CallWindowProc with a FARPROC, hence the cast.
+static LONG s_wrapperWindowProc;
+#ifdef STRICT
+#define WRAPPER_WINDOW_PROC ((WNDPROC)s_wrapperWindowProc)
+#else
+#define WRAPPER_WINDOW_PROC ((FARPROC)s_wrapperWindowProc)
+#endif
+
+// Runs before the wrapper's procedure: a position change whose size equals the window's present
+// size is marked SWP_NOSIZE, then every message goes on to the wrapper (and through it to
+// MainWindowProc) unchanged otherwise.
+static LRESULT CALLBACK KeepWindowPlaceProc(HWND window, UINT message, WPARAM wparam, LPARAM lparam) {
+    if (message == WM_WINDOWPOSCHANGING && lparam != 0) {
+        WINDOWPOS* pos = (WINDOWPOS*)lparam;
+        RECT now;
+
+        if (!(pos->flags & SWP_NOSIZE) && GetWindowRect(window, &now)
+            && pos->cx == now.right - now.left && pos->cy == now.bottom - now.top) {
+            pos->flags |= SWP_NOSIZE; // a move only: keep the wrapper from resetting the position
+        }
+    }
+    return CallWindowProc(WRAPPER_WINDOW_PROC, window, message, wparam, lparam);
+}
+
+// Called once after InitDirectX, when a wrapper has given the window a title bar and put its
+// procedure in front: puts KeepWindowPlaceProc in front of it. Does nothing in fullscreen (no
+// title bar; Windows' own DirectDraw may also hook the window there), when no procedure was
+// put in front of MainWindowProc, or when already done.
+static void KeepWindowPlace(void) {
+    LONG current = GetWindowLong(g_mainWindow, GWL_WNDPROC);
+
+    if (!(GetWindowLong(g_mainWindow, GWL_STYLE) & WS_CAPTION) || current == 0
+        || current == (LONG)MainWindowProc || current == (LONG)KeepWindowPlaceProc) {
+        return;
+    }
+    s_wrapperWindowProc = current;
+    SetWindowLong(g_mainWindow, GWL_WNDPROC, (LONG)KeepWindowPlaceProc);
+}
+#endif
+
 void ResetDisplayGlobals(void) {
     s_directXReady = false;
     s_viewDirty = false;
@@ -2956,6 +3015,7 @@ int WINAPI WinMain(HINSTANCE instance, HINSTANCE previous, LPSTR command, int sh
     }
 #ifdef GITEN_WIN10
     ClipCursorToGame(); // D157: a wrapper may have made the window movable inside InitDirectX
+    KeepWindowPlace();  // D164: and a dragged window must stay where it is put
 #endif
     if (!LoadGraphics()) {
         ReleaseGraphics();

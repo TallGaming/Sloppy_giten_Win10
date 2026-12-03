@@ -189,8 +189,8 @@ C:src/Game/treasurebox.c:973:25	               Total 		draft
 C:src/Game/treasurebox.c:993:26	Total %10ld   		draft
 C:src/Platform/winmain.cpp:2484:23	Quit the game?		draft
 C:src/Platform/winmain.cpp:2513:25	Quit the game?		draft
-C:src/Platform/winmain.cpp:2949:46	Failed to initialize DirectX.		draft
-C:src/Platform/winmain.cpp:2964:47	Initialization failed.		draft
+C:src/Platform/winmain.cpp:3008:46	Failed to initialize DirectX.		draft
+C:src/Platform/winmain.cpp:3024:47	Initialization failed.		draft
 C:src/Script/scriptactor.c:103:0	A		draft
 C:src/Script/scriptactor.c:103:1	B		draft
 C:src/Script/scriptactor.c:103:2	AB		draft

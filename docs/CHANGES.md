@@ -63,12 +63,13 @@ dxwrapper (`ddraw.dll` beside the EXE) draws the game's DirectDraw and Direct3D 
 | `src/Platform/winmain.cpp` | `WM_SETCURSOR` | Hides Windows' cursor only over the client area (`HTCLIENT`). | The title bar and border keep the normal arrow. |
 | `src/Platform/d3dapp.cpp` | `ReapplyViewViewport` (new, declared in `include/Platform/D3DApp.h`) | Sets the 3D device's viewport again: 640x328, with the same clip range as `InitDirect3D`. | dxwrapper resets a device's viewport to the whole screen on that device's first ordinary call after the viewport is set, and ignores `SetCurrentViewport` for a viewport that is already current. The 3D view was drawn 480/328 times too tall. On real Direct3D this re-sets identical data. |
 | `src/Platform/winmain.cpp` | after each `g_d3dDevice->BeginScene()`: `DrawScreenFade`, `RenderViewMode` (2), `RenderFieldView`, `RenderFieldMode` | Calls `ReapplyViewViewport()`. | As above. |
+| `src/Platform/winmain.cpp` | `KeepWindowPlace` and `KeepWindowPlaceProc` (new, added 2026-12-02), called in `WinMain` after `InitDirectX` | When the window has a title bar and a wrapper has put its own window procedure in front of `MainWindowProc`, puts `KeepWindowPlaceProc` in front of that. It marks a `WM_WINDOWPOSCHANGING` whose size equals the window's present size as `SWP_NOSIZE` (a move only), then passes every message on. Not installed in full screen. | The window could not be moved: dragging or clicking the title bar threw it back to the screen's top-left corner, title bar off screen. dxwrapper (v1.9.8700.25, `CheckFixWindowPos` in its `IDirectDrawX.cpp`) answers every position change that carries a size, in exclusive mode, by comparing the window's outer size with its back buffer; with a title bar they always differ, so it moves the window to the corner. A title-bar drag sends such a change. dxwrapper skips messages marked `SWP_NOSIZE`. |
 
 What was tried and dropped:
 
 - Moving the viewport's clip range into the projection matrix: no effect.
 - `SetCurrentViewport` after each `BeginScene`: no effect, for the reason above.
-- Resizing the window from the game: dxwrapper resized it back.
+- Resizing the window from the game: dxwrapper resized it back (the same `CheckFixWindowPos` as above).
 
 dxwrapper settings are written by `build_english.sh`: `Dd7to9`, `EnableWindowMode`, `WindowModeBorder`, `EnableVSync`, `DdrawOverrideBitMode = 16`, and `DdrawOverrideWidth/Height = 1280x960` with integer scaling and the aspect ratio kept.
 
