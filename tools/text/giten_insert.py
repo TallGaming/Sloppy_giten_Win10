@@ -190,6 +190,17 @@ def main():
             if bad:
                 problems.append("%s:%d refused, entries changed shape: %s" % (path.stem, b, bad[:5]))
                 continue
+            # D165: the game's loader (scriptvars.c ResizeScriptEntry, English build) keeps an
+            # entry's length and the assembled block (0x400 + one entry per number) in 16 bits;
+            # 0xFFFF is also the conditional-entry marker. A block past either stays Japanese.
+            longest = {}
+            for number, _, code in new_entries:
+                longest[number] = max(longest.get(number, 0), len(code))
+            total = 0x400 + sum(longest.values())
+            if max(longest.values()) >= 0xFFFF or total > 0xFFFF:
+                problems.append("%s:%d refused, too big for the game: longest entry %d, block %d bytes" % (
+                    path.stem, b, max(longest.values()), total))
+                continue
             if new_entries != entries:
                 blocks[b] = new_entries
                 changed = True

@@ -907,11 +907,22 @@ u16 ReadScriptEntry(ScriptBlock* block, FILE* fp) {
     return length + header;
 }
 
+#if defined(GITEN_ENGLISH)
+// D165: u16 length and i32 delta. As i16, English ms006a entry 0 (34300 bytes) became -31236:
+// the shrink branch ran, memmove wrote past the end of the block and the game crashed when the
+// radio opened the shelter terminal.
+u8* ResizeScriptEntry(ScriptBlock* block, i16 entry, u16 length) {
+    ScriptCode* code;
+    i32 size;
+    i16 i;
+    i32 delta;
+#else
 u8* ResizeScriptEntry(ScriptBlock* block, i16 entry, i16 length) {
     ScriptCode* code;
     i32 size;
     i16 i;
     i16 delta;
+#endif
     if (length == 0) {
         length = 1;
     }
@@ -934,7 +945,11 @@ u8* ResizeScriptEntry(ScriptBlock* block, i16 entry, i16 length) {
     return OffsetBy(code, GetScriptRange(code, entry)->offset);
 }
 
+#if defined(GITEN_ENGLISH)
+void ShiftScriptEntries(ScriptCode* code, i16 entry, i32 delta, u16 size) { // D165
+#else
 void ShiftScriptEntries(ScriptCode* code, i16 entry, i16 delta, u16 size) {
+#endif
     u16 end = GetScriptRange(code, entry)->length + GetScriptRange(code, entry)->offset;
     u8* src = OffsetBy(code, end);
     u8* dst = OffsetBy(code, end + delta);

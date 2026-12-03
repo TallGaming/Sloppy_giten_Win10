@@ -50,8 +50,15 @@ static __inline ScriptRange* GetScriptRange(ScriptCode* code, i16 entry) {
 
 ScriptBlock* NewScriptBlock(void);
 u16 ReadScriptEntry(ScriptBlock* block, FILE* fp);
+#if defined(GITEN_ENGLISH)
+// D165: an English entry may be longer than 32767 bytes (ms006a entry 0, 34300): the length is
+// unsigned and the change in size 32-bit, as the u16 ScriptRange fields already allow.
+u8* ResizeScriptEntry(ScriptBlock* block, i16 entry, u16 length);
+void ShiftScriptEntries(ScriptCode* code, i16 entry, i32 delta, u16 size);
+#else
 u8* ResizeScriptEntry(ScriptBlock* block, i16 entry, i16 length);
 void ShiftScriptEntries(ScriptCode* code, i16 entry, i16 delta, u16 size);
+#endif
 
 ScriptBlock* LoadScriptBlock(ScriptBlock* block, i16 file);
 ScriptEntry MakeScriptEntry(ScriptBlock* block, i16 entry);
